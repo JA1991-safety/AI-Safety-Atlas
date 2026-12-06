@@ -255,12 +255,12 @@ culture:
         the Ministry of Economy, Trade and Industry.
       sources: [lilting-foundation-2026]
     - text: >-
-        Sexual deepfakes of children are a concern in Japan, as in many countries. In a national survey
-        for ChildFund Japan in early 2026, 53% had heard of sexual deepfakes, and 47% said the
-        government should make a law to deal with AI-generated child sexual abuse material. The
+        Many people in Japan see sexual deepfakes of children as a problem that needs action. In a
+        national survey for ChildFund Japan in early 2026, 53% had heard of sexual deepfakes, and 47%
+        said the government should make a law to deal with AI-generated child sexual abuse material. The
         National Police Agency reported that cases involving children more than doubled in the first
         half of 2026.
-      sources: [childfund-survey-2026, chiba-leaflet-2025, adnkronos-deepfakes-2026]
+      sources: [childfund-survey-2026, adnkronos-deepfakes-2026]
   own_words:
     - quote: "Japan will continue to aim to become “the most AI-friendly country in the world”"
       speaker: Government of Japan
@@ -866,19 +866,6 @@ sources:
       Title in English: Summary (draft). Paper for the working group's fourth meeting
       (人工知能戦略専門調査会 制度の在り方検討ワーキンググループ). It proposes penalties for breaching
       reporting duties or orders, not "direct penalties" on developing or using AI.
-  - id: chiba-leaflet-2025
-    title: 大人のための情報モラル通信（令和7年度 第9号）
-    publisher: Chiba Prefectural Government
-    url: https://www.pref.chiba.lg.jp/kkbunka/kenzenikusei/documents/r7-12-9siryou.pdf
-    accessed: 2026-12-06
-    origin: inside
-    type: government
-    language: ja
-    note: >-
-      Title in English: Information ethics newsletter for adults (financial year 2025, no. 9). A leaflet
-      for parents and teachers on sexual deepfakes. It is undated and cites National Police Agency
-      figures published on 18 December 2025. It says the problem has drawn attention worldwide, with
-      countries strengthening laws and regulation.
   - id: cao-plan-2026
     title: "Japan's Second Artificial Intelligence Basic Plan (provisional translation)"
     publisher: Cabinet Office, Government of Japan
