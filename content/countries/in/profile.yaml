@@ -116,15 +116,17 @@ attitudes:
 
 regulation:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-06
     evidence_depth: moderate
     review: draft
     gaps: >-
-      The guidelines were read from a copy of the document hosted by a law firm's website, and only
-      about a third of it could be read in full. The 2026 IT Rules amendments and the data protection
-      rules are described from news reports and a law firm briefing; we did not read the gazette
-      notifications. The reported draft rules on testing powerful models come from an aggregator's
-      summary of an NDTV Profit report; no draft had been published when we checked.
+      The guidelines were read from the government's own copy, in full up to the action plan on page
+      39; the later tables and annexes could not be read. The data protection rules were read in the
+      Hindi text of the gazette notification. We could not find the official text of the 2026 IT Rules
+      amendments, so they are described from law firm briefings and news reports. The report that the
+      most powerful models could need safety tests before release comes from outlets citing NDTV
+      Profit, whose report we could not open. No consultation paper or draft rules had been published
+      when we checked on 6 December 2026.
   items:
     - kind: guidance
       title: India AI Governance Guidelines
@@ -144,20 +146,24 @@ regulation:
       text: >-
         Require online platforms to label synthetically generated content prominently and to embed
         metadata. Large social media platforms must ask users to declare AI-generated content and verify
-        their declarations. Some synthetic content, such as non-consensual intimate imagery and forged
-        documents, is prohibited. Platforms must remove unlawful content within three hours of actual
-        knowledge, or risk losing their legal protection from liability for users' content.
-      sources: [businesstoday-sgi-2026, nda-sgi-2026]
+        their declarations. Platforms that offer AI tools must take measures to prevent some synthetic
+        content, including child sexual abuse material, non-consensual intimate imagery and false
+        documents. The time to act on a court order or a reasoned government notice falls from 36 hours
+        to three, and to two hours for non-consensual intimate imagery. Knowingly allowing unlawful
+        synthetic content counts as a failure of due diligence, which puts platforms' legal protection
+        from liability for users' content at risk.
+      sources: [businesstoday-sgi-2026, nda-sgi-2026, khaitan-sgi-2026]
     - kind: law
       title: Digital Personal Data Protection Rules, 2025
       date: 2025-11-14
-      status: Notified November 2025, with a phased rollout
+      status: Notified 13 November 2025; most duties apply from May 2027
       text: >-
         Put the Digital Personal Data Protection Act, 2023 into operation. They set rules on notice and
-        consent, and require significant data fiduciaries to carry out annual data protection impact
-        assessments and audits and to "verify the safety of algorithmic tools". A Data Protection Board
-        hears cases as a digital office.
-      sources: [tribune-dpdp-2025]
+        consent. From May 2027, significant data fiduciaries must carry out a data protection impact
+        assessment and audit every year, and take care that algorithmic software they use is not likely
+        to put people's rights at risk. The Data Protection Board, which hears cases as a digital
+        office, was set up straight away.
+      sources: [dpdp-rules-2025, tribune-dpdp-2025]
     - kind: institution
       title: IndiaAI Safety Institute
       date: 2025-01
@@ -170,12 +176,14 @@ regulation:
     - kind: bill
       title: Consultation paper on AI regulation
       date: 2026-10-08
-      status: Announced; not yet published when checked
+      status: Announced 8 October 2026; not published when checked on 6 December 2026
       text: >-
         The Minister of Electronics and Information Technology, Ashwini Vaishnaw, said the ministry would
         publish a consultation paper covering safety, a human-first approach, skilling and inclusion. He
         later said the risks of AI had crossed a threshold where a law and new regulations are needed.
-      sources: [theprint-consultation-2026, newsonair-consultation-2026, cxotoday-consultation-2026]
+        On 25 November the ministry's secretary said the paper was nearing completion; no release date
+        had been given.
+      sources: [theprint-consultation-2026, newsonair-consultation-2026, cxotoday-consultation-2026, indiantelevision-paper-2026]
     - kind: international
       title: International agreements
       date: 2026-02
@@ -271,22 +279,22 @@ culture:
 
 news:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-06
     evidence_depth: moderate
     review: draft
   items:
     - id: draft-testing-rules
-      headline: Draft rules could require safety tests before the most powerful models are released, report says
-      date: 2026-11-16
+      headline: Government weighs safety tests before the most powerful models are released, report says
+      date: 2026-10-28
       kind: development
       summary: >-
-        According to an aggregator's summary of an NDTV Profit report, draft rules being prepared by the
-        government could require mandatory safety testing of the most powerful AI models before release,
-        with a consultation paper as early as next month and 60 days for feedback. No draft had been
-        published when we checked.
+        NDTV Profit reported, citing officials, that the government was considering requiring the most
+        powerful AI models to be tested, possibly in a sandbox, before release. A later summary of its
+        reporting said a consultation paper would open 60 days of public feedback. No draft had been
+        published when we checked on 6 December 2026.
       why_it_matters: >-
         Testing is now voluntary; the guidelines say the safety institute can "perform safety testing".
-      sources: [af-draft-rules-2026, guidelines-pdf-2025]
+      sources: [newsbytes-ndtv-2026, af-draft-rules-2026, guidelines-pdf-2025]
       topics: [regulation, frontier AI, testing]
     - id: consultation-law
       headline: Minister says the risks of AI have crossed a threshold where a law is needed
@@ -367,12 +375,12 @@ news:
       date: 2025-11-14
       kind: foundational
       summary: >-
-        The rules put the 2023 data protection law into operation in phases, and set added duties for
-        significant data fiduciaries, including audits.
+        The rules put the 2023 data protection law into operation in phases over 18 months, and set
+        added duties for significant data fiduciaries, including audits, from May 2027.
       why_it_matters: >-
         The guidelines say the data protection law governs the use of personal data without consent to
         train AI models.
-      sources: [tribune-dpdp-2025, guidelines-pdf-2025]
+      sources: [dpdp-rules-2025, tribune-dpdp-2025, guidelines-pdf-2025]
       topics: [privacy, data protection]
     - id: aisi-launch
       headline: IndiaAI Safety Institute announced
@@ -572,13 +580,13 @@ principles:
         sources: [tribune-dpdp-2025, nda-sgi-2026, guidelines-pdf-2025]
       how_it_works:
         - text: >-
-            Significant data fiduciaries must carry out annual data protection impact assessments and
-            audits.
-          sources: [tribune-dpdp-2025]
+            From May 2027, significant data fiduciaries must carry out annual data protection impact
+            assessments and audits.
+          sources: [dpdp-rules-2025]
         - text: >-
-            Platforms that do not meet their duties on synthetic content risk losing their legal
+            Platforms that knowingly allow unlawful synthetic content risk losing their legal
             protection from liability for users' content.
-          sources: [nda-sgi-2026]
+          sources: [nda-sgi-2026, khaitan-sgi-2026]
       regulators: [Data Protection Board of India, Ministry of Electronics and Information Technology]
 
     - key: understandable
@@ -632,12 +640,13 @@ principles:
 
 areas_for_improvement:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-06
     evidence_depth: moderate
     review: draft
     gaps: >-
-      Each area is one that a named source has identified. The report of draft rules on testing comes
-      from an aggregator, and no draft had been published when we checked.
+      Each area is one that a named source has identified. The report on testing comes from outlets
+      citing NDTV Profit, whose report we could not open, and no draft had been published when we
+      checked on 6 December 2026.
   intro:
     - text: >-
         India has voluntary national guidelines, binding rules on AI-generated content, data protection
@@ -700,8 +709,9 @@ areas_for_improvement:
         text: >-
           Malhotra calls for enforceable transparency and a statutory footing for AI governance. Ashwini
           Vaishnaw said in October 2026 that the risks of AI call for a law and new regulations, and
-          reported draft rules could require testing of the most powerful models before release.
-        sources: [eaf-malhotra-2026, cxotoday-consultation-2026, af-draft-rules-2026]
+          the government is reported to be considering testing of the most powerful models before
+          release.
+        sources: [eaf-malhotra-2026, cxotoday-consultation-2026, newsbytes-ndtv-2026]
       elsewhere:
         - text: >-
             Mandatory testing of frontier AI models before release, and independent evaluation.
@@ -715,8 +725,8 @@ areas_for_improvement:
       in_place:
         text: >-
           Since February 2026 platforms must label synthetic content and act on unlawful content within
-          hours.
-        sources: [businesstoday-sgi-2026, nda-sgi-2026]
+          hours of a court order or government notice.
+        sources: [businesstoday-sgi-2026, nda-sgi-2026, khaitan-sgi-2026]
       identified:
         text: >-
           Lawyers at Nishith Desai Associates write that the rules do not clearly set out when a platform
@@ -785,16 +795,31 @@ contacts:
 
 sources:
   # Government of India and its agencies
+  - id: dpdp-rules-2025
+    title: Digital Personal Data Protection Rules, 2025 (G.S.R. 846(E))
+    publisher: Ministry of Electronics and Information Technology (Gazette of India)
+    url: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
+    published: 2025-11-13
+    accessed: 2026-12-06
+    origin: inside
+    type: legislation
+    language: hi
+    note: >-
+      Gazette notification, read in its Hindi text. Rule 1 brings the Board's rules into force on
+      publication, and most other rules, including Rule 13 on significant data fiduciaries, 18 months
+      later. Rule 20 says the Board "shall function as a digital office".
   - id: guidelines-pdf-2025
     title: "India AI Governance Guidelines: Enabling Safe and Trusted AI Innovation"
-    publisher: Ministry of Electronics and Information Technology (copy hosted by iprmentlaw.com)
-    url: https://iprmentlaw.com/wp-content/uploads/2025/11/India_AI_Governance_Guidelines__1762344347.pdf
-    published: 2025-11
-    accessed: 2026-11-19
+    publisher: Ministry of Electronics and Information Technology
+    url: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025115685601.pdf
+    published: 2025-11-05
+    accessed: 2026-12-06
     origin: inside
     type: government
     language: en
-    note: Copy of the ministry's document on a law firm's website; we could not confirm the address of the ministry's own copy. Only about a third of the text could be read in full.
+    note: >-
+      The government's copy, linked from the Press Information Bureau release of 5 November 2025. Read
+      in full up to page 39 (the action plan); the later tables and annexes could not be read.
   - id: indiaai-aisi-2025
     title: "India Takes the Lead: Establishing the IndiaAI Safety Institute for Responsible AI Innovation"
     publisher: IndiaAI
@@ -814,6 +839,35 @@ sources:
     type: journalism
     language: en
   # Indian media and organisations
+  - id: khaitan-sgi-2026
+    title: MeitY notifies the IT Amendment Rules 2026
+    publisher: Khaitan & Co
+    url: https://khaitanco.com/sites/default/files/2026-02/ERGO%20-%20IT%20Rules%20Amendment%20-%2016%20February%202026.pdf
+    published: 2026-02-16
+    accessed: 2026-12-06
+    origin: inside
+    type: industry
+    language: en
+    note: Law firm briefing. It does not give the notification's number or link the gazette.
+  - id: newsbytes-ndtv-2026
+    title: India considers new law to rein in AI risks
+    publisher: NewsBytes
+    url: https://www.newsbytesapp.com/news/science/india-considers-new-law-to-rein-in-ai-risks/story
+    published: 2026-10-28
+    accessed: 2026-12-06
+    origin: inside
+    type: journalism
+    language: en
+    note: By Mudit Dube, citing NDTV. We could not open the NDTV Profit report itself.
+  - id: indiantelevision-paper-2026
+    title: MeitY nears completion of AI consultation paper
+    publisher: Indian Television
+    url: https://indiantelevision.com/technology/meity-nears-completion-of-ai-consultation-paper/
+    published: 2026-11-25
+    accessed: 2026-12-06
+    origin: inside
+    type: journalism
+    language: en
   - id: tribune-guidelines-2025
     title: MeitY unveils India AI governance guidelines to ensure safe, inclusive and responsible AI adoption
     publisher: The Tribune (ANI)
@@ -1031,7 +1085,9 @@ sources:
     origin: outside
     type: journalism
     language: en
-    note: Aggregator summary of an NDTV Profit report. No draft had been published when we checked.
+    note: >-
+      Aggregator summary of an NDTV Profit report, dated 16 November 2026; other outlets reported the
+      NDTV story on 28 and 29 October. No draft had been published when we checked.
   - id: techcrunch-sarvam-2026
     title: Indian AI lab Sarvam's new models are a major bet on the viability of open source AI
     publisher: TechCrunch
