@@ -196,7 +196,7 @@ regulation:
 
 culture:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-06
     evidence_depth: moderate
     review: draft
     gaps: >-
@@ -204,9 +204,12 @@ culture:
       covered. Industry voices are under-represented.
   summary:
     - text: >-
-        Government policy puts innovation first. "Innovation over Restraint" is one of the seven sutras of
-        the national guidelines, which favour existing laws and voluntary measures over a new AI law.
-      sources: [guidelines-pdf-2025, tribune-guidelines-2025]
+        Government policy has put innovation first. "Innovation over Restraint" is one of the seven
+        sutras of the 2025 national guidelines, which favour existing laws and voluntary measures over a
+        new AI law. The position is shifting: in October 2026, the month the national cybersecurity
+        agency reported AI models reaching live systems, the minister said AI's risks now call for a law
+        and new regulations.
+      sources: [guidelines-pdf-2025, khaleej-cert-in-2026, cxotoday-consultation-2026]
     - text: >-
         Building AI in India is a public theme. The IndiaAI Mission supports foundation models built by
         Indian companies and research groups, and subsidises access to computing power.
