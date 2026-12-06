@@ -82,12 +82,14 @@ facets:
 
 attitudes:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-06
     evidence_depth: moderate
     review: draft
     gaps: >-
-      The Kioicho Strategy Institute release gives the fieldwork day but not the year; it was released
-      in July 2026. The KPMG summary for Japan does not give fieldwork dates or a sample size. The
+      The Kioicho Strategy Institute's own report dates its fieldwork to a single day, 21 June 2026.
+      Respondents were recruited online through Yahoo! Crowdsourcing, without quotas or weighting; 64%
+      were men and 60% were in their 40s or 50s, so the figures may not reflect all adults in Japan. The
+      KPMG summary for Japan does not give fieldwork dates or a sample size. The
       Yomiuri figure is about AI-generated misinformation only, and is from 2024. Survey wording
       differs, so figures from different polls should not be compared directly.
   headline_figures:
@@ -96,13 +98,13 @@ attitudes:
         say some regulation of AI is needed but should not be strengthened too much; 20% say it should
         be strengthened, 11% want minimal rules and 4% none
       fieldwork: 21 June 2026
-      sample: 1,000 adults aged 18 and over, online (Kioicho Strategy Institute)
+      sample: 1,000 adults aged 18 and over, online opt-in panel, unweighted (Kioicho Strategy Institute)
       source: ksi-poll-2026
     - value: "71%"
       label: >-
         name the spread of disinformation and fake news as a risk of AI, the answer chosen most often
       fieldwork: 21 June 2026
-      sample: 1,000 adults aged 18 and over, online (Kioicho Strategy Institute)
+      sample: 1,000 adults aged 18 and over, online opt-in panel, unweighted (Kioicho Strategy Institute)
       source: ksi-poll-2026
   statements:
     - text: >-
@@ -835,14 +837,19 @@ sources:
   # Polls and research
   - id: ksi-poll-2026
     title: AI規制「必要だが過度な強化不要」58％、高性能国産のモデル開発「必要」72％
-    publisher: Kioicho Strategy Institute (via PR TIMES)
-    url: https://prtimes.jp/main/html/rd/p/000000157.000065702.html
+    publisher: Kioicho Strategy Institute
+    url: https://ksi-corp.jp/topics/survey/2026/web-research-116.html
     published: 2026-07-09
     accessed: 2026-11-19
     origin: inside
     type: poll
     language: ja
-    note: "Title in English: AI regulation 'needed but no excessive tightening' 58%; development of high-performance domestic models 'needed' 72%."
+    note: >-
+      Title in English: AI regulation 'needed but no excessive tightening' 58%; development of
+      high-performance domestic models 'needed' 72%. The institute's report, with full tables
+      (https://ksi-corp.jp/wp-content/uploads/2026/07/116p.pdf), gives the fieldwork date as 21 June
+      2026 and the domestic-models figure as 72.7%, which this profile rounds to 73%. Also released
+      through PR TIMES.
   - id: kpmg-trust-2025
     title: "Trust, attitudes and use of artificial intelligence: A global study 2025 (Japan insights)"
     publisher: KPMG and The University of Melbourne
