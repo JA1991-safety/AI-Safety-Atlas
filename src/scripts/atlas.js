@@ -101,10 +101,20 @@ function showCard(code, otherName) {
     other.querySelector('#other-suggest').href = `https://github.com/JA1991-safety/AI-Safety-Atlas/issues/new?template=suggest-source.yml&title=${encodeURIComponent(`Suggest an area: ${otherName}`)}`;
     other.hidden = false;
   }
+  const shown = card || document.querySelector('.card[data-area="__other"]');
   const panel = $('#panel');
   panel.scrollTop = 0;
-  // On narrow screens the panel sits below the map, so bring it into view.
-  if (matchMedia('(max-width: 860px)').matches) panel.scrollIntoView({ block: 'start', behavior: reduceMotion ? 'auto' : 'smooth' });
+  // On narrow screens the panel sits below the map, so bring it into view. The scroll margin keeps the
+  // card's name clear of the sticky masthead, which would otherwise cover the top of the card.
+  if (matchMedia('(max-width: 860px)').matches) {
+    panel.style.scrollMarginTop = `${document.querySelector('.masthead')?.offsetHeight ?? 0}px`;
+    panel.scrollIntoView({ block: 'start', behavior: reduceMotion ? 'auto' : 'smooth' });
+  }
+  // Replay the arrival animation, so every selection is visibly acknowledged, and move focus to the name.
+  shown.classList.remove('arrive');
+  void shown.offsetWidth;
+  shown.classList.add('arrive');
+  shown.querySelector('h2')?.focus({ preventScroll: true });
 }
 
 function select(code, { fly = true, otherName = '', updateHash = true } = {}) {
