@@ -35,7 +35,7 @@ summary:
     - text: >-
         In a 2026 Pew Research Center survey, 29% of Indians expected AI to lead to fewer jobs and 21%
         to more. In a 2025 KPMG study, 87% wanted laws to combat AI-generated misinformation.
-      sources: [theprint-pew-2026, storyboard18-kpmg-2025]
+      sources: [theprint-pew-2026, kpmg-india-2025]
   regulation_line:
     text: >-
       No AI-specific law: voluntary national guidelines, rules on labelling AI-generated content,
@@ -75,21 +75,22 @@ facets:
 
 attitudes:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-06
     evidence_depth: moderate
     review: draft
     gaps: >-
       We found no government survey of public attitudes to AI. The only India-only survey we found is
       by Forrester, a research company, and covers metropolitan areas; it is reported through Outlook
-      Business. The Pew and KPMG figures are reported through Indian news coverage. Survey wording
-      differs, so figures from different polls should not be compared directly.
+      Business. The Pew figures are reported through Indian news coverage. The KPMG summary for India
+      gives no sample size; the study surveyed 1,001 to 1,098 adults online in each of 47 countries.
+      Survey wording differs, so figures from different polls should not be compared directly.
   headline_figures:
-    - value: "29%"
+    - value: "76%"
       label: >-
-        think AI will lead to fewer jobs in India over the next 20 years; 21% think it will lead to more
-      fieldwork: 8 February to 13 May 2026
-      sample: Adults in India, in a Pew Research Center survey of 36 countries (reported by ThePrint)
-      source: theprint-pew-2026
+        say they are willing to trust AI
+      fieldwork: November 2024 to mid-January 2025
+      sample: Adults in India, online, in a 47-country study (University of Melbourne and KPMG)
+      source: kpmg-india-2025
     - value: "45%"
       label: >-
         of adults in metropolitan India say AI poses a serious threat to society
@@ -98,11 +99,12 @@ attitudes:
       source: outlook-forrester-2025
   statements:
     - text: >-
-        In the KPMG and University of Melbourne global study, with fieldwork from November 2024 to
-        January 2025, 76% of respondents in India said they were willing to trust AI and 78% were
-        concerned about negative outcomes. 48% said AI regulation is necessary, 73% that current
-        safeguards are sufficient, and 87% wanted laws to combat AI-generated misinformation.
-      sources: [storyboard18-kpmg-2025]
+        In the KPMG and University of Melbourne global study, 46% of respondents across all 47
+        countries said they were willing to trust AI. In India, 78% were
+        concerned about negative outcomes from AI, and 87% wanted laws to combat AI-generated
+        misinformation. Asked separately, 48% said AI regulation is required and 73% that current
+        safeguards are sufficient.
+      sources: [kpmg-india-2025, kpmg-global-2025]
     - text: >-
         In the Forrester survey, scams using AI tools were the most common worry, named by about 73% of
         respondents, and 57% said organisations should disclose their use of AI.
@@ -215,7 +217,7 @@ culture:
       sources: [orf-aisi-2025, eaf-malhotra-2026]
     - text: >-
         Surveys find high awareness of AI alongside concern about scams and misinformation.
-      sources: [outlook-forrester-2025, storyboard18-kpmg-2025]
+      sources: [outlook-forrester-2025, kpmg-india-2025]
   own_words:
     - quote: "We have always maintained that AI and technologies cannot be regulated just by having a law."
       speaker: Ashwini Vaishnaw
@@ -965,17 +967,31 @@ sources:
     type: poll
     language: en
     note: Reports a Forrester survey; fieldwork dates not given.
-  - id: storyboard18-kpmg-2025
-    title: "90% of Indians approve of AI, 86% see real-life benefits, reveals KPMG report"
-    publisher: Storyboard18
-    url: https://www.storyboard18.com/how-it-works/90-of-indians-approve-of-ai-86-see-real-life-benefits-reveals-kpmg-report-64680.htm
-    published: 2025-05-06
-    accessed: 2026-11-19
-    origin: inside
+  # Outside India
+  - id: kpmg-india-2025
+    title: "Trust, attitudes and use of artificial intelligence: A global study 2025 (India insights)"
+    publisher: KPMG and The University of Melbourne
+    url: https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2025/05/trust-attitudes-and-use-of-ai-india-snapshot.pdf
+    published: 2025-05
+    accessed: 2026-12-06
+    origin: outside
     type: poll
     language: en
-    note: Reports the India results of the KPMG and University of Melbourne global study.
-  # Outside India
+    note: Two-page summary of the India results. It gives no fieldwork dates or sample size.
+  - id: kpmg-global-2025
+    title: "Trust, attitudes and use of artificial intelligence: A global study 2025"
+    publisher: The University of Melbourne and KPMG
+    url: https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2025/05/trust-attitudes-and-use-of-ai-global-report.pdf
+    published: 2025
+    accessed: 2026-12-06
+    origin: outside
+    type: poll
+    language: en
+    note: >-
+      Full report by Nicole Gillespie and others (doi:10.26188/28822919). Methods on pages 13 to 15:
+      48,340 people in 47 countries, 1,001 to 1,098 per country, online, November 2024 to
+      mid-January 2025, with samples representative on gender, age and region. "Only 46 percent are
+      willing to trust AI systems" across all countries (page 29).
   - id: casrai-guidelines-2026
     title: "India's AI Governance Guidelines Explained"
     publisher: CASRAI
