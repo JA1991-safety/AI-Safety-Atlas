@@ -1,5 +1,5 @@
 # Singapore: area profile
-# Status: DRAFT, researched by Claude on 19 November 2026, awaiting editor review.
+# Status: APPROVED by the editor on 6 December 2026 (researched by Claude on 19 November 2026).
 # Every statement cites one or more sources from the list at the bottom of this file.
 # Direct quotes were copied from the source pages on the access date.
 # Sources from the Government of Singapore, its agencies, and organisations, universities, law firms
@@ -11,8 +11,8 @@
 code: SG
 name: Singapore
 status: draft
-last_reviewed: 2026-11-19
-editor_approved: false
+last_reviewed: 2026-12-06
+editor_approved: true
 reviewers: []
 
 summary:
@@ -74,7 +74,7 @@ attitudes:
   meta:
     checked: 2026-11-19
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       Few polls ask about AI risks or regulation. The Milieu Insight figures are reported through Tech
       Edition, not Milieu's own release, and the article does not state the year of fieldwork; it was
@@ -118,7 +118,7 @@ regulation:
   meta:
     checked: 2026-11-19
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       The frameworks for generative and agentic AI are described from law firm briefings, not the
       frameworks themselves. How the Cybersecurity Act and sector rules from regulators such as the
@@ -156,7 +156,7 @@ regulation:
     - kind: guidance
       title: Model AI Governance Framework for Agentic AI
       date: 2026-01-22
-      status: Launched at the World Economic Forum; open for feedback
+      status: Voluntary guidance, not binding; launched at the World Economic Forum and open for feedback
       text: >-
         Sets four dimensions for organisations using AI agents: assess and bound risks upfront, make
         humans meaningfully accountable, implement technical controls and processes, and enable
@@ -210,7 +210,7 @@ culture:
   meta:
     checked: 2026-11-19
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       No local reviewer yet. Sources are in English only; debate in Chinese, Malay and Tamil is not
       covered. Most quoted voices are ministers; no industry, labour or parliamentary voice is quoted.
@@ -280,7 +280,7 @@ news:
   meta:
     checked: 2026-11-19
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
   items:
     - id: agentic-testing
       headline: IMDA launches a testing kit for AI agents and accredits the first AI testers
@@ -389,8 +389,8 @@ news:
       date: 2026-01-22
       kind: foundational
       summary: >-
-        IMDA launched the Model AI Governance Framework for Agentic AI at the World Economic Forum. It
-        asks organisations to bound risks upfront, keep humans meaningfully accountable, use technical
+        IMDA launched the Model AI Governance Framework for Agentic AI at the World Economic Forum. The
+        framework is voluntary. It asks organisations to bound risks upfront, keep humans meaningfully accountable, use technical
         controls, and enable end users to act responsibly.
       why_it_matters: >-
         It extends Singapore's frameworks from generative AI to AI agents.
@@ -457,7 +457,7 @@ principles:
   meta:
     checked: 2026-11-19
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       The framework's dimensions are quoted from a law firm summary, not the framework itself, which
       could not be read. How the Cybersecurity Act and sector rules apply to AI is not covered in this
@@ -708,7 +708,7 @@ areas_for_improvement:
   meta:
     checked: 2026-11-19
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       Each area is one that a named source has identified. Most of these sources are Singapore's own
       ministers and statements it has signed; no independent Singapore critic of the approach was
@@ -820,7 +820,7 @@ contacts:
   meta:
     checked: 2026-11-19
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       A starting list, described from each organisation's own pages or official sources. University
       research groups other than RSIS, and civil society groups, are not yet listed.
