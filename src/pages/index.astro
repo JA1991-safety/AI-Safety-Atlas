@@ -526,7 +526,8 @@ const drafted = areas.filter((a) => profiles[a.code]).length;
   .card-head h2 {
     font-size: var(--step-3);
   }
-  .card-head h2:focus:not(:focus-visible) {
+  /* focus moves to the name on selection for screen readers; the amber rule is the visible marker */
+  .card-head h2:focus {
     outline: none;
   }
   /* a selected card rises into place, so it is clear the tap worked */
