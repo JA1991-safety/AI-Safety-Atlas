@@ -91,8 +91,10 @@ attitudes:
       The Kioicho Strategy Institute's own report dates its fieldwork to a single day, 21 June 2026.
       Respondents were recruited online through Yahoo! Crowdsourcing, without quotas or weighting; 64%
       were men and 60% were in their 40s or 50s, so the figures may not reflect all adults in Japan. The
-      KPMG summary for Japan does not give fieldwork dates or a sample size. The
-      Yomiuri figure is about AI-generated misinformation only, and is from 2024. Survey wording
+      KPMG and University of Melbourne study surveyed 1,001 to 1,098 adults online in each of 47
+      countries between November 2024 and mid-January 2025, using panels matched to national
+      statistics on gender, age and region; its published material does not give Japan's own sample
+      size. The Yomiuri figure is about AI-generated misinformation only, and is from 2024. Survey wording
       differs, so figures from different polls should not be compared directly.
   headline_figures:
     - value: "58%"
@@ -110,10 +112,10 @@ attitudes:
       source: ksi-poll-2026
   statements:
     - text: >-
-        In the KPMG and University of Melbourne global study published in 2025, 68% of respondents in
-        Japan said AI regulation is required and 23% that current safeguards are sufficient. 28% said
+        In the KPMG and University of Melbourne global study, carried out online from November 2024 to
+        mid-January 2025, 68% of respondents in Japan said AI regulation is required and 23% that current safeguards are sufficient. 28% said
         they were willing to trust AI, and 70% were concerned about negative outcomes from AI.
-      sources: [kpmg-trust-2025]
+      sources: [kpmg-trust-2025, kpmg-global-2025]
     - text: >-
         In a Yomiuri Shimbun mail survey in March and April 2024, 89% said the government should
         regulate AI-generated misinformation by law.
@@ -937,6 +939,19 @@ sources:
       (https://ksi-corp.jp/wp-content/uploads/2026/07/116p.pdf), gives the fieldwork date as 21 June
       2026 and the domestic-models figure as 72.7%, which this profile rounds to 73%. Also released
       through PR TIMES.
+  - id: kpmg-global-2025
+    title: "Trust, attitudes and use of artificial intelligence: A global study 2025"
+    publisher: The University of Melbourne and KPMG
+    url: https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2025/05/trust-attitudes-and-use-of-ai-global-report.pdf
+    published: 2025
+    accessed: 2026-12-06
+    origin: outside
+    type: poll
+    language: en
+    note: >-
+      Full report by Nicole Gillespie and others (doi:10.26188/28822919). Methods on pages 13 to 15:
+      48,340 people in 47 countries, 1,001 to 1,098 per country, online, November 2024 to
+      mid-January 2025, with samples representative on gender, age and region.
   - id: kpmg-trust-2025
     title: "Trust, attitudes and use of artificial intelligence: A global study 2025 (Japan insights)"
     publisher: KPMG and The University of Melbourne
