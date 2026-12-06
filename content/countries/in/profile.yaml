@@ -1,5 +1,5 @@
 # India: area profile
-# Status: DRAFT, researched by Claude on 19 November 2026, awaiting editor review.
+# Status: APPROVED by the editor on 6 December 2026 (researched by Claude on 19 November 2026).
 # Every statement cites one or more sources from the list at the bottom of this file.
 # Direct quotes were copied from the source pages on the access date.
 # Sources from the Government of India, its agencies, and organisations and media based in India
@@ -11,8 +11,8 @@
 code: IN
 name: India
 status: draft
-last_reviewed: 2026-11-19
-editor_approved: false
+last_reviewed: 2026-12-06
+editor_approved: true
 reviewers: []
 
 summary:
@@ -77,7 +77,7 @@ attitudes:
   meta:
     checked: 2026-12-06
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       We found no government survey of public attitudes to AI. The only India-only survey we found is
       by Forrester, a research company, and covers metropolitan areas; it is reported through Outlook
@@ -118,7 +118,7 @@ regulation:
   meta:
     checked: 2026-12-06
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       The guidelines were read from the government's own copy, in full up to the action plan on page
       39; the later tables and annexes could not be read. The data protection rules were read in the
@@ -198,7 +198,7 @@ culture:
   meta:
     checked: 2026-12-06
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       No local reviewer yet. All sources are in English, and debate in India's other languages is not
       covered. Industry voices are under-represented.
@@ -284,7 +284,7 @@ news:
   meta:
     checked: 2026-12-06
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
   items:
     - id: draft-testing-rules
       headline: Government weighs safety tests before the most powerful models are released, report says
@@ -452,7 +452,7 @@ principles:
   meta:
     checked: 2026-11-19
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       The sutras are quoted from a copy of the guidelines hosted by a law firm's website; we could not
       confirm the address of the ministry's own copy. How general anti-discrimination and consumer law
@@ -645,7 +645,7 @@ areas_for_improvement:
   meta:
     checked: 2026-12-06
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       Each area is one that a named source has identified. The report on testing comes from outlets
       citing NDTV Profit, whose report we could not open, and no draft had been published when we
@@ -742,7 +742,7 @@ contacts:
   meta:
     checked: 2026-11-19
     evidence_depth: limited
-    review: draft
+    review: editor_approved
     gaps: >-
       A starting list. University groups and civil society organisations working on AI safety outside
       the largest cities are under-represented.
