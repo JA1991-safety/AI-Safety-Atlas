@@ -193,7 +193,7 @@ const drafted = areas.filter((a) => profiles[a.code]).length;
         <article class="card" data-area="__other" hidden aria-labelledby="card-other">
           <header class="card-head">
             <p class="label">Not yet covered</p>
-            <h2 id="card-other">Area</h2>
+            <h2 id="card-other" tabindex="-1">Area</h2>
             <p class="card-status"><span class="pill pill-pending">Not in the pilot</span></p>
           </header>
           <div class="card-body">
@@ -519,9 +519,34 @@ const drafted = areas.filter((a) => profiles[a.code]).length;
   .card-head {
     display: grid;
     gap: 4px;
+    /* the same amber as the selected area on the map, so the card reads as the answer to the tap */
+    border-left: 3px solid var(--select);
+    padding-left: 12px;
   }
   .card-head h2 {
     font-size: var(--step-3);
+  }
+  .card-head h2:focus:not(:focus-visible) {
+    outline: none;
+  }
+  /* a selected card rises into place, so it is clear the tap worked */
+  .card.arrive {
+    animation: card-arrive 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+  @keyframes card-arrive {
+    from {
+      opacity: 0;
+      transform: translateY(32px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .card.arrive {
+      animation: none;
+    }
   }
   .card-status {
     display: flex;
