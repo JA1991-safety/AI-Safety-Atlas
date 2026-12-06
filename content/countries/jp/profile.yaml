@@ -21,8 +21,9 @@ summary:
     - text: >-
         Japan's AI Act, fully in force since September 2025, promotes the research and use of AI. It
         set up an AI Strategic Headquarters and a national AI Basic Plan, and places duties on
-        businesses "with no described penalty".
-      sources: [whitecase-ai-act-2026, cliffordchance-2026]
+        businesses "with no described penalty". In November 2026 a government working group proposed
+        amending it to add reporting duties and penalties.
+      sources: [whitecase-ai-act-2026, cliffordchance-2026, jp-ai-act-2025, cao-wg-draft-2026]
     - text: >-
         Detailed expectations are set in voluntary guidelines, including the AI Guidelines for Business,
         whose ten principles include safety, fairness, transparency and accountability. The Japan AI
@@ -40,9 +41,10 @@ summary:
       sources: [ksi-poll-2026]
   regulation_line:
     text: >-
-      A law that promotes AI and sets no penalties, a national AI Basic Plan, voluntary guidelines for
-      businesses, and a safety institute that publishes evaluation guides.
-    sources: [whitecase-ai-act-2026, cao-plan-2026, mic-meti-guidelines-2026, aisi-deck-2026]
+      A law that promotes AI and sets no penalties, though a government working group has proposed
+      adding them; a national AI Basic Plan, voluntary guidelines for businesses, and a safety institute
+      that publishes evaluation guides.
+    sources: [jp-ai-act-2025, cao-wg-draft-2026, cao-plan-2026, mic-meti-guidelines-2026, aisi-deck-2026]
 
 facets:
   regulatory_approach: voluntary_guidance
@@ -128,7 +130,7 @@ attitudes:
 
 regulation:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-06
     evidence_depth: moderate
     review: draft
     gaps: >-
@@ -144,8 +146,20 @@ regulation:
       text: >-
         Sets basic principles, creates the AI Strategic Headquarters and requires an AI Basic Plan. It
         places duties on businesses, framed as efforts, "with no described penalty". The headquarters
-        can request cooperation from any entity when especially necessary.
-      sources: [whitecase-ai-act-2026, cliffordchance-2026]
+        can request cooperation from any entity when especially necessary. The Act contains no penalty
+        provisions.
+      sources: [whitecase-ai-act-2026, cliffordchance-2026, jp-ai-act-2025]
+    - kind: bill
+      title: Proposed amendment of the AI Act
+      date: 2026-11-27
+      status: Draft report of a government working group; no bill had been put to the Diet when checked
+      text: >-
+        A working group of the government's AI Strategy Expert Panel proposed that providers of
+        high-performance AI services be required to take safety measures and to report serious harms to
+        the state, that the state be able to request reports, recommend corrections and issue orders,
+        and that breaching a reporting duty or an order be punishable. The draft says these would not
+        be direct penalties on developing or using AI.
+      sources: [cao-wg-draft-2026, dempa-wg-2026]
     - kind: strategy
       title: Artificial Intelligence Basic Plan
       date: 2025-12-23
@@ -239,10 +253,12 @@ culture:
         the Ministry of Economy, Trade and Industry.
       sources: [lilting-foundation-2026]
     - text: >-
-        Sexual deepfakes of children are a growing concern. The National Police Agency reported that
-        cases more than doubled in the first half of 2026, most involving classmates or schoolmates of
-        the victims.
-      sources: [adnkronos-deepfakes-2026]
+        Sexual deepfakes of children are a concern in Japan, as in many countries. In a national survey
+        for ChildFund Japan in early 2026, 53% had heard of sexual deepfakes, and 47% said the
+        government should make a law to deal with AI-generated child sexual abuse material. The
+        National Police Agency reported that cases involving children more than doubled in the first
+        half of 2026.
+      sources: [childfund-survey-2026, chiba-leaflet-2025, adnkronos-deepfakes-2026]
   own_words:
     - quote: "Japan will continue to aim to become “the most AI-friendly country in the world”"
       speaker: Government of Japan
@@ -278,10 +294,24 @@ culture:
 
 news:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-06
     evidence_depth: moderate
     review: draft
   items:
+    - id: wg-penalties
+      headline: Government working group proposes penalties under a revised AI Act
+      date: 2026-11-27
+      kind: development
+      summary: >-
+        A draft report for the government's AI Strategy Expert Panel proposes duties for providers of
+        high-performance AI services to take safety measures and report serious harms, powers for the
+        state to recommend and order corrections, and penalties for breaching reporting duties or
+        orders. Japanese media report that the government aims to put a bill to the Diet.
+      why_it_matters: >-
+        The AI Act currently relies on guidance and voluntary cooperation. This would give it its first
+        enforcement powers.
+      sources: [cao-wg-draft-2026, dempa-wg-2026, jp-ai-act-2025]
+      topics: [legislation, enforcement, frontier AI]
     - id: paris-call-sakana
       headline: Sakana AI signs the Paris Call for AI Safety and Security
       date: 2026-11-09
@@ -341,13 +371,13 @@ news:
       date: 2026-04-23
       kind: foundational
       summary: >-
-        A Liberal Democratic Party subcommittee chaired by former digital minister Masaaki Taira
-        proposed powers to compel reporting and to sanction AI operators that ignore information
-        requests, citing deepfakes and copyright infringement. "The measures are proposals; they will be
-        submitted to the government for consideration."
+        Draft proposals by a Liberal Democratic Party subcommittee, chaired by former digital minister
+        Masaaki Taira, asked the government to consider penalties for AI operators that do not comply
+        when it requests reports under the AI Act. They cited growing harm from copyright infringement
+        and deepfakes made with generative AI.
       why_it_matters: >-
         It would add enforcement to a law that currently relies on voluntary cooperation.
-      sources: [lds-ldp-2026, whitecase-ai-act-2026]
+      sources: [yomiuri-ldp-2026, jp-ai-act-2025]
       topics: [legislation, enforcement, deepfakes]
     - id: business-guidelines
       headline: Ministries publish version 1.2 of the AI Guidelines for Business
@@ -441,7 +471,7 @@ principles:
     - text: >-
         Japan's AI Act promotes AI and sets no penalties. Its "focus is on establishing basic policies
         and principles rather than creating detailed prescriptions and prohibitions".
-      sources: [whitecase-ai-act-2026]
+      sources: [whitecase-ai-act-2026, jp-ai-act-2025]
     - text: >-
         Below, each principle is shown with what the guidelines ask, how far the law backs it, the bodies
         and tools that carry it today, and evidence on how it works in practice.
@@ -664,18 +694,19 @@ principles:
 
 areas_for_improvement:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-06
     evidence_depth: moderate
     review: draft
     gaps: >-
-      Each area is one that a named source has identified. The proposals on penalties are reported
-      through secondary sources, and their current status is not confirmed.
+      Each area is one that a named source has identified. The working group's proposals on
+      penalties are a draft of 27 November 2026; no bill had been put to the Diet when this was
+      checked.
   intro:
     - text: >-
         Japan relies on a law that promotes AI, plans and voluntary guidelines. A governing party
         subcommittee, researchers, the police and the government's own plan point to areas where this
         could be strengthened.
-      sources: [lds-ldp-2026, keai-japan-2026, adnkronos-deepfakes-2026, computerweekly-plan-2026]
+      sources: [yomiuri-ldp-2026, cao-wg-draft-2026, keai-japan-2026, childfund-survey-2026, computerweekly-plan-2026]
   items:
     - id: enforcement
       title: Enforcement powers under the AI Act
@@ -683,15 +714,18 @@ areas_for_improvement:
       principles: [safety, accountability, transparency]
       in_place:
         text: >-
-          The AI Act places duties on businesses with no described penalty, and the AI Strategic
-          Headquarters can request cooperation from any entity when especially necessary.
-        sources: [whitecase-ai-act-2026]
+          The AI Act has no penalty provisions. Under Article 16 the state can give businesses guidance
+          and advice, and the AI Strategic Headquarters can request cooperation from any entity when
+          especially necessary.
+        sources: [jp-ai-act-2025, whitecase-ai-act-2026]
       identified:
         text: >-
-          In April 2026 a Liberal Democratic Party subcommittee proposed powers to compel reporting and to
-          sanction operators that ignore information requests. In June, Japanese media reported that the
-          government would begin discussions on penalties for developers of high-risk AI.
-        sources: [lds-ldp-2026, sbsstar-plan-2026]
+          In April 2026 a Liberal Democratic Party subcommittee asked the government to consider
+          penalties for operators that do not comply with requests for reports. In November 2026 a
+          government working group's draft report proposed duties to take safety measures and report
+          serious harms, powers to recommend and order corrections, and penalties for breaching
+          reporting duties or orders.
+        sources: [yomiuri-ldp-2026, cao-wg-draft-2026]
       elsewhere:
         - text: >-
             A general AI law with duties set by level of risk.
@@ -804,6 +838,45 @@ contacts:
 
 sources:
   # Government of Japan and its agencies
+  - id: jp-ai-act-2025
+    title: 人工知能関連技術の研究開発及び活用の推進に関する法律（令和七年法律第五十三号）
+    publisher: House of Representatives, Japan
+    url: https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250604053.htm
+    published: 2025-06-04
+    accessed: 2026-12-06
+    origin: inside
+    type: legislation
+    language: ja
+    note: >-
+      Title in English: Act on Promotion of Research and Development and Utilization of Artificial
+      Intelligence-Related Technologies (Act No. 53 of 2025). Text as promulgated. It has no penalty
+      provisions; Article 16 provides for guidance, advice and information to businesses.
+  - id: cao-wg-draft-2026
+    title: とりまとめ（案）
+    publisher: Cabinet Office (AI Strategy Expert Panel, Working Group on Institutional Design)
+    url: https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf
+    published: 2026-11-27
+    accessed: 2026-12-06
+    origin: inside
+    type: government
+    language: ja
+    note: >-
+      Title in English: Summary (draft). Paper for the working group's fourth meeting
+      (人工知能戦略専門調査会 制度の在り方検討ワーキンググループ). It proposes penalties for breaching
+      reporting duties or orders, not "direct penalties" on developing or using AI.
+  - id: chiba-leaflet-2025
+    title: 大人のための情報モラル通信（令和7年度 第9号）
+    publisher: Chiba Prefectural Government
+    url: https://www.pref.chiba.lg.jp/kkbunka/kenzenikusei/documents/r7-12-9siryou.pdf
+    accessed: 2026-12-06
+    origin: inside
+    type: government
+    language: ja
+    note: >-
+      Title in English: Information ethics newsletter for adults (financial year 2025, no. 9). A leaflet
+      for parents and teachers on sexual deepfakes. It is undated and cites National Police Agency
+      figures published on 18 December 2025. It says the problem has drawn attention worldwide, with
+      countries strengthening laws and regulation.
   - id: cao-plan-2026
     title: "Japan's Second Artificial Intelligence Basic Plan (provisional translation)"
     publisher: Cabinet Office, Government of Japan
@@ -835,6 +908,20 @@ sources:
     language: en
     note: Overview slides.
   # Polls and research
+  - id: childfund-survey-2026
+    title: 生成AI（人工知能）と子どもの人権侵害についての国民意識調査
+    publisher: ChildFund Japan
+    url: https://www.childfund.or.jp/blog/wp-content/uploads/2026/03/Survey-results.pdf
+    published: 2026-03
+    accessed: 2026-12-06
+    origin: inside
+    type: poll
+    language: ja
+    note: >-
+      Title in English: National survey on generative AI and violations of children's rights. 1,200
+      people aged 15 to 79, interviewed in person by Nippon Research Center from 25 January to 7
+      February 2026, with quotas by area, city size, sex and age. The 47% figure is from a
+      multiple-choice question on responses to AI-generated child sexual abuse material.
   - id: ksi-poll-2026
     title: AI規制「必要だが過度な強化不要」58％、高性能国産のモデル開発「必要」72％
     publisher: Kioicho Strategy Institute
@@ -960,16 +1047,26 @@ sources:
     type: journalism
     language: en
     note: Summary of a joint statement made on 14 October 2026.
-  - id: lds-ldp-2026
-    title: Japan ruling party proposes AI operator penalties
-    publisher: Let's Data Science
-    url: https://letsdatascience.com/news/japan-ruling-party-proposes-ai-operator-penalties-139e43a2
-    published: 2026-04-23
-    accessed: 2026-11-19
-    origin: outside
+  - id: yomiuri-ldp-2026
+    title: Japan's ruling party proposes penalties for malicious AI operators
+    publisher: The Yomiuri Shimbun (via Asia News Network)
+    url: https://asianews.network/japans-ruling-party-proposes-penalties-for-malicious-ai-operators/
+    published: 2026-04-24
+    accessed: 2026-12-06
+    origin: inside
     type: journalism
     language: en
-    note: Summary of reports by UPI, MarketWatch and The Japan News (Yomiuri).
+    note: Reports the subcommittee's draft proposals; they were to be submitted to the government.
+  - id: dempa-wg-2026
+    title: 政府の有識者会議、AI法改正へとりまとめ案 事業者に重大リスク報告を罰則付きで義務化
+    publisher: Dempa Shimbun
+    url: https://dempa-digital.com/article/732182
+    published: 2026-11-29
+    accessed: 2026-12-06
+    origin: inside
+    type: journalism
+    language: ja
+    note: "Title in English: Government expert panel's draft summary for amending the AI Act would require businesses to report serious risks, backed by penalties."
   - id: lds-sakana-2026
     title: Sakana AI reportedly weighs 2027 IPO in Tokyo or on Nasdaq
     publisher: Let's Data Science
