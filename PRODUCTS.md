@@ -11,4 +11,3 @@ The public landing page for these products is [`products.html`](products.html). 
 | The Quiet Handover | [`gd-timeline/`](gd-timeline/) | Interactive timeline of a gradual disempowerment scenario, with its working list of decision points. |
 | The Reasonable Path | [`gradual-disempowerment-simulator/`](gradual-disempowerment-simulator/) | Simulator of the world you shape as each reasonable choice hands a little more over to AI. |
 | AI safety needs an operating system | [`operations-explainer/`](operations-explainer/) | Operations context for AI safety founders: what operations is and what to hire for. Version 2; the earlier Operations Field Map is kept as an archived draft. |
-| Beyond Survival | [`good-for-humanity-research/`](good-for-humanity-research/) | Research review of what "good for humanity" means for alignment, across four literatures. Web page, Markdown and Word versions. |
