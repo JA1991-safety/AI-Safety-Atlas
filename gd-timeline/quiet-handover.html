@@ -1,3 +1,9 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="One plausible path from today's AI acceleration to superintelligence, in six phases. Step through and watch six measures of human agency change.">
 <title>The Quiet Handover</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +37,7 @@ a{color:var(--accent)}
 button,select,input,textarea{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
-header.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:end}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:end}
 .thesis{color:var(--muted);max-width:62ch;margin-top:10px}
 .mock{display:inline-block;margin-top:12px;font-family:var(--f-mono);font-size:11px;padding:3px 8px;border:1px dashed var(--muted);border-radius:4px;color:var(--muted)}
 .controls{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;align-items:center}
@@ -44,14 +50,17 @@ header.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:
 
 /* timeline track */
 .trackbox{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 0 6px}
-.trackscroll{overflow-x:auto;padding:0 16px}
-.track{position:relative;min-width:960px;height:118px}
+.trackscroll{overflow-x:auto;padding:0 16px;
+  /* edge fades hint that the track scrolls on narrow screens */
+  background:linear-gradient(to right,var(--surface) 30%,transparent) left/24px 100% no-repeat local,linear-gradient(to left,var(--surface) 30%,transparent) right/24px 100% no-repeat local,linear-gradient(to right,rgba(0,0,0,.12),transparent) left/12px 100% no-repeat scroll,linear-gradient(to left,rgba(0,0,0,.12),transparent) right/12px 100% no-repeat scroll}
+.track{position:relative;min-width:1100px;height:118px}
 .phase{position:absolute;top:0;height:112px;border-radius:4px;border:1px solid var(--line);padding:6px 8px;overflow:hidden}
 .phase b{display:block;font-family:var(--f-display);font-stretch:85%;font-size:13px;font-weight:700}
 .phase span{font-family:var(--f-mono);font-size:10.5px;color:var(--muted)}
 .axis{position:absolute;left:0;right:0;top:118px;height:30px;border-top:1px solid var(--line)}
 .tick{position:absolute;top:4px;transform:translateX(-50%);font-family:var(--f-mono);font-size:10.5px;color:var(--muted)}
 .mk{position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border:0;padding:0;cursor:pointer;background:none}
+.mk::before{content:"";position:absolute;inset:-6px} /* 28px hit area around the 16px mark */
 .mk i{position:absolute;inset:2px;display:block}
 .mk.event i{border-radius:50%;background:var(--ink)}
 .mk.action i{background:var(--ink)}
@@ -126,9 +135,13 @@ form.add .wide{grid-column:span 2} form.add .full{grid-column:1/-1}
 .toast{font-size:13px;color:var(--ink);min-height:1.2em}
 
 @media (max-width:860px){
-  header.top,.grid{grid-template-columns:1fr}
+  .top,.grid{grid-template-columns:1fr}
   .charts{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .controls{justify-content:flex-start}
+  .controls{justify-content:flex-start;display:grid;grid-template-columns:auto 1fr auto;gap:8px}
+  .controls .seg{grid-column:1/-1}
+  .controls .seg button{flex:1}
+  #play{justify-content:center}
+  .detail h2{hyphens:auto}
   .g{grid-template-columns:120px minmax(0,1fr) 34px}
   form.add{grid-template-columns:1fr 1fr}
   .deltas{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -136,13 +149,13 @@ form.add .wide{grid-column:span 2} form.add .full{grid-column:1/-1}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
-<div class="wrap">
-  <header class="top">
+<div class="wrap" role="main">
+  <div class="top">
     <div>
       <div class="eyebrow">Gradual disempowerment · scenario timeline</div>
       <h1>The Quiet Handover</h1>
       <p class="thesis">One plausible path from today's acceleration to superintelligence, told in six phases. Each milestone is something that happens, a choice that is made, or a point where no choice is made. Step through to see how six measures of human agency change as they add up.</p>
-      <span class="mock">Working mockup · milestones are illustrative examples for discussion</span>
+      <span class="mock">Working mockup · milestones are illustrative examples for discussion</span> <a class="mock" href="decision-points.html" style="border-style:solid;text-decoration:none">Full list of decision points →</a>
     </div>
     <div class="controls">
       <div class="seg" role="group" aria-label="Path">
@@ -153,7 +166,7 @@ form.add .wide{grid-column:span 2} form.add .full{grid-column:1/-1}
       <button class="btn primary" id="play">▶ Play</button>
       <button class="btn" id="next" aria-label="Next milestone">→</button>
     </div>
-  </header>
+  </div>
 
   <section class="trackbox" aria-label="Timeline">
     <div class="trackscroll"><div class="track" id="track"></div></div>
@@ -204,6 +217,8 @@ form.add .wide{grid-column:span 2} form.add .full{grid-column:1/-1}
   <p class="note">Indicators run from 0 (fully disempowered) to 100. Starting values and effect sizes are judgement calls for discussion, not measurements. Core framing from Kulveit et al., <a href="https://arxiv.org/abs/2501.16946" target="_blank" rel="noopener">Gradual Disempowerment</a> (2025). Phases are relative and carry no dates while the central forecast is worked out. Early milestones in phase 1 have already happened and are sourced; everything after is scenario.</p>
 </div>
 
+
+<footer style="max-width:1180px;margin:56px auto 0;padding:16px 0 calc(8px + env(safe-area-inset-bottom,0px));border-top:1px solid currentColor;opacity:.75;font-size:14px;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between"><span>Part of the <b>AI Safety Atlas</b></span><a href="../products.html" style="color:inherit">See all products →</a></footer>
 <script>
 /* ================================================================
    SCENARIO DATA. Edit here to change the timeline.
@@ -252,7 +267,7 @@ const PHASES = [
    snapshot:"With the catastrophe fading from memory and rivals pulling ahead, the race resumes, this time with AI doing the AI research. Humans review less and less of what is decided."}
 ];
 const MILESTONES = [
-  {id:"m01", year:2023.2, kind:"event", title:"ChatGPT and GPT-4 go mass-market",
+  {id:"m01", year:2023.2, kind:"event", title:"ChatGPT and GPT\u20114 go mass-market",
    summary:"Generative AI becomes the fastest-adopted consumer technology on record, and every major lab and investor reorients around it.",
    why:"It is genuinely useful, free or cheap, and saves people time on tasks they find tedious.",
    evidence:[{t:"ChatGPT estimated at 100 million monthly users two months after launch (UBS via Reuters, Feb 2023)",u:"https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/"}],
@@ -457,16 +472,22 @@ function renderTrack(){
   const t=document.getElementById("track"); const W=t.clientWidth||960;
   const ms=list(); const cur=ms[idx];
   let h="";
-  PHASES.forEach((p,i)=>{const w=W/PHASES.length;
-    h+=`<div class="phase" style="left:${i*w}px;width:${w-2}px;background:${p.tint}"><span>Phase ${i+1}</span><b>${esc(p.name)}</b></div>`;});
-  // stagger markers vertically to reduce overlap
-  const rows=[66,82,98,74,90]; let lastX=-99,r=0;
-  all().forEach(m=>{
-    const inPath=ms.includes(m); if(m.kind==="intervention"&&mode!=="int"&&!store.off.includes(m.id)) return;
-    const px=x(m.year,W); r=(px-lastX<22)?(r+1)%rows.length:0; lastX=px;
-    h+=`<button class="mk ${m.kind}${inPath?"":" off"}${cur&&cur.id===m.id?" current":""}" style="left:${px}px;top:${rows[r]}px" data-id="${m.id}" title="${esc(phaseOf(m.year).name+" · "+m.title)}" aria-label="${esc(phaseOf(m.year).name+": "+m.title)}"><i></i></button>`;
+  // Shown markers, grouped by phase. Phases get width by how many markers they hold, and markers are
+  // spaced evenly inside their phase, so a busy phase never collapses into a knot.
+  const shown=all().filter(m=>!(m.kind==="intervention"&&mode!=="int"&&!store.off.includes(m.id)));
+  const groups=PHASES.map((p,i)=>shown.filter(m=>phaseNo(m.year)===i+1));
+  const wts=groups.map(g=>Math.max(3,g.length)+1), tot=wts.reduce((a,b)=>a+b,0);
+  let left=0; const at={};
+  PHASES.forEach((p,i)=>{const w=W*wts[i]/tot;
+    h+=`<div class="phase" style="left:${left}px;width:${w-2}px;background:${p.tint}"><span>Phase ${i+1}</span><b>${esc(p.name)}</b></div>`;
+    const g=groups[i], gap=w/(g.length+1);
+    g.forEach((m,k)=>{at[m.id]={x:left+gap*(k+1),y:gap<34?(k%2?94:70):82}});
+    left+=w;});
+  shown.forEach(m=>{
+    const inPath=ms.includes(m), p=at[m.id];
+    h+=`<button class="mk ${m.kind}${inPath?"":" off"}${cur&&cur.id===m.id?" current":""}" style="left:${p.x}px;top:${p.y}px" data-id="${m.id}" title="${esc(phaseOf(m.year).name+" · "+m.title)}" aria-label="${esc(phaseOf(m.year).name+": "+m.title)}"><i></i></button>`;
   });
-  if(cur) h+=`<div class="cursor" style="left:${x(cur.year,W)}px"></div>`;
+  if(cur&&at[cur.id]) h+=`<div class="cursor" style="left:${at[cur.id].x}px"></div>`;
   t.innerHTML=h;
   t.querySelectorAll(".mk").forEach(b=>b.onclick=()=>{const i=list().findIndex(m=>m.id===b.dataset.id); if(i>=0){idx=i;render();}});
   const c=t.querySelector(".mk.current"); if(c){const sc=t.parentElement; const left=c.offsetLeft; if(left<sc.scrollLeft+40||left>sc.scrollLeft+sc.clientWidth-40) sc.scrollLeft=left-sc.clientWidth/2;}

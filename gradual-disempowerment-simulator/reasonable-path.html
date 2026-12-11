@@ -1,3 +1,9 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Make 16 everyday decisions between 2027 and 2042 and see the world you shape as each reasonable choice hands a little more over to AI.">
 <title>The Reasonable Path</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -25,6 +31,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .wrap{max-width:660px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
 .wrap.wide{max-width:980px}
 h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.1}
+[hidden]{display:none!important}
 p{margin:0}
 .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 button,input{font:inherit;color:inherit}
@@ -51,7 +58,7 @@ a{color:var(--accent)}
 .intro h2{font-size:clamp(26px,5.5vw,34px);font-weight:700}
 .intro .lede{font-size:20px;max-width:34em}
 .explain{display:flex;flex-direction:column;gap:14px;border-top:1px solid var(--line);padding-top:18px}
-.explain h3{font-size:18px}
+.explain h3,.explain h2.h3{font-size:18px}
 .explain ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;max-width:36em}
 .metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .metric{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;min-width:0}
@@ -178,6 +185,8 @@ table.prev tr:last-child td{border-bottom:0}
   <main id="main"></main>
 </div>
 
+
+<footer style="max-width:660px;margin:56px auto 0;padding:16px 0 calc(8px + env(safe-area-inset-bottom,0px));border-top:1px solid currentColor;opacity:.75;font-size:14px;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between"><span>Part of the <b>AI Safety Atlas</b></span><a href="../products.html" style="color:inherit">See all products →</a></footer>
 <script>
 // ---------- Personalisation ----------
 const WORK={
@@ -494,7 +503,7 @@ function intro(){
     <h1 id="q" tabindex="-1">The Reasonable Path</h1>
     <p class="lede">You'll make ${S.length} everyday decisions between 2027 and 2042, at work, at home and in public life. Each one is a choice about our future use of AI. Choose what you would actually do.</p>
     <div class="explain">
-      <h3>What the numbers at the top show</h3>
+      <h2 class="h3">What the numbers at the top show</h2>
       <p>While you play, we've provided some measures along the top to keep you up to date with the world you're shaping. They update after every decision.</p>
       <div class="metrics">
         <div class="metric"><b>Hours freed</b><span>Time AI saves you each week, compared with 2026.</span></div>

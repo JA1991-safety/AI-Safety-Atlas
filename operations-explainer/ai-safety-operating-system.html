@@ -1,3 +1,9 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Operations context for AI safety founders: what operations covers, how it changes by organisation, and what to hire for.">
 <title>AI safety needs an operating system</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -41,6 +47,7 @@ nav.tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid var(--line)
 nav.tabs a{padding:10px 14px;text-decoration:none;color:var(--muted);font-weight:500;border-bottom:3px solid transparent;margin-bottom:-1px}
 nav.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--ink)}
 .view{padding-top:28px;display:flex;flex-direction:column;gap:32px}
+.view[hidden]{display:none}
 
 .intro{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px;align-items:start}
 .intro .prose{display:flex;flex-direction:column;gap:12px;max-width:66ch}
@@ -167,7 +174,7 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
 .node.lit text{fill:var(--ink);font-weight:600}
 .node.lit circle{r:9px}
 .node.sel circle{stroke:var(--ink);stroke-width:3}
-.node.dim{opacity:.8}
+.node.dim circle{opacity:.6}
 .hub{fill:var(--surface);stroke:var(--ink);stroke-width:2}
 .hubt{fill:var(--ink);font-family:var(--display);font-weight:700;font-size:17px;text-anchor:middle}
 .lanebox{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:16px;min-width:0}
@@ -193,7 +200,7 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
 .handoffs li i{font-style:normal;width:22px;height:22px;border:1.4px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-family:var(--mono);font-size:.72rem}
 .handoffs li b{display:block;font-weight:600}
 .handoffs li span{color:var(--muted)}
-.netpanel{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.netpanel{position:sticky;top:16px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:14px;min-width:0}
 .netpanel ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:.92rem}
 .netpanel li{display:flex;flex-direction:column;gap:2px;padding-top:10px;border-top:1px solid var(--line)}
 .netpanel li b{font-weight:600}
@@ -240,7 +247,7 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
 @media (prefers-reduced-motion:no-preference){.tile,.chip,.problem{transition:background-color .15s,border-color .15s,opacity .15s}}
 </style>
 
-<div class="wrap">
+<div class="wrap" role="main">
   <div class="top">
     <span class="label">Mockup, version 2 · Operations context for AI safety founders</span>
     <h1>AI safety needs an operating system.</h1>
@@ -411,6 +418,8 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
   </section>
 </div>
 
+
+<footer style="max-width:1280px;margin:56px auto 0;padding:16px 0 calc(8px + env(safe-area-inset-bottom,0px));border-top:1px solid currentColor;opacity:.75;font-size:14px;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between"><span>Part of the <b>AI Safety Atlas</b></span><a href="../products.html" style="color:inherit">See all products →</a></footer>
 <script>
 const BANDS=[
  {id:"a",name:"Corporate foundations",desc:"The functions every organisation needs in order to exist legally, pay people and keep the lights on."},
