@@ -334,7 +334,7 @@ culture:
 
 news:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-12
     evidence_depth: moderate
     review: draft
   items:
@@ -405,7 +405,7 @@ news:
     - id: medical-rules
       headline: Rules on AI in medicine take effect
       date: 2026-08-26
-      kind: development
+      kind: foundational
       summary: >-
         The Federal Council of Medicine's resolution keeps final authority over diagnosis and treatment
         with physicians, and bars AI from communicating diagnoses, prognoses or treatment decisions
@@ -522,21 +522,6 @@ news:
         The government says 60% of Brazilian digital data is processed abroad.
       sources: [fortune-redata-2026]
       topics: [data centres, investment, law]
-    - id: supercomputers
-      headline: Government announces R$2.3 billion for AI supercomputers
-      date: 2026-08-24
-      kind: development
-      stream: ai
-      summary: >-
-        About R$1.3 billion is for supercomputing in Rio de Janeiro, developed with Huawei and iFlytek
-        mainly for large language models. About R$1 billion is for a supercomputer in Rio Grande do Norte
-        that Brazil expects to rank among the 10 most powerful AI supercomputers. The plan also includes a
-        national centre for algorithmic transparency and trustworthy AI at the Federal University of
-        Minas Gerais.
-      why_it_matters: >-
-        Computing power is needed to build and test large AI models in Brazil.
-      sources: [cdo-supercomputer-2026]
-      topics: [compute, investment]
     - id: pbia
       headline: Brazilian AI Plan presented
       date: "2024"
