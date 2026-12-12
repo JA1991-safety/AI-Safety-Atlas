@@ -266,7 +266,7 @@ culture:
 
 news:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-12
     evidence_depth: moderate
     review: editor_approved
   items:
@@ -389,19 +389,6 @@ news:
         Rapid adoption at work increases the importance of rules on how AI is used in employment.
       sources: [thisday-hp-2026]
       topics: [adoption, work]
-    - id: bcg-survey
-      headline: Survey finds Nigerians among the most frequent users of AI
-      date: 2026-09-08
-      kind: development
-      stream: ai
-      summary: >-
-        In BCG's survey of citizens' views of digital government, Nigerians reported using AI more often
-        than respondents in any other country surveyed, while wanting human oversight of government
-        services.
-      why_it_matters: >-
-        High use means more people are exposed to both the benefits and the risks of AI tools.
-      sources: [bd-bcg-2026]
-      topics: [adoption, public attitudes]
     - id: jos-centre
       headline: Government plans a national AI centre of excellence in Jos
       date: 2026-01-08

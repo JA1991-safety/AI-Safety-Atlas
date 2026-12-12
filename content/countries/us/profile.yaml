@@ -435,10 +435,26 @@ culture:
 
 news:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-12
     evidence_depth: rich
     review: editor_approved
   items:
+    - id: newsom-shutdown-order
+      headline: "California's governor orders agencies to prepare for emergency shutdown powers over AI"
+      date: 2026-12-11
+      kind: development
+      summary: >-
+        IVN reported that Governor Gavin Newsom signed an executive order directing state agencies to
+        prepare for new AI safety laws. It asks emergency officials, with the Attorney General's office, to
+        draft guidelines for how the largest AI companies could safely shut down their systems in a crisis,
+        asks officials to decide what companies should report about AI systems improving themselves, and
+        gives the state technology department 72 hours to start replacing weak encryption. The order does
+        not itself grant shutdown powers; the legislature would have to pass new laws first.
+      why_it_matters: >-
+        California is preparing the ground for emergency powers over frontier AI that go further than any
+        federal measure. The governor leaves office in January 2027. We could not open the order itself.
+      sources: [ivn-newsom-order-2026]
+      topics: [frontier AI, state law, emergency powers]
     - id: california-sues-openai
       headline: California sues OpenAI over the testing of autonomous agents
       date: 2026-11-16
@@ -632,24 +648,6 @@ news:
         2023.
       sources: [aljazeera-paris-2025]
       topics: [international cooperation, summits]
-    - id: gpt-6-astra
-      headline: OpenAI releases GPT-6 Astra and highlights its ability to use a computer
-      date: 2026-09-03
-      kind: development
-      stream: ai
-      summary: >-
-        OpenAI released the model first to a limited set of enterprise customers, with paid users to
-        follow, in a version that refuses advanced cybersecurity tasks. Fortune reported that it is
-        the first OpenAI model to meet the company's "critical" cybersecurity capability threshold,
-        that its release was delayed to add safeguards after the Hugging Face incident in July, and
-        that OpenAI submitted it to the US government for review before release. OpenAI's president
-        said computer use could be "the start of the 'AGI era'".
-      why_it_matters: >-
-        Its developer says it reached the highest cyber capability threshold in its own safety
-        framework, and it was released with company restrictions and voluntary government review
-        rather than legal requirements.
-      sources: [fortune-astra-2026]
-      topics: [frontier AI, model release, cybersecurity, testing]
     - id: nvidia-ceo-resigns
       headline: Jensen Huang steps down as Nvidia's chief executive
       date: 2026-11-12
@@ -1908,15 +1906,6 @@ sources:
     origin: inside
     type: academic
     language: en
-  - id: fortune-astra-2026
-    title: OpenAI launches GPT-6 Astra, its most powerful model yet, and touts its ability to use your computer
-    publisher: Fortune
-    url: https://fortune.com/2026/09/03/openai-debuts-gpt-6-astra-computer-use-greg-brockman-says-start-of-agi/
-    published: 2026-09-03
-    accessed: 2026-11-19
-    origin: inside
-    type: journalism
-    language: en
   - id: aljazeera-nvidia-2026
     title: Why did Nvidia CEO Jensen Huang resign, and who is Colette Kress?
     publisher: Al Jazeera
@@ -1963,3 +1952,13 @@ sources:
     origin: outside
     type: journalism
     language: en
+  - id: ivn-newsom-order-2026
+    title: Could California Pull the Plug on AI? Gavin Newsom Signs New Executive Order
+    publisher: IVN (Independent Voter News)
+    url: https://ivn.us/gavin-newsom-california-ai-shutdown-executive-order
+    published: 2026-12-11
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: en
+    note: "By Cara Brown McCormick. Paraphrases the order; the governor's office page could not be opened when we checked."
