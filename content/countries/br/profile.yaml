@@ -22,8 +22,9 @@ summary:
     - text: >-
         Brazil has no general AI law. The AI bill, PL 2338/2023, passed the Senate in December 2024 and
         is before the Chamber of Deputies, where a vote was postponed several times in 2026. The
-        government has said it wants the bill passed in 2026.
-      sources: [casrai-pl2338-2026, chambarelli-2026, brasil247-2026]
+        government has said it wants the bill passed in 2026; on 12 December 2026 it was still awaiting
+        the rapporteur's report in committee.
+      sources: [casrai-pl2338-2026, chambarelli-2026, brasil247-2026, camara-pl2338-ficha]
     - text: >-
         Without a general law, existing laws and sector regulators cover some uses of AI. The data
         protection authority, the ANPD, runs a pilot regulatory sandbox for AI, and the government has
@@ -55,7 +56,7 @@ facets:
       We found no developer of frontier AI models based in Brazil in our sources. The government is
       funding supercomputers, one of them mainly for large language models, and its national AI plan
       aims to develop advanced models in Portuguese.
-    sources: [cdo-supercomputer-2026, folha-pbia-2024]
+    sources: [cdo-supercomputer-2026, pbia-2024]
   national_polling: "yes"
   commitments:
     - key: bletchley_declaration
@@ -116,37 +117,49 @@ attitudes:
 
 regulation:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-12
     evidence_depth: moderate
     review: draft
     gaps: >-
-      We did not read the text of PL 2338/2023 or the government's bill on a national AI system; both
-      are described from law firm briefings, a CASRAI guide and news reports. Sector rules are described
-      from a law firm briefing. We could not read Brazil's national AI plan or a report on how much of
-      it has been delivered.
+      PL 2338/2023 is described from the text the Senate sent to the Chamber of Deputies, and the
+      government's bill PL 6237/2025 from its published text; we could not read the government's
+      explanatory memorandum. The national AI plan is described from the full proposal presented in
+      July 2024, and its delivery from a 2025 ministry presentation; the government's English edition
+      would not load. Sector rules are described from a law firm briefing.
   items:
     - kind: bill
       title: AI bill (PL 2338/2023)
       date: 2024-12-10
-      status: Passed by the Senate on 10 December 2024; awaiting a committee report in the Chamber of Deputies when checked
+      status: Passed by the Senate on 10 December 2024; before a special committee of the Chamber of Deputies, awaiting the rapporteur's report, when checked on 12 December 2026
       text: >-
-        As passed by the Senate, the bill would ban some uses of AI judged to carry excessive risk, such
-        as certain manipulative techniques and some uses of biometric identification, with exceptions.
-        High-risk systems would need impact assessments, human oversight, documentation and transparency.
-        People would gain rights to information and to contest some decisions. A national system for
-        regulating AI would be coordinated by the ANPD with sector regulators. The bill also sets rules on
-        the use of copyrighted works to train AI, and penalties of up to R$50 million.
-      sources: [chambarelli-2026, brasil247-2026, casrai-pl2338-2026]
+        As passed by the Senate, the bill bans AI that exploits vulnerabilities or induces harmful
+        behaviour, predicts crime from personality or past behaviour, produces child sexual abuse
+        material, scores people for access to public services, or powers autonomous weapons. Real-time
+        remote biometric identification in public places is banned except in listed cases, such as a
+        search for missing persons or with a judge's authorisation. Twelve high-risk uses, including
+        hiring, access to essential services, health diagnosis and border control, need an algorithmic
+        impact assessment before release, human oversight and bias testing. Developers of
+        general-purpose and generative AI must assess their systems before release and, where a system
+        may carry systemic risk, document tests, foreseeable and residual risks and a summary of
+        training data. Serious safety incidents must be reported. The ANPD would coordinate a national
+        system with sector regulators. Developers would have to pay rights holders for training on
+        protected works. Fines reach R$50 million or 2% of revenue in Brazil per breach. Most of the law
+        would take effect two years after publication, and the bans and rules for general-purpose AI
+        after 180 days.
+      sources: [camara-pl2338-text, camara-pl2338-ficha, casrai-pl2338-2026]
     - kind: bill
-      title: Bill on a national system for AI development, regulation and governance (SIA)
-      date: 2025-12
-      status: Sent to Congress by the government in December 2025
+      title: Bill on a national system for AI development, regulation and governance (PL 6237/2025)
+      date: 2025-12-08
+      status: Sent to Congress by the government on 8 December 2025; attached to PL 2338/2023 in the Chamber of Deputies since March 2026
       text: >-
-        Would create a national system led by a Brazilian Council for AI, made up of up to five
-        ministries and the ANPD. The ANPD would set general rules on transparency, impact assessments
-        and incident reporting, regulate areas that have no specialised regulator, and be able to
-        accredit institutions to audit AI. Sector regulators would keep regulating their own markets.
-      sources: [dplnews-sia-2025, tozzini-2026]
+        Would create a national system led by a Brazilian Council for AI, made up of the heads of up to
+        five ministries and the ANPD, with advisory bodies for civil society and for experts. The ANPD
+        would set binding general rules on transparency, algorithmic impact assessments and the
+        reporting of serious incidents, regulate AI that has no sector regulator, and accredit
+        institutions to access data for audit and research. Sector regulators would keep regulating
+        their own markets. The government says the bill sets up the institutions, which only the
+        executive may propose, while the rules on risk stay in PL 2338/2023.
+      sources: [planalto-pl6237, camara-pl6237, dplnews-sia-2025]
     - kind: law
       title: Sector rules on AI
       date: 2026-08-26
@@ -180,14 +193,20 @@ regulation:
       sources: [cd-aie-2026]
     - kind: strategy
       title: Brazilian AI Plan 2024-2028, "AI for the Good of All"
-      date: "2024"
-      status: Government plan
+      date: 2024-07-29
+      status: Presented to the National Council for Science and Technology in July 2024; being delivered
       text: >-
-        Drafted by the National Council for Science and Technology and received by Luiz Inácio Lula da
-        Silva in 2024. Its aims include advanced language models in Portuguese and a supercomputer among
-        the world's most powerful. The summary we read refers to responsible use of AI and to clear
-        regulation, with no section on AI safety.
-      sources: [folha-pbia-2024]
+        Plans R$23.03 billion of spending to 2028 across 31 immediate actions and 54 longer-term actions
+        in five areas: infrastructure, skills, public services, business innovation, and regulation and
+        governance. The largest items include R$1.8 billion to make a national supercomputer one of the
+        world's five most powerful and R$1.1 billion for a large language model in Portuguese.
+        Regulation and governance receive R$103 million. This includes R$40 million for a national
+        centre "to develop research and studies on the risks, safety, transparency and reliability of
+        AI", which was to publish a study on AI risks within six months of being set up, and a guide to
+        ethical and responsible AI. Government pilots of AI are to "assess viability, risks and
+        benefits" before wider use. A 2025 ministry presentation reported R$6.6 billion spent and 30 of
+        the 54 longer-term actions started.
+      sources: [pbia-2024, pbia-status-2025]
     - kind: strategy
       title: Brazilian AI Strategy (EBIA)
       date: 2021-04-09
@@ -524,11 +543,12 @@ news:
       kind: foundational
       stream: ai
       summary: >-
-        The plan for 2024 to 2028, "AI for the Good of All", sets out aims in areas including agriculture,
-        education, health, the environment and public services.
+        The plan for 2024 to 2028, "AI for the Good of All", sets out spending on infrastructure, skills,
+        public services and business, and a smaller strand on regulation and governance that includes a
+        national centre to study the risks and safety of AI.
       why_it_matters: >-
         It is the government's main plan for developing AI in Brazil.
-      sources: [folha-pbia-2024]
+      sources: [pbia-2024, folha-pbia-2024]
       topics: [strategy, investment]
 
 principles:
@@ -580,7 +600,7 @@ principles:
         - text: >-
             The national AI plan is called "AI for the Good of All" and sets aims in health, education,
             agriculture, the environment and public services.
-          sources: [folha-pbia-2024]
+          sources: [pbia-2024, folha-pbia-2024]
         - text: >-
             In joining the Antalya Pledge, Brazil committed to attend to the environmental impact of data
             centres and to the effects of automation on work.
@@ -787,12 +807,14 @@ areas_for_improvement:
 
 contacts:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-12
     evidence_depth: limited
     review: draft
     gaps: >-
-      A starting list. University research groups and organisations outside Rio de Janeiro and Brasília
-      are under-represented.
+      A starting list, now covering every region. We found few groups in the North and Northeast whose
+      work is mainly on AI ethics or safety, so those regions are represented by a university institute
+      on AI in the Amazon and a university centre on AI and cybersecurity. Several of the new entries
+      are described from university news pages rather than their own sites.
   items:
     - name: National Data Protection Authority (ANPD)
       type: regulator
@@ -836,6 +858,67 @@ contacts:
           A think tank on international relations. It co-wrote the proposal for an AI safety and
           opportunities institute for Brazil.
         sources: [cebri-aiso-2025]
+    - name: Data Privacy Brasil Research Association
+      type: civil_society
+      url: https://www.dataprivacybr.org/en/
+      based: São Paulo
+      about:
+        text: >-
+          A non-profit research association. Its AI with Rights project "aims to advance a
+          rights-centered agenda of AI regulation", and with the internet law centre of the Brasília
+          Institute of Public Law (IDP) it sent proposals on PL 2338/2023 to the Chamber of Deputies'
+          special committee in 2025.
+        sources: [dpb-ai-rights, dpb-contribution-2025]
+    - name: Center for Artificial Intelligence (C4AI), University of São Paulo
+      type: university
+      url: https://c4ai.inova.usp.br/
+      based: São Paulo
+      about:
+        text: >-
+          An AI research centre at the University of São Paulo, supported by IBM and the São Paulo
+          Research Foundation. It "supports studies on the social and economic impact of AI" and aims
+          to take part in discussions on AI public policy.
+        sources: [c4ai-about]
+    - name: National Institute of Science and Technology in Responsible AI (INCT TILD-IAR)
+      type: network
+      url: https://www.ufmg.br/comunicacao/noticias/pesquisa-e-inovacao/ufmg-coordena-rede-internacional-de-ia-responsavel-e-sustentavel/
+      based: Belo Horizonte
+      about:
+        text: >-
+          A network of more than 80 researchers from 30 institutions, coordinated by the Federal
+          University of Minas Gerais from 2025. It works on responsible AI for Portuguese, including
+          auditable algorithms and tools against disinformation and online hate speech.
+        sources: [ufmg-inct-2025]
+    - name: Ethical and Safe AI Network (RAIES)
+      type: network
+      url: https://portal.pucrs.br/noticias/inovacao/inteligencia-artificial-raies/
+      based: Porto Alegre
+      about:
+        text: >-
+          A research network led from the Pontifical Catholic University of Rio Grande do Sul, with
+          legal, ethical and technical strands. It aims to build theoretical and technical grounding
+          for developing AI ethically and safely.
+        sources: [pucrs-raies-2022]
+    - name: Centre of Excellence in AI for Cybersecurity, Federal University of Pernambuco
+      type: university
+      url: https://www.cin.ufpe.br/
+      based: Recife
+      about:
+        text: >-
+          Announced in December 2024 by the university's Centre for Informatics as Brazil's first
+          research centre on AI and cybersecurity. Its work covers attacks on and defences of AI,
+          adversarial learning and cyber-physical systems.
+        sources: [cw-recife-2024]
+    - name: INCT IAmazônia, Federal University of Pará
+      type: university
+      url: https://inctiamazonia.org.br/
+      based: Belém
+      about:
+        text: >-
+          A national institute of science and technology on AI for Amazonian biodiversity and society,
+          based at the Federal University of Pará. Its aims include promoting "the fair, ethical, and
+          efficient use of AI".
+        sources: [ufpa-iamazonia]
 
 sources:
   # Government of Brazil and its agencies
@@ -1026,6 +1109,122 @@ sources:
     type: journalism
     language: pt
     note: By Pablo Mascarenhas. A newsletter summary of the plan, citing the Ministry of Science, Technology and Innovation; we could not read the government's own page.
+  # Added December 2026: bill texts, the national AI plan and contacts across Brazil's regions
+  - id: camara-pl2338-text
+    title: Projeto de Lei n.º 2.338, de 2023 (texto aprovado pelo Senado Federal)
+    publisher: Câmara dos Deputados
+    url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2868197&filename=PL%202338/2023
+    published: 2025-03-17
+    accessed: 2026-12-12
+    origin: inside
+    type: legislation
+    language: pt
+    note: The Senate's text as presented to the Chamber of Deputies. Articles 23 to 56 were read in the Senate's own copy of the same text (Parecer nº 208/2024-PLEN/SF). Translated by us.
+  - id: camara-pl2338-ficha
+    title: PL 2338/2023 (ficha de tramitação)
+    publisher: Câmara dos Deputados
+    url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262
+    accessed: 2026-12-12
+    origin: inside
+    type: parliament
+    language: pt
+    note: Progress record. Latest action read was dated 13 November 2026; status "Aguardando Parecer do(a) Relator(a) na Comissão Especial sobre Inteligência Artificial". Rapporteur Aguinaldo Ribeiro.
+  - id: planalto-pl6237
+    title: Projeto de Lei n.º 6.237, de 2025
+    publisher: Presidência da República
+    url: https://www.planalto.gov.br/ccivil_03/projetos/ato_2023_2026/2025/pl/pl-6237.htm
+    published: 2025-12-08
+    accessed: 2026-12-12
+    origin: inside
+    type: legislation
+    language: pt
+    note: Bill text. The explanatory memorandum is a Word file we could not read. Translated by us.
+  - id: camara-pl6237
+    title: PL 6237/2025 (ficha de tramitação)
+    publisher: Câmara dos Deputados
+    url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2594000
+    accessed: 2026-12-12
+    origin: inside
+    type: parliament
+    language: pt
+    note: Attached to PL 2338/2023 by order of 19 March 2026.
+  - id: pbia-status-2025
+    title: Plano Brasileiro de Inteligência Artificial (presentation)
+    publisher: Ministry of Science, Technology and Innovation
+    url: https://indico.rnp.br/event/155/contributions/1369/attachments/569/876/Plano_Brasileiro_de_IA.pdf
+    published: "2025"
+    accessed: 2026-12-12
+    origin: inside
+    type: government
+    language: pt
+    note: Slides by Hugo Valadares of the ministry, hosted by the national research network RNP. Undated; refers to a 2025 resolution. Gives a status of delivery. Translated by us.
+  - id: dpb-ai-rights
+    title: AI with Rights
+    publisher: Data Privacy Brasil
+    url: https://www.dataprivacybr.org/en/projetos/ai-with-rights/
+    accessed: 2026-12-12
+    origin: inside
+    type: civil_society
+    language: en
+    note: Undated project page.
+  - id: dpb-contribution-2025
+    title: "Contribuições à Comissão Especial de Inteligência Artificial da Câmara dos Deputados: PL 2338/2023"
+    publisher: Data Privacy Brasil and CEDIS/IDP
+    url: https://www.dataprivacybr.org/wp-content/uploads/2025/10/Contribuicao-PL-IA-Data-e-IDP.pdf
+    published: 2025-09
+    accessed: 2026-12-12
+    origin: inside
+    type: civil_society
+    language: pt
+    note: By Laura Schertel Mendes, Bruno Bioni and others.
+  - id: c4ai-about
+    title: About
+    publisher: Center for Artificial Intelligence (C4AI), University of São Paulo
+    url: https://c4ai.inova.usp.br/about/
+    accessed: 2026-12-12
+    origin: inside
+    type: academic
+    language: en
+    note: Undated page.
+  - id: ufmg-inct-2025
+    title: UFMG coordena rede internacional de IA responsável e sustentável
+    publisher: Federal University of Minas Gerais
+    url: https://www.ufmg.br/comunicacao/noticias/pesquisa-e-inovacao/ufmg-coordena-rede-internacional-de-ia-responsavel-e-sustentavel/
+    published: 2025-07-10
+    accessed: 2026-12-12
+    origin: inside
+    type: academic
+    language: pt
+    note: Translated by us.
+  - id: pucrs-raies-2022
+    title: Inteligência Artificial Ética e Segura (RAIES)
+    publisher: Pontifical Catholic University of Rio Grande do Sul
+    url: https://portal.pucrs.br/noticias/inovacao/inteligencia-artificial-raies/
+    published: 2022-06-30
+    accessed: 2026-12-12
+    origin: inside
+    type: academic
+    language: pt
+    note: Launch report; updated March 2025. Translated by us.
+  - id: cw-recife-2024
+    title: Alistam o primeiro centro de pesquisa em IA e cibersegurança no Brasil
+    publisher: ComputerWeekly Brasil
+    url: https://www.computerweekly.com/br/noticias/366616843/Alistam-o-primeiro-centro-de-pesquisa-em-IA-e-ciberseguranca-no-Brasil
+    published: 2024-12-09
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: pt
+    note: Announcement; we did not confirm that the centre has opened. Translated by us.
+  - id: ufpa-iamazonia
+    title: INCT IAmazônia
+    publisher: LabCity, Federal University of Pará
+    url: https://labcity.ufpa.br/en/projetos/inct-iamazonia
+    accessed: 2026-12-12
+    origin: inside
+    type: academic
+    language: en
+    note: Undated project page.
   # Polls
   - id: bahia-datafolha-2026
     title: Uso de IA no trabalho cresce, e medo de substituição cai entre os brasileiros, diz Datafolha
