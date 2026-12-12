@@ -5,4 +5,4 @@ Operations context for AI safety founders: what operations is, how it maps acros
 ## Files
 
 - `ai-safety-operating-system.html`: the current version (mockup, version 2), which includes the field map.
-- `operations-field-map.html`: Operations Field Map, the earlier mockup.
+- `operations-field-map.html`: Operations Field Map, the earlier mockup, kept as an archived draft and marked as such on the page.

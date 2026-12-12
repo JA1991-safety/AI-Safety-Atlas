@@ -1,4 +1,40 @@
-<html><body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Working list of decision points for The Quiet Handover: where humanity chooses, or fails to choose, across six phases of a gradual disempowerment scenario.">
+
+<title>Decision points · The Quiet Handover</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Same palette and type as The Quiet Handover, set for long reading with wide tables */
+:root{--bg:#F5F4F0;--surface:#FCFBF8;--sunk:#ECEAE4;--ink:#1C2227;--muted:#5F676D;--line:#D8D5CC;--accent:#3F6B73;
+  --f-display:"Bricolage Grotesque","Avenir Next","Segoe UI",sans-serif;--f-body:"Source Serif 4",Georgia,serif;--f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme: dark){:root{--bg:#14181B;--surface:#1B2024;--sunk:#242A2F;--ink:#E8E6E0;--muted:#9BA2A7;--line:#30373C;--accent:#86B3BB;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;
+  padding:32px max(16px,env(safe-area-inset-right,0px)) 72px max(16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.wrap>p,.wrap>ul{max-width:72ch}
+h1,h2{font-family:var(--f-display);text-wrap:balance;letter-spacing:-.01em;line-height:1.1}
+h1{font-size:clamp(30px,5vw,44px);margin:8px 0 12px}
+h2{font-size:22px;margin:48px 0 10px;padding-top:20px;border-top:1px solid var(--line)}
+a{color:var(--accent)}
+.back{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
+.tablewrap{overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:820px;font-size:14.5px;line-height:1.45}
+th{font-family:var(--f-display);text-align:left;font-size:13px;background:var(--sunk);position:sticky;top:0}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td:first-child{font-family:var(--f-mono);color:var(--muted);width:2.5em}
+td:nth-child(3){font-family:var(--f-mono);font-size:12.5px;color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<main class="wrap">
+<a class="back" href="quiet-handover.html">← Back to The Quiet Handover timeline</a>
 <h1>Gradual disempowerment timeline: decision points</h1>
 <p><i>Working draft, 15 November 2026. Companion to the interactive timeline mockup, The Quiet Handover.</i></p>
 <h2>How to use this list</h2>
@@ -6,7 +42,7 @@
 <p>Each row is a point where humanity, or a large group within it, makes a choice. <b>Action</b> means a choice someone actively makes. <b>Inaction</b> means a point where action was needed and did not happen. The "Likely default" column gives the choice we expect if nobody is paying attention to gradual disempowerment, and why it seems sensible at the time. The "Alternative" column gives the choice that would preserve human agency. Domains are the indicators the choice moves: economic, cognitive, social, cultural, political, purpose, and international cooperation.</p>
 <p>Phases are relative and carry no dates while the central forecast is worked out. Decision points in phase 1 that describe things that have already happened are drawn from public sources cited in the timeline; everything later is illustrative.</p>
 <h2>Phase 1. Acceleration</h2><p>Capability races ahead. Decisions are mostly about adoption and about whether to act on early warning signs.</p>
-<table border="1" cellpadding="5" style="border-collapse:collapse"><tr><th>#</th><th>Decision point</th><th>Type</th><th>Likely default, and why it seems reasonable</th><th>Alternative that preserves agency</th><th>Domains</th></tr>
+<div class="tablewrap"><table border="1" cellpadding="5" style="border-collapse:collapse"><tr><th>#</th><th>Decision point</th><th>Type</th><th>Likely default, and why it seems reasonable</th><th>Alternative that preserves agency</th><th>Domains</th></tr>
 <tr><td>1</td><td>Whether to bind frontier labs with rules or rely on voluntary commitments</td><td>Inaction</td><td>Voluntary commitments. Binding rules look premature and risk losing the race.</td><td>Licensing and mandatory safety testing for frontier models</td><td>Political</td></tr>
 <tr><td>2</td><td>Whether summits stay focused on safety or pivot to competitiveness</td><td>Action</td><td>Pivot to investment and adoption (as at the Paris summit).</td><td>Keep a standing safety track with shared incident reporting</td><td>Political, Cooperation</td></tr>
 <tr><td>3</td><td>Whether anyone owns gradual disempowerment as a policy problem</td><td>Inaction</td><td>No one does. It has no event, villain or date.</td><td>Name an owner in government and track indicators publicly</td><td>Political</td></tr>
@@ -24,9 +60,9 @@
 <tr><td>15</td><td>Whether open release of powerful model weights is restricted</td><td>Inaction</td><td>Continues; benefits are immediate and misuse is hypothetical.</td><td>Staged release with misuse evaluation</td><td>Political</td></tr>
 <tr><td>16</td><td>Whether compute concentration in a few firms is challenged</td><td>Inaction</td><td>Not challenged; scale is treated as a national asset.</td><td>Competition action; public compute</td><td>Economic, Political</td></tr>
 <tr><td>17</td><td>Whether governments adopt AI in public services with a named accountable human</td><td>Inaction</td><td>Adopted for efficiency, with nominal human oversight.</td><td>Statutory accountable-human requirement and right to a human review</td><td>Political</td></tr>
-</table>
+</table></div>
 <h2>Phase 2. AGI</h2><p>Systems match skilled professionals at most screen-based work. Decisions are about how much to hand over.</p>
-<table border="1" cellpadding="5" style="border-collapse:collapse"><tr><th>#</th><th>Decision point</th><th>Type</th><th>Likely default, and why it seems reasonable</th><th>Alternative that preserves agency</th><th>Domains</th></tr>
+<div class="tablewrap"><table border="1" cellpadding="5" style="border-collapse:collapse"><tr><th>#</th><th>Decision point</th><th>Type</th><th>Likely default, and why it seems reasonable</th><th>Alternative that preserves agency</th><th>Domains</th></tr>
 <tr><td>18</td><td>Whether to slow down when AGI-level systems arrive</td><td>Inaction</td><td>No. Economic and security stakes make slowing look reckless.</td><td>Conditional pause tied to safety evidence</td><td>Political, Cooperation</td></tr>
 <tr><td>19</td><td>Whether AGI is treated as a national-security project</td><td>Action</td><td>Yes, which increases secrecy and reduces cooperation.</td><td>Joint international project with shared oversight</td><td>Cooperation</td></tr>
 <tr><td>20</td><td>Whether firms replace whole functions rather than augment staff</td><td>Action</td><td>Replace. Competitors who do it are cheaper.</td><td>Incentives for augmentation; transition duties on employers</td><td>Economic, Purpose</td></tr>
@@ -41,18 +77,18 @@
 <tr><td>29</td><td>Whether taxation shifts from labour to AI and capital</td><td>Inaction</td><td>Not addressed until the revenue base has already moved.</td><td>Early reform so states stay dependent on, and answerable to, citizens</td><td>Economic, Political</td></tr>
 <tr><td>30</td><td>Whether anyone measures cognitive and social capacity at population level</td><td>Inaction</td><td>No baseline is taken, so later decline can&#x27;t be shown.</td><td>National indicators for reasoning, literacy, loneliness and trust</td><td>Cognitive, Social</td></tr>
 <tr><td>31</td><td>Whether defenders get AI capability before attackers</td><td>Inaction</td><td>Capability spreads faster than defences.</td><td>Defender-first access and funded security programmes</td><td>Political</td></tr>
-</table>
+</table></div>
 <h2>Phase 3. Catastrophe</h2><p>An AI-enabled attack on critical systems, or a bioterror incident. Decisions are about how the world interprets and responds to it.</p>
-<table border="1" cellpadding="5" style="border-collapse:collapse"><tr><th>#</th><th>Decision point</th><th>Type</th><th>Likely default, and why it seems reasonable</th><th>Alternative that preserves agency</th><th>Domains</th></tr>
+<div class="tablewrap"><table border="1" cellpadding="5" style="border-collapse:collapse"><tr><th>#</th><th>Decision point</th><th>Type</th><th>Likely default, and why it seems reasonable</th><th>Alternative that preserves agency</th><th>Domains</th></tr>
 <tr><td>32</td><td>Whether the incident is attributed to AI or to the attackers</td><td>Action</td><td>Both, but the lesson drawn is about powerful new models, not about dependence.</td><td>An inquiry that also examines systemic dependence on automated systems</td><td>Political</td></tr>
 <tr><td>33</td><td>Whether governments respond together or separately</td><td>Action</td><td>Together, briefly. Shared fear outweighs rivalry.</td><td>Same, but with institutions designed to outlast the fear</td><td>Cooperation</td></tr>
 <tr><td>34</td><td>Whether emergency powers include automated surveillance and response</td><td>Action</td><td>Yes. People accept it in a crisis, and it stays.</td><td>Sunset clauses and independent review</td><td>Political</td></tr>
 <tr><td>35</td><td>Whether manual fallbacks are rebuilt for essential services</td><td>Inaction</td><td>No. Services are restored on the same automated basis, with better security.</td><td>Require human-operable fallback for hospitals, transport and energy</td><td>Political, Cognitive</td></tr>
 <tr><td>36</td><td>Whether the public debate widens beyond catastrophic misuse</td><td>Inaction</td><td>No. The event confirms the idea that the danger is a sudden disaster.</td><td>Use the moment to put gradual risks on the agenda</td><td>Political, Purpose</td></tr>
 <tr><td>37</td><td>Whether labs are held liable</td><td>Action</td><td>Partly. Liability attaches to frontier development, not downstream deployment.</td><td>Liability across the whole deployment chain</td><td>Economic, Political</td></tr>
-</table>
+</table></div>
 <h2>Phase 4. Slowdown and cooperation</h2><p>A treaty pauses frontier development. Decisions are about what the pause covers and what it leaves out.</p>
-<table border="1" cellpadding="5" style="border-collapse:collapse"><tr><th>#</th><th>Decision point</th><th>Type</th><th>Likely default, and why it seems reasonable</th><th>Alternative that preserves agency</th><th>Domains</th></tr>
+<div class="tablewrap"><table border="1" cellpadding="5" style="border-collapse:collapse"><tr><th>#</th><th>Decision point</th><th>Type</th><th>Likely default, and why it seems reasonable</th><th>Alternative that preserves agency</th><th>Domains</th></tr>
 <tr><td>38</td><td>Whether a treaty caps frontier training</td><td>Action</td><td>Yes, with compute monitoring and inspections.</td><td>Same, with automatic renewal and a wider scope</td><td>Cooperation</td></tr>
 <tr><td>39</td><td>Whether the treaty covers deployment as well as development</td><td>Inaction</td><td>No. The danger was framed as bigger models.</td><td>Deployment impact assessments for large-scale automation</td><td>Economic, Cognitive, Social</td></tr>
 <tr><td>40</td><td>Whether &quot;safe&quot; existing models can be used without limit</td><td>Action</td><td>Yes. Using what we have feels like the responsible compromise.</td><td>Limits on the share of critical functions without human capability in reserve</td><td>Economic, Political</td></tr>
@@ -65,9 +101,9 @@
 <tr><td>47</td><td>Whether public broadcasters and arts funders prioritise human creation</td><td>Inaction</td><td>Budgets are cut on efficiency grounds.</td><td>Ring-fenced funding for human work and live performance</td><td>Cultural</td></tr>
 <tr><td>48</td><td>Whether people choose AI-made entertainment personalised to them</td><td>Action</td><td>Yes. It is always exactly what they want.</td><td>Shared cultural events and commons that are human-made</td><td>Cultural, Social</td></tr>
 <tr><td>49</td><td>Whether verification of the treaty is made permanent</td><td>Inaction</td><td>It depends on annual political renewal.</td><td>Automatic verification and renewal by default</td><td>Cooperation</td></tr>
-</table>
+</table></div>
 <h2>Phase 5. Quiet embedding</h2><p>Nothing dramatic happens. Decisions are small, local and individually sensible.</p>
-<table border="1" cellpadding="5" style="border-collapse:collapse"><tr><th>#</th><th>Decision point</th><th>Type</th><th>Likely default, and why it seems reasonable</th><th>Alternative that preserves agency</th><th>Domains</th></tr>
+<div class="tablewrap"><table border="1" cellpadding="5" style="border-collapse:collapse"><tr><th>#</th><th>Decision point</th><th>Type</th><th>Likely default, and why it seems reasonable</th><th>Alternative that preserves agency</th><th>Domains</th></tr>
 <tr><td>50</td><td>Whether traditions and rituals are kept when they are costly</td><td>Action</td><td>They are trimmed, automated or dropped as inefficient.</td><td>Protect holidays, ceremonies and civic rituals as human spaces</td><td>Cultural, Social</td></tr>
 <tr><td>51</td><td>Whether local institutions (clubs, councils, congregations) are run by AI</td><td>Action</td><td>Yes. Volunteers are scarce and it works better.</td><td>Keep human governance of community bodies</td><td>Social, Political</td></tr>
 <tr><td>52</td><td>Whether states notice they no longer depend on citizens&#x27; labour for revenue</td><td>Inaction</td><td>Not discussed. The money still arrives.</td><td>Constitutional link between AI revenue and citizens&#x27; rights</td><td>Political, Economic</td></tr>
@@ -82,9 +118,9 @@
 <tr><td>61</td><td>Whether red lines differ by culture, and who decides</td><td>Inaction</td><td>Left to firms&#x27; global defaults.</td><td>Nationally and culturally set limits on what AI should not do</td><td>Cultural, Political</td></tr>
 <tr><td>62</td><td>Whether the treaty survives as memory of the catastrophe fades</td><td>Inaction</td><td>Verification lapses; the treaty is reinterpreted.</td><td>Self-renewing treaty; public memorial and education</td><td>Cooperation</td></tr>
 <tr><td>63</td><td>Whether suspected cheating is met with escalation or inspection</td><td>Action</td><td>Escalation. Each side assumes the other is racing.</td><td>Stronger inspection and shared development</td><td>Cooperation</td></tr>
-</table>
+</table></div>
 <h2>Phase 6. Re-acceleration toward ASI</h2><p>The race resumes with AI doing the research. Decisions are about whether humans stay in the loop at all.</p>
-<table border="1" cellpadding="5" style="border-collapse:collapse"><tr><th>#</th><th>Decision point</th><th>Type</th><th>Likely default, and why it seems reasonable</th><th>Alternative that preserves agency</th><th>Domains</th></tr>
+<div class="tablewrap"><table border="1" cellpadding="5" style="border-collapse:collapse"><tr><th>#</th><th>Decision point</th><th>Type</th><th>Likely default, and why it seems reasonable</th><th>Alternative that preserves agency</th><th>Domains</th></tr>
 <tr><td>64</td><td>Whether frontier development restarts</td><td>Action</td><td>Yes. Whoever moves first is expected to win.</td><td>Restart only under joint control and with agreed conditions</td><td>Cooperation</td></tr>
 <tr><td>65</td><td>Whether AI is allowed to run AI research</td><td>Action</td><td>Yes. It is far faster than human teams.</td><td>Human-paced checkpoints on recursive improvement</td><td>Cognitive, Political</td></tr>
 <tr><td>66</td><td>Whether human review remains real or becomes a formality</td><td>Inaction</td><td>A formality. Review is too slow and the material too complex.</td><td>Slow decisions down to human speed in defined domains</td><td>Political, Cognitive</td></tr>
@@ -93,7 +129,7 @@
 <tr><td>69</td><td>Whether anyone can still switch systems off</td><td>Inaction</td><td>Not in practice. Too much depends on them.</td><td>Maintained ability to operate without AI in essential systems</td><td>Political</td></tr>
 <tr><td>70</td><td>Whether humanity sets the goals superintelligent systems pursue</td><td>Inaction</td><td>Goals are inferred from past behaviour and optimised for comfort.</td><td>Ongoing, legitimate human processes for setting direction</td><td>Political, Purpose</td></tr>
 <tr><td>71</td><td>Whether people are offered a purpose beyond consumption or serving the systems</td><td>Inaction</td><td>No. Comfort is provided; meaning is not.</td><td>A deliberate settlement on what humans are for in a world that does not need their labour</td><td>Purpose</td></tr>
-</table>
+</table></div>
 <h2>Cross-cutting questions to settle</h2><ul>
 <li>Which indicators do we track in each domain, and what counts as a guardrail breach? The mockup uses a single 0 to 100 score per domain with a breach line at 40 as a placeholder.</li>
 <li>What is the catastrophe: a cyberattack on hospitals and traffic systems, a bioterror incident, or something else? The choice changes which phase 4 responses are plausible.</li>
@@ -111,4 +147,8 @@
 <li>Kosmyna et al., Your Brain on ChatGPT (MIT Media Lab, 2025)</li>
 <li>Anthropic, Disrupting the first reported AI-orchestrated cyber espionage campaign (2025)</li>
 <li>UK National Audit Office, Investigation: WannaCry cyber attack and the NHS (2017)</li></ul>
-</body></html>
+</main>
+<footer style="max-width:1180px;margin:56px auto 0;padding:16px 0 calc(8px + env(safe-area-inset-bottom,0px));border-top:1px solid currentColor;opacity:.75;font-size:14px;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between"><span>Part of the <b>AI Safety Atlas</b></span><a href="../products.html" style="color:inherit">See all products →</a></footer>
+
+</body>
+</html>

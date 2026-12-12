@@ -1,3 +1,9 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="One plausible path from today's AI acceleration to superintelligence, in six phases. Step through and watch six measures of human agency change.">
 <title>The Quiet Handover</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -6,14 +12,17 @@
 /* Layout: a scenario-planning instrument. Header + controls, a horizontal timeline track,
    then the selected milestone beside a live "world state" panel, then the trajectory chart and an editor. */
 :root{
+  --p1:#ECE6DA; --p2:#F1E2C6; --p3:#EFCDBE; --p4:#DCE9E6; --p5:#DFE3E8; --p6:#CED5DE; --warn:#A8432A;
   --bg:#F5F4F0; --surface:#FCFBF8; --sunk:#ECEAE4; --ink:#1C2227; --muted:#5F676D; --line:#D8D5CC; --accent:#3F6B73; --accent-soft:#E1EAEB;
   --f-display:"Bricolage Grotesque","Avenir Next","Segoe UI",sans-serif;
   --f-body:"Source Serif 4",Georgia,"Times New Roman",serif;
   --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --p1:#29261F; --p2:#332A1C; --p3:#3E2620; --p4:#1E2E2C; --p5:#232931; --p6:#2B323D; --warn:#E3906F;
   --bg:#14181B; --surface:#1B2024; --sunk:#242A2F; --ink:#E8E6E0; --muted:#9BA2A7; --line:#30373C; --accent:#86B3BB; --accent-soft:#22343A; color-scheme:dark}}
 :root[data-theme="dark"]{
+  --p1:#29261F; --p2:#332A1C; --p3:#3E2620; --p4:#1E2E2C; --p5:#232931; --p6:#2B323D; --warn:#E3906F;
   --bg:#14181B; --surface:#1B2024; --sunk:#242A2F; --ink:#E8E6E0; --muted:#9BA2A7; --line:#30373C; --accent:#86B3BB; --accent-soft:#22343A; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.55;
@@ -31,7 +40,7 @@ a{color:var(--accent)}
 button,select,input,textarea{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
-header.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:end}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:end}
 .thesis{color:var(--muted);max-width:62ch;margin-top:10px}
 .mock{display:inline-block;margin-top:12px;font-family:var(--f-mono);font-size:11px;padding:3px 8px;border:1px dashed var(--muted);border-radius:4px;color:var(--muted)}
 .controls{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;align-items:center}
@@ -44,18 +53,21 @@ header.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:
 
 /* timeline track */
 .trackbox{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 0 6px}
-.trackscroll{overflow-x:auto;padding:0 16px}
-.track{position:relative;min-width:960px;height:118px}
+.trackscroll{overflow-x:auto;padding:0 16px;
+  /* edge fades hint that the track scrolls on narrow screens */
+  background:linear-gradient(to right,var(--surface) 30%,transparent) left/24px 100% no-repeat local,linear-gradient(to left,var(--surface) 30%,transparent) right/24px 100% no-repeat local,linear-gradient(to right,rgba(0,0,0,.12),transparent) left/12px 100% no-repeat scroll,linear-gradient(to left,rgba(0,0,0,.12),transparent) right/12px 100% no-repeat scroll}
+.track{position:relative;min-width:1100px;height:118px}
 .phase{position:absolute;top:0;height:112px;border-radius:4px;border:1px solid var(--line);padding:6px 8px;overflow:hidden}
 .phase b{display:block;font-family:var(--f-display);font-stretch:85%;font-size:13px;font-weight:700}
-.phase span{font-family:var(--f-mono);font-size:10.5px;color:var(--muted)}
+.phase span{font-family:var(--f-mono);font-size:10.5px;color:var(--ink)}
 .axis{position:absolute;left:0;right:0;top:118px;height:30px;border-top:1px solid var(--line)}
 .tick{position:absolute;top:4px;transform:translateX(-50%);font-family:var(--f-mono);font-size:10.5px;color:var(--muted)}
 .mk{position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border:0;padding:0;cursor:pointer;background:none}
+.mk::before{content:"";position:absolute;inset:-6px} /* 28px hit area around the 16px mark */
 .mk i{position:absolute;inset:2px;display:block}
 .mk.event i{border-radius:50%;background:var(--ink)}
 .mk.action i{background:var(--ink)}
-.mk.inaction i{border-radius:50%;border:2.5px dashed var(--accent);background:var(--surface)}
+.mk.inaction i{border:2.5px solid var(--ink);background:var(--surface)}
 .mk.intervention i{transform:rotate(45deg);background:var(--accent);inset:3px}
 .mk.off{opacity:.25}
 .mk.current{width:24px;height:24px}
@@ -72,7 +84,10 @@ header.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:
 .detail .head{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .chip{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px solid currentColor}
 .chip.event{color:var(--ink)} .chip.action{color:var(--ink)} .chip.inaction{color:var(--accent)} .chip.intervention{color:var(--accent)}
-.detail h2{font-size:clamp(22px,3vw,28px);font-stretch:82%}
+.detail h2{font-size:clamp(28px,3.6vw,40px);font-stretch:82%;line-height:1.08}
+.card.detail{background:none;border:0;padding:4px 0 0}
+.card.charts-card{background:none;border:0;padding:0}
+.phasetag{font-family:var(--f-mono);font-size:13px;padding:3px 10px;border-radius:999px;color:var(--ink)}
 .detail .lede{font-size:16px}
 .why{background:var(--sunk);border-radius:8px;padding:12px 14px}
 .why .eyebrow{margin-bottom:4px}
@@ -88,24 +103,24 @@ header.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:
 .g{display:grid;grid-template-columns:150px minmax(0,1fr) 40px;gap:10px;align-items:center;font-size:13.5px}
 .bar{position:relative;height:12px;background:var(--sunk);border-radius:3px}
 .bar .fill{position:absolute;left:0;top:0;bottom:0;border-radius:3px;transition:width .4s ease}
-.bar .guard{position:absolute;top:-4px;bottom:-4px;width:0;border-left:2px dashed var(--accent)}
+.bar .guard{position:absolute;top:-5px;bottom:-5px;width:0;border-left:2px solid var(--ink)}
 .g .v{text-align:right}
-.g.breached .lbl{color:var(--accent);font-weight:600}
-.g.breached .fill{background:var(--accent)!important}
+.g.breached .lbl,.g.breached .v{color:var(--warn);font-weight:600}
+.g.breached .fill{background:var(--warn)!important}
 .ctx{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
 .alerts{display:flex;flex-direction:column;gap:6px}
-.alert{background:var(--accent-soft);color:var(--ink);border-left:3px solid var(--accent);padding:8px 10px;font-size:13px;border-radius:0 6px 6px 0}
-.alert b{color:var(--accent)}
+.alert{background:var(--surface);color:var(--ink);border:1px solid var(--warn);padding:8px 10px;font-size:13px;border-radius:6px}
+.alert b{color:var(--warn)}
 .life{display:flex;flex-direction:column;gap:8px}
 .life ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px;font-size:13.5px}
-.snapshot{font-size:14.5px;border-left:3px solid var(--ink);padding-left:12px}
+.snapshot{font-size:16px;font-style:italic}
 
 /* chart */
 .charts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 20px;margin-top:14px}
 .mini{display:flex;flex-direction:column;gap:4px;min-width:0}
 .mini .t{display:flex;justify-content:space-between;gap:8px;font-family:var(--f-display);font-size:14px;font-weight:500}
 .mini svg{width:100%;height:auto;display:block}
-.mini.breached .t b{color:var(--accent)}
+.mini.breached .t b{color:var(--warn)}
 svg text{fill:var(--muted);font-family:var(--f-mono);font-size:10.5px}
 .keys{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;margin-top:8px}
 .keys span{display:inline-flex;gap:6px;align-items:center}
@@ -126,23 +141,34 @@ form.add .wide{grid-column:span 2} form.add .full{grid-column:1/-1}
 .toast{font-size:13px;color:var(--ink);min-height:1.2em}
 
 @media (max-width:860px){
-  header.top,.grid{grid-template-columns:1fr}
+  .top,.grid{grid-template-columns:1fr}
   .charts{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .controls{justify-content:flex-start}
+  .controls{justify-content:flex-start;display:grid;grid-template-columns:auto 1fr auto;gap:8px}
+  .controls .seg{grid-column:1/-1}
+  .controls .seg button{flex:1}
+  #play{justify-content:center}
+  .detail h2{hyphens:auto}
   .g{grid-template-columns:120px minmax(0,1fr) 34px}
   form.add{grid-template-columns:1fr 1fr}
   .deltas{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
+body{transition:background-color .8s ease-out}
+body.playing{background:var(--phase)}
+body.playing .thesis,body.playing .mock,body.playing .charts-card,body.playing .editor-card,body.playing .foot-note{display:none}
+body.playing .top{grid-template-columns:minmax(0,1fr) auto;align-items:center}
+body.playing .grid{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+body.playing .card.detail{background:var(--surface);border:1px solid var(--line);padding:28px}
+body.playing .detail h2{font-size:clamp(32px,4.4vw,52px)}
+@media (max-width:860px){body.playing .grid{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
-<div class="wrap">
-  <header class="top">
+<div class="wrap" role="main">
+  <div class="top">
     <div>
-      <div class="eyebrow">Gradual disempowerment · scenario timeline</div>
       <h1>The Quiet Handover</h1>
       <p class="thesis">One plausible path from today's acceleration to superintelligence, told in six phases. Each milestone is something that happens, a choice that is made, or a point where no choice is made. Step through to see how six measures of human agency change as they add up.</p>
-      <span class="mock">Working mockup · milestones are illustrative examples for discussion</span>
+      <span class="mock">Working mockup · milestones are illustrative examples for discussion</span> <a class="mock" href="decision-points.html" style="border-style:solid;text-decoration:none">Full list of decision points →</a>
     </div>
     <div class="controls">
       <div class="seg" role="group" aria-label="Path">
@@ -153,7 +179,7 @@ form.add .wide{grid-column:span 2} form.add .full{grid-column:1/-1}
       <button class="btn primary" id="play">▶ Play</button>
       <button class="btn" id="next" aria-label="Next milestone">→</button>
     </div>
-  </header>
+  </div>
 
   <section class="trackbox" aria-label="Timeline">
     <div class="trackscroll"><div class="track" id="track"></div></div>
@@ -170,15 +196,15 @@ form.add .wide{grid-column:span 2} form.add .full{grid-column:1/-1}
     <aside class="card state" id="state"></aside>
   </div>
 
-  <section class="card">
+  <section class="card charts-card">
     <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:baseline">
       <h2>How the world drifts</h2>
-      <span class="note">The dark line is the selected path, the faint line is the other path, and the dashed line is the guardrail. Bands are the six phases.</span>
+      <span class="note">The dark line is the selected path, the faint line is the other path, and the dashed line is the guardrail. Coloured bands are the six phases.</span>
     </div>
     <div class="charts" id="charts"></div>
   </section>
 
-  <section class="card">
+  <section class="card editor-card">
     <details class="editor" id="editor">
       <summary>Edit the scenario</summary>
       <p class="note" style="margin-top:10px">Switch milestones on or off to test what changes, or add your own. Your changes stay in this browser only. To share them with a collaborator, use "Copy scenario data" and paste the result into the <span class="mono">MILESTONES</span> array at the top of the page's script.</p>
@@ -201,9 +227,11 @@ form.add .wide{grid-column:span 2} form.add .full{grid-column:1/-1}
     </details>
   </section>
 
-  <p class="note">Indicators run from 0 (fully disempowered) to 100. Starting values and effect sizes are judgement calls for discussion, not measurements. Core framing from Kulveit et al., <a href="https://arxiv.org/abs/2501.16946" target="_blank" rel="noopener">Gradual Disempowerment</a> (2025). Phases are relative and carry no dates while the central forecast is worked out. Early milestones in phase 1 have already happened and are sourced; everything after is scenario.</p>
+  <p class="note foot-note">Indicators run from 0 (fully disempowered) to 100. Starting values and effect sizes are judgement calls for discussion, not measurements. Core framing from Kulveit et al., <a href="https://arxiv.org/abs/2501.16946" target="_blank" rel="noopener">Gradual Disempowerment</a> (2025). Phases are relative and carry no dates while the central forecast is worked out. Early milestones in phase 1 have already happened and are sourced; everything after is scenario.</p>
 </div>
 
+
+<footer style="max-width:1180px;margin:56px auto 0;padding:16px 0 calc(8px + env(safe-area-inset-bottom,0px));border-top:1px solid currentColor;opacity:.75;font-size:14px;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between"><span>Part of the <b>AI Safety Atlas</b></span><a href="../products.html" style="color:inherit">See all products →</a></footer>
 <script>
 /* ================================================================
    SCENARIO DATA. Edit here to change the timeline.
@@ -238,21 +266,21 @@ const CONTEXT = [
   {key:"coop", label:"International cooperation", start:35}
 ];
 const PHASES = [
-  {id:"p1", name:"Acceleration", from:2023, to:2028, tint:"var(--sunk)",
+  {id:"p1", name:"Acceleration", from:2023, to:2028, tint:"var(--p1)",
    snapshot:"Every few months a new model does something that seemed years away. Firms race to adopt it; governments convene summits and publish principles. Nothing feels like a loss yet. It mostly feels like time saved."},
-  {id:"p2", name:"AGI", from:2028, to:2030.3, tint:"var(--bg)",
+  {id:"p2", name:"AGI", from:2028, to:2030.3, tint:"var(--p2)",
    snapshot:"Systems now match skilled professionals across most screen-based work. Offices are quieter. Breakthroughs arrive as finished answers, and fewer people can explain how they were reached."},
-  {id:"p3", name:"Catastrophe", from:2030.3, to:2030.9, tint:"var(--sunk)",
+  {id:"p3", name:"Catastrophe", from:2030.3, to:2030.9, tint:"var(--p3)",
    snapshot:"Hospitals divert ambulances, traffic systems fail, and power cuts roll across several countries. For weeks the world is united by fear and grief, and by the sense that something has to change."},
-  {id:"p4", name:"Slowdown & cooperation", from:2030.9, to:2034, tint:"var(--bg)",
+  {id:"p4", name:"Slowdown & cooperation", from:2030.9, to:2034, tint:"var(--p4)",
    snapshot:"A treaty caps frontier training and inspectors watch the data centres. Headlines say we pulled back from the brink. Meanwhile the capabilities we already have spread quietly into every organisation."},
-  {id:"p5", name:"Quiet embedding", from:2034, to:2039, tint:"var(--sunk)",
+  {id:"p5", name:"Quiet embedding", from:2034, to:2039, tint:"var(--p5)",
    snapshot:"Nothing dramatic happens. Each year a little more is handed over because it's cheaper, faster or kinder. Job losses, loneliness and low turnout each have another plausible explanation."},
-  {id:"p6", name:"Re-acceleration", from:2039, to:2046, tint:"var(--bg)",
+  {id:"p6", name:"Re-acceleration", from:2039, to:2046, tint:"var(--p6)",
    snapshot:"With the catastrophe fading from memory and rivals pulling ahead, the race resumes, this time with AI doing the AI research. Humans review less and less of what is decided."}
 ];
 const MILESTONES = [
-  {id:"m01", year:2023.2, kind:"event", title:"ChatGPT and GPT-4 go mass-market",
+  {id:"m01", year:2023.2, kind:"event", title:"ChatGPT and GPT\u20114 go mass-market",
    summary:"Generative AI becomes the fastest-adopted consumer technology on record, and every major lab and investor reorients around it.",
    why:"It is genuinely useful, free or cheap, and saves people time on tasks they find tedious.",
    evidence:[{t:"ChatGPT estimated at 100 million monthly users two months after launch (UBS via Reuters, Feb 2023)",u:"https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/"}],
@@ -457,16 +485,22 @@ function renderTrack(){
   const t=document.getElementById("track"); const W=t.clientWidth||960;
   const ms=list(); const cur=ms[idx];
   let h="";
-  PHASES.forEach((p,i)=>{const w=W/PHASES.length;
-    h+=`<div class="phase" style="left:${i*w}px;width:${w-2}px;background:${p.tint}"><span>Phase ${i+1}</span><b>${esc(p.name)}</b></div>`;});
-  // stagger markers vertically to reduce overlap
-  const rows=[66,82,98,74,90]; let lastX=-99,r=0;
-  all().forEach(m=>{
-    const inPath=ms.includes(m); if(m.kind==="intervention"&&mode!=="int"&&!store.off.includes(m.id)) return;
-    const px=x(m.year,W); r=(px-lastX<22)?(r+1)%rows.length:0; lastX=px;
-    h+=`<button class="mk ${m.kind}${inPath?"":" off"}${cur&&cur.id===m.id?" current":""}" style="left:${px}px;top:${rows[r]}px" data-id="${m.id}" title="${esc(phaseOf(m.year).name+" · "+m.title)}" aria-label="${esc(phaseOf(m.year).name+": "+m.title)}"><i></i></button>`;
+  // Shown markers, grouped by phase. Phases get width by how many markers they hold, and markers are
+  // spaced evenly inside their phase, so a busy phase never collapses into a knot.
+  const shown=all().filter(m=>!(m.kind==="intervention"&&mode!=="int"&&!store.off.includes(m.id)));
+  const groups=PHASES.map((p,i)=>shown.filter(m=>phaseNo(m.year)===i+1));
+  const wts=groups.map(g=>Math.max(3,g.length)+1), tot=wts.reduce((a,b)=>a+b,0);
+  let left=0; const at={};
+  PHASES.forEach((p,i)=>{const w=W*wts[i]/tot;
+    h+=`<div class="phase" style="left:${left}px;width:${w-2}px;background:${p.tint}"><span>Phase ${i+1}</span><b>${esc(p.name)}</b></div>`;
+    const g=groups[i], gap=w/(g.length+1);
+    g.forEach((m,k)=>{at[m.id]={x:left+gap*(k+1),y:gap<34?(k%2?94:70):82}});
+    left+=w;});
+  shown.forEach(m=>{
+    const inPath=ms.includes(m), p=at[m.id];
+    h+=`<button class="mk ${m.kind}${inPath?"":" off"}${cur&&cur.id===m.id?" current":""}" style="left:${p.x}px;top:${p.y}px" data-id="${m.id}" title="${esc(phaseOf(m.year).name+" · "+m.title)}" aria-label="${esc(phaseOf(m.year).name+": "+m.title)}"><i></i></button>`;
   });
-  if(cur) h+=`<div class="cursor" style="left:${x(cur.year,W)}px"></div>`;
+  if(cur&&at[cur.id]) h+=`<div class="cursor" style="left:${at[cur.id].x}px"></div>`;
   t.innerHTML=h;
   t.querySelectorAll(".mk").forEach(b=>b.onclick=()=>{const i=list().findIndex(m=>m.id===b.dataset.id); if(i>=0){idx=i;render();}});
   const c=t.querySelector(".mk.current"); if(c){const sc=t.parentElement; const left=c.offsetLeft; if(left<sc.scrollLeft+40||left>sc.scrollLeft+sc.clientWidth-40) sc.scrollLeft=left-sc.clientWidth/2;}
@@ -481,7 +515,7 @@ function renderDetail(){
   if(!m){el.innerHTML="<p>No milestones on this path.</p>";return;}
   const ev=(m.evidence||[]).map(e=>`<li>${e.u?`<a href="${esc(e.u)}" target="_blank" rel="noopener">${esc(e.t)}</a>`:esc(e.t)}</li>`).join("");
   el.innerHTML=`
-    <div class="head"><span class="mono" style="font-size:13px">${phaseTag(m.year)} · ${esc(phaseOf(m.year).name)}</span><span class="chip ${m.kind}">${KIND_LABEL[m.kind]}</span><span class="mono" style="margin-left:auto;color:var(--muted);font-size:12px">${idx+1} / ${ms.length}</span></div>
+    <div class="head"><span class="phasetag" style="background:${phaseOf(m.year).tint}">${phaseTag(m.year)} · ${esc(phaseOf(m.year).name)}</span><span class="chip ${m.kind}">${KIND_LABEL[m.kind]}</span><span class="mono" style="margin-left:auto;color:var(--muted);font-size:12px">${idx+1} / ${ms.length}</span></div>
     <h2>${esc(m.title)}</h2>
     <p class="lede">${esc(m.summary)}</p>
     ${m.why?`<div class="why"><div class="eyebrow">Why it seems reasonable at the time</div><p>${esc(m.why)}</p></div>`:""}
@@ -496,13 +530,13 @@ function renderState(){
   const ms=list(), m=ms[idx]; const y=m?m.year:START; const v=valuesAt(ms,y), v0=valuesAt(ms,START-1);
   const breached=INDICATORS.filter(i=>v[i.key]<i.guard);
   const ph=phaseOf(y);
-  let g=INDICATORS.map(i=>`<div class="g${v[i.key]<i.guard?" breached":""}"><span class="lbl">${esc(i.label)}</span><div class="bar"><div class="fill" style="width:${v[i.key]}%;background:${i.color}"></div><div class="guard" style="left:${i.guard}%"></div></div><span class="v mono">${Math.round(v[i.key])}</span></div>`).join("");
+  let g=INDICATORS.map(i=>`<div class="g${v[i.key]<i.guard?" breached":""}"><span class="lbl">${esc(i.label)}</span><div class="bar"><div class="fill" style="width:${v[i.key]}%;background:color-mix(in srgb,var(--warn) ${Math.round(Math.max(0,Math.min(1,(20-(v[i.key]-i.guard))/20))*75)}%,var(--ink))"></div><div class="guard" style="left:${i.guard}%"></div></div><span class="v mono">${Math.round(v[i.key])}</span></div>`).join("");
   // three most-moved indicators drive the "life" description
   const moved=[...INDICATORS].sort((a,b)=>Math.abs(v[b.key]-v0[b.key])-Math.abs(v[a.key]-v0[a.key])).slice(0,3);
   document.getElementById("state").innerHTML=`
     <div style="display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap">
-      <div><div class="eyebrow">World state · ${phaseTag(y)}</div><div class="yr">${esc(ph.name)}</div></div>
-      <div class="mono" style="font-size:12px;color:var(--muted);text-align:right">${mode==="int"?"With interventions":"Default drift"}<br>${breached.length} of 6 guardrails breached</div>
+      <div class="yr">${esc(ph.name)}</div>
+      <div class="mono" style="font-size:12px;color:var(--muted)">${phaseTag(y)} · ${mode==="int"?"with interventions":"default drift"}<br>${breached.length} of 6 guardrails breached</div>
     </div>
     <div class="gauges">${g}</div>
     <div class="ctx">${CONTEXT.map(c=>`<span>${esc(c.label)} <b class="mono">${Math.round(v[c.key])}</b></span>`).join("")}</div>
@@ -522,11 +556,11 @@ function renderChart(){
   const oms=pathList(other), ms=list(), cur=ms[idx], v=valuesAt(ms,cur?cur.year:START);
   document.getElementById("charts").innerHTML=INDICATORS.map(i=>{
     let g="";
-    PHASES.forEach((p,n)=>{ if(n%2===0) g+=`<rect x="${n*W/PHASES.length}" y="${T}" width="${W/PHASES.length}" height="${ih}" fill="var(--sunk)"/>`;});
-    g+=`<line x1="0" x2="${W}" y1="${Y(i.guard)}" y2="${Y(i.guard)}" stroke="var(--accent)" stroke-dasharray="4 3" stroke-width="1.2"/>`;
+    PHASES.forEach((p,n)=>{ g+=`<rect x="${n*W/PHASES.length}" y="${T}" width="${W/PHASES.length}" height="${ih}" fill="${p.tint}"/>`;});
+    g+=`<line x1="0" x2="${W}" y1="${Y(i.guard)}" y2="${Y(i.guard)}" stroke="var(--warn)" stroke-dasharray="4 3" stroke-width="1.2"/>`;
     g+=`<path d="${path(oms,i)}" fill="none" stroke="var(--muted)" stroke-width="1.2" opacity=".45"/>`;
     g+=`<path d="${path(ms,i)}" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/>`;
-    if(cur) g+=`<line x1="${X(cur.year)}" x2="${X(cur.year)}" y1="${T}" y2="${T+ih}" stroke="var(--ink)" stroke-width="1" opacity=".45"/><circle cx="${X(cur.year)}" cy="${Y(v[i.key])}" r="4" fill="${v[i.key]<i.guard?"var(--accent)":"var(--ink)"}" stroke="var(--surface)" stroke-width="1.5"/>`;
+    if(cur) g+=`<line x1="${X(cur.year)}" x2="${X(cur.year)}" y1="${T}" y2="${T+ih}" stroke="var(--ink)" stroke-width="1" opacity=".45"/><circle cx="${X(cur.year)}" cy="${Y(v[i.key])}" r="4" fill="${v[i.key]<i.guard?"var(--warn)":"var(--ink)"}" stroke="var(--surface)" stroke-width="1.5"/>`;
     return `<div class="mini${v[i.key]<i.guard?" breached":""}"><div class="t"><span>${esc(i.label)}</span><b class="mono">${Math.round(v[i.key])}</b></div><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(i.label)} across the six phases"><rect x="0" y="${T}" width="${W}" height="${ih}" fill="none" stroke="var(--line)"/>${g}</svg></div>`;
   }).join("");
 }
@@ -545,16 +579,17 @@ function renderEditor(){
 function render(withEditor=true){
   idx=Math.max(0,Math.min(idx,list().length-1));
   renderTrack(); renderDetail(); renderState(); renderChart(); if(withEditor) renderEditor();
+  const cm=list()[idx]; document.body.style.setProperty("--phase",cm?phaseOf(cm.year).tint:"var(--bg)");
   document.getElementById("prev").disabled=idx===0; document.getElementById("next").disabled=idx>=list().length-1;
 }
 function step(d){idx=Math.max(0,Math.min(list().length-1,idx+d)); render(false);}
-function stopPlay(){clearInterval(timer);timer=null;document.getElementById("play").textContent="▶ Play";}
+function stopPlay(){clearInterval(timer);timer=null;document.getElementById("play").textContent="▶ Play";document.body.classList.remove("playing");}
 document.getElementById("prev").onclick=()=>{stopPlay();step(-1)};
 document.getElementById("next").onclick=()=>{stopPlay();step(1)};
 document.getElementById("play").onclick=()=>{
   if(timer){stopPlay();return;}
   if(idx>=list().length-1) idx=0, render(false);
-  document.getElementById("play").textContent="❚❚ Pause";
+  document.getElementById("play").textContent="❚❚ Pause";document.body.classList.add("playing");
   timer=setInterval(()=>{if(idx>=list().length-1){stopPlay();return;} step(1);},2600);
 };
 function setMode(m){

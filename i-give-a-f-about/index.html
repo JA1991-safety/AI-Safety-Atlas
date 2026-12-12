@@ -51,7 +51,7 @@ button{cursor:pointer}
   font-size:clamp(46px,9vw,112px);display:flex;flex-direction:column;gap:6px}
 .placard .star{background:var(--hl);color:var(--hl-ink);padding:0 .06em;margin-left:.04em}
 .slots{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;min-height:1em}
-.slot{font-size:.62em;line-height:1.05;text-transform:none;font-weight:700}
+.slot{font-size:.5em;line-height:1.05;text-transform:none;font-weight:700}
 .slot.blank{color:var(--muted);border-bottom:.08em solid currentColor;min-width:3.4em;display:inline-block}
 .slot.filled{border:0;padding:0 .12em;text-align:left;color:var(--hl-ink);
   background-color:transparent;background-image:linear-gradient(transparent 8%,var(--hl) 8%,var(--hl) 92%,transparent 92%);
@@ -78,6 +78,9 @@ button{cursor:pointer}
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:20;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px));
   padding-top:14px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
   background:linear-gradient(to top,var(--paper) 60%,transparent);display:flex;justify-content:center;pointer-events:none}
+.dock:has(.go:disabled){background:none}
+/* keep the end of the page reachable above the fixed button */
+body{padding-bottom:96px}
 .go{pointer-events:auto;border:2px solid var(--ink);background:var(--accent);color:var(--accent-ink);font-family:var(--display);font-weight:900;
   text-transform:uppercase;font-size:24px;letter-spacing:.02em;padding:12px 26px;border-radius:4px;box-shadow:4px 4px 0 var(--ink);transition:transform .15s,opacity .2s}
 .go:hover{transform:translate(-1px,-1px)}
@@ -172,7 +175,7 @@ form.suggest{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 </head>
 <body>
 
-<div class="wrap">
+<div class="wrap" role="main">
   <div class="topbar">
     <span class="eyebrow">AI safety career finder</span>
     <div class="tools">
@@ -225,6 +228,8 @@ form.suggest{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 
 <div class="dock"><button class="go" id="go" disabled>Show me who's fighting it →</button></div>
 
+
+<footer style="max-width:1060px;margin:56px auto 0;padding:16px 0 calc(8px + env(safe-area-inset-bottom,0px));border-top:1px solid currentColor;opacity:.75;font-size:14px;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between"><span>Part of the <b>AI Safety Atlas</b></span><a href="../products.html" style="color:inherit">See all products →</a></footer>
 <script src="data.js"></script>
 <script src="scenes.js"></script>
 <script>
