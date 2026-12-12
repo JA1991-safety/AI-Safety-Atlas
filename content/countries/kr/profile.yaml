@@ -32,10 +32,10 @@ summary:
         to August 2026. Its head has said it is short of both staff and computing resources.
       sources: [joongang-aisi-2024, digitaltoday-aisi-models-2026]
     - text: >-
-        In a 2025 Pew Research Center survey reported by MIT Technology Review, 16% of South Koreans
-        said they were more concerned than excited about AI. In a 2025 KPMG and University of Melbourne
-        study, 64% said AI regulation is required.
-      sources: [mittr-korea-2026, kpmg-korea-2025]
+        In a 2025 KPMG and University of Melbourne study, 64% of people in South Korea said AI
+        regulation is required. In a September 2026 survey for the broadcaster SBS and Seoul National
+        University, one in three said they trust AI's opinions more than their own judgment.
+      sources: [kpmg-korea-2025, sbs-trust-poll-ko-2026, hankyung-sbs-poll-2026]
   regulation_line:
     text: >-
       A general AI law in force since January 2026, with fines suspended during a guidance period,
@@ -76,34 +76,50 @@ facets:
 
 attitudes:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-12
     evidence_depth: moderate
     review: draft
     gaps: >-
-      The Pew figure is reported through MIT Technology Review, which gives no fieldwork dates or
-      sample size. The KPMG summary for South Korea does not give fieldwork dates or a sample size. The
-      Korea Media and Communications Commission survey on online abuse is reported through wire copy,
-      and the SBS and Seoul National University survey through a news report with no sample size.
-      Survey wording differs, so figures from different polls should not be compared directly.
+      The KPMG and University of Melbourne study gives fieldwork and sampling for all 47 countries
+      together, not South Korea's own sample size. The SBS and Seoul National University survey
+      published "one in three" with no exact percentage; its method comes from news reports of the
+      polling firm's release. Pew's country-level fieldwork dates and sample sizes are in a table we
+      could not load, so we give the figures from its published topline. The Korea Media and
+      Communications Commission survey is described from Korean news reports of its release, not the
+      report itself. Survey wording differs, so figures from different polls should not be compared
+      directly.
   headline_figures:
-    - value: "16%"
+    - value: "64%"
       label: >-
-        say they are more concerned than excited about AI
-      fieldwork: "2025"
-      sample: Adults in South Korea, in a Pew Research Center survey of 25 countries (reported by MIT Technology Review)
-      source: mittr-korea-2026
-    - value: "89.4%"
+        say AI regulation is required; 37% say current safeguards are sufficient
+      fieldwork: November 2024 to mid-January 2025
+      sample: Online survey of at least 1,000 adults per country, representative by gender, age and region (KPMG and University of Melbourne, 47 countries)
+      source: kpmg-korea-2025
+    - value: "1 in 3"
       label: >-
-        of teenagers say AI-driven cyber abuse is a serious problem; 87.6% of adults said the same
-      fieldwork: September to November 2025
-      sample: 9,296 school students and 7,521 adults aged 19 to 69 (Korea Media and Communications Commission)
-      source: lokmat-kmcc-2026
+        say they trust AI's opinions more than their own judgment
+      fieldwork: 2 to 13 September 2026
+      sample: Online survey of 2,000 adults aged 18 and over, with quotas by region, gender and age (conducted by PMI for SBS and Seoul National University)
+      source: sbs-trust-poll-ko-2026
   statements:
     - text: >-
-        In the KPMG and University of Melbourne global study published in 2025, 64% of respondents in
-        South Korea said AI regulation is required and 37% that current safeguards are sufficient. 44%
-        said they were willing to trust AI, and 83% were concerned about negative outcomes from AI.
-      sources: [kpmg-korea-2025]
+        In the KPMG and University of Melbourne global study published in 2025, 44% of respondents in
+        South Korea said they were willing to trust AI, and 83% were concerned about negative outcomes
+        from AI. 86% wanted laws and action to combat AI-generated misinformation, and 11% said they were
+        aware of AI regulations and policies in their country.
+      sources: [kpmg-korea-2025, kpmg-global-2025]
+    - text: >-
+        In Pew Research Center's spring 2026 survey, 18% of South Koreans said the increased use of AI
+        in daily life makes them more concerned than excited, 21% more excited than concerned and 61%
+        equally both; the 2025 figures were 16%, 22% and 61%. 76% expected AI to lead to fewer jobs in
+        South Korea over the next 20 years.
+      sources: [pew-topline-2026]
+    - text: >-
+        In the Korea Media and Communications Commission's 2025 survey on cyber violence, run with the
+        National Information Society Agency from September to November 2025 among 9,296 school students
+        and 7,521 adults aged 19 to 69, 89.4% of students and 87.6% of adults said cyber violence using
+        generative AI is serious.
+      sources: [digitaltoday-kmcc-2026, etoday-kmcc-2026]
     - text: >-
         In a government survey of 4,324 smartphone users aged 18 to 72, for the Korea Media and
         Communications Commission and the Korea Information Society Development Institute, 38.9% said
@@ -111,11 +127,12 @@ attitudes:
         information rose 9.6 percentage points on the year.
       sources: [koreatimes-genai-poll-2026]
     - text: >-
-        In a survey by the broadcaster SBS and Seoul National University's Institute for Future
-        Strategy, published in November 2026, one in three respondents said they trust AI's opinions
-        more than their own judgment. Respondents said humans should keep making ethical judgments and
-        final decisions.
-      sources: [sbs-trust-poll-2026]
+        In the SBS and Seoul National University survey, more respondents said they trust AI's judgment
+        on social and policy issues than the National Assembly, the courts or the government; the
+        published results give no percentages for this. 54.7% expected AI to bring positive change to
+        individuals and society, and respondents said judging by ethical standards and taking final
+        decisions should remain roles for humans.
+      sources: [sbs-trust-poll-ko-2026, hankyung-sbs-poll-2026]
 
 regulation:
   meta:
@@ -205,12 +222,13 @@ regulation:
 
 culture:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-12
     evidence_depth: moderate
     review: draft
     gaps: >-
       No local reviewer yet. Most sources are English editions of Korean media, several of them
-      machine-translated, and Korean-language debate is under-represented. No minister is quoted
+      machine-translated. We have added Korean-language reports on civil society and the human rights
+      commission, but Korean-language debate is still under-represented. No minister is quoted
       directly.
   summary:
     - text: >-
@@ -226,12 +244,21 @@ culture:
     - text: >-
         Surveys find AI widely used, with concern focused on specific harms such as AI-driven online
         abuse and the spread of false information.
-      sources: [koreatimes-genai-poll-2026, lokmat-kmcc-2026]
+      sources: [koreatimes-genai-poll-2026, digitaltoday-kmcc-2026]
     - text: >-
         The AI Basic Act has drawn comment from several sides. Businesses and startups have raised
         compliance burdens and unclear terms, while civil society groups and the national human rights
         commission have said it may not protect users enough.
       sources: [koreatimes-limbo-2026, stimson-korea-2026]
+    - text: >-
+        The National Human Rights Commission of Korea asked for major changes to the draft enforcement
+        decree in December 2025, including protections for job seekers, patients and loan applicants,
+        and 15 civil society groups and unions urged the government to accept its opinion. In November
+        2026 civil society groups and two Democratic Party lawmakers held a forum at the National
+        Assembly calling for the Act to ban some uses of AI, such as real-time remote biometric
+        identification in public places. A science ministry official said prohibited AI is hard to
+        define and should be studied over the medium to long term.
+      sources: [ngonews-nhrck-2025, khan-banned-ai-2026]
     - text: >-
         The AI Seoul Summit was held in South Korea in May 2024. The Korea AI Safety Institute opened as
         a follow-up that November, and its first head said it would support companies to reduce risks
@@ -298,6 +325,22 @@ news:
     evidence_depth: moderate
     review: draft
   items:
+    - id: banned-ai-forum
+      headline: Civil society groups call for the AI Basic Act to ban some uses of AI
+      date: 2026-11-04
+      kind: development
+      summary: >-
+        At a forum at the National Assembly hosted by People's Solidarity for Participatory Democracy
+        and two Democratic Party lawmakers, speakers called for bans on AI that scores people's behaviour
+        to discriminate, emotion recognition in workplaces and schools, real-time remote biometric
+        identification in public places, and fully autonomous medical AI without human review. A
+        Ministry of Science and ICT official said prohibited AI is hard to define and could chill
+        industry.
+      why_it_matters: >-
+        The Act sets duties for high-impact AI but, unlike the EU's AI Act, has no category of banned
+        uses.
+      sources: [khan-banned-ai-2026, idr-decree-2025]
+      topics: [AI Basic Act, civil society, human rights]
     - id: trust-survey
       headline: Survey finds one in three trust AI's opinions more than their own judgment
       date: 2026-11-05
@@ -310,7 +353,7 @@ news:
       why_it_matters: >-
         It bears on the first national ethics principle, that AI should support human judgment rather
         than replace it.
-      sources: [sbs-trust-poll-2026, koreatimes-ethics-2026]
+      sources: [sbs-trust-poll-2026, sbs-trust-poll-ko-2026, koreatimes-ethics-2026]
       topics: [public attitudes, trust]
     - id: openai-workshop
       headline: Safety experts and OpenAI hold a workshop in Seoul on frontier AI risks
@@ -786,12 +829,15 @@ areas_for_improvement:
 
 contacts:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-12
     evidence_depth: limited
     review: draft
     gaps: >-
-      A starting list. Korean civil society groups and university research groups working on AI safety
-      are under-represented because we found few sources on them in English.
+      A starting list. We have added a public human rights body, a digital rights research group and
+      two Seoul National University centres from Korean-language sources. Groups that campaign rather
+      than research, such as People's Solidarity for Participatory Democracy, are covered under culture
+      instead. University groups outside Seoul and technical AI safety research groups are still
+      under-represented.
   items:
     - name: Korea AI Safety Institute (AISI)
       type: government
@@ -838,6 +884,42 @@ contacts:
           A government research institute that worked on the 2026 national AI ethics principles and
           runs surveys on the use of generative AI.
         sources: [pebblous-ethics-2026, koreatimes-genai-poll-2026]
+    - name: National Human Rights Commission of Korea (NHRCK)
+      type: government
+      url: https://www.humanrights.go.kr/
+      about:
+        text: >-
+          An independent national human rights body. It issued human rights guidelines on AI in 2022,
+          asked for changes to the AI Basic Act's enforcement decree in 2025, and is surveying the impact
+          of AI on labour rights in 2026.
+        sources: [apf-nhrck-ai-2022, ngonews-nhrck-2025, asiae-nhrck-surveys-2026]
+    - name: Center for Trustworthy AI, Seoul National University (CTAI)
+      type: university
+      url: https://ctai.snu.ac.kr/en/
+      about:
+        text: >-
+          A research centre "that bridges technology, humanities, and social sciences to enhance the
+          trustworthiness of AI systems", supported by the Ministry of Science and ICT since 2022. It
+          runs the Seoul AI Policy Conference.
+        sources: [ctai-about]
+    - name: Institute for Future Strategy, Seoul National University
+      type: university
+      url: https://ifs.snu.ac.kr/
+      about:
+        text: >-
+          Ran the 2026 national survey on public perceptions of AI with SBS, and holds research
+          presentations on living with AI, including accountability for AI errors in public
+          administration.
+        sources: [sbs-trust-poll-ko-2026, ifs-coexistence-2026]
+    - name: Institute for Digital Rights
+      type: civil_society
+      url: https://idr.jinbo.net/
+      about:
+        text: >-
+          A digital rights research group. It co-wrote civil society opinions on the AI Basic Act's
+          enforcement decree, and in May 2026 submitted recommendations on a human rights based approach
+          to AI to the UN High Commissioner for Human Rights.
+        sources: [idr-decree-2025, idr-un-2026]
 
 sources:
   # Government of the Republic of Korea and its agencies
@@ -889,16 +971,66 @@ sources:
     origin: outside
     type: poll
     language: en
-  - id: lokmat-kmcc-2026
-    title: Over 80 pc of S. Korean teens, adults concerned over AI-based online abuse
-    publisher: Lokmat Times (IANS)
-    url: https://www.lokmattimes.com/health/over-80-pc-of-s-korean-teens-adults-concerned-over-ai-based-online-abuse-1/amp
+  - id: digitaltoday-kmcc-2026
+    title: "청소년 42%·성인 16% 사이버폭력 경험"
+    publisher: DigitalToday
+    url: https://www.digitaltoday.co.kr/news/articleView.html?idxno=649296
     published: 2026-03-30
-    accessed: 2026-11-19
-    origin: outside
+    accessed: 2026-12-12
+    origin: inside
     type: journalism
+    language: ko
+    note: By Son Seul-gi. Reports the 2025 cyber violence survey released by the Korea Media and Communications Commission and the National Information Society Agency. Translated by us.
+  - id: etoday-kmcc-2026
+    title: 방미통위 "청소년 42.3%, 성인 15.8% 사이버폭력 경험"
+    publisher: eToday
+    url: https://www.etoday.co.kr/news/view/2570659
+    published: 2026-03-30
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: ko
+    note: By Kim Yeon-jin. Translated by us.
+  - id: pew-topline-2026
+    title: "Spring 2026 Global Attitudes Survey: global views of AI (topline)"
+    publisher: Pew Research Center
+    url: https://www.pewresearch.org/wp-content/uploads/sites/20/2026/09/pg_2026.09.17_global-views-of-ai_topline.pdf
+    published: 2026-09-17
+    accessed: 2026-12-12
+    origin: outside
+    type: poll
     language: en
-    note: Wire copy citing Yonhap, on a Korea Media and Communications Commission survey. Published automatically from the wire.
+    note: Gives 2026 and 2025 figures by country. Pew's country-level fieldwork dates and sample sizes are not in the topline.
+  - id: kpmg-global-2025
+    title: "Trust, attitudes and use of artificial intelligence: A global study 2025"
+    publisher: The University of Melbourne and KPMG
+    url: https://figshare.unimelb.edu.au/articles/report/Trust_attitudes_and_use_of_artificial_intelligence_A_global_study_2025/28822919
+    published: 2025-04-29
+    accessed: 2026-12-12
+    origin: outside
+    type: academic
+    language: en
+    note: By Nicole Gillespie and others. Methodology from the record's summary; online survey of 48,340 people in 47 countries, November 2024 to mid-January 2025.
+  - id: sbs-trust-poll-ko-2026
+    title: "\"국회·법원·정부보다 AI가 더 믿음직\"…첫 국민인식조사"
+    publisher: SBS
+    url: https://news.sbs.co.kr/news/endPage.do?news_id=N1008831018
+    published: 2026-11-04
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: ko
+    note: By Jeong Yeon. Korean original of the SBS report; "3명 중 1명은 자신의 판단보다 인공지능의 의견을 더 믿는다고 답했습니다". Translated by us.
+  - id: hankyung-sbs-poll-2026
+    title: 한국인 2000명에게 물었더니…국회·정부·법원 다 제친 '이것'
+    publisher: The Korea Economic Daily (Hankyung)
+    url: https://www.hankyung.com/article/202611094556g
+    published: 2026-11-09
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: ko
+    note: By Hong Min-seong. Reports the method of the SBS and Seoul National University survey from the polling firm PMI's release. Translated by us.
   - id: mittr-korea-2026
     title: Why do South Koreans love AI so much?
     publisher: MIT Technology Review
@@ -1206,6 +1338,86 @@ sources:
     type: government
     language: en
     note: Joint statement by leaders of 20 countries and the European Commission. South Korea is not a signatory.
+  # Civil society, human rights and research, added December 2026
+  - id: khan-banned-ai-2026
+    title: "“무엇을 AI에 맡기지 않을 것인가”…시민사회, 감시·무단 정보 수집 AI 금지 촉구"
+    publisher: Kyunghyang Shinmun
+    url: https://www.khan.co.kr/article/202611041412001/
+    published: 2026-11-04
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: ko
+    note: By Kim Eun-song. Translated by us.
+  - id: ngonews-nhrck-2025
+    title: 시민사회, 정부에 인공지능기본법 시행령안 인권위 의견 수용 촉구
+    publisher: Korea NGO News
+    url: https://www.ngonews.kr/news/articleView.html?idxno=221542
+    published: 2025-12-30
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: ko
+    note: By Jung Seong-min. Translated by us.
+  - id: idr-decree-2025
+    title: 「인공지능기본법」 시행령에 담겨야 할 사항 의견 제출
+    publisher: Institute for Digital Rights
+    url: https://idr.jinbo.net/2333
+    published: 2025-04-02
+    accessed: 2026-12-12
+    origin: inside
+    type: civil_society
+    language: ko
+    note: Joint opinion to the Ministry of Science and ICT with three other groups. Translated by us.
+  - id: idr-un-2026
+    title: 방한 유엔인권최고대표 만나 AI 기본법에 대한 의견 제출
+    publisher: Institute for Digital Rights
+    url: https://idr.jinbo.net/3090
+    published: 2026-05-14
+    accessed: 2026-12-12
+    origin: inside
+    type: civil_society
+    language: ko
+    note: Translated by us.
+  - id: apf-nhrck-ai-2022
+    title: "NHRCK recommendation: human rights guidance on artificial intelligence"
+    publisher: Asia Pacific Forum of National Human Rights Institutions
+    url: https://asiapacificforum.net/resources/nhrck-recommendation-human-rights-guidance-on-artificial-intelligence
+    published: 2022-07-29
+    accessed: 2026-12-12
+    origin: outside
+    type: international_body
+    language: en
+    note: Summary page; we did not read the guidance itself.
+  - id: asiae-nhrck-surveys-2026
+    title: Human Rights Commission to Conduct Four Human Rights Situation Surveys in 2026
+    publisher: The Asia Business Daily
+    url: https://www.asiae.co.kr/en/article/2026030409235261802
+    published: 2026-03-04
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: en
+    note: By Oh Ji-eun. Machine-translated.
+  - id: ctai-about
+    title: Who We Are
+    publisher: Center for Trustworthy AI, Seoul National University
+    url: https://ctai.snu.ac.kr/en/?c=29
+    accessed: 2026-12-12
+    origin: inside
+    type: academic
+    language: en
+    note: Undated page.
+  - id: ifs-coexistence-2026
+    title: AI 공존 사회 발표회 Ⅱ (abstracts)
+    publisher: Institute for Future Strategy, Seoul National University
+    url: https://ifs.snu.ac.kr/clusterfile/485/20260529%20AI%EA%B3%B5%EC%A1%B4%EC%82%AC%ED%9A%8C%20%EC%B4%88%EB%A1%9D%20%EB%AA%A8%EC%9D%8C.pdf
+    published: 2026-05-29
+    accessed: 2026-12-12
+    origin: inside
+    type: academic
+    language: ko
+    note: Abstracts for a presentation day on 29 May 2026. Translated by us.
   # Approaches elsewhere
   - id: ag-imda-2026
     title: IMDA introduces new AI testing and cybersecurity initiatives
