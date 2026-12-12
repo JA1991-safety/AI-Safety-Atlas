@@ -1,5 +1,5 @@
 # China: area profile
-# Status: DRAFT, researched by Claude on 19 November 2026, awaiting editor review.
+# Status: APPROVED by the editor on 12 December 2026 (researched by Claude on 19 November 2026).
 # Every statement cites one or more sources from the list at the bottom of this file.
 # Direct quotes were copied from the source pages on the access date.
 # Sources from the Government of the People's Republic of China, its agencies, state media, and
@@ -11,8 +11,8 @@
 code: CN
 name: China
 status: draft
-last_reviewed: 2026-11-19
-editor_approved: false
+last_reviewed: 2026-12-12
+editor_approved: true
 reviewers: []
 
 summary:
@@ -76,7 +76,7 @@ attitudes:
   meta:
     checked: 2026-12-12
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       Two surveys run in China are included: Tsinghua University's security survey, read in full, and
       a survey of internet users, read through a newspaper report because the full report was not
@@ -137,7 +137,7 @@ regulation:
   meta:
     checked: 2026-12-12
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       The Cybersecurity Law amendment, the generative AI measures and the labelling measures were read
       in full in Chinese. The anthropomorphic AI measures are described from the official announcement
@@ -263,7 +263,7 @@ culture:
   meta:
     checked: 2026-12-12
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       No local reviewer yet. Most sources are English-language; some official and industry pages were
       read in Chinese. Industry voices are still few: they come from a framework Z.ai co-wrote and a
@@ -420,7 +420,7 @@ news:
   meta:
     checked: 2026-12-12
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       Several items rest on reports read only up to a paywall (Caixin, The Decoder). Alibaba's
       documentation does not date the Qwen4-Max launch; a secondary report gives 16 November.
@@ -432,13 +432,12 @@ news:
       summary: >-
         Wang Ruomeng of the National Development and Reform Commission said China would accelerate
         legislation on data, computing power and algorithms, and set safety standards covering AI from
-        development to deployment, with a transition period and guidance for companies. According to
-        Bloomberg, developers and operators would be expected to disclose safety risks, incidents and
-        vulnerabilities.
+        development to deployment, with a transition period and guidance for companies. He said
+        developers and operators should disclose safety risks, incidents and vulnerabilities.
       why_it_matters: >-
         China has so far regulated AI through targeted rules; a comprehensive law would set a common
         legal basis.
-      sources: [taipeitimes-ndrc-2026, caixin-law-2026, pymnts-ndrc-2026]
+      sources: [taipeitimes-ndrc-2026, caixin-law-2026]
       topics: [legislation, standards]
     - id: companion-commentary
       headline: Cyberspace research academy urges stronger protections in AI companion services
@@ -585,13 +584,12 @@ news:
       kind: foundational
       stream: ai
       summary: >-
-        The Beijing company's model has 2.8 trillion parameters and a one-million-token context. Its
-        weights and technical report were published later in July, along with some of the company's
-        infrastructure for running AI agents at scale.
+        The Beijing company's model has 2.8 trillion parameters and a one-million-token context, and
+        the Beijing government said its full weights would be released.
       why_it_matters: >-
         Open weights cannot be withdrawn once released, the risk that the Z.ai and Concordia AI
         framework on open-weight models sets out to manage.
-      sources: [beijing-kimi-2026, decoder-kimi-2026, zai-concordia-2026]
+      sources: [beijing-kimi-2026, zai-concordia-2026]
       topics: [models, open source]
     - id: caisi-deepseek
       headline: US standards body says DeepSeek's newest model trails the frontier by about eight months
@@ -666,7 +664,7 @@ principles:
   meta:
     checked: 2026-11-19
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       The requirements are quoted from an English translation published by the Emerging Technology
       Observatory; translations differ between sources. Later frameworks, such as the AI Safety
@@ -831,7 +829,7 @@ areas_for_improvement:
   meta:
     checked: 2026-11-19
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       Each area is one that a named source has identified. Most of these sources are based outside
       China; Chinese researchers' own assessments are under-represented.
@@ -917,7 +915,7 @@ contacts:
   meta:
     checked: 2026-11-19
     evidence_depth: limited
-    review: draft
+    review: editor_approved
     gaps: >-
       A starting list. Website addresses for some institutions were taken from secondary sources and
       the CnAISDA site was described in 2025 as at an early stage. Chinese-language sites of these
@@ -1339,16 +1337,6 @@ sources:
     type: academic
     language: en
     note: Commentary by Mark MacCarthy.
-  - id: decoder-kimi-2026
-    title: Moonshot AI releases Kimi K3 open weights and infrastructure after shaking up the frontier model race
-    publisher: The Decoder
-    url: https://the-decoder.com/moonshot-ai-releases-kimi-k3-open-weights-and-infrastructure-after-shaking-up-the-frontier-model-race/
-    published: 2026-07-27
-    accessed: 2026-12-12
-    origin: outside
-    type: journalism
-    language: en
-    note: By Matthias Bastian. Read up to the paywall.
   - id: nist-caisi-v4-2026
     title: CAISI Evaluation of DeepSeek V4 Pro
     publisher: National Institute of Standards and Technology (US)
@@ -1551,15 +1539,6 @@ sources:
     type: journalism
     language: en
     note: Bloomberg report on the National Development and Reform Commission briefing of 3 November 2026.
-  - id: pymnts-ndrc-2026
-    title: China Prepares to Impose New Safety Standards for AI Firms
-    publisher: PYMNTS
-    url: https://www.pymnts.com/news/artificial-intelligence/2026/china-prepares-to-impose-new-safety-standards-for-ai-firms/
-    published: 2026-11-03
-    accessed: 2026-11-19
-    origin: outside
-    type: journalism
-    language: en
   - id: ann-companion-2026
     title: China sets interim measures for AI companionship
     publisher: Asia News Network
