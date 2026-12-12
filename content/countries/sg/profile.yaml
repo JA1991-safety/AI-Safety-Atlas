@@ -278,10 +278,25 @@ culture:
 
 news:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-12
     evidence_depth: moderate
     review: editor_approved
   items:
+    - id: personal-agents-advisory
+      headline: Agencies issue an advisory on using personal AI agents safely
+      date: 2026-11-06
+      kind: development
+      summary: >-
+        The Cyber Security Agency, GovTech and IMDA issued a joint advisory for the public, Using Personal
+        AI Agents Safely and Securely. According to a Cloud Security Alliance research note, it recommends
+        limiting what agents can access, keeping important actions subject to the user's approval,
+        understanding how data is used and stored, guarding against hidden instructions, and considering
+        others who may be affected.
+      why_it_matters: >-
+        It extends Singapore's guidance on AI agents from businesses to consumers, as personal agents become
+        available in Singapore.
+      sources: [csa-agents-advisory-2026, csalabs-agents-2026]
+      topics: [AI agents, cybersecurity, guidance]
     - id: agentic-testing
       headline: IMDA launches a testing kit for AI agents and accredits the first AI testers
       date: 2026-10-14
@@ -1220,3 +1235,23 @@ sources:
     type: industry
     language: en
     note: Law firm briefing.
+  - id: csa-agents-advisory-2026
+    title: Joint Advisory by the Cyber Security Agency of Singapore, Government Technology Agency of Singapore and Infocomm Media Development Authority (AD-2026-015)
+    publisher: Cyber Security Agency of Singapore
+    url: https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-015/
+    published: 2026-11-06
+    accessed: 2026-12-12
+    origin: inside
+    type: government
+    language: en
+    note: Advisory page; the full advisory is a PDF that we did not open.
+  - id: csalabs-agents-2026
+    title: "Singapore's Personal AI Agent Advisory and the Bring-Your-Own-Agent Gap"
+    publisher: Cloud Security Alliance
+    url: https://labs.cloudsecurityalliance.org/research/csa-research-note-singapore-personal-ai-agent-advisory-byoa/
+    published: 2026-11-14
+    accessed: 2026-12-12
+    origin: outside
+    type: industry
+    language: en
+    note: "Research note by the CSA AI Safety Initiative summarising the advisory's five recommendations."
