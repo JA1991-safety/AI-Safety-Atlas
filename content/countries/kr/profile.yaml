@@ -321,10 +321,26 @@ culture:
 
 news:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-12
     evidence_depth: moderate
     review: draft
   items:
+    - id: grace-period-review
+      headline: Government considers extending the pause on fines under the AI Basic Act
+      date: 2026-11-30
+      kind: development
+      summary: >-
+        Sisa Journal-e reported that the science ministry plans a public hearing on improving the AI Basic
+        Act in the second half of December, and is open to extending the guidance period, during which fines
+        and fact-finding investigations are suspended, depending on how ready industry is. No decision on an
+        extension or its length had been made, and the date of the hearing was not confirmed. Tech Times
+        reported that the act's study group was due to meet the National AI Strategy Committee on 25
+        November, and that enforcement cannot begin before 22 January 2027.
+      why_it_matters: >-
+        The fines in the act could stay suspended beyond January 2027, which would keep its duties without
+        penalties for longer.
+      sources: [sisajournal-hearing-2026, techtimes-fine-pause-2026]
+      topics: [AI Basic Act, enforcement]
     - id: banned-ai-forum
       headline: Civil society groups call for the AI Basic Act to ban some uses of AI
       date: 2026-11-04
@@ -409,21 +425,10 @@ news:
         computing resources.
       sources: [digitaltoday-aisi-models-2026]
       topics: [safety institute, evaluation, open-weight models]
-    - id: conversational-ai-bill
-      headline: Bill would require disclosure of conversational AI systems
-      date: 2026-09-01
-      kind: development
-      summary: >-
-        A bill introduced to the National Assembly would amend the AI Basic Act to require businesses
-        that provide conversational AI to disclose it. It is under deliberation.
-      why_it_matters: >-
-        It would add to the transparency duties that the Act already places on AI services.
-      sources: [dpa-bill-2026, cooley-korea-2026]
-      topics: [legislation, transparency]
     - id: ethics-principles
       headline: Government announces seven national AI ethics principles
       date: 2026-08-24
-      kind: development
+      kind: foundational
       summary: >-
         The Ministry of Science and ICT's principles cover human-centeredness, privacy, fairness and
         inclusiveness, accountability, safety, reliability and transparency, and revise the 2020 ethics
@@ -500,20 +505,6 @@ news:
         the safety institute and the privacy regulator are also examining.
       sources: [digitaltoday-nvidia-2026, khan-nvidia-2026, mlex-openai-workshop-2026, asiae-pipc-agentic-2026]
       topics: [compute, chips, companies]
-    - id: cyber-model
-      headline: Naver Cloud consortium chosen to build a sovereign AI model for cybersecurity
-      date: 2026-09-03
-      kind: development
-      stream: ai
-      summary: >-
-        The Ministry of Science and ICT chose a consortium of 32 companies and institutions led by Naver
-        Cloud. It plans one model for defensive security tasks and one focused on "offensive
-        capabilities", to be tested in sectors including energy, finance and telecommunications. The
-        government provides up to 256 Nvidia B200 chips for ten months.
-      why_it_matters: >-
-        Cybersecurity is one of the risks the AI Safety Institute tests models for.
-      sources: [koreatimes-naver-security-2026, digitaltoday-aisi-models-2026]
-      topics: [cybersecurity, foundation models]
     - id: foundation-project
       headline: LG's model passes the second evaluation in the national foundation model project
       date: 2026-08-18
@@ -1062,15 +1053,6 @@ sources:
     type: journalism
     language: en
     note: By Lee Gyu-lee.
-  - id: koreatimes-naver-security-2026
-    title: Naver Cloud consortium to develop sovereign AI model for cybersecurity
-    publisher: The Korea Times (Yonhap)
-    url: https://www.koreatimes.co.kr/business/tech-science/20260903/naver-cloud-consortium-to-develop-sovereign-ai-model-for-cybersecurity
-    published: 2026-09-03
-    accessed: 2026-11-19
-    origin: inside
-    type: journalism
-    language: en
   - id: pebblous-ethics-2026
     title: Korea's AI Ethics Principles Grow From Six to Seven
     publisher: Pebblous
@@ -1438,3 +1420,23 @@ sources:
     origin: outside
     type: civil_society
     language: en
+  - id: sisajournal-hearing-2026
+    title: EU는 고위험 AI 의무 늦췄는데···정부, 12월 공청회서 AI기본법 혼선 풀까 (The EU delayed high-risk AI duties; will the government resolve confusion over the AI Basic Act at a December hearing?)
+    publisher: Sisa Journal-e
+    url: https://www.sisajournal-e.com/news/articleView.html?idxno=425423
+    published: 2026-11-30
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: ko
+    note: "By Kim Do-young. Also reports 552 consultations at the act's support desk in its first ten weeks."
+  - id: techtimes-fine-pause-2026
+    title: South Korea AI Basic Act Fine Pause May Outlast January 2027 as Study Group Meets Wednesday
+    publisher: Tech Times
+    url: https://www.techtimes.com/articles/331471/20261125/south-korea-ai-basic-act-fine-pause-may-outlast-january-2027-study-group-meets-wednesday.htm
+    published: 2026-11-25
+    accessed: 2026-12-12
+    origin: outside
+    type: journalism
+    language: en
+    note: By Mark Rutherford. The meeting schedule rests on a single Digital Daily report; the outcome of the meeting was not reported.

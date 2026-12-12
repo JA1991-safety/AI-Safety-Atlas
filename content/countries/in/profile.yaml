@@ -282,10 +282,28 @@ culture:
 
 news:
   meta:
-    checked: 2026-12-06
+    checked: 2026-12-12
     evidence_depth: moderate
     review: editor_approved
   items:
+    - id: draft-consultation-paper
+      headline: "Report describes the government's draft consultation paper on AI regulation"
+      date: 2026-12-11
+      kind: development
+      summary: >-
+        ThePrint reported that it had seen a 26-page draft of the ministry's paper, "Regulatory Framework
+        for Artificial Intelligence in India", with 15 principles and 34 questions. According to the report,
+        the draft proposes that the IndiaAI Safety Institute be housed within or attached to the ministry,
+        would let designated authorities seek real-time or near-real-time access to AI systems and logs
+        where necessary and proportionate, and says firms could not rely on the probabilistic nature of AI
+        outputs to avoid liability. The draft says it does not presume that a new horizontal AI law is
+        needed. The ministry's secretary, S. Krishnan, was reported as saying the paper was being revised
+        and would be released within days.
+      why_it_matters: >-
+        It is the first detailed account of the consultation promised in October. The paper had not been
+        published when we checked, so these details rest on one news report.
+      sources: [theprint-draft-paper-2026]
+      topics: [regulation, safety institute, consultation]
     - id: draft-testing-rules
       headline: Government weighs safety tests before the most powerful models are released, report says
       date: 2026-10-28
@@ -1160,3 +1178,13 @@ sources:
     origin: outside
     type: civil_society
     language: en
+  - id: theprint-draft-paper-2026
+    title: "Draft paper on AI regulation: Govt body may gather 'intel', firms can't blame AI's 'probabilistic nature'"
+    publisher: ThePrint
+    url: https://theprint.in/india/governance/draft-paper-on-ai-regulation-govt-body-may-gather-intel-firms-cant-blame-ais-probabilistic-nature/3124298/
+    published: 2026-12-11
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: en
+    note: By Vrinda Tulsian. ThePrint says it accessed the draft; the paper itself was not public when we checked on 12 December 2026.
