@@ -174,8 +174,11 @@ function flyTo(code) {
     view = { center: [(box[0] + box[2]) / 2, (box[1] + box[3]) / 2], zoom: Math.max(1.6, Math.min(3.2, Math.log2(360 / span) - 1.5)) };
   }
   // Keep the area in the part of the map that the sheet does not cover on narrow screens.
-  const covered = $('#globe').getBoundingClientRect().bottom - (innerHeight - $('#panel').offsetHeight); // offsetHeight ignores the sheet's rise-in transform
-  const opts = { center: view.center, zoom: view.zoom, padding: { top: 0, left: 0, right: 0, bottom: sheetOpen() ? Math.max(0, covered) : 0 } };
+  // offsetHeight ignores the sheet's rise-in transform; zooming out by the share left visible keeps the area in frame.
+  const globe = $('#globe').getBoundingClientRect();
+  const bottom = sheetOpen() ? Math.max(0, globe.bottom - (innerHeight - $('#panel').offsetHeight)) : 0;
+  const zoom = view.zoom - (bottom ? Math.log2(globe.height / Math.max(globe.height - bottom, 80)) : 0);
+  const opts = { center: view.center, zoom, padding: { top: 0, left: 0, right: 0, bottom } };
   if (reduceMotion) map.jumpTo(opts);
   else map.flyTo({ ...opts, duration: 1400, essential: true });
 }
