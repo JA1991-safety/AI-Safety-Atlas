@@ -13,6 +13,7 @@ const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const token = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 
 let map;
+const sheetOpen = () => document.body.classList.contains('sheet-open') && matchMedia('(max-width: 860px)').matches;
 let lens = data.lenses[0];
 let selected = null;
 const shapeNames = {}; // map id -> Natural Earth name, for areas not yet covered
@@ -91,6 +92,9 @@ function showCard(code, otherName) {
   document.querySelectorAll('.card').forEach((c) => (c.hidden = true));
   $('#intro').hidden = !!code;
   $('#back-button').hidden = !code;
+  // On narrow screens the panel becomes a sheet that pulls up over the map (see index.astro), so the
+  // summary comes on screen wherever the reader was, without relying on the page scrolling.
+  document.body.classList.toggle('sheet-open', !!code);
   if (!code) return;
   const card = document.querySelector(`.card[data-area="${code}"]`);
   if (card) {
@@ -102,14 +106,7 @@ function showCard(code, otherName) {
     other.hidden = false;
   }
   const shown = card || document.querySelector('.card[data-area="__other"]');
-  const panel = $('#panel');
-  panel.scrollTop = 0;
-  // On narrow screens the panel sits below the map, so bring it into view. The scroll margin keeps the
-  // card's name clear of the sticky masthead, which would otherwise cover the top of the card.
-  if (matchMedia('(max-width: 860px)').matches) {
-    panel.style.scrollMarginTop = `${document.querySelector('.masthead')?.offsetHeight ?? 0}px`;
-    panel.scrollIntoView({ block: 'start', behavior: reduceMotion ? 'auto' : 'smooth' });
-  }
+  $('#panel').scrollTop = 0;
   // Replay the arrival animation, so every selection is visibly acknowledged, and move focus to the name.
   shown.classList.remove('arrive');
   void shown.offsetWidth;
@@ -176,7 +173,9 @@ function flyTo(code) {
     const span = Math.max(box[2] - box[0], (box[3] - box[1]) * 1.4);
     view = { center: [(box[0] + box[2]) / 2, (box[1] + box[3]) / 2], zoom: Math.max(1.6, Math.min(3.2, Math.log2(360 / span) - 1.5)) };
   }
-  const opts = { center: view.center, zoom: view.zoom };
+  // Keep the area in the part of the map that the sheet does not cover on narrow screens.
+  const covered = $('#globe').getBoundingClientRect().bottom - (innerHeight - $('#panel').offsetHeight); // offsetHeight ignores the sheet's rise-in transform
+  const opts = { center: view.center, zoom: view.zoom, padding: { top: 0, left: 0, right: 0, bottom: sheetOpen() ? Math.max(0, covered) : 0 } };
   if (reduceMotion) map.jumpTo(opts);
   else map.flyTo({ ...opts, duration: 1400, essential: true });
 }
@@ -387,6 +386,9 @@ document.addEventListener('click', (e) => {
   if (!e.target.closest('.search')) $('#search-results').hidden = true;
 });
 $('#back-button').addEventListener('click', () => select(null, { fly: false }));
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && sheetOpen() && e.target.id !== 'search-input') select(null, { fly: false });
+});
 $('#lens-select').addEventListener('change', (e) => {
   applyLens(e.target.value);
   select(null, { fly: false });
