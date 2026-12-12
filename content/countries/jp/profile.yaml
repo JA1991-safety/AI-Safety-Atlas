@@ -1,5 +1,5 @@
 # Japan: area profile
-# Status: DRAFT, researched by Claude on 19 November 2026, awaiting editor review.
+# Status: APPROVED by the editor on 12 December 2026 (researched by Claude on 19 November 2026).
 # Every statement cites one or more sources from the list at the bottom of this file.
 # Direct quotes were copied from the source pages on the access date.
 # Sources from the Government of Japan, its agencies, and organisations and media based in Japan
@@ -12,8 +12,8 @@
 code: JP
 name: Japan
 status: draft
-last_reviewed: 2026-11-19
-editor_approved: false
+last_reviewed: 2026-12-12
+editor_approved: true
 reviewers: []
 
 summary:
@@ -86,7 +86,7 @@ attitudes:
   meta:
     checked: 2026-12-06
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       The Kioicho Strategy Institute's own report dates its fieldwork to a single day, 21 June 2026.
       Respondents were recruited online through Yahoo! Crowdsourcing, without quotas or weighting; 64%
@@ -134,7 +134,7 @@ regulation:
   meta:
     checked: 2026-12-06
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       The AI Act and the December 2025 guidelines are described from law firm briefings. The 2026
       revision of the AI Basic Plan is described from a provisional English translation dated 14 July
@@ -230,7 +230,7 @@ culture:
   meta:
     checked: 2026-11-19
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       No local reviewer yet. Most sources are in English, and several are translations; Japanese-
       language debate is under-represented. No minister, member of the Diet or labour voice is quoted
@@ -298,7 +298,7 @@ news:
   meta:
     checked: 2026-12-06
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
   items:
     - id: wg-penalties
       headline: Government working group proposes penalties under a revised AI Act
@@ -453,7 +453,7 @@ principles:
   meta:
     checked: 2026-11-19
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       The principles are quoted from the government's provisional English translation of the outline
       of the guidelines. How the personal information law, competition law and anti-discrimination law
@@ -698,7 +698,7 @@ areas_for_improvement:
   meta:
     checked: 2026-12-06
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       Each area is one that a named source has identified. The working group's proposals on
       penalties are a draft of 27 November 2026; no bill had been put to the Diet when this was
@@ -789,7 +789,7 @@ contacts:
   meta:
     checked: 2026-11-19
     evidence_depth: limited
-    review: draft
+    review: editor_approved
     gaps: >-
       A starting list. Japanese civil society groups working on AI safety, and university research
       groups, are not yet listed because we did not find sources on them in English.
