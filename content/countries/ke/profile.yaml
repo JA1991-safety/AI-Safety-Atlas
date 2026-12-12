@@ -285,10 +285,27 @@ culture:
 
 news:
   meta:
-    checked: 2026-11-21
+    checked: 2026-12-12
     evidence_depth: moderate
     review: editor_approved
   items:
+    - id: no-ai-budget
+      headline: Ministry tells MPs there is no dedicated AI budget and the draft AI policy will go to Cabinet in December
+      date: 2026-11-27
+      kind: development
+      summary: >-
+        Capital FM reported that Principal Secretary John Tanui told the National Assembly committee on
+        communication, information and innovation that the 2026/2027 national budget has no specific
+        allocation for AI. The ministry plans to submit the draft AI and emerging technologies policy to
+        Cabinet by December 2026 and expects work on an AI bill, with the Attorney-General's office, to
+        begin in January 2027. Committee members raised concerns about deepfakes ahead of the 2027 general
+        election. Separately, Tech.Africa reported that the Senate's AI Bill was listed for second reading
+        on 26 November, against its committee's advice, but was not on the 1 December order paper.
+      why_it_matters: >-
+        It sets out the government's own timetable for an AI policy and a government AI bill, separate from
+        the stalled Senate bill, and shows that no money is yet set aside for AI.
+      sources: [capitalfm-budget-2026, techafrica-status-2026]
+      topics: [regulation, AI bill, elections]
     - id: paris-call
       headline: Kenya signs the Paris Call for AI safety and security
       date: 2026-11-09
@@ -355,21 +372,6 @@ news:
         under which ministries can develop their own programmes.
       sources: [citizen-anthropic-2026, capitalfm-anthropic-2026, standard-anthropic-2026]
       topics: [international, partnerships]
-    - id: claude-misuse-report
-      headline: AI developer reports a Kenyan operation using its chatbot for political posts
-      date: 2026-09-11
-      kind: development
-      summary: >-
-        Kenyan media reported that Anthropic's September 2026 threat report described a Kenya-based
-        operator using its Claude chatbot to write social media posts praising Energy Cabinet Secretary
-        Opiyo Wandayi and criticising the opposition. Anthropic said it found "no evidence of government
-        involvement". Mr Wandayi called the report unverified and said it did not establish that he or
-        his ministry authorised the activity.
-      why_it_matters: >-
-        It is a reported case of a general-purpose AI tool used in domestic political messaging in Kenya.
-        The OECD's AI Incidents Monitor records it as an incident affecting the general public.
-      sources: [kenyans-wandayi-2026, standard-claude-2026, oecd-incident-2026]
-      topics: [misuse, information integrity]
     - id: thigo-talks
       headline: Special Envoy on Technology holds talks with AI developers in Silicon Valley
       date: 2026-07-24
@@ -451,18 +453,6 @@ news:
         Models trained on local languages are one way to reduce reliance on systems built elsewhere.
       sources: [af-sovereign-2026]
       topics: [models, languages]
-    - id: bcg-survey
-      headline: Survey finds Kenyans among the heaviest users of AI
-      date: 2026-09-10
-      kind: development
-      stream: ai
-      summary: >-
-        In BCG's international survey of citizens, Kenyans reported using AI far more often than the
-        global average, and 74% described themselves as proficient with AI.
-      why_it_matters: >-
-        High use means more people are exposed to both the benefits and the risks of AI tools.
-      sources: [techtrends-bcg-2026]
-      topics: [adoption, public attitudes]
     - id: sovereign-cloud
       headline: Kenyan firms launch a locally hosted cloud and AI platform
       date: 2026-06-16
@@ -967,25 +957,6 @@ sources:
     type: journalism
     language: en
     note: By Willy Lusige. Does not give the date of the meeting.
-  - id: kenyans-wandayi-2026
-    title: CS Wandayi Responds to Anthropic Report on AI-Generated Campaign Praising Him
-    publisher: Kenyans.co.ke
-    url: https://www.kenyans.co.ke/news/126982-cs-wandayi-responds-anthropic-report-ai-generated-campaign-praising-him
-    published: 2026-09-11
-    accessed: 2026-11-21
-    origin: inside
-    type: journalism
-    language: en
-    note: By Frankline Oduor. Reports both the findings and the Cabinet Secretary's response.
-  - id: standard-claude-2026
-    title: How Claude AI was misused to amplify praise for CS Wandayi
-    publisher: The Standard
-    url: https://www.standardmedia.co.ke/national/article/2001557560/how-claude-ai-was-misused-to-amplify-praise-for-cs-wandayi
-    accessed: 2026-11-21
-    origin: inside
-    type: journalism
-    language: en
-    note: By Fred Kagonye. No date on the page; the OECD incident entry lists it under 11 September 2026.
   - id: citizen-bill-2026
     title: Senate Bill seeks establishment of AI Commissioner office with Ksh.5M fine for offenders
     publisher: Citizen Digital
@@ -1213,16 +1184,6 @@ sources:
     type: civil_society
     language: en
     note: Records 19 February 2026 as the date the bill was introduced to the Senate.
-  - id: oecd-incident-2026
-    title: AI-Generated Political Propaganda Campaign Uncovered in Kenya
-    publisher: OECD.AI AI Incidents and Hazards Monitor
-    url: https://oecd.ai/en/incidents/2026-09-11-0d06
-    published: 2026-09-11
-    accessed: 2026-11-21
-    origin: international
-    type: international_body
-    language: en
-    note: Automated incident entry compiled from news reports; lists harm types as public interest and reputational.
   - id: ria-strategy-2025
     title: Decoding Kenya's National AI Strategy through a Just AI lens
     publisher: Research ICT Africa
@@ -1330,3 +1291,23 @@ sources:
     origin: outside
     type: civil_society
     language: en
+  - id: capitalfm-budget-2026
+    title: Kenya has no dedicated AI budget, ICT PS Tanui warns
+    publisher: Capital FM
+    url: https://capitalfm.africa/kenya-has-no-dedicated-ai-budget-ict-ps-tanui-warns/
+    published: 2026-11-29
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: en
+    note: By Kevin Rotich. The article says the ministry appeared before the committee on a Friday; we take this to be 27 November 2026.
+  - id: techafrica-status-2026
+    title: "Kenya AI Bill and draft AI policy: where each one stands"
+    publisher: Tech.Africa
+    url: https://tech.africa/kenya-ai-bill-policy-status/
+    published: 2026-11-30
+    accessed: 2026-12-12
+    origin: outside
+    type: journalism
+    language: en
+    note: By Oluniyi D. Ajao. Links the Senate committee report, the bill digest and the draft AI policy on parliament.go.ke and ict.go.ke.
