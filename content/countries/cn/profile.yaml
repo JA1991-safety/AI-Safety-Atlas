@@ -418,9 +418,12 @@ culture:
 
 news:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-12
     evidence_depth: moderate
     review: draft
+    gaps: >-
+      Several items rest on reports read only up to a paywall (Caixin, The Decoder). Alibaba's
+      documentation does not date the Qwen4-Max launch; a secondary report gives 16 November.
   items:
     - id: ai-law-plan
       headline: Planning agency says China will speed up work on a comprehensive AI law and safety standards
@@ -521,6 +524,20 @@ news:
         It places AI risk monitoring and safety supervision in national law.
       sources: [cac-cybersecurity-2026, chinadaily-cybersecurity-2025]
       topics: [legislation, cybersecurity]
+    - id: qwen4
+      headline: Alibaba launches Qwen4-Max and the first open-weight Qwen 4 model
+      date: 2026-11
+      kind: development
+      stream: ai
+      summary: >-
+        Qwen4-Max, which Alibaba calls "the first model in the Qwen4 family", is available only through
+        Alibaba's cloud service, with a context of one million tokens. In December a smaller model,
+        Qwen4-35B-A3B, was released with open weights under the Apache 2.0 licence.
+      why_it_matters: >-
+        Alibaba's Qwen models are among the most widely used open-weight families. The open model's
+        Hugging Face page has no safety section.
+      sources: [qwen-docs-2026, hf-qwen4-2026]
+      topics: [models, open source]
     - id: meituan
       headline: Meituan releases a large AI model trained on Chinese-made chips
       date: 2026-11-02
@@ -537,7 +554,7 @@ news:
     - id: deepseek-flash
       headline: DeepSeek releases a smaller, faster model
       date: 2026-09-10
-      kind: development
+      kind: foundational
       stream: ai
       summary: >-
         DeepSeek-V4.1-Flash is a mixture-of-experts model with native visual understanding. DeepSeek says
@@ -547,6 +564,77 @@ news:
         results.
       sources: [caixin-deepseek-2026, concordia-2026]
       topics: [models, transparency]
+    - id: h200-licences
+      headline: Beijing limits purchases of Nvidia's H200 as domestic chips take over
+      date: 2026-08-21
+      kind: foundational
+      stream: ai
+      summary: >-
+        After the United States allowed H200 sales to some Chinese firms, Beijing approved purchases
+        case by case. ByteDance and Tencent each received about 10,000 units by August, a small share
+        of what they had been approved to buy. Mark MacCarthy of the Brookings Institution wrote in June
+        that Chinese labs were working around the restrictions on domestic hardware.
+      why_it_matters: >-
+        Access to computing power shapes how close Chinese labs can get to the frontier, and Beijing
+        is steering them towards Chinese chips.
+      sources: [toms-h200-2026, brookings-chips-2026]
+      topics: [chips, export controls]
+    - id: kimi-k3
+      headline: Moonshot AI releases Kimi K3, which it calls the world's largest open-source model
+      date: 2026-07-16
+      kind: foundational
+      stream: ai
+      summary: >-
+        The Beijing company's model has 2.8 trillion parameters and a one-million-token context. Its
+        weights and technical report were published later in July, along with some of the company's
+        infrastructure for running AI agents at scale.
+      why_it_matters: >-
+        Open weights cannot be withdrawn once released, the risk that the Z.ai and Concordia AI
+        framework on open-weight models sets out to manage.
+      sources: [beijing-kimi-2026, decoder-kimi-2026, zai-concordia-2026]
+      topics: [models, open source]
+    - id: caisi-deepseek
+      headline: US standards body says DeepSeek's newest model trails the frontier by about eight months
+      date: 2026-05-01
+      kind: foundational
+      summary: >-
+        The Center for AI Standards and Innovation at the US National Institute of Standards and
+        Technology called DeepSeek V4 Pro the most capable Chinese model it had tested, but found it
+        about eight months behind leading US models on its benchmarks. Decrypt reported criticism that
+        two of the nine benchmarks are not public, so the results cannot be reproduced.
+      why_it_matters: >-
+        Government evaluations of foreign models are one of the few independent checks on what Chinese
+        open-weight models can do.
+      sources: [nist-caisi-v4-2026, decrypt-caisi-2026]
+      topics: [evaluation, frontier AI]
+    - id: deepseek-v4
+      headline: DeepSeek releases V4, adapted for Chinese chips
+      date: 2026-04-24
+      kind: foundational
+      stream: ai
+      summary: >-
+        DeepSeek released previews of V4-Pro and V4-Flash with open weights, a year after its R1 model
+        surprised the industry. China Daily reported the models were tuned for domestic chips and
+        already adapted to Huawei's Ascend platform. DeepSeek said V4-Pro trails the frontier by about
+        three to six months.
+      why_it_matters: >-
+        DeepSeek is China's best-known AI lab, and running on Chinese chips reduces the effect of US
+        export controls.
+      sources: [tnw-deepseek-2026, chinadaily-deepseek-2026]
+      topics: [models, chips, open source]
+    - id: tiger-ipos
+      headline: Zhipu and MiniMax become the first of China's leading AI start-ups to go public
+      date: 2026-01-08
+      kind: foundational
+      stream: ai
+      summary: >-
+        Zhipu became the first of China's "AI tigers", the leading AI start-ups, to list its shares, and
+        MiniMax followed the next day. Caixin described the listings as part of a wave of AI model
+        developers and chipmakers going public in early January.
+      why_it_matters: >-
+        Public listings bring new disclosure duties to two of China's main model developers.
+      sources: [semafor-ipo-2026, caixin-hk-2026]
+      topics: [industry, markets]
     - id: waic-2026
       headline: Xi Jinping attends the World AI Conference in Shanghai for the first time
       date: 2026-07-21
@@ -1191,7 +1279,125 @@ sources:
     note: >-
       Launched at the World AI Conference 2025. The technical report tested more than 20 open-weight
       and proprietary models across seven risk areas; the post does not name the models.
+  - id: beijing-kimi-2026
+    title: "Beijing-Based Enterprise Releases World's Largest Open-Source LLM: Kimi K3"
+    publisher: Beijing Municipal Government
+    url: https://english.beijing.gov.cn/latest/news/202607/t20260718_4769700.html
+    published: 2026-07-18
+    accessed: 2026-12-12
+    origin: inside
+    type: government
+    language: en
+    note: Credited to Beijing Fabu. Gives the release date as 16 July and says the weights would follow.
+  - id: chinadaily-deepseek-2026
+    title: DeepSeek unveils AI model for domestic chips in symbolic break from Nvidia reliance
+    publisher: China Daily (republished by the Hangzhou government)
+    url: https://www.ehangzhou.gov.cn/2026-04/28/c_297505.htm
+    published: 2026-04-28
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: en
+    note: By Cheng Yu.
+  - id: qwen-docs-2026
+    title: "Latest model: Qwen4-Max"
+    publisher: Alibaba Cloud (Qwen Cloud documentation)
+    url: https://docs.qwencloud.com/developer-guides/getting-started/latest-model
+    accessed: 2026-12-12
+    origin: inside
+    type: industry
+    language: en
+    note: Undated. The preview model was retired on 25 November 2026; a secondary report gives the launch as 16 November.
+  - id: hf-qwen4-2026
+    title: Qwen/Qwen4-35B-A3B
+    publisher: Qwen (Alibaba) on Hugging Face
+    url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+    published: 2026-12
+    accessed: 2026-12-12
+    origin: inside
+    type: industry
+    language: en
+    note: Model card; Apache 2.0 licence; 35 billion parameters with 3 billion active.
   # Outside China
+  - id: toms-h200-2026
+    title: "H200 AI GPUs finally reach China under case-by-case import licenses, but it's already too late for Nvidia"
+    publisher: Tom's Hardware
+    url: https://www.tomshardware.com/pc-components/gpus/china-approves-first-nvidia-h200-deliveries-to-bytedance-and-tencent-under-case-by-case-import-licenses
+    published: 2026-08-21
+    accessed: 2026-12-12
+    origin: outside
+    type: journalism
+    language: en
+    note: News analysis by Luke James.
+  - id: brookings-chips-2026
+    title: "Ball game's over: the US is out of the AI chip market in China"
+    publisher: Brookings Institution
+    url: https://www.brookings.edu/articles/ball-games-over-the-us-is-out-of-the-ai-chip-market-in-china/
+    published: 2026-06-17
+    accessed: 2026-12-12
+    origin: outside
+    type: academic
+    language: en
+    note: Commentary by Mark MacCarthy.
+  - id: decoder-kimi-2026
+    title: Moonshot AI releases Kimi K3 open weights and infrastructure after shaking up the frontier model race
+    publisher: The Decoder
+    url: https://the-decoder.com/moonshot-ai-releases-kimi-k3-open-weights-and-infrastructure-after-shaking-up-the-frontier-model-race/
+    published: 2026-07-27
+    accessed: 2026-12-12
+    origin: outside
+    type: journalism
+    language: en
+    note: By Matthias Bastian. Read up to the paywall.
+  - id: nist-caisi-v4-2026
+    title: CAISI Evaluation of DeepSeek V4 Pro
+    publisher: National Institute of Standards and Technology (US)
+    url: https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro
+    published: 2026-05-01
+    accessed: 2026-12-12
+    origin: outside
+    type: government
+    language: en
+    note: Evaluation run in April 2026 on nine benchmarks in five domains.
+  - id: decrypt-caisi-2026
+    title: "US Government Says China's Best AI Models Lag Behind. Experts Aren't So Sure"
+    publisher: Decrypt
+    url: https://decrypt.co/366685/us-says-china-best-ai-models-lag-behind-experts-not-sure
+    published: 2026-05-04
+    accessed: 2026-12-12
+    origin: outside
+    type: journalism
+    language: en
+    note: By Jose Antonio Lanz.
+  - id: tnw-deepseek-2026
+    title: "DeepSeek returns with V4-Pro and V4-Flash, a year after its 'Sputnik moment'"
+    publisher: The Next Web
+    url: https://thenextweb.com/news/deepseek-v4-pro-flash-launch-open-source
+    published: 2026-04-24
+    accessed: 2026-12-12
+    origin: outside
+    type: journalism
+    language: en
+    note: By Ana Maria Constantin.
+  - id: semafor-ipo-2026
+    title: Chinese AI unicorns go public
+    publisher: Semafor
+    url: https://www.semafor.com/article/01/08/2026/chinese-ai-unicorns-go-public
+    published: 2026-01-08
+    accessed: 2026-12-12
+    origin: outside
+    type: journalism
+    language: en
+  - id: caixin-hk-2026
+    title: "In Depth: Global Capital, Chinese AI Converge in Hong Kong"
+    publisher: Caixin Global
+    url: https://www.caixinglobal.com/2026-02-06/in-depth-global-capital-chinese-ai-converge-in-hong-kong-102412145.html
+    published: 2026-02-06
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: en
+    note: By Liu Peilin, Wang Xiaoqing and Jonathan Breen. Only the opening paragraph could be read; the rest is behind a paywall.
   - id: gallup-2026
     title: AI Optimism Globally Widespread Despite Uneven Use
     publisher: Gallup
