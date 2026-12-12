@@ -96,7 +96,8 @@ function showCard(code, otherName) {
   // summary comes on screen wherever the reader was, without relying on the page scrolling.
   document.body.classList.toggle('sheet-open', !!code);
   if (!code) return;
-  const card = document.querySelector(`.card[data-area="${code}"]`);
+  // '__other' has a card of its own, but it needs the clicked area's name filled in first.
+  const card = code !== '__other' && document.querySelector(`.card[data-area="${code}"]`);
   if (card) {
     card.hidden = false;
   } else {
