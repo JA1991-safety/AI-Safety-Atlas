@@ -31,11 +31,11 @@ summary:
         A national AI Safety Governance Framework, updated in September 2026, adds risks from AI agents.
         It is guidance, not law. A 2026 count found published safety test results for 3.6% of Chinese AI
         model releases.
-      sources: [cac-framework-2026, caib-framework-2026, pebblous-census-2026]
+      sources: [cac-framework-2026, caib-framework-2026, semianalysis-pace-2026]
     - text: >-
         International surveys find high public confidence in AI in China. In a 2026 Microsoft and Gallup
         survey, 93% said AI will mostly help people in their country.
-      sources: [officechai-gallup-2026, politicstoday-edelman-2025]
+      sources: [gallup-2026, politicstoday-edelman-2025]
   regulation_line:
     text: >-
       Targeted binding rules for AI services, an AI article in the Cybersecurity Law, a nonbinding
@@ -74,23 +74,26 @@ facets:
 
 attitudes:
   meta:
-    checked: 2026-11-19
-    evidence_depth: limited
+    checked: 2026-12-12
+    evidence_depth: moderate
     review: draft
     gaps: >-
-      We found no survey of public attitudes to AI run in China by a Chinese body. All figures come
-      from international surveys, reported through news outlets rather than the survey publishers.
-      Fieldwork dates and sample sizes are often not given. A researcher at the Oxford China Policy Lab
-      argues that most questions cannot tell enthusiasm from a sense that AI is inevitable. Survey
-      wording differs, so figures from different polls should not be compared directly.
+      Two surveys run in China are included: Tsinghua University's security survey, read in full, and
+      a survey of internet users, read through a newspaper report because the full report was not
+      available; that survey is online and its sample over-represents freelance workers. The Gallup
+      figures are read from Gallup's own report. The Edelman, KPMG and University College London
+      figures are still read through news outlets, and fieldwork dates and sample sizes are not always
+      given. A researcher at the Oxford China Policy Lab argues that most questions cannot tell
+      enthusiasm from a sense that AI is inevitable. Survey wording differs, so figures from different
+      polls should not be compared directly.
   headline_figures:
     - value: "93%"
       label: >-
-        say AI will mostly help people in their country, and the same share that it will make their own
-        daily lives mostly better
+        of adults who have heard of AI say it will mostly help people in their country, and about the
+        same share that it will make their own daily lives mostly better
       fieldwork: April to July 2026
-      sample: About 1,000 people in China, in a Microsoft and Gallup survey of 37 countries (reported by OfficeChai)
-      source: officechai-gallup-2026
+      sample: About 1,000 adults aged 15 and over in China, in a Gallup survey with Microsoft of 37 countries and territories; probability-based
+      source: gallup-2026
     - value: "87%"
       label: >-
         say they have confidence in AI
@@ -111,18 +114,36 @@ attitudes:
         of respondents in China were worried that AI would make it harder to find a job, and 96% said
         they used AI at work every week.
       sources: [scmp-ucl-2026]
+    - text: >-
+        In the same Gallup survey, 58% of those who had heard of AI in China said they trust it a lot or
+        completely to provide accurate information, and 90% said AI makes them feel curious, happy or
+        excited. About a third of adults (35%) used AI every day.
+      sources: [gallup-2026]
+    - text: >-
+        Surveys run in China show more concern about governance. In a 2025 online survey of 7,061
+        internet users by researchers at the University of International Business and Economics, Renmin
+        University and Ant Group's research institute, 72% said AI governance was urgent (18% very
+        urgent), and 55% wanted stronger law-making and court practice on AI. Worry that AI would take
+        jobs fell to 39%, from 61% in an earlier wave.
+      sources: [eeo-netizen-2026, uibe-netizen-2026]
+    - text: >-
+        In Tsinghua University's 2025 survey of 2,000 adults on international security, 34% rated AI
+        being applied to nuclear, chemical and biological weapons as a very or fairly high threat to
+        China, and 30% said the same of uncontrollable general AI or superintelligence. Of 17 threats
+        listed, these ranked 7th and 13th; competition with the United States ranked first.
+      sources: [tsinghua-ciss-2025]
 
 regulation:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-12
     evidence_depth: moderate
     review: draft
     gaps: >-
-      Most rules are described from official announcements, an expert commentary on the Cybersecurity
-      Law published by the Cyberspace Administration of China, and law firm and consultancy briefings;
-      we did not read the full legal texts. The 2025 measures on labelling AI-generated content and the
-      generative AI measures are not covered separately in this draft. Several Caixin articles were
-      readable only up to their paywall.
+      The Cybersecurity Law amendment, the generative AI measures and the labelling measures were read
+      in full in Chinese. The anthropomorphic AI measures are described from the official announcement
+      and secondary briefings, as we could not find the full text. The algorithm and deep synthesis
+      rules of 2022 were not read in full. Several Caixin articles were readable only up to their
+      paywall.
   items:
     - kind: law
       title: Cybersecurity Law (amended)
@@ -131,8 +152,8 @@ regulation:
       text: >-
         A new Article 20 supports AI research and infrastructure, and calls for improving AI ethical
         norms and strengthening risk monitoring, assessment and safety supervision. Fines for
-        particularly serious violations of the law rise to 10 million yuan.
-      sources: [cac-cybersecurity-2026, chinadaily-cybersecurity-2025, china-briefing-2026]
+        violations with particularly serious consequences rise to 10 million yuan.
+      sources: [npc-cybersecurity-2025, cac-cybersecurity-2026, chinadaily-cybersecurity-2025]
     - kind: law
       title: Interim Measures for the Administration of Anthropomorphic AI Interaction Services
       date: 2026-07-15
@@ -145,13 +166,34 @@ regulation:
         launch and when they reach set numbers of users.
       sources: [cac-anthropomorphic-2026, lw-anthropomorphic-2026, china-briefing-2026]
     - kind: law
-      title: Rules on algorithmic recommendation, deep synthesis and generative AI services
+      title: Interim Measures for the Management of Generative AI Services
+      date: 2023-08-15
+      status: Issued by seven departments on 10 July 2023; in force since 15 August 2023
+      text: >-
+        Cover generative AI services offered to the public in mainland China, not research that is not
+        offered to the public. The state "balances development and security". Content must uphold
+        "core socialist values", training data must be lawfully sourced, and images and video must be
+        labelled. Services with "public opinion attributes or social mobilisation capacity" need a
+        security assessment and must file their algorithms.
+      sources: [cac-genai-2023]
+    - kind: law
+      title: Measures for Labelling AI-Generated Synthetic Content
+      date: 2025-09-01
+      status: Issued by four departments on 7 March 2025; in force since 1 September 2025, with a mandatory national standard
+      text: >-
+        Providers must add visible labels to AI-generated text, audio, images, video and virtual scenes,
+        and hidden labels in file metadata. Platforms that distribute content must check for labels and
+        flag content that is, or may be, AI-generated. Users must declare AI content they post, and no
+        one may remove or forge labels.
+      sources: [cac-labelling-2025, xinhua-labelling-qa-2025]
+    - kind: law
+      title: Rules on algorithmic recommendation and deep synthesis
       date: "2022"
       status: In force
       text: >-
-        Since 2022 China has issued targeted rules for recommendation algorithms, deep synthesis
-        (including deepfakes) and generative AI services.
-      sources: [china-briefing-2026]
+        Since 2022 China has issued targeted rules for recommendation algorithms and deep synthesis
+        (including deepfakes); the generative AI and labelling measures build on them.
+      sources: [china-briefing-2026, cac-genai-2023]
     - kind: guidance
       title: Implementation Opinions on AI agents
       date: 2026-05
@@ -219,13 +261,14 @@ regulation:
 
 culture:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-12
     evidence_depth: moderate
     review: draft
     gaps: >-
-      No local reviewer yet. Most sources are English-language; three official pages were read in
-      Chinese. Industry voices are under-represented: we found no direct quote from a Chinese AI
-      developer on safety.
+      No local reviewer yet. Most sources are English-language; some official and industry pages were
+      read in Chinese. Industry voices are still few: they come from a framework Z.ai co-wrote and a
+      set of industry commitments, not from named executives. The commitments framework was read in a
+      reprint and does not list the companies that signed it.
   summary:
     - text: >-
         Government policy pairs development and safety. The Minister of Justice has spoken of the need
@@ -249,7 +292,41 @@ culture:
         Chinese research on AI safety is growing; the number of papers a month rose from about 36 in
         June 2025 to 57 in April 2026, with research on AI agents a growing share.
       sources: [concordia-2026]
+    - text: >-
+        Some Chinese developers have made public safety commitments. A framework launched at the World
+        AI Conference in July 2025, led by the China Academy of Information and Communications
+        Technology, asks signatory companies to set up safety teams, red-team models before release,
+        disclose capabilities and limits, and research frontier risks. It builds on commitments made
+        through the national AI industry alliance in December 2024.
+      sources: [caict-commitments-2025]
+    - text: >-
+        In July 2025 the Shanghai AI Laboratory and Concordia AI released what they called "China's
+        first comprehensive framework for managing severe risks from general-purpose AI models", with
+        red lines and early-warning yellow lines. Testing more than 20 models, their report found
+        none crossing a red line, but some at the yellow level for self-replication, deception and
+        persuasion.
+      sources: [shlab-framework-2025]
+    - text: >-
+        In September 2026 Z.ai and Concordia AI published a risk management framework for open-weight
+        models. It argues that a release cannot be undone and safeguards can be removed by fine-tuning,
+        so risks must be managed before release, and it sets out which safety measures stop working once
+        model weights are public.
+      sources: [zai-concordia-2026]
   own_words:
+    - quote: "Managing these risks therefore requires an approach tailored to open release."
+      speaker: Z.ai and Concordia AI
+      role: Frontier Open-Weight AI Risk Management Framework
+      date: 2026-09
+      source: zai-concordia-2026
+      voice: industry
+    - quote: "我们深知，自律承诺是获得社会信任的关键要素"
+      speaker: Signatory companies
+      role: China AI Security and Safety Commitments Framework, led by the China Academy of Information and Communications Technology
+      date: 2025-07-26
+      source: caict-commitments-2025
+      original_language: zh
+      translation: We fully recognise that self-regulatory commitments are a key element in earning the trust of society.
+      voice: industry
     - quote: "China will accelerate research on legislation in artificial intelligence (AI) and the low-altitude economy"
       speaker: He Rong
       role: Minister of Justice
@@ -306,6 +383,38 @@ culture:
         "does not currently appear to be structured" to carry out domestic functions such as
         independently testing frontier AI models.
       sources: [carnegie-cnaisda-2025]
+    - text: >-
+        Madeline Carr, professor of global politics and cybersecurity at University College London,
+        argued in September 2026 that China is often framed as the AI danger, yet "has already
+        established an extensive system of AI rules, assessment, filing, technical standards and
+        government oversight".
+      sources: [carr-rules-2026]
+    - text: >-
+        Scott Moore of the University of Pennsylvania wrote in December 2026 that in multilateral
+        settings "Beijing has signaled profound concern for AI safety", though such rhetoric lets it
+        appear to shape global governance "without making substantial commitments". He noted that
+        Zhipu signed the international Frontier AI Safety Commitments in 2024.
+      sources: [fp-moore-2026]
+    - text: >-
+        Analysts at SemiAnalysis, a US research firm, wrote in October 2026 that the government "takes
+        an open position on frontier models but tightens the applications and regulates outputs". In
+        their sample of Chinese expert writing, about half of the technical and scientific texts said
+        safety must come before development or gate it; none of the official texts did. Among
+        developers, they found Zhipu (Z.ai) "the only lab where safety is a named strategic
+        commitment".
+      sources: [semianalysis-pace-2026]
+    - text: >-
+        Alex Colville of the Australian Strategic Policy Institute tested open-weight models from
+        DeepSeek, Z.ai and Alibaba against the government's recommended safety standard for
+        generative AI, and found that none met it. He concluded that "each lab has its own sense of
+        safety".
+      sources: [aspi-labs-2026]
+    - text: >-
+        The Future of Life Institute, a US non-profit that campaigns on AI risk, graded Z.ai and
+        Alibaba Cloud D- and DeepSeek F in its Summer 2026 AI Safety Index. For each, it said the
+        rating "largely reflects the Chinese regulatory environment rather than independent safety
+        leadership".
+      sources: [fli-index-2026]
 
 news:
   meta:
@@ -351,7 +460,7 @@ news:
       why_it_matters: >-
         Published test results let others check how models perform on safety; the national framework
         does not require them.
-      sources: [pebblous-census-2026, caib-framework-2026]
+      sources: [semianalysis-pace-2026, caib-framework-2026]
       topics: [transparency, evaluation, frontier AI]
     - id: framework-3
       headline: Updated national AI Safety Governance Framework adds risks from AI agents
@@ -659,7 +768,7 @@ areas_for_improvement:
           A SemiAnalysis count found published safety results for a small share of Chinese model
           releases. Concordia AI says "concrete requirements remain limited", and Emmie Hine notes that
           the framework does not say what must follow when tests find a risk.
-        sources: [pebblous-census-2026, concordia-2026, caib-framework-2026]
+        sources: [semianalysis-pace-2026, concordia-2026, caib-framework-2026]
       elsewhere:
         - text: >-
             A state law requiring large frontier developers to publish safety frameworks and report
@@ -927,16 +1036,6 @@ sources:
     language: en
     note: Undated; covers evaluations up to about September 2024.
   # Polls
-  - id: officechai-gallup-2026
-    title: "93% Of Chinese Believe AI Will Mostly Help The People In Their Country, Compared To Just 36% Of Americans"
-    publisher: OfficeChai
-    url: https://officechai.com/ai/93-of-chinese-believe-ai-will-mostly-help-the-people-in-their-country-compared-to-just-36-of-americans/
-    published: 2026-09-24
-    accessed: 2026-11-19
-    origin: outside
-    type: poll
-    language: en
-    note: Reports the 2026 Microsoft and Gallup AI Adoption Survey.
   - id: politicstoday-edelman-2025
     title: Trust in AI Far Higher in China Than in the West, Poll Shows
     publisher: Politics Today
@@ -966,7 +1065,208 @@ sources:
     type: academic
     language: en
     note: By Zilan Qian, Oxford China Policy Lab. First published in Asterisk Magazine.
+  - id: npc-cybersecurity-2025
+    title: 受权发布丨全国人民代表大会常务委员会关于修改《中华人民共和国网络安全法》的决定
+    publisher: Xinhua
+    url: https://www.news.cn/politics/20251029/2ec381412f8a4b2381f350ba5d664f30/c.html
+    published: 2025-10-29
+    accessed: 2026-12-12
+    origin: inside
+    type: legislation
+    language: zh
+    note: >-
+      Title in English: Decision of the NPC Standing Committee on amending the Cybersecurity Law,
+      adopted 28 October 2025. Authorised full text, with the new Article 20 on AI and the revised
+      penalties.
+  - id: cac-genai-2023
+    title: 生成式人工智能服务管理暂行办法
+    publisher: Cyberspace Administration of China
+    url: https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm
+    published: 2023-07-13
+    accessed: 2026-12-12
+    origin: inside
+    type: legislation
+    language: zh
+    note: >-
+      Title in English: Interim Measures for the Management of Generative AI Services (Order No. 15),
+      issued by the CAC with six other departments. Full text, 24 articles.
+  - id: cac-labelling-2025
+    title: 关于印发《人工智能生成合成内容标识办法》的通知
+    publisher: Cyberspace Administration of China
+    url: https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm
+    published: 2025-03-14
+    accessed: 2026-12-12
+    origin: inside
+    type: legislation
+    language: zh
+    note: >-
+      Title in English: Notice on issuing the Measures for Labelling AI-Generated Synthetic Content,
+      from the CAC, the Ministry of Industry and Information Technology, the Ministry of Public
+      Security and the National Radio and Television Administration. Full text, 14 articles.
+  - id: xinhua-labelling-qa-2025
+    title: 国家互联网信息办公室有关负责人就《人工智能生成合成内容标识办法》答记者问
+    publisher: Xinhua
+    url: https://www.news.cn/politics/20250314/a1b951d7fc3145deaa6c0f3410ef5aff/c.html
+    published: 2025-03-14
+    accessed: 2026-12-12
+    origin: inside
+    type: government
+    language: zh
+    note: >-
+      Title in English: CAC official answers questions on the labelling measures. Confirms that a
+      mandatory national standard on labelling methods was issued at the same time.
+  - id: caict-commitments-2025
+    title: 中国人工智能安全承诺框架
+    publisher: China Academy of Information and Communications Technology (reprinted by 安全内参)
+    url: https://www.secrss.com/articles/81470
+    published: 2025-07
+    accessed: 2026-12-12
+    origin: inside
+    type: industry
+    language: zh
+    note: >-
+      Title in English: China AI Security and Safety Commitments Framework, launched at the World AI
+      Conference on 26 July 2025 with Tsinghua University, the Shanghai AI Laboratory and the China
+      Center for Information Industry Development. Read in a reprint; the page does not give the
+      reprint date or name the signatory companies.
+  - id: zai-concordia-2026
+    title: Frontier Open-Weight AI Risk Management Framework
+    publisher: Concordia AI and Z.ai
+    url: https://concordia-ai.com/research/frontier-open-weight-ai-risk-management-framework/
+    published: 2026-09-24
+    accessed: 2026-12-12
+    origin: inside
+    type: industry
+    language: en
+    note: First announced on 21 September 2026 at UN Digital Cooperation Day. A companion to the Frontier AI Risk Management Framework 2.0 by the Shanghai AI Laboratory and Concordia AI.
+  - id: eeo-netizen-2026
+    title: 中国网民AI认知报告：把AI视为伙伴，呼吁共建治理生态
+    publisher: Economic Observer (reprinted by NetEase)
+    url: https://www.163.com/dy/article/KTALKB7E05199DKK.html
+    published: 2026-05-19
+    accessed: 2026-12-12
+    origin: inside
+    type: poll
+    language: zh
+    note: >-
+      Title in English: China netizens' AI perception report. By Song Di. Reports the China Netizens'
+      AI Perception Survey Report (2025): 7,061 valid responses, mainly online; attendees noted the
+      sample is not representative of the population and over a third are freelancers. Fieldwork dates
+      not given. The earlier-wave figures are from a previous round of the same study.
+  - id: uibe-netizen-2026
+    title: 《中国网民AI认知调研报告（2025）》正式发布
+    publisher: University of International Business and Economics, Law School
+    url: https://law.uibe.edu.cn/xwzx/xyxw/b643c3a6111447648017641ff4a97fc4.htm
+    published: 2026-05-30
+    accessed: 2026-12-12
+    origin: inside
+    type: academic
+    language: zh
+    note: >-
+      Title in English: China Netizens' AI Perception Survey Report (2025) released. Announces the
+      report, presented in Beijing on 17 May 2026, and its 7,061 valid responses; no figures.
+  - id: tsinghua-ciss-2025
+    title: 2025 民意调查报告：中国人的国际安全观
+    publisher: Center for International Security and Strategy, Tsinghua University
+    url: https://ciss.tsinghua.edu.cn/upload_files/atta/1767147852386_02.pdf
+    published: "2025"
+    accessed: 2026-12-12
+    origin: inside
+    type: poll
+    language: zh
+    note: >-
+      Title in English: 2025 public opinion survey: Chinese views on international security. Online
+      survey of 2,000 mainland adults in July and September 2025, with quotas by sex, age, urban or
+      rural and region. Threat ratings are on a five-point scale; the shares are those answering
+      very or fairly high.
+  - id: shlab-framework-2025
+    title: Shanghai AI Lab and Concordia AI release Frontier AI Risk Management Framework v1.0 and Technical Report
+    publisher: Concordia AI (AI Safety in China newsletter)
+    url: https://aisafetychina.substack.com/p/shanghai-ai-lab-and-concordia-ai
+    published: 2025-07-31
+    accessed: 2026-12-12
+    origin: inside
+    type: academic
+    language: en
+    note: >-
+      Launched at the World AI Conference 2025. The technical report tested more than 20 open-weight
+      and proprietary models across seven risk areas; the post does not name the models.
   # Outside China
+  - id: gallup-2026
+    title: AI Optimism Globally Widespread Despite Uneven Use
+    publisher: Gallup
+    url: https://news.gallup.com/poll/714593/ai-optimism-globally-widespread-despite-uneven-use.aspx
+    published: 2026-09-22
+    accessed: 2026-12-12
+    origin: outside
+    type: poll
+    language: en
+    note: >-
+      By Pablo Diego-Rosell, from Gallup's research with Microsoft. About 1,000 adults aged 15 and over
+      per country, by telephone, face to face or online, April to July 2026; the mode used in China is
+      not stated. Opinion questions were asked of adults who had heard of AI.
+  - id: carr-rules-2026
+    title: "Madeline Carr – China is framed as the AI danger, but unlike the US, it already has safety rules"
+    publisher: Brave New Europe
+    url: https://braveneweurope.com/geopolitics/madeline-carr-china-is-framed-as-the-ai-danger-but-unlike-the-us-it-already-has-safety-rules/
+    published: 2026-09-29
+    accessed: 2026-12-12
+    origin: outside
+    type: academic
+    language: en
+    note: >-
+      By Madeline Carr, University College London. Cross-posted from The Conversation, whose page
+      could not be read from here.
+  - id: fp-moore-2026
+    title: "AI Safety Can't Wait for Washington and Beijing to Get Along"
+    publisher: Foreign Policy
+    url: https://foreignpolicy.com/2026/12/03/ai-safety-cooperation-china-us-labs/
+    published: 2026-12-03
+    accessed: 2026-12-12
+    origin: outside
+    type: journalism
+    language: en
+    note: Argument piece by Scott Moore, director of the Penn Global China Program, University of Pennsylvania.
+  - id: semianalysis-pace-2026
+    title: "Beijing Will Not Pace the Frontier: China's Speed-First AI Safety Regime"
+    publisher: SemiAnalysis
+    url: https://newsletter.semianalysis.com/p/beijing-will-not-pace-the-frontier
+    published: 2026-10-08
+    accessed: 2026-12-12
+    origin: outside
+    type: industry
+    language: en
+    note: >-
+      By Mark Chen, Doug, Dylan Patel and Lynn Shen. The census covers releases by ByteDance,
+      Alibaba, Tencent, Baidu, DeepSeek, Moonshot, Zhipu (Z.ai), MiniMax and StepFun from 2021 to
+      15 September 2026, checked against model cards, release notes and technical reports; "not
+      found" means not found in those materials, not untested. The sample of 102 expert texts was
+      chosen by the authors, not drawn at random. Read up to the paywall.
+  - id: aspi-labs-2026
+    title: "China's AI labs can't agree on what safety means"
+    publisher: The Strategist (Australian Strategic Policy Institute)
+    url: https://www.aspistrategist.org.au/chinas-ai-labs-cant-agree-on-what-safety-means/
+    published: 2026-12-04
+    accessed: 2026-12-12
+    origin: outside
+    type: academic
+    language: en
+    note: >-
+      By Alex Colville. The standard tested is the Basic Safety Requirements for Generative AI
+      Services, which is recommended rather than mandatory and covers content controls as well as
+      other risks. Open-weight models were run locally, so filtering in hosted services was not tested.
+  - id: fli-index-2026
+    title: AI Safety Index (Summer 2026)
+    publisher: Future of Life Institute
+    url: https://futureoflife.org/wp-content/uploads/2026/07/AI-Safety-Index-Summer-2026-Digital.pdf
+    published: 2026-07
+    accessed: 2026-12-12
+    origin: outside
+    type: civil_society
+    language: en
+    note: >-
+      Graded by a panel of seven experts, including Yi Zeng, who is based in Beijing, on public evidence and a company survey up to 3 June 2026. Z.ai answered the
+      survey; Alibaba Cloud and DeepSeek did not.
   - id: china-briefing-2026
     title: "China's AI Regulation in 2026: New Laws and Rules for AI Services"
     publisher: China Briefing (Dezan Shira & Associates)
@@ -1035,16 +1335,6 @@ sources:
     type: academic
     language: en
     note: By Scott Singer, Karson Elmgren and Oliver Guest.
-  - id: pebblous-census-2026
-    title: Did DeepSeek Skip Its Safety Tests, or Just Not Report Them?
-    publisher: Pebblous
-    url: https://blog.pebblous.ai/report/deepseek-china-ai-safety-disclosure-census/en/
-    published: 2026-10-12
-    accessed: 2026-11-19
-    origin: outside
-    type: industry
-    language: en
-    note: Company blog explaining a SemiAnalysis report of 8 October 2026, which we did not read directly.
   - id: taipeitimes-ndrc-2026
     title: China plans broad AI guardrails after global lapses
     publisher: Taipei Times (Bloomberg)
