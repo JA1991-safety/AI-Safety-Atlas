@@ -85,9 +85,9 @@ a{color:var(--accent)}
 .opt .h{font-family:var(--mono);font-size:12.5px;color:var(--muted)}
 .opt:not(:disabled):hover{border-color:var(--ink);transform:translateY(-1px)}
 .opt:disabled{cursor:default}
-.opt.dim{opacity:.45}
-.opt.chosen{border-color:var(--ink);border-width:2px;padding:13px 15px}
-.after{display:flex;flex-direction:column;gap:14px;border-top:1px solid var(--line);padding-top:16px}
+.opt.faded{opacity:.45}
+.opt.chosen{outline:2px solid var(--ink);outline-offset:2px}
+.after{display:flex;flex-direction:column;gap:14px;background:var(--surface);border:var(--ob) solid var(--line);border-radius:var(--r);padding:16px 18px;transition:border-radius 1.2s ease-out}
 .after p{max-width:36em}
 .btn{align-self:flex-start;background:var(--ink);color:var(--bg);border:0;border-radius:6px;padding:12px 22px;font-family:var(--display);font-weight:500;font-size:17px}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
@@ -105,21 +105,21 @@ a{color:var(--accent)}
 .story{display:flex;flex-direction:column;gap:14px;font-size:17px;max-width:34em}
 .story .scene{border-left:2px solid var(--accent);padding-left:16px}
 .dims{display:flex;flex-direction:column}
-.dim{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:6px 18px;padding-block:16px;border-top:1px solid var(--line);align-items:start}
+.dim{display:grid;grid-template-columns:minmax(0,1fr);gap:6px 18px;padding-block:16px;border-top:1px solid var(--line);align-items:start}
 .dim:last-child{border-bottom:1px solid var(--line)}
 .dim .head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .dim .name{font-family:var(--display);font-weight:700;font-size:18px}
 .dim .score{font-family:var(--mono);font-size:14px;font-variant-numeric:tabular-nums;color:var(--muted)}
 .pill{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:999px;white-space:nowrap}
-.pill.t0{background:var(--accent-soft);color:var(--accent)} .pill.t1{background:var(--sunk);color:var(--muted)}
+.pill.t0{background:var(--accent-soft);color:var(--accent)} .pill.t1{background:var(--sunk);color:var(--ink)}
 .pill.t2,.pill.t3{background:var(--sunk);color:var(--ink)}
 .dim .txt{grid-column:1;font-size:16px}
 .dim .breach{grid-column:1;font-family:var(--mono);font-size:12px;color:var(--accent)}
 .dim .breach.ok{color:var(--muted)}
-.dim svg{grid-column:2;grid-row:1 / span 3;width:150px;height:64px;max-width:100%}
-.spark-line{fill:none;stroke:var(--ink);stroke-width:1.75}
+.dim svg{width:100%;height:auto}
+.spark-line{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}
 .spark-guard{stroke:var(--accent);stroke-width:1;stroke-dasharray:3 3;fill:none}
-.spark-dot{fill:var(--accent)} .spark-end{fill:var(--ink)}
+.spark-dot{fill:var(--accent);r:6px} .spark-end{fill:var(--ink);r:4.5px}
 .spark-lab{font-family:var(--mono);font-size:9px;fill:var(--muted)}
 .split{display:flex;height:14px;border-radius:3px;overflow:hidden;gap:2px}
 .split i{display:block;height:100%} .split .you{background:var(--ink)} .split .them{background:var(--line)}
@@ -164,12 +164,31 @@ table.prev tr:last-child td{border-bottom:0}
 
 @media (max-width:560px){
   body{font-size:16px}
-  .dim{grid-template-columns:minmax(0,1fr)} .dim svg{grid-column:1;grid-row:auto;width:100%;height:56px}
   .stat .v{font-size:16px} .stat .k{font-size:13px} .stat .sub{font-size:11px}
   .metrics{grid-template-columns:minmax(0,1fr)}
   .optrow{grid-template-columns:64px minmax(0,1fr)} .optrow .lab2,.optrow .x{grid-column:2}
 }
-@media (prefers-reduced-motion:reduce){ .opt{transition:none} }
+/* ---- Drift: the player's own handed-over share moves the page from paper to glass ---- */
+:root{--r:3px;--ob:1.5px;--sh:0;--hfont:var(--body);--bfont:var(--body)}
+body{font-family:var(--bfont);background-color:var(--bg);background-size:5px 5px;transition:background-color 1.2s ease-out,color 1.2s}
+.card h2{font-family:var(--hfont)}
+.opt{border-radius:var(--r);border:var(--ob) solid var(--ink);box-shadow:0 8px 20px -10px rgb(40 70 110 / var(--sh));
+  transition:border-radius 1.2s ease-out,box-shadow 1.2s ease-out,border-width 1.2s,transform .15s}
+.btn{border-radius:var(--r);transition:border-radius 1.2s ease-out}
+.yr{display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap}
+.yr b{font-family:var(--display);font-weight:700;font-size:clamp(52px,12vw,76px);line-height:.9;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.street{margin:0;border-radius:var(--r);overflow:hidden;border:var(--ob) solid var(--ink);transition:border-radius 1.2s ease-out,border-width 1.2s}
+.street svg{display:block;width:100%;height:auto}
+.street svg *{transition:opacity 1.6s cubic-bezier(.16,1,.3,1),fill 1.6s ease-out,stop-color 1.6s ease-out}
+.sw>.m{opacity:0}.sw.on>.h{opacity:0}.sw.on>.m{opacity:1}
+.then{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.then figure{margin:0;display:flex;flex-direction:column;gap:6px}
+.then figcaption{font-family:var(--display);font-weight:700;font-size:22px}
+.crowd{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:5px 4px;max-width:520px}
+.crowd svg{display:block;width:100%;height:auto;fill:var(--muted);opacity:.35}
+.crowd svg.you{fill:var(--ink);opacity:1}
+@media (max-width:560px){.then{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){ body,.opt,.btn,.after,.street,.street svg *{transition:none!important} }
 </style>
 
 <div class="wrap" id="wrap">
@@ -182,6 +201,7 @@ table.prev tr:last-child td{border-bottom:0}
     </div>
     <div class="ticks" id="ticks" aria-hidden="true"></div>
   </div>
+  <figure class="street" id="street" hidden></figure>
   <main id="main"></main>
 </div>
 
@@ -465,6 +485,79 @@ function compute(picks,w=W){
   return {v,own,hist,breach,mine,h:hrs,o:out,s:sat};
 }
 
+// ---------- Drift ----------
+// Driven only by the player's own picks: the share of each area, and of the whole game, that they handed to AI.
+// It never reads the hidden scores, so the street and page show what the player did, not the verdict.
+function driftOf(picks){
+  const T=totals(W),tot=S.reduce((a,sc)=>a+W.scen[sc.id].sig,0),hd={};let D=0;
+  ORDER.forEach(d=>hd[d]=0);
+  picks.forEach((oi,n)=>{const e=W.scen[S[n].id],h=e.h[oi];D+=e.sig*h/tot;
+    ORDER.forEach(d=>{if(T[d]>0)hd[d]+=e.sig*(e.eff[d]||0)*h/T[d]})});
+  return {D,hd};
+}
+const hx=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16));
+const mix=(a,b,t)=>"#"+hx(a).map((v,i)=>Math.round(v+(hx(b)[i]-v)*t).toString(16).padStart(2,"0")).join("");
+const ease=D=>Math.min(1,D/0.7); // someone who hands over most things reaches full glass
+const PAL={light:[{bg:"#F1EADB",surface:"#FBF7EE",line:"#D9CDB4",sunk:"#E8DEC8",accent:"#3F6B73",muted:"#5F676D"},
+                  {bg:"#EEF2F6",surface:"#FFFFFF",line:"#D9E0E7",sunk:"#E3E9EF",accent:"#2F67A8",muted:"#5E6B78"}],
+           dark:[{bg:"#1C1914",surface:"#25211B",line:"#3B352B",sunk:"#2C271F",accent:"#86B3BB",muted:"#A39C90"},
+                 {bg:"#11161D",surface:"#1A212B",line:"#2A3441",sunk:"#202833",accent:"#7FB2E5",muted:"#95A3B3"}]};
+const isDark=()=>{const t=document.documentElement.dataset.theme;return t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches};
+const SKY=t=>({top:mix("#E9C99A","#CFDCE8",t),bot:mix("#F1D9B0","#EEF3F7",t),hill:mix("#B9A27A","#DCE4EA",t),ground:mix("#CDB48C","#E4EAF0",t),sun:mix("#F3A653","#E6EDF3",t),edge:mix("#1C2227","#E4EAF0",t)});
+function setDrift(dr){
+  const t=ease(dr.D),dark=isDark(),[a,b]=PAL[dark?"dark":"light"],r=document.documentElement.style;
+  for(const k in a)r.setProperty("--"+k,mix(a[k],b[k],t));
+  r.setProperty("--r",(3+15*t).toFixed(1)+"px");r.setProperty("--ob",(1.5*(1-t)).toFixed(2)+"px");r.setProperty("--sh",(0.35*t).toFixed(2));
+  r.setProperty("--hfont",t>=0.45?"var(--display)":"var(--body)");r.setProperty("--bfont",t>=0.75?"var(--display)":"var(--body)");
+  document.body.style.backgroundImage=`radial-gradient(rgb(${dark?"255 240 210":"60 40 10"} / ${((dark?0.035:0.07)*(1-t)).toFixed(3)}) 1px,transparent 1.2px)`;
+  const el=$("street");
+  if(!el.firstChild)el.innerHTML=streetSVG(dr,"live","");
+  el.querySelectorAll(".sw").forEach(g=>g.classList.toggle("on",(g.dataset.d==="all"?dr.D:dr.hd[g.dataset.d])>=+g.dataset.t));
+  const c=SKY(t);el.querySelectorAll("[data-c]").forEach(n=>{const k=n.dataset.c;n.style[n.tagName==="stop"?"stopColor":"fill"]=c[k]});
+  const svg=el.querySelector("svg");svg.setAttribute("aria-label",`Your street. ${streetLabel(dr.D)}`);
+}
+const streetLabel=D=>D<0.06?"It is busy: people walk, talk, build and make music in the street.":D<0.25?"It is a little quieter than it was, and some windows glow with screens.":D<0.5?"It is noticeably quieter. Several homes have become smooth blocks lit by screens, and parcels arrive by drone.":"It is smooth, clean and almost empty. One person sits looking at a screen.";
+function streetSVG(dr,uid,label){
+  const on=(d,t)=>(d==="all"?dr.D:dr.hd[d])>=t?" on":"",c=SKY(ease(dr.D));
+  const sw=(d,t,h,m)=>`<g class="sw${on(d,t)}" data-d="${d}" data-t="${t}"><g class="h">${h}</g><g class="m">${m}</g></g>`;
+  const ink="#1C2227",fig=(x,y,f=ink)=>`<circle cx="${x}" cy="${y}" r="5" fill="${ink}"/><path d="M${x-6} ${y+7}h12l2 20h-16z" fill="${f}"/>`;
+  const sit=(x,glow)=>`<circle cx="${x}" cy="161" r="5" fill="#7E8C99"/><path d="M${x-7} 168h14v9h-14z" fill="#7E8C99"/>`+(glow?`<rect x="${x+6}" y="159" width="8" height="11" rx="1.5" fill="#9CC7F0"/>`:`<rect x="${x+5}" y="164" width="10" height="7" fill="#F3A653"/>`);
+  const H=[[40,120,70,96,"#F1EADB",[[58,108,0],[90,108,1]],.06],[120,210,62,90,"#E7D4B5",[[140,104,1],[176,104,0]],.14],[210,290,76,100,"#F1EADB",[[230,112,0],[258,112,1]],.22],
+           [290,390,58,86,"#DCC3A0",[[306,100,0],[356,100,1]],.32],[390,470,74,98,"#F1EADB",[[410,110,1],[440,110,0]],.42],[470,560,66,92,"#E7D4B5",[[490,106,0],[526,106,1]],.55]];
+  const houses=H.map(([x0,x1,pk,tp,f,w,t])=>sw("all",t,
+    `<path d="M${x0} 150V${tp}L${(x0+x1)/2} ${pk}L${x1} ${tp}V150Z" fill="${f}" stroke="${ink}" stroke-width="2"/>`+w.map(([x,y,l])=>`<rect x="${x}" y="${y}" width="12" height="14" fill="${l?"#F3A653":ink}"/>`).join(""),
+    `<rect x="${x0+1}" y="${tp-2}" width="${x1-x0-2}" height="${152-tp}" rx="10" fill="#F9FBFC"/>`+w.map(([x,y])=>`<rect x="${x}" y="${y}" width="12" height="14" rx="3" fill="#9CC7F0"/>`).join(""))).join("");
+  const drone=(x,y)=>`<g fill="#AAB6C1"><rect x="${x}" y="${y}" width="22" height="6" rx="3"/><rect x="${x+7}" y="${y+6}" width="8" height="8" rx="2"/></g>`;
+  const boat=`<path d="M8 186 Q36 198 66 186" fill="none" stroke="#7A4A2A" stroke-width="3"/>`+[16,28,40,52].map(x=>`<path d="M${x} 189 V${174+Math.abs(x-36)/3}" stroke="#7A4A2A" stroke-width="2.5"/>`).join("");
+  return `<svg viewBox="0 0 600 200" role="img" aria-label="${esc(label)}">
+  <defs><linearGradient id="sky-${uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" data-c="top" style="stop-color:${c.top}"/><stop offset="1" data-c="bot" style="stop-color:${c.bot}"/></linearGradient></defs>
+  <rect width="600" height="200" fill="url(#sky-${uid})"/>
+  <circle cx="510" cy="48" r="24" data-c="sun" style="fill:${c.sun}"/>
+  ${sw("all",.3,"",`<rect x="286" y="8" width="28" height="142" rx="14" fill="#DCE6EF"/><circle cx="300" cy="22" r="5" fill="#7FB2E5"/>`)}
+  <path d="M0 122 Q150 92 300 114 T600 106 V200 H0Z" data-c="hill" style="fill:${c.hill}"/>
+  ${sw("cul",.18,`<path d="M250 104 Q340 132 430 106" fill="none" stroke="${ink}" stroke-width="1.5"/>`+[270,295,320,345,370,395,418].map((x,k)=>`<path d="M${x} ${110+Math.sin(k/2)*3+(k>1&&k<5?8:3)}l5 9l5 -9z" fill="${["#B5523B","#3F6B73","#F3A653"][k%3]}"/>`).join(""),
+     `<rect x="304" y="30" width="80" height="36" rx="6" fill="#9CC7F0"/><rect x="314" y="40" width="44" height="5" rx="2" fill="#F9FBFC"/><rect x="314" y="50" width="30" height="5" rx="2" fill="#F9FBFC"/>`)}
+  ${houses}
+  <rect y="150" width="600" height="50" data-c="ground" style="fill:${c.ground}"/><rect y="149" width="600" height="2" data-c="edge" style="fill:${c.edge}"/>
+  ${sw("eco",.12,`<path d="M124 122h82l-7 11h-68z" fill="#B5523B"/><path d="M138 122l-3 11M152 122l-2 11M166 122v11M180 122l2 11M194 122l3 11" stroke="#F1EADB" stroke-width="3"/>${fig(214,160,"#7A4A2A")}<rect x="222" y="170" width="13" height="10" fill="#F3A653"/>`,
+     `<rect x="150" y="140" width="12" height="10" rx="2" fill="#C9D3DC"/>${drone(146,40)}`)}
+  ${sw("eco",.45,`<path d="M98 150L108 108M110 150L120 108" stroke="#7A4A2A" stroke-width="2"/><path d="M100 140h12M102 130h12M104 120h12" stroke="#7A4A2A" stroke-width="2"/>${fig(88,160)}`,"")}
+  <rect x="242" y="176" width="44" height="5" fill="#7A4A2A"/><path d="M246 181v8M282 181v8" stroke="#7A4A2A" stroke-width="3"/>
+  ${sw("cog",.45,sw("cog",.15,`<circle cx="262" cy="160" r="5" fill="${ink}"/><path d="M255 167h14v9h-14z" fill="#3F6B73"/><rect x="267" y="165" width="11" height="8" fill="#F3A653"/>`,
+     `<circle cx="262" cy="160" r="5" fill="${ink}"/><path d="M255 167h14v9h-14z" fill="#3F6B73"/><rect x="268" y="160" width="8" height="11" rx="1.5" fill="#9CC7F0"/>`),"")}
+  ${sw("soc",.45,sw("soc",.15,`${fig(324,160,"#3F6B73")}${fig(350,160,"#7A4A2A")}<path d="M330 152q7 -9 14 0" stroke="${ink}" fill="none" stroke-width="1.5"/><path d="M333 146q4 -5 8 0" stroke="${ink}" fill="none" stroke-width="1.5"/>`,
+     `${fig(316,160,"#3F6B73")}<rect x="322" y="166" width="7" height="10" rx="1.5" fill="#9CC7F0"/>${fig(364,160,"#7A4A2A")}<rect x="370" y="166" width="7" height="10" rx="1.5" fill="#9CC7F0"/>`),
+     `${fig(340,160,"#3F6B73")}<rect x="346" y="166" width="7" height="10" rx="1.5" fill="#9CC7F0"/>`)}
+  ${sw("cul",.45,`${fig(432,160)}<ellipse cx="440" cy="175" rx="7" ry="5" fill="#B5523B"/><path d="M443 172l12 -10" stroke="${ink}" stroke-width="2"/>`,"")}
+  ${sw("all",.25,fig(476,160,"#7A4A2A"),"")}${sw("all",.38,fig(504,161),"")}
+  ${sw("pol",.18,`<path d="M566 150v-6M592 150v-6" stroke="#7A4A2A" stroke-width="3"/><rect x="560" y="116" width="38" height="28" fill="#FBF7EE" stroke="${ink}" stroke-width="1.5"/><rect x="565" y="121" width="12" height="9" fill="#B5523B"/><rect x="580" y="121" width="13" height="7" fill="#3F6B73"/><rect x="566" y="133" width="26" height="3" fill="${ink}"/>`,
+     `<path d="M579 150v-6" stroke="#AAB6C1" stroke-width="3"/><rect x="560" y="116" width="38" height="28" rx="5" fill="#F9FBFC"/><circle cx="579" cy="130" r="4" fill="#9CC7F0"/>`)}
+  ${sw("pol",.45,fig(578,162),drone(540,62))}
+  ${sw("pur",.5,sw("pur",.2,boat+fig(74,160)+`<path d="M80 168l10 -8" stroke="${ink}" stroke-width="2.5"/>`,boat),"")}
+  ${sw("all",.6,"",sit(448,1))}
+  </svg>`;
+}
+
 // ---------- State and view ----------
 function fresh(profile){return {view:"intro",i:-1,picks:[],order:S.map(s=>shuffle(s.o.map((_,k)=>k))),picked:null,profile:profile||{}}}
 function shuffle(a){for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a}
@@ -488,6 +581,8 @@ function render(prev){
   CTX=ctx(st.profile);
   $("wrap").classList.toggle("wide",st.view==="tune");
   dash(prev);
+  $("street").hidden=st.view!=="play";
+  if(st.view!=="play")setDrift(driftOf([]));
   if(st.view==="intro")return intro();
   if(st.view==="profile")return profile();
   if(st.view==="tune")return tune();
@@ -530,17 +625,17 @@ function profile(){
     st.profile[b.dataset.q]=b.dataset.v;
     main.querySelectorAll(`.chip[data-q="${b.dataset.q}"]`).forEach(x=>x.setAttribute("aria-pressed",x===b));
   });
-  const begin=()=>{st.i=0;st.picked=null;st.picks=[];go("play")};
+  const begin=()=>{st.i=0;st.picked=null;st.picks=[];setDrift(driftOf([]));go("play")};
   $("start").onclick=begin;$("skip").onclick=()=>{st.profile={};begin()};
 }
 function play(){
   const sc=S[st.i],done=st.picked!==null;
   main.innerHTML=`<section class="card">
-    <div class="eyebrow">${sc.y} · decision ${st.i+1} of ${S.length}</div>
+    <div class="yr"><b>${sc.y}</b></div>
     <h2 id="q" tabindex="-1">${esc(sc.t)}</h2>
     <div class="text"><p>${F(sc.p[0])}</p><p>${F(sc.p[1])}</p></div>
     <div class="opts">${st.order[st.i].map(oi=>{const o=sc.o[oi];
-      return `<button class="opt ${done?(oi===st.picked?"chosen":"dim"):""}" data-o="${oi}" ${done?"disabled":""}><span class="l">${F(o[0])}</span><span class="h">${F(o[1])}</span></button>`}).join("")}</div>
+      return `<button class="opt ${done?(oi===st.picked?"chosen":"faded"):""}" data-o="${oi}" ${done?"disabled":""}><span class="l">${F(o[0])}</span><span class="h">${F(o[1])}</span></button>`}).join("")}</div>
     ${done?`<div class="after"><div class="eyebrow">What happened</div><p>${F(sc.o[st.picked][2])}</p>
       <button class="btn" id="next">${st.i===S.length-1?"See the world you ended in":"Next"}</button></div>`:""}
   </section>`;
@@ -548,10 +643,11 @@ function play(){
     const before=compute(st.picks);st.picked=+b.dataset.o;st.picks.push(st.picked);render(before);
     const n=$("next");if(n){n.focus({preventScroll:true});n.scrollIntoView({block:"nearest",behavior:"smooth"})}
   });
-  const n=$("next");if(n)n.onclick=()=>{st.picked=null;if(st.i>=S.length-1){go("end")}else{st.i++;render();goTop()}};
+  // The street and the page change once the player arrives in the next year, so the change happens in view.
+  const n=$("next");if(n)n.onclick=()=>{st.picked=null;if(st.i>=S.length-1){go("end")}else{st.i++;render();goTop();setTimeout(()=>setDrift(driftOf(st.picks)),350)}};
 }
-function spark(hist,br,guard){
-  const Wd=150,H=64,x0=4,x1=Wd-24,y0=6,y1=H-14;
+function spark(hist,br,guard,Wd=150,H=64,fs=9){
+  const x0=4,x1=Wd-28,y0=8,y1=H-20;
   const X=n=>x0+(x1-x0)*n/(hist.length-1),Y=v=>y1-(y1-y0)*v/100;
   const pts=hist.map((v,n)=>`${X(n).toFixed(1)},${Y(v).toFixed(1)}`).join(" ");
   const last=hist[hist.length-1];
@@ -560,12 +656,12 @@ function spark(hist,br,guard){
     <polyline class="spark-line" points="${pts}"/>
     ${br!==null?`<circle class="spark-dot" r="3.5" cx="${X(br+1)}" cy="${Y(hist[br+1])}"/>`:""}
     <circle class="spark-end" r="2.5" cx="${X(hist.length-1)}" cy="${Y(last)}"/>
-    <text class="spark-lab" x="${x1+5}" y="${Y(guard)+3}">${guard}</text>
-    <text class="spark-lab" x="${x0}" y="${H-2}">2026</text><text class="spark-lab" x="${x1}" y="${H-2}" text-anchor="end">2042</text>
+    <text class="spark-lab" font-size="${fs}" x="${x1+6}" y="${Y(guard)+fs/3}">${guard}</text>
+    <text class="spark-lab" font-size="${fs}" x="${x0}" y="${H-3}">2026</text><text class="spark-lab" font-size="${fs}" x="${x1}" y="${H-3}" text-anchor="end">2042</text>
   </svg>`;
 }
 function ending(){
-  const c=compute(st.picks);
+  const c=compute(st.picks),fin=driftOf(st.picks);
   const avg=ORDER.reduce((a,d)=>a+c.v[d],0)/ORDER.length;
   const w=WORLDS.find(w=>avg>=w.min);
   const worst=ORDER.slice().sort((a,b)=>c.v[a]-c.v[b]).slice(0,2);
@@ -585,6 +681,10 @@ function ending(){
     <div class="sec">
       <div class="eyebrow">What it didn't show</div>
       <h1 class="world" id="q" tabindex="-1">${esc(w.name)}</h1>
+      <div class="then">
+        <figure>${streetSVG(driftOf([]),"a",`Your street in 2027. ${streetLabel(0)}`)}<figcaption>2027</figcaption></figure>
+        <figure>${streetSVG(fin,"b",`Your street in 2042. ${streetLabel(fin.D)}`)}<figcaption>2042</figcaption></figure>
+      </div>
       <div class="story"><p>${esc(w.intro)}</p>${worst.map(d=>`<p class="scene">${F(SCENES[d][c.mine[d]>=0.5?1:0])}</p>`).join("")}</div>
     </div>
     <div class="sec">
@@ -594,13 +694,13 @@ function ending(){
         <div class="head"><span class="name">${DOMS[d]}</span><span class="score">${Math.round(c.v[d])} / 100</span><span class="pill t${t}">${TIER_NAMES[t]}</span></div>
         <p class="txt">${esc(TIERS[d][t])}</p>
         <div class="breach ${b===null?"ok":""}">${b===null?"Guardrail not crossed":`Guardrail crossed in ${S[b].y}, at “${esc(S[b].t)}”. Nothing on the dashboard marked it.`}</div>
-        ${spark(c.hist[d],b,W.guard)}</div>`}).join("")}</div>
+        ${spark(c.hist[d],b,W.guard,600,120,15)}</div>`}).join("")}</div>
     </div>
     <div class="sec">
       <h3>Whose choices did this</h3>
       <p>${lost<1?"Almost nothing was lost.":`About ${yp}% of the ground lost came from your decisions. The rest came from everybody else making the same kinds of decision at the same time. ${yp<40?"Holding out on your own slowed the slide but didn't stop it. The decisions that held most were the shared ones: a vote, a budget, a rule.":"No single decision was the turning point."}`}</p>
-      <div class="split" aria-hidden="true"><i class="you" style="flex:${Math.max(yours,0.001)}"></i><i class="them" style="flex:${Math.max(theirs,0.001)}"></i></div>
-      <div class="legend"><span><b style="background:var(--ink)"></b>Your decisions</span><span><b style="background:var(--line)"></b>Everyone else's</span></div>
+      <div class="crowd" role="img" aria-label="A crowd of 100 people: ${yp} stand for your decisions and ${100-yp} for everyone else's">${Array.from({length:100},(_,k)=>`<svg viewBox="0 0 10 16" class="${k<yp?"you":""}"><circle cx="5" cy="3.2" r="2.8"/><path d="M1 16v-5a4 4 0 0 1 8 0v5z"/></svg>`).join("")}</div>
+      <div class="legend"><span><b style="background:var(--ink)"></b>Your decisions</span><span><b style="background:var(--muted);opacity:.35"></b>Everyone else's</span></div>
       <p>This is the central argument of the gradual disempowerment paper. Economies, cultures and states serve people largely because they depend on people. Remove that dependence one sensible step at a time, and the reason to serve people weakens with it.</p>
     </div>
     <div class="sec">
@@ -705,6 +805,7 @@ async function checkOwner(){
 function start(d){
   if(d&&d.st&&Array.isArray(d.st.picks)&&d.st.order&&d.st.order.length===S.length&&d.st.order.every((o,n)=>o.length===S[n].o.length))st=d.st;
   render();
+  if(st.view==="play")setDrift(driftOf(st.picks.slice(0,st.picked===null?st.i:st.i+1)));
   loadWeights().then(()=>{if(st.view==="tune")render()});
   checkOwner();
 }
