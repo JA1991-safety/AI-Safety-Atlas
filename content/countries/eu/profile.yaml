@@ -294,10 +294,28 @@ culture:
 
 news:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-12
     evidence_depth: rich
     review: editor_approved
   items:
+    - id: nudification-ban-applies
+      headline: AI Act ban on nudification apps starts to apply
+      date: 2026-12-02
+      kind: development
+      summary: >-
+        From 2 December 2026, providers may not place on the EU market AI systems that generate realistic
+        intimate or sexually explicit images, video or audio of identifiable people without their consent,
+        or child sexual abuse material, unless the systems include adequate technical safeguards. The ban
+        also covers people who run or use such apps for that purpose. A summary of the Commission's press
+        release reports fines of up to €35 million or 7% of worldwide turnover, requests for information
+        under the Digital Services Act to Google Play, Apple's App Store, Google Search and Meta about
+        nudification apps on their services, and a consultation on draft guidelines open until 8 January
+        2027.
+      why_it_matters: >-
+        The bans added by the 2026 amendments now apply, and the Commission is using the Digital Services
+        Act alongside the AI Act against the same apps.
+      sources: [ec-nudification-2026, lovguiden-nudification-2026]
+      topics: [prohibited practices, deepfakes, enforcement]
     - id: paris-call
       headline: Thirteen EU member states sign the Paris Call for AI Safety and Security
       date: 2026-11-09
@@ -429,21 +447,6 @@ news:
         continue to raise.
       sources: [euronews-aild-2025, cdt-europe-bulletin-2026, etuc-letter-2025]
       topics: [liability, redress]
-    - id: mistral-funding
-      headline: Mistral AI raises €3 billion
-      date: 2026-09-08
-      kind: development
-      stream: ai
-      summary: >-
-        The round, led by Samsung Electronics with the EU-backed Scaleup Europe Fund among the
-        investors, valued Mistral at more than €21 billion. The company says it is the largest equity
-        fundraising by a European technology firm, and that most of the money will go on data centres
-        and computing capacity.
-      why_it_matters: >-
-        It expands the computing capacity of a European developer of general-purpose AI models that
-        has signed the EU's code of practice and the Paris Call.
-      sources: [euronews-mistral-2026, euronews-code-signatories-2025, elysee-paris-call-2026]
-      topics: [companies, investment, compute]
     - id: gigafactories-call
       headline: EU opens a call for up to seven AI gigafactories
       date: 2026-07-30
@@ -1444,3 +1447,22 @@ sources:
     origin: outside
     type: civil_society
     language: en
+  - id: ec-nudification-2026
+    title: AI Act ban on nudification apps starts applying
+    publisher: European Commission
+    url: https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en
+    published: 2026-12-02
+    accessed: 2026-12-12
+    origin: inside
+    type: government
+    language: en
+  - id: lovguiden-nudification-2026
+    title: "EU ban on AI nudification apps applies: Google, Apple and Meta asked to explain"
+    publisher: Lovguiden
+    url: https://www.lovguiden.dk/en/det-offentlige/europa-kommissionen-press-corner/2026-12-02-eu-ban-on-ai-nudification-apps-applies-google-apple-and-meta-asked-to-explain
+    published: 2026-12-02
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: en
+    note: Machine-generated English summary of the Commission press release MEX/26/2662, which we did not open. The details of the fines, information requests and consultation rest on this summary.
