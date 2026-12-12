@@ -19,10 +19,12 @@ reviewers: []
 summary:
   overview:
     - text: >-
-        The UAE has no standalone federal AI law. In June 2026 it announced a Federal Authority for
+        The UAE has no general AI law. A federal decree-law issued in December 2026 governs the use of AI
+        by federal government bodies only, requiring risk assessment and human review and barring AI from
+        exercising their discretionary powers. In June 2026 the UAE announced a Federal Authority for
         Artificial Intelligence and Data, reporting to the Cabinet; lawyers say it is not yet clear whether
         it will have rule-making or enforcement powers.
-      sources: [tamimi-authority-2026, morganlewis-authority-2026]
+      sources: [national-decree-2026, gulfnews-decree-2026, tamimi-authority-2026, morganlewis-authority-2026]
     - text: >-
         AI is guided by the UAE Charter for the Development and Use of AI (2024), which sets out twelve
         principles including safety, human oversight and transparency, and by the national AI strategy for
@@ -38,9 +40,10 @@ summary:
       sources: [kpmg-trust-2025]
   regulation_line:
     text: >-
-      No standalone AI law: a non-binding national AI charter, data protection law, and a new federal
-      authority for AI and data whose powers are still being defined.
-    sources: [tamimi-authority-2026, charter-pdf]
+      No general AI law: a law on AI use by federal government bodies, a non-binding national AI
+      charter, data protection law, and a new federal authority for AI and data whose powers are still
+      being defined.
+    sources: [national-decree-2026, tamimi-authority-2026, charter-pdf]
 
 facets:
   regulatory_approach: voluntary_guidance
@@ -104,7 +107,7 @@ attitudes:
 
 regulation:
   meta:
-    checked: 2026-11-22
+    checked: 2026-12-12
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
@@ -113,8 +116,23 @@ regulation:
       authority when checked; its possible powers are described from two law firm briefings. The
       announcement calls it the "Artificial Intelligence and Data Authority"; media and lawyers add
       "Federal". The San Francisco Declaration was read in full from the US State Department's release.
-      Emirate-level rules other than those of the DIFC and ADGM free zones are not covered.
+      Emirate-level rules other than those of the DIFC and ADGM free zones are not covered. The December
+      2026 decree-law on AI in federal entities is described from news reports and a law firm briefing; the
+      reports we read give no decree number or start date, and we could not open the official news agency
+      report or the text.
   items:
+    - kind: law
+      title: Federal Decree-Law on the use of AI systems by federal entities
+      date: 2026-12-08
+      status: Issued on 8 December 2026; number and start date not given in the reports we read
+      text: >-
+        Covers federal government entities, their committees and those carrying out government functions,
+        but not private companies or free zones. AI may support analysis and recommendations but may not
+        exercise discretionary powers. Entities must assess and classify risks before and during use, keep
+        human oversight proportionate to the risk, tell people when AI played a material role in a decision
+        with legal effects on them, and keep rights of objection, appeal and review. The Cabinet will issue
+        general rules and may set specific ones for sectors or entities.
+      sources: [national-decree-2026, gulfnews-decree-2026, kt-decree-2026, tamimi-decree-2026]
     - kind: institution
       title: Federal Authority for Artificial Intelligence and Data
       date: 2026-06-14
@@ -263,10 +281,26 @@ culture:
 
 news:
   meta:
-    checked: 2026-11-22
+    checked: 2026-12-12
     evidence_depth: moderate
     review: editor_approved
   items:
+    - id: federal-ai-decree-law
+      headline: UAE issues a federal decree-law on the use of AI by government bodies
+      date: 2026-12-08
+      kind: development
+      summary: >-
+        The decree-law lets federal government entities use AI to analyse information and prepare
+        recommendations, but not to exercise the discretionary powers entrusted to them. Entities must
+        assess and classify the risks of an AI system before and during its use, have AI decisions and
+        outputs reviewed by people in proportion to the risk, and tell people when AI played a material role
+        in a decision with legal effects on them, who keep their rights to object, appeal and seek review.
+        It does not apply to private companies or to free zones. The Cabinet will issue the detailed rules.
+      why_it_matters: >-
+        It is the UAE's first federal law specifically about AI, and it puts human oversight of government
+        AI into law as public services move to AI agents.
+      sources: [national-decree-2026, gulfnews-decree-2026, kt-decree-2026, tamimi-decree-2026]
+      topics: [regulation, public sector, human oversight]
     - id: san-francisco-declaration
       headline: UAE signs a declaration on safeguarding sensitive AI technology
       date: 2026-11-16
@@ -417,7 +451,7 @@ news:
 
 principles:
   meta:
-    checked: 2026-11-22
+    checked: 2026-12-12
     evidence_depth: limited
     review: editor_approved
     gaps: >-
@@ -438,9 +472,10 @@ principles:
       sources: [charter-pdf, uae-charter-page]
   intro:
     - text: >-
-        The UAE has no standalone AI law. Data protection law and free-zone rules back some principles where
-        AI uses personal data; the others rest on the Charter, guidelines and government policy.
-      sources: [tamimi-authority-2026, twobirds-tracker]
+        The UAE has no general AI law. A December 2026 decree-law backs some principles for AI used by
+        federal government bodies, and data protection law and free-zone rules back some where AI uses
+        personal data; the others rest on the Charter, guidelines and government policy.
+      sources: [national-decree-2026, tamimi-authority-2026, twobirds-tracker]
     - text: >-
         Below, each principle is shown with what it asks, how far the law backs it, the bodies and tools that
         carry it today, and evidence on how it works in practice.
@@ -474,11 +509,12 @@ principles:
           AI systems should "comply with the highest safety standards." "The country encourages modifying
           or removing systems that pose risks."
         sources: [charter-pdf]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          We found no binding duty on the safety of AI systems; there is no standalone AI law.
-        sources: [tamimi-authority-2026]
+          Since December 2026, federal government bodies must assess and classify the risks of AI systems
+          before and during use. We found no binding duty on the safety of AI systems used elsewhere.
+        sources: [national-decree-2026, tamimi-decree-2026]
       how_it_works:
         - text: >-
             The Technology Innovation Institute is building safeguards for AI agents, and a senior adviser has
@@ -539,12 +575,13 @@ principles:
           The UAE seeks "to create a clear understanding of AI and how systems operate and make
           decisions", to build trust, responsibility and accountability.
         sources: [charter-pdf]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          Transparency is set out in non-binding guidelines. We found no binding duty to disclose the use of
-          AI.
-        sources: [twobirds-tracker]
+          Since December 2026, federal government bodies must tell people when AI played a material role
+          in a decision with legal effects on them. Elsewhere, transparency is set out in non-binding
+          guidelines.
+        sources: [national-decree-2026, kt-decree-2026, twobirds-tracker]
       how_it_works:
         - text: >-
             The government has published a guide on deepfakes alongside its AI ethics guidelines.
@@ -567,9 +604,11 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          The DIFC and ADGM data protection rules give rights relating to automated decisions in those free
-          zones. Elsewhere, oversight rests on government policy.
-        sources: [twobirds-tracker]
+          Since December 2026, AI decisions and outputs in federal government bodies must be reviewed by
+          people, and AI may not exercise their discretionary powers. The DIFC and ADGM data protection
+          rules give rights relating to automated decisions in those free zones. Elsewhere, oversight rests
+          on government policy.
+        sources: [national-decree-2026, gulfnews-decree-2026, twobirds-tracker]
       how_it_works:
         - text: >-
             The minister responsible for AI says government AI agents will not make decisions on livelihoods,
@@ -704,7 +743,7 @@ principles:
 
 areas_for_improvement:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-12
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
@@ -722,9 +761,10 @@ areas_for_improvement:
       principles: [safety, accountability]
       in_place:
         text: >-
-          A Federal Authority for Artificial Intelligence and Data was announced in June 2026. There is no
-          standalone federal AI law.
-        sources: [morganlewis-authority-2026, tamimi-authority-2026]
+          A Federal Authority for Artificial Intelligence and Data was announced in June 2026. A December
+          2026 decree-law sets rules for AI used by federal government bodies; there is no general federal AI
+          law.
+        sources: [morganlewis-authority-2026, tamimi-authority-2026, national-decree-2026]
       identified:
         text: >-
           Al Tamimi notes that it is unclear whether the authority will have rule-making, supervisory or
@@ -1104,3 +1144,42 @@ sources:
     type: journalism
     language: en
     note: By Audrey Wan. A short summary.
+  - id: national-decree-2026
+    title: UAE issues new rules for AI use in federal government
+    publisher: The National
+    url: https://www.thenationalnews.com/news/uae/2026/12/08/uae-issues-new-rules-for-ai-use-in-federal-government/
+    published: 2026-12-08
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: en
+  - id: gulfnews-decree-2026
+    title: UAE issues federal decree-law regulating use of AI in government entities
+    publisher: Gulf News
+    url: https://gulfnews.com/uae/government/uae-issues-federal-decree-law-regulating-use-of-ai-in-government-entities-1.500775412
+    published: 2026-12-08
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: en
+    note: By Khitam Al Amir.
+  - id: kt-decree-2026
+    title: UAE issues law regulating use of AI systems in government entities
+    publisher: Khaleej Times
+    url: https://www.khaleejtimes.com/uae/uae-issues-law-regulating-use-of-ai-systems-in-government-entities
+    published: 2026-12-08
+    accessed: 2026-12-12
+    origin: inside
+    type: journalism
+    language: en
+    note: By Meher Dhanjal.
+  - id: tamimi-decree-2026
+    title: "UAE's New AI Government Law: What It Means for Private Businesses"
+    publisher: "Al Tamimi & Company"
+    url: https://www.tamimi.com/news/uaes-new-ai-government-law-what-it-means-for-private-businesses/
+    published: 2026-12-08
+    accessed: 2026-12-12
+    origin: inside
+    type: industry
+    language: en
+    note: Law firm analysis based on the official media report rather than the text of the decree-law.
