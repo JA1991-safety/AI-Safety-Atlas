@@ -404,10 +404,69 @@ culture:
 
 news:
   meta:
-    checked: 2026-11-18
+    checked: 2026-12-12
     evidence_depth: rich
     review: editor_approved
   items:
+    - id: aisi-best-practices
+      headline: AI Security Institute publishes draft best practices for frontier developers
+      date: 2026-12-10
+      kind: development
+      summary: >-
+        The AI Security Institute published three draft technical best practices: monitoring of high-risk
+        internal deployments, transparency on how far AI research and development is being automated, and
+        documenting risks and safeguards before high-stakes activities such as large training runs, with
+        independent review and a named senior person accountable. It describes them as documents for
+        discussion rather than final products, invites input over the coming months, and says that following
+        them would not on its own be enough to manage frontier AI risk.
+      why_it_matters: >-
+        They are the institute's first attempt to set out, in technical terms, what developers should be
+        able to show governments about risks inside their own labs.
+      sources: [aisi-best-practices-2026]
+      topics: [testing, frontier AI, standards]
+    - id: reynolds-no-ai-law
+      headline: Business Secretary says a standalone AI law could cost the UK early access to frontier models
+      date: 2026-12-06
+      kind: development
+      summary: >-
+        The Next Web reported that Jonathan Reynolds told the BBC's Sunday with Laura Kuenssberg that a new
+        law to slow or regulate frontier AI could cut Britain off from the most advanced models, and that
+        the AI Security Institute often sees such models earlier than other countries. The report quotes
+        him: "The challenge would be if you were to take a regulatory, a legal step in that regard".
+      why_it_matters: >-
+        It sets the government's position against the committee's call for a bill, three weeks after the
+        committee reported. We read a news report of the interview, not a transcript.
+      sources: [tnw-reynolds-2026]
+      topics: [regulation, AI bill, testing]
+    - id: pm-human-control
+      headline: Prime Minister says humans must remain in control of AI and sets up an AI Cabinet Committee
+      date: 2026-11-30
+      kind: development
+      summary: >-
+        At the Liaison Committee, Andy Burnham said "humans must always retain control over AI systems",
+        announced an AI Cabinet Committee that he will chair, and set out four guardrails that he wants
+        agreed internationally as a "Manchester Compact on AI" through the G20, which he first proposed in a
+        speech on 16 November. The government published a letter to the Prime Minister from the AI Security
+        Institute on the same day, and said the institute would publish draft international standards before
+        the G20 meeting in Miami.
+      why_it_matters: >-
+        It is the clearest statement yet of the government's approach to frontier AI under the new Prime
+        Minister. It relies on international agreement rather than new UK law.
+      sources: [gov-pm-control-2026, gov-aisi-letter-2026, gov-pm-banquet-2026]
+      topics: [frontier AI, international, governance]
+    - id: commons-guardrails-report
+      headline: Commons committee calls for an AI Safety and Security Bill and a statutory regulator
+      date: 2026-11-18
+      kind: development
+      summary: >-
+        The Business, Innovation, Science and Trade Committee's report, Guardrails for growth: AI safety and
+        security, recommends an AI Safety and Security Bill and a statutory regulator separate from the AI
+        Security Institute. It says that "AISI is not a regulator, and voluntary cooperation does not
+        guarantee access to new models before release".
+      why_it_matters: >-
+        It is the most direct call from Parliament so far for frontier AI safety to be put into UK law.
+      sources: [commons-guardrails-2026]
+      topics: [regulation, AI bill, parliament]
     - id: facial-recognition-bill
       headline: Government announces law on police use of facial recognition
       date: 2026-11-04
@@ -476,32 +535,6 @@ news:
         partnerships on AI safety.
       sources: [yougov-ai-companies-2026]
       topics: [public attitudes, trust]
-    - id: superintelligence-ban-letter
-      headline: Over 70 MPs and peers ask the Prime Minister to back a superintelligence ban
-      date: 2026-09-11
-      kind: development
-      summary: >-
-        A cross-party group of parliamentarians wrote to the Prime Minister supporting Alex Sobel's
-        Artificial Superintelligence Bill and asking the UK to seek an international agreement
-        during its G20 presidency. The government said it did not consider the bill's measures the
-        right approach.
-      why_it_matters: >-
-        It puts a proposed prohibition on superintelligent AI, and loss-of-control risk, on the
-        parliamentary agenda.
-      sources: [tnw-sobel-letter-2026, politicshome-sobel-2026]
-      topics: [superintelligence, legislation, parliament]
-    - id: yougov-ai-liability
-      headline: Most Britons say AI developers should be legally liable for harm
-      date: 2026-08-20
-      kind: development
-      summary: >-
-        In a YouGov survey, 61% supported stricter government regulation of AI testing, and most
-        supported making companies legally liable for damage caused by their AI systems.
-      why_it_matters: >-
-        Public views on liability and testing bear directly on how pre-deployment evaluation might be
-        governed.
-      sources: [yougov-ai-blame-2026]
-      topics: [public attitudes, liability, testing]
     - id: new-prime-minister
       headline: Andy Burnham becomes Prime Minister and brings AI into the Cabinet Office
       date: 2026-07-20
@@ -1925,3 +1958,61 @@ sources:
     origin: inside
     type: academic
     language: en
+  - id: aisi-best-practices-2026
+    title: "Towards safer frontier AI development: our first technical best practices"
+    publisher: AI Security Institute
+    url: https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices
+    published: 2026-12-10
+    accessed: 2026-12-12
+    origin: inside
+    type: government
+    language: en
+    note: Blog post introducing the three drafts. The draft documents themselves were not read.
+  - id: tnw-reynolds-2026
+    title: UK business secretary rejects AI law over access to frontier models
+    publisher: The Next Web
+    url: https://thenextweb.com/news/jonathan-reynolds-uk-ai-law-frontier-models
+    published: 2026-12-07
+    accessed: 2026-12-12
+    origin: outside
+    type: journalism
+    language: en
+    note: "By Ana Maria Constantin. Reports an interview on the BBC's Sunday with Laura Kuenssberg on 6 December 2026; we did not read the BBC's own report or a transcript."
+  - id: gov-pm-control-2026
+    title: "Prime Minister Andy Burnham: We need to draw a line in the sand - humans must remain in control of AI"
+    publisher: "Prime Minister's Office, GOV.UK"
+    url: https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai
+    published: 2026-11-30
+    accessed: 2026-12-12
+    origin: inside
+    type: government
+    language: en
+  - id: gov-aisi-letter-2026
+    title: "Letter to Prime Minister Andy Burnham from AI Security Institute: 29 November 2026"
+    publisher: "Prime Minister's Office, GOV.UK"
+    url: https://www.gov.uk/government/publications/letter-to-prime-minister-andy-burnham-from-ai-security-institute-29-november-2026
+    published: 2026-11-30
+    accessed: 2026-12-12
+    origin: inside
+    type: government
+    language: en
+    note: Publication page only; the four-page letter itself was not read.
+  - id: gov-pm-banquet-2026
+    title: "PM speech at the Lord Mayor's Banquet: 16 November 2026"
+    publisher: "Prime Minister's Office, GOV.UK"
+    url: https://www.gov.uk/government/speeches/pm-speech-at-the-lord-mayors-banquet-16-november-2026
+    published: 2026-11-16
+    accessed: 2026-12-12
+    origin: inside
+    type: government
+    language: en
+  - id: commons-guardrails-2026
+    title: "Guardrails for growth: AI safety and security (Eleventh Report of Session 2026-27, HC 689)"
+    publisher: House of Commons
+    url: https://committees.parliament.uk/publications/55827/standard/pdf
+    published: 2026-11-18
+    accessed: 2026-12-12
+    origin: inside
+    type: parliament
+    language: en
+    note: Read in part; the recommendations for a bill and a separate statutory regulator are recommendations 8, 21 and 28.
