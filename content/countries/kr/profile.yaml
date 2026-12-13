@@ -836,14 +836,17 @@ areas_for_improvement:
 
 contacts:
   meta:
-    checked: 2026-12-12
+    checked: 2026-12-13
     evidence_depth: limited
     review: draft
     gaps: >-
-      A starting list. We have added a public human rights body, a digital rights research group and
-      two Seoul National University centres from Korean-language sources. Groups that campaign rather
-      than research, such as People's Solidarity for Participatory Democracy, are covered under culture
-      instead. University groups outside Seoul and technical AI safety research groups are still
+      A starting list. We have added a public human rights body, a digital rights research group, two
+      Seoul National University centres, a KAIST research centre in Daejeon and a Korea University lab
+      working on technical AI safety. Groups that campaign rather than research, such as People's
+      Solidarity for Participatory Democracy, are covered under culture instead. Some newer groups are
+      not listed because we could not find pages of their own: KAIST's AGI Research Institute, launched
+      in September 2026 with AI safety among its research areas, and Korea University's AI Security
+      Research Institute, opened in April 2026. University groups outside Seoul and Daejeon are still
       under-represented.
   items:
     - name: Korea AI Safety Institute (AISI)
@@ -918,6 +921,26 @@ contacts:
           presentations on living with AI, including accountability for AI errors in public
           administration.
         sources: [sbs-trust-poll-ko-2026, ifs-coexistence-2026]
+    - name: Center for AI Research, KAIST (CAIR)
+      type: university
+      url: https://keai.kaist.ac.kr/
+      based: Daejeon
+      about:
+        text: >-
+          A research centre in KAIST's School of Computing, founded in 1990. Its projects include a
+          study for the Telecommunications Technology Association on a framework for evaluating the
+          safety of generative AI, and work on explainable and trustworthy AI.
+        sources: [kaist-cair-sheet]
+    - name: Trustworthy AI Lab, Korea University (TAIL)
+      type: university
+      url: https://tail.korea.ac.kr/
+      based: Seoul
+      about:
+        text: >-
+          A research group in the Department of Artificial Intelligence whose work covers AI safety,
+          including robustness, monitoring and alignment. Its stated mission is "to make recent
+          developments in AI not only powerful but also trustworthy and reliable."
+        sources: [tail-about]
     - name: Institute for Digital Rights
       type: civil_society
       url: https://idr.jinbo.net/
@@ -1416,6 +1439,25 @@ sources:
     type: academic
     language: ko
     note: Abstracts for a presentation day on 29 May 2026. Translated by us.
+  - id: kaist-cair-sheet
+    title: 연구센터 현황조사 (research centre survey), Center for AI Research
+    publisher: KAIST
+    url: https://keai.kaist.ac.kr/wp-content/uploads/2026/04/250717_CAIR.pdf
+    accessed: 2026-12-13
+    origin: inside
+    type: academic
+    language: ko
+    machine_translated: true
+    note: Undated fact sheet on the centre, listing its director, founding year and projects. English wording is our translation.
+  - id: tail-about
+    title: Trustworthy AI Lab at Korea University
+    publisher: Trustworthy AI Lab, Korea University
+    url: https://tail.korea.ac.kr/
+    accessed: 2026-12-13
+    origin: inside
+    type: academic
+    language: en
+    note: Undated lab home page.
   # Approaches elsewhere
   - id: ag-imda-2026
     title: IMDA introduces new AI testing and cybersecurity initiatives
