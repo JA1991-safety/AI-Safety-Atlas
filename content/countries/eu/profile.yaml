@@ -294,10 +294,46 @@ culture:
 
 news:
   meta:
-    checked: 2026-12-12
+    checked: 2026-12-13
     evidence_depth: rich
     review: editor_approved
   items:
+    - id: mistral-marking
+      headline: "Mistral starts marking AI-generated output as the AI Act's marking duty reaches older models"
+      date: 2026-12-02
+      kind: development
+      summary: >-
+        From 2 December, providers of generative AI systems placed on the market before 2 August 2026 must
+        mark their output in a machine-readable, detectable way, under the AI Act as amended in 2026. The
+        same day Mistral AI introduced watermarking of generated text and signed metadata for files, with a
+        public detection page. Marking is always on in its Vibe assistant but off by default in its API and
+        Studio, where customers can turn it on. Mistral says the features are "in line with current
+        regulations around the world, including but not limited to the EU AI Act".
+      why_it_matters: >-
+        It shows how one EU developer is putting the new marking duty into practice, and how much depends on
+        customers' settings.
+      sources: [mistral-marking-2026, pitch-marking-2026]
+      topics: [AI Act, transparency, watermarking]
+    - id: mistral-large-4
+      headline: Mistral releases the weights of Mistral Large 4
+      date: 2026-10-29
+      kind: development
+      stream: ai
+      summary: >-
+        The French developer released the weights of Mistral Large 4, a natively multimodal model with one
+        trillion parameters, 52 billion of them active, three weeks after a public preview. It is published
+        under Mistral's own "modified MIT license", which allows use, modification and commercial use but
+        requires a separate licence to offer the model as a hosted service. Mistral reports an average
+        refusal rate of 96.6% on malicious cyber requests and says its monitoring showed "a potential for
+        uplift to conduct real attacks", so it is adjusting its guardrails. A specialised cyber version is
+        limited to vetted partners. SiliconANGLE reports the model was trained on 3,800 Nvidia GPUs in
+        European data centres.
+      why_it_matters: >-
+        Once open weights are downloaded, the developer can no longer enforce its safeguards, so cyber
+        misuse controls matter more at this scale. Mistral signed the EU's code of practice for general-
+        purpose AI models.
+      sources: [mistral-large4-2026, siliconangle-large4-2026]
+      topics: [frontier AI, open weights, cybersecurity]
     - id: nudification-ban-applies
       headline: AI Act ban on nudification apps starts to apply
       date: 2026-12-02
@@ -1466,3 +1502,41 @@ sources:
     type: journalism
     language: en
     note: Machine-generated English summary of the Commission press release MEX/26/2662, which we did not open. The details of the fines, information requests and consultation rest on this summary.
+  - id: mistral-marking-2026
+    title: Content authenticity and detection tools for generative AI transparency
+    publisher: Mistral AI
+    url: https://mistral.ai/news/content-authenticity/
+    published: 2026-12-02
+    accessed: 2026-12-13
+    origin: inside
+    type: industry
+    language: en
+  - id: pitch-marking-2026
+    title: "AI Act from 2 December 2026: older generators must mark their output, and two new bans apply"
+    publisher: Pitch
+    url: https://pitch.law/academy/news/2026-12-ai-act-2-december-2026-marking-and-new-prohibitions
+    published: 2026-12-02
+    accessed: 2026-12-13
+    origin: inside
+    type: industry
+    language: en
+    note: Law firm briefing by Bart Lieben.
+  - id: mistral-large4-2026
+    title: Mistral Large 4 (Le Chonk) is now open weight
+    publisher: Mistral AI
+    url: https://mistral.ai/news/mistral-large-4-oss/
+    accessed: 2026-12-13
+    origin: inside
+    type: industry
+    language: en
+    note: Undated page; SiliconANGLE dates the release to 29 October 2026.
+  - id: siliconangle-large4-2026
+    title: "Mistral releases open weights for Mistral Large 4, providing sovereign control for the company's 'Le Chonk' AI model"
+    publisher: SiliconANGLE
+    url: https://siliconangle.com/2026/10/29/mistral-releases-open-weights-for-mistral-large-4
+    published: 2026-10-29
+    accessed: 2026-12-13
+    origin: outside
+    type: journalism
+    language: en
+    note: By Kyt Dotson.
