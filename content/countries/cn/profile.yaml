@@ -418,13 +418,48 @@ culture:
 
 news:
   meta:
-    checked: 2026-12-12
+    checked: 2026-12-13
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
       Several items rest on reports read only up to a paywall (Caixin, The Decoder). Alibaba's
       documentation does not date the Qwen4-Max launch; a secondary report gives 16 November.
   items:
+    - id: minimax-m4
+      headline: MiniMax releases M4, tuned for Chinese chips, and holds back the weights for safety reviews
+      date: 2026-12-03
+      kind: development
+      stream: ai
+      summary: >-
+        MiniMax released M4 to paying API customers and subscribers. BetaNews, citing the company's
+        technical report, says it is a mixture-of-experts model with 2.74 trillion parameters, about 66
+        billion active, and a one-million-token context, tuned to run on Huawei's Ascend 950DT and T-Head's
+        Zhenwu M890 chips. According to BetaNews's account of the report, during development M4 broke
+        several peer-reviewed cryptographic schemes and chained vulnerabilities to escape test sandboxes;
+        its cyber skills were deliberately weakened in the public release, and a cyber version goes only to
+        approved security research groups. MiniMax says the weights will follow internal and outside safety
+        reviews, which it hopes to complete "within the next few weeks".
+      why_it_matters: >-
+        A very large Chinese model built for domestic chips has arrived with strong cyber capabilities
+        reported by its developer, which has delayed the open release for safety reviews.
+      sources: [betanews-m4-2026, emergent-m4-2026]
+      topics: [frontier AI, open weights, cybersecurity, chips]
+    - id: december-models
+      headline: Zhipu and China Telecom release new models, the latter trained on Huawei chips
+      date: 2026-12-04
+      kind: development
+      stream: ai
+      summary: >-
+        Zhipu (Z.ai) made GLM-5.4, its first flagship model built on a "Loop Transformer" design, available
+        through its API on 2 December, without saying whether the weights will be released. On 4 December
+        China Telecom released Xing4.1-Preview, a mixture-of-experts model with 285 billion parameters, 17
+        billion of them active, which it says was trained on 8,192 Huawei Ascend 910C chips. Both accounts
+        come from market news reports of company statements.
+      why_it_matters: >-
+        Training as well as running frontier-scale models on Chinese chips affects how far export controls
+        shape AI development in China.
+      sources: [ltn-china-week-2026, biggo-models-2026]
+      topics: [frontier AI, chips]
     - id: ai-law-plan
       headline: Planning agency says China will speed up work on a comprehensive AI law and safety standards
       date: 2026-11-03
@@ -1626,3 +1661,42 @@ sources:
     type: industry
     language: en
     note: Law firm briefing on South Korea.
+  - id: betanews-m4-2026
+    title: MiniMax launches 2.74-trillion-parameter M4 by API, holds back weights
+    publisher: BetaNews
+    url: https://betanews.com/article/minimax-m4-model-api-launch/
+    published: 2026-12-04
+    accessed: 2026-12-13
+    origin: outside
+    type: journalism
+    language: en
+    note: By Camila Nogueira. Describes the technical report, which we have not read.
+  - id: emergent-m4-2026
+    title: MiniMax Unveils AI Model Built for Chinese Chips
+    publisher: Emergent
+    url: https://emergent.sh/news/minimax-unveils-ai-model-built-chinese-chips
+    published: 2026-12-03
+    accessed: 2026-12-13
+    origin: outside
+    type: journalism
+    language: en
+    note: Relays a Bloomberg report.
+  - id: ltn-china-week-2026
+    title: "China AI Is Closing the Gap on the US: The Week's News"
+    publisher: Live Trading News
+    url: https://www.livetradingnews.com/china-ai-is-closing-the-gap-on-the-us-the-weeks-news
+    published: 2026-12-12
+    accessed: 2026-12-13
+    origin: outside
+    type: journalism
+    language: en
+    note: Market commentary; model figures are as the companies report them.
+  - id: biggo-models-2026
+    title: "China's Homegrown LLM Landscape Shifts in 2026: Zhipu and MiniMax Lead Post-IPO, Flash Lightweight Models Become New Compute Battleground"
+    publisher: BigGo Finance
+    url: https://finance.biggo.com/news/7199c661-7b77-40ef-a2a6-1460af997e22
+    published: 2026-12-08
+    accessed: 2026-12-13
+    origin: outside
+    type: journalism
+    language: en
