@@ -476,7 +476,7 @@ body::before {
 
 /* Collapsed registers on country pages (the script adds these classes and the button, so they live here, not in scoped styles). */
 .is-collapsed > .is-extra {
-  display: none;
+  display: none !important; /* must beat each list's own scoped display rule */
 }
 .show-more {
   justify-self: start;
