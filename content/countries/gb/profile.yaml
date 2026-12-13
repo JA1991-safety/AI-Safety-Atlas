@@ -404,10 +404,27 @@ culture:
 
 news:
   meta:
-    checked: 2026-12-12
+    checked: 2026-12-13
     evidence_depth: rich
     review: editor_approved
   items:
+    - id: chatbot-consultation
+      headline: Government consults on bringing all AI chatbots under the Online Safety Act
+      date: 2026-12-08
+      kind: development
+      summary: >-
+        The Department for Culture, Media and Sport's consultation proposes the first use of a power added
+        to the Online Safety Act in 2026 to cover AI chatbots that currently fall outside it, such as those
+        that do not search the internet or let users share content. Services that generate text, speech,
+        images, video, audio or code would be covered, including those that take actions. Providers would
+        have to assess and reduce the risk of users generating or encountering illegal content, but "would
+        not be expected to prevent every single harmful output". The consultation closes on 26 January 2027,
+        and regulations are planned for next year.
+      why_it_matters: >-
+        It would put duties on chatbot providers through existing online safety law rather than an AI-
+        specific law. The foreword says: "This is a consultation on how we will close these gaps, not if."
+      sources: [dcms-chatbots-2026, lewissilkin-chatbots-2026]
+      topics: [online safety, chatbots, regulation]
     - id: aisi-best-practices
       headline: AI Security Institute publishes draft best practices for frontier developers
       date: 2026-12-10
@@ -436,7 +453,7 @@ news:
       why_it_matters: >-
         It sets the government's position against the committee's call for a bill, three weeks after the
         committee reported. We read a news report of the interview, not a transcript.
-      sources: [tnw-reynolds-2026]
+      sources: [tnw-reynolds-2026, techtimes-reynolds-2026]
       topics: [regulation, AI bill, testing]
     - id: pm-human-control
       headline: Prime Minister says humans must remain in control of AI and sets up an AI Cabinet Committee
@@ -448,7 +465,9 @@ news:
         agreed internationally as a "Manchester Compact on AI" through the G20, which he first proposed in a
         speech on 16 November. The government published a letter to the Prime Minister from the AI Security
         Institute on the same day, and said the institute would publish draft international standards before
-        the G20 meeting in Miami.
+        the G20 meeting in Miami. The institute's letter warns that AI companies are using AI to build
+        their next models, and that for current safety techniques "There is no reliable evidence they will
+        be adequate for substantially more capable systems."
       why_it_matters: >-
         It is the clearest statement yet of the government's approach to frontier AI under the new Prime
         Minister. It relies on international agreement rather than new UK law.
@@ -1996,7 +2015,7 @@ sources:
     origin: inside
     type: government
     language: en
-    note: Publication page only; the four-page letter itself was not read.
+    note: Signed by Henry de Zoete and Nate Burnikell. The letter notes that several of the figures it cites are reported by AI companies and have not been audited.
   - id: gov-pm-banquet-2026
     title: "PM speech at the Lord Mayor's Banquet: 16 November 2026"
     publisher: "Prime Minister's Office, GOV.UK"
@@ -2016,3 +2035,33 @@ sources:
     type: parliament
     language: en
     note: Read in part; the recommendations for a bill and a separate statutory regulator are recommendations 8, 21 and 28.
+  - id: dcms-chatbots-2026
+    title: "AI Chatbots: Closing gaps and updating the Online Safety Act's Illegal Content Duties (CP 1706)"
+    publisher: Department for Culture, Media and Sport
+    url: https://assets.publishing.service.gov.uk/media/6b16e8984a06f5749bebde33/E03725333_CP_1706_AI_Chatbots_Accessible.pdf
+    published: 2026-12-08
+    accessed: 2026-12-13
+    origin: inside
+    type: government
+    language: en
+    note: Read to about page 18; later chapters on exemptions and duties are described from the Lewis Silkin summary.
+  - id: lewissilkin-chatbots-2026
+    title: UK government consults on regulating AI chatbots
+    publisher: Lewis Silkin
+    url: https://www.lewissilkin.com/insights/2026/12/10/uk-government-consults-on-regulating-ai-chatbots-102oeh5
+    published: 2026-12-10
+    accessed: 2026-12-13
+    origin: inside
+    type: industry
+    language: en
+    note: By Lee Ramsay and Helen Hart.
+  - id: techtimes-reynolds-2026
+    title: UK Minister Says AI Law Could Cost Model Access; White House Request Restricted Testers Anyway
+    publisher: Tech Times
+    url: https://www.techtimes.com/articles/332293/20261207/uk-minister-says-ai-law-could-cost-model-access-white-house-request-restricted-testers-anyway.htm
+    published: 2026-12-07
+    accessed: 2026-12-13
+    origin: outside
+    type: journalism
+    language: en
+    note: "By Devin Culbertson. Confirms the BBC interview of 6 December and links ITV's report of it."
