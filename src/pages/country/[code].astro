@@ -414,16 +414,16 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
   })();
 </script>
 <script is:inline>
-  // Long registers start collapsed; the button reveals the rest. Without scripts every item shows.
+  // Long registers start fully collapsed; one button shows the whole list. data-collapse is the
+  // length a list may reach before it collapses. Without scripts every item shows.
   // A link to a hidden item (a citation, a #news- link) opens its list first.
   (function () {
     var lists = document.querySelectorAll('[data-collapse]');
     lists.forEach(function (ol) {
-      var keep = Number(ol.getAttribute('data-collapse'));
       var items = ol.children;
-      var extra = items.length - keep;
-      if (extra < 2) return; // not worth hiding a single item
-      for (var i = keep; i < items.length; i++) items[i].classList.add('is-extra');
+      var total = items.length;
+      if (total < Number(ol.getAttribute('data-collapse')) + 2) return; // short lists stay open
+      for (var i = 0; i < total; i++) items[i].classList.add('is-extra');
       ol.classList.add('is-collapsed');
       var btn = document.createElement('button');
       btn.type = 'button';
@@ -431,7 +431,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
       btn.setAttribute('aria-expanded', 'false');
       var noun = ol.getAttribute('data-noun') || 'items';
       var label = function () {
-        btn.textContent = ol.classList.contains('is-collapsed') ? 'Show ' + extra + ' more ' + noun : 'Show fewer ' + noun;
+        btn.textContent = ol.classList.contains('is-collapsed') ? 'Show all ' + total + ' ' + noun : 'Hide ' + noun;
       };
       label();
       btn.addEventListener('click', function () {
@@ -440,8 +440,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
         btn.setAttribute('aria-expanded', String(opening));
         label();
         if (opening) {
-          var first = items[keep];
-          var target = first && first.querySelector('a, h3, h4');
+          var first = items[0];
           if (first) { first.setAttribute('tabindex', '-1'); first.focus({ preventScroll: true }); }
         } else {
           ol.scrollIntoView({ block: 'start' });
