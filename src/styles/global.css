@@ -473,3 +473,27 @@ body::before {
   color: var(--ink-2);
   white-space: nowrap;
 }
+
+/* Collapsed registers on country pages (the script adds these classes and the button, so they live here, not in scoped styles). */
+.is-collapsed > .is-extra {
+  display: none;
+}
+.show-more {
+  justify-self: start;
+  font: inherit;
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  color: var(--covered);
+  background: none;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.show-more:hover {
+  border-color: var(--covered);
+}
