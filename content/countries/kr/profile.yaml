@@ -521,43 +521,46 @@ news:
 
 principles:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-13
     evidence_depth: moderate
     review: draft
     gaps: >-
-      The principles are described from news reports and a company blog; we did not read the
-      government's own text. The Korea Times describes safety and reliability together, and one source
-      calls reliability "trustworthiness". How general anti-discrimination law applies to AI is not
-      covered in this draft.
+      Quotations from the principles are our translation of the Korean text published by the
+      government; the official English version was not read. How general anti-discrimination law
+      applies to AI is not covered in this draft.
   framework:
     name: the seven national AI ethics principles
     nav: Seven principles
     basis: own
     about:
       text: >-
-        The Ministry of Science and ICT announced seven national AI ethics principles in August 2026,
-        built on three core values: human dignity, the common good and the sustainability of humanity.
-        They revise the national AI ethics standards of December 2020, which had three principles and
-        ten core requirements. The ministry describes them as nonbinding.
-      sources: [koreatimes-ethics-2026, pebblous-ethics-2026, asiae-ethics-2020]
+        The government adopted the Korea AI Ethics Principles on 21 August 2026 under Article 27 of
+        the AI Basic Act, and the Ministry of Science and ICT announced them on 24 August. They set
+        three core values, human dignity, the common good of society and the sustainability of
+        humankind, and seven principles that "all AI-related actors should voluntarily practise"
+        across the AI life cycle. They build on the national AI ethics standards of December 2020.
+        The text describes them as "a non-binding self-regulatory norm that does not replace laws".
+      sources: [kisdi-principles-2026, koreakr-principles-2026, asiae-ethics-2020]
   intro:
     - text: >-
         South Korea's AI Basic Act sets binding duties for high-impact and generative AI, with fines
         suspended during a guidance period of at least one year. The ethics principles apply to everyone
         involved with AI and carry no penalties.
-      sources: [cooley-korea-2026, asiae-labelling-2026, koreatimes-ethics-2026]
+      sources: [cooley-korea-2026, asiae-labelling-2026, kisdi-principles-2026]
     - text: >-
         Below, each principle is shown with what it asks, how far the law backs it, the bodies and tools
         that carry it today, and evidence on how it works in practice.
-      sources: [koreatimes-ethics-2026]
+      sources: [kisdi-principles-2026]
   items:
     - key: human-centred
       name: Human-Centeredness
       short: Human-centred
       asks:
         text: >-
-          "AI should support human judgment and decision-making rather than replace it."
-        sources: [koreatimes-ethics-2026]
+          AI actors should develop and use AI "in a direction that supports human judgment and
+          choice", set the scope of its role and, "where necessary, strive to allow humans to
+          intervene in AI's operation", and "guard against excessive human dependence on AI".
+        sources: [kisdi-principles-2026]
       footing: partly_binding
       footing_note:
         text: >-
@@ -576,9 +579,11 @@ principles:
       short: Privacy
       asks:
         text: >-
-          Calls for "personal information to be processed only for specified purposes and within the
-          necessary scope."
-        sources: [koreatimes-ethics-2026]
+          AI should not be used "to infringe on others' privacy, such as through unjust
+          surveillance". Personal information should be processed "only for the set purpose and to
+          the extent necessary", with protective measures, and people's right to decide about their
+          own information respected.
+        sources: [kisdi-principles-2026]
       footing: partly_binding
       footing_note:
         text: >-
@@ -608,8 +613,11 @@ principles:
       short: Fairness
       asks:
         text: >-
-          Sets standards for "fair treatment and participation in the development and use of AI."
-        sources: [koreatimes-ethics-2026]
+          AI actors should "strive to prevent bias so that no particular individual or group suffers
+          unjust discrimination", help everyone, "including socially vulnerable people", to use AI
+          and share its benefits, and recognise every stakeholder's right to take part in
+          discussions about AI.
+        sources: [kisdi-principles-2026]
       footing: guidance_only
       footing_note:
         text: >-
@@ -628,8 +636,11 @@ principles:
       short: Accountability
       asks:
         text: >-
-          Calls for "responsibilities to be clearly assigned among AI-related actors."
-        sources: [koreatimes-ethics-2026]
+          AI actors should know and fulfil their roles across the AI life cycle. "When problems
+          arise, AI actors clarify where responsibility lies and ensure that effective redress for
+          harm is provided." Actors with "substantial AI capabilities and resources" should "fulfil
+          responsibilities commensurate with that influence".
+        sources: [kisdi-principles-2026]
       footing: partly_binding
       footing_note:
         text: >-
@@ -649,9 +660,11 @@ principles:
       short: Safety
       asks:
         text: >-
-          The Korea Times describes safety and reliability together, as calling for "risk management and
-          performance standards appropriate to each system's purpose".
-        sources: [koreatimes-ethics-2026]
+          AI should be designed and used so that it does not harm "people's life, body or mental
+          health" or property. AI actors should "put in place safety measures matched to AI's level
+          of risk and prepare for misuse, abuse or external attacks", and watch for uses that could
+          "distort public opinion formation and social decision-making".
+        sources: [kisdi-principles-2026]
       footing: partly_binding
       footing_note:
         text: >-
@@ -674,9 +687,11 @@ principles:
       short: Reliability
       asks:
         text: >-
-          Described with safety, as calling for performance standards appropriate to each AI system's
-          purpose.
-        sources: [koreatimes-ethics-2026]
+          AI actors should set "the minimum performance standard required" for the system's purpose
+          and context, keep it stable under the intended conditions, make sure AI "operates within
+          its intended purpose and its permitted scope of authority", and keep checking its
+          performance while it is in use.
+        sources: [kisdi-principles-2026]
       footing: guidance_only
       footing_note:
         text: >-
@@ -695,9 +710,10 @@ principles:
       short: Transparency
       asks:
         text: >-
-          Calls for "information about AI use, its limitations and decision-making criteria to be
-          provided", especially when AI affects people's rights or opportunities.
-        sources: [koreatimes-ethics-2026]
+          AI actors should tell stakeholders, in an easily understood way, "the fact that AI was
+          used, and its level of use and its limitations", and "strive to sufficiently share and
+          understand AI's decision criteria and risk levels".
+        sources: [kisdi-principles-2026]
       footing: partly_binding
       footing_note:
         text: >-
@@ -1440,3 +1456,25 @@ sources:
     type: journalism
     language: en
     note: By Mark Rutherford. The meeting schedule rests on a single Digital Daily report; the outcome of the meeting was not reported.
+  - id: kisdi-principles-2026
+    title: "AI 윤리원칙 (Korea AI Ethics Principles: core values and principles)"
+    publisher: Ministry of Science and ICT and KISDI, AI Ethics Communication Channel
+    url: https://ai.kisdi.re.kr/aieth/main/contents.do?menuNo=400058
+    published: 2026-08-21
+    accessed: 2026-12-13
+    origin: inside
+    type: government
+    language: ko
+    machine_translated: true
+    note: "The government's own text of the principles, adopted jointly by ministries. English quotations are our translation."
+  - id: koreakr-principles-2026
+    title: "정부, 'AI 윤리원칙' 제정…인간 존엄성 등 3대 가치·7대 원칙 담아"
+    publisher: Korea.kr (Korea Policy Briefing)
+    url: https://www.korea.kr/news/policyNewsView.do?newsId=148970529
+    published: 2026-08-24
+    accessed: 2026-12-13
+    origin: inside
+    type: government
+    language: ko
+    machine_translated: true
+    note: The government's announcement, issued by the Ministry of Science and ICT with KISDI.
