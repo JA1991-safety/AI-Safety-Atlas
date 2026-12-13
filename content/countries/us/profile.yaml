@@ -435,10 +435,43 @@ culture:
 
 news:
   meta:
-    checked: 2026-12-12
+    checked: 2026-12-13
     evidence_depth: rich
     review: editor_approved
   items:
+    - id: california-blueprint
+      headline: California publishes proposals for stronger frontier AI oversight, including emergency shutdown
+      date: 2026-11-18
+      kind: development
+      summary: >-
+        The governor's office released AI Safety in 2026 and Beyond, with 11 recommendations to build on the
+        state's 2025 frontier AI law. According to a summary by the law firm Akin Gump, they include
+        licensed independent verification organisations, state power to order corrective action, including
+        pausing development or deployment, wider reporting of near misses, cutting the deadline for
+        reporting most incidents from 15 days to 48 hours, a power to cap AI systems improving themselves,
+        and state authority to order an emergency shutdown. The report is a proposal to the legislature, not
+        law.
+      why_it_matters: >-
+        It sets out the most detailed state plan yet for powers over frontier AI developers, and it is the
+        basis for the governor's December order.
+      sources: [akingump-blueprint-2026]
+      topics: [frontier AI, state law, emergency powers]
+    - id: california-kill-switch-order
+      headline: "California's governor orders recommendations on a \"kill switch\" for frontier models"
+      date: 2026-09-18
+      kind: development
+      summary: >-
+        Executive Order N-9-26 asked the Government Operations Agency, with the Office of Emergency
+        Services, to recommend by 16 November 2026 whether to amend state AI safety law to require
+        independent verification organisations embedded in frontier labs, independent checks of safety
+        frameworks and risk assessments, a "kill switch" for frontier models, and reporting of loss-of-
+        control incidents. It also set 2027 deadlines for rules on certifying independent verification
+        organisations.
+      why_it_matters: >-
+        It revived the idea of a shutdown requirement that the governor vetoed in 2024, and it led to the
+        November proposals.
+      sources: [ca-eo-n-9-26, calmatters-eo-2026]
+      topics: [frontier AI, state law, testing]
     - id: newsom-shutdown-order
       headline: "California's governor orders agencies to prepare for emergency shutdown powers over AI"
       date: 2026-12-11
@@ -1962,3 +1995,32 @@ sources:
     type: journalism
     language: en
     note: "By Cara Brown McCormick. Paraphrases the order; the governor's office page could not be opened when we checked."
+  - id: akingump-blueprint-2026
+    title: "California Releases Blueprint to Mitigate So-Called \"Catastrophic Consequences\" of Frontier AI Development"
+    publisher: "Akin Gump Strauss Hauer & Feld"
+    url: https://www.akingump.com/en/insights/alerts/california-releases-blueprint-to-mitigate-so-called-catastrophic-consequences-of-frontier-ai-development
+    published: 2026-12-02
+    accessed: 2026-12-13
+    origin: inside
+    type: industry
+    language: en
+    note: "Law firm alert summarising the governor's office report of 18 November 2026, which we did not open."
+  - id: ca-eo-n-9-26
+    title: Executive Order N-9-26
+    publisher: Office of the Governor of California
+    url: https://www.gov.ca.gov/wp-content/uploads/2026/09/FINAL-N-9-26-AI-EO-9.18.26-SIGNED.pdf
+    published: 2026-09-18
+    accessed: 2026-12-13
+    origin: inside
+    type: government
+    language: en
+  - id: calmatters-eo-2026
+    title: Newsom orders California agencies to develop new AI safety plans after rejecting tougher law
+    publisher: CalMatters
+    url: https://calmatters.org/politics/2026/09/ai-rules-newsom-state-directive
+    published: 2026-09-18
+    accessed: 2026-12-13
+    origin: inside
+    type: journalism
+    language: en
+    note: By Jeanne Kuang.
