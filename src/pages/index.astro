@@ -48,8 +48,8 @@ const lenses = [
     field: 'status',
     categories: [
       { value: 'published', label: 'Profile published', color: '--cat-1' },
-      { value: 'draft', label: 'Draft profile', color: '--covered-soft' },
-      { value: 'pending', label: 'Pilot area, in preparation', color: '--pending' },
+      { value: 'draft', label: 'Draft profile', color: '--map-draft' },
+      { value: 'pending', label: 'Pilot area, in preparation', color: '--map-pending' },
     ],
   },
   {
@@ -141,7 +141,7 @@ const drafted = areas.filter((a) => profiles[a.code]).length;
           <input
             id="search-input"
             type="search"
-            placeholder="Search countries or topics, e.g. institute, copyright"
+            placeholder="Search countries or topics, e.g. regulation, institute"
             autocomplete="off"
             aria-controls="search-results"
             aria-expanded="false"
@@ -193,7 +193,7 @@ const drafted = areas.filter((a) => profiles[a.code]).length;
         <article class="card" data-area="__other" hidden aria-labelledby="card-other">
           <header class="card-head">
             <p class="label">Not yet covered</p>
-            <h2 id="card-other">Area</h2>
+            <h2 id="card-other" tabindex="-1">Area</h2>
             <p class="card-status"><span class="pill pill-pending">Not in the pilot</span></p>
           </header>
           <div class="card-body">
@@ -519,9 +519,35 @@ const drafted = areas.filter((a) => profiles[a.code]).length;
   .card-head {
     display: grid;
     gap: 4px;
+    /* the site's amber for "current", as on the active menu tab, so the selected card stands out */
+    border-left: 3px solid var(--select);
+    padding-left: 12px;
   }
   .card-head h2 {
     font-size: var(--step-3);
+  }
+  /* focus moves to the name on selection for screen readers; the amber rule is the visible marker */
+  .card-head h2:focus {
+    outline: none;
+  }
+  /* a selected card rises into place, so it is clear the tap worked */
+  .card.arrive {
+    animation: card-arrive 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+  @keyframes card-arrive {
+    from {
+      opacity: 0;
+      transform: translateY(32px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .card.arrive {
+      animation: none;
+    }
   }
   .card-status {
     display: flex;
@@ -674,6 +700,49 @@ const drafted = areas.filter((a) => profiles[a.code]).length;
     }
     .legend {
       bottom: 30px;
+    }
+    /* A selected area's summary pulls up over the map as a sheet, so it always comes on screen. */
+    body.sheet-open .panel {
+      position: fixed;
+      inset: auto 0 0 0;
+      z-index: 30;
+      max-height: 56dvh;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding-top: 10px;
+      padding-bottom: calc(32px + env(safe-area-inset-bottom, 0px));
+      border-top: 1px solid var(--rule);
+      border-radius: 16px 16px 0 0;
+      box-shadow: 0 -12px 32px rgb(0 0 0 / 0.18);
+      animation: sheet-up 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    }
+    body.sheet-open .panel::before {
+      content: '';
+      justify-self: center;
+      width: 40px;
+      height: 4px;
+      border-radius: 2px;
+      background: var(--rule);
+    }
+    body.sheet-open .panel-footer,
+    body.sheet-open .plate-tools,
+    body.sheet-open .legend {
+      display: none;
+    }
+  }
+  @keyframes sheet-up {
+    from {
+      transform: translateY(40%);
+      opacity: 0.4;
+    }
+    to {
+      transform: none;
+      opacity: 1;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    body.sheet-open .panel {
+      animation: none;
     }
   }
   @media (max-width: 520px) {

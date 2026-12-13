@@ -13,6 +13,7 @@ const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const token = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 
 let map;
+const sheetOpen = () => document.body.classList.contains('sheet-open') && matchMedia('(max-width: 860px)').matches;
 let lens = data.lenses[0];
 let selected = null;
 const shapeNames = {}; // map id -> Natural Earth name, for areas not yet covered
@@ -29,7 +30,7 @@ function fillExpression() {
   for (const a of data.areas) {
     const value = categoryFor(a, lens);
     const cat = lens.categories.find((c) => c.value === value);
-    pairs.push(a.code, cat ? token(cat.color) : token('--pending'));
+    pairs.push(a.code, cat ? token(cat.color) : token('--map-pending'));
   }
   return ['match', ['get', 'area'], ...pairs, token('--land')];
 }
@@ -47,14 +48,14 @@ function renderLegend() {
         `<div class="legend-row"><span class="swatch" style="background:var(${c.color})"></span><span>${c.label}</span></div>`
     );
   if (lens.field !== 'status' && counts.__none)
-    rows.push(`<div class="legend-row"><span class="swatch" style="background:var(--pending)"></span><span>Pilot area, not yet researched</span></div>`);
+    rows.push(`<div class="legend-row"><span class="swatch" style="background:var(--map-pending)"></span><span>Pilot area, not yet researched</span></div>`);
   rows.push(`<div class="legend-row"><span class="swatch" style="background:var(--land)"></span><span>Not in the pilot</span></div>`);
   $('#legend').innerHTML = rows.join('');
 }
 
 function renderGroups() {
   $('#lens-question').textContent = lens.question;
-  const groups = [...lens.categories.map((c) => ({ ...c, items: [] })), { value: '__none', label: 'Not yet researched', color: '--pending', items: [] }];
+  const groups = [...lens.categories.map((c) => ({ ...c, items: [] })), { value: '__none', label: 'Not yet researched', color: '--map-pending', items: [] }];
   for (const a of data.areas) {
     const v = categoryFor(a, lens) ?? '__none';
     (groups.find((g) => g.value === v) ?? groups.at(-1)).items.push(a);
@@ -79,7 +80,10 @@ function applyLens(id) {
   $('#lens-select').value = lens.id;
   renderLegend();
   renderGroups();
-  if (map?.isStyleLoaded()) map.setPaintProperty('land', 'fill-color', fillExpression());
+  if (map?.isStyleLoaded()) {
+    map.setPaintProperty('land', 'fill-color', fillExpression());
+    map.setPaintProperty('markers', 'circle-color', fillExpression());
+  }
 }
 
 /* ---------- selecting an area ---------- */
@@ -88,8 +92,12 @@ function showCard(code, otherName) {
   document.querySelectorAll('.card').forEach((c) => (c.hidden = true));
   $('#intro').hidden = !!code;
   $('#back-button').hidden = !code;
+  // On narrow screens the panel becomes a sheet that pulls up over the map (see index.astro), so the
+  // summary comes on screen wherever the reader was, without relying on the page scrolling.
+  document.body.classList.toggle('sheet-open', !!code);
   if (!code) return;
-  const card = document.querySelector(`.card[data-area="${code}"]`);
+  // '__other' has a card of its own, but it needs the clicked area's name filled in first.
+  const card = code !== '__other' && document.querySelector(`.card[data-area="${code}"]`);
   if (card) {
     card.hidden = false;
   } else {
@@ -98,10 +106,13 @@ function showCard(code, otherName) {
     other.querySelector('#other-suggest').href = `https://github.com/JA1991-safety/AI-Safety-Atlas/issues/new?template=suggest-source.yml&title=${encodeURIComponent(`Suggest an area: ${otherName}`)}`;
     other.hidden = false;
   }
-  const panel = $('#panel');
-  panel.scrollTop = 0;
-  // On narrow screens the panel sits below the map, so bring it into view.
-  if (matchMedia('(max-width: 860px)').matches) panel.scrollIntoView({ block: 'start', behavior: reduceMotion ? 'auto' : 'smooth' });
+  const shown = card || document.querySelector('.card[data-area="__other"]');
+  $('#panel').scrollTop = 0;
+  // Replay the arrival animation, so every selection is visibly acknowledged, and move focus to the name.
+  shown.classList.remove('arrive');
+  void shown.offsetWidth;
+  shown.classList.add('arrive');
+  shown.querySelector('h2')?.focus({ preventScroll: true });
 }
 
 function select(code, { fly = true, otherName = '', updateHash = true } = {}) {
@@ -163,7 +174,12 @@ function flyTo(code) {
     const span = Math.max(box[2] - box[0], (box[3] - box[1]) * 1.4);
     view = { center: [(box[0] + box[2]) / 2, (box[1] + box[3]) / 2], zoom: Math.max(1.6, Math.min(3.2, Math.log2(360 / span) - 1.5)) };
   }
-  const opts = { center: view.center, zoom: view.zoom };
+  // Keep the area in the part of the map that the sheet does not cover on narrow screens.
+  // offsetHeight ignores the sheet's rise-in transform; zooming out by the share left visible keeps the area in frame.
+  const globe = $('#globe').getBoundingClientRect();
+  const bottom = sheetOpen() ? Math.max(0, globe.bottom - (innerHeight - $('#panel').offsetHeight)) : 0;
+  const zoom = view.zoom - (bottom ? Math.log2(globe.height / Math.max(globe.height - bottom, 80)) : 0);
+  const opts = { center: view.center, zoom, padding: { top: 0, left: 0, right: 0, bottom } };
   if (reduceMotion) map.jumpTo(opts);
   else map.flyTo({ ...opts, duration: 1400, essential: true });
 }
@@ -200,7 +216,7 @@ async function initMap() {
       layers: [
         { id: 'sea', type: 'background', paint: { 'background-color': token('--sea') } },
         { id: 'land', type: 'fill', source: 'countries', paint: { 'fill-color': fillExpression() } },
-        { id: 'borders', type: 'line', source: 'countries', paint: { 'line-color': token('--land-edge'), 'line-width': 0.6 } },
+        { id: 'borders', type: 'line', source: 'countries', paint: { 'line-color': token('--land-edge'), 'line-width': 0.7 } },
         {
           id: 'hover',
           type: 'line',
@@ -213,29 +229,29 @@ async function initMap() {
           type: 'fill',
           source: 'countries',
           filter: ['==', ['get', 'area'], '__none'],
-          paint: { 'fill-color': token('--select'), 'fill-opacity': 0.35 },
+          paint: { 'fill-color': token('--map-select'), 'fill-opacity': 0.12 },
         },
         {
           id: 'selected',
           type: 'line',
           source: 'countries',
           filter: ['==', ['get', 'area'], '__none'],
-          paint: { 'line-color': token('--select'), 'line-width': 2 },
+          paint: { 'line-color': token('--map-select'), 'line-width': 2.2 },
         },
         {
           id: 'selected-other',
           type: 'line',
           source: 'countries',
           filter: ['==', ['get', 'iso'], '__none'],
-          paint: { 'line-color': token('--select'), 'line-width': 1.6 },
+          paint: { 'line-color': token('--map-select'), 'line-width': 1.8 },
         },
         {
           id: 'markers',
           type: 'circle',
           source: 'markers',
           paint: {
-            'circle-radius': 5,
-            'circle-color': token('--covered'),
+            'circle-radius': 5.5,
+            'circle-color': fillExpression(),
             'circle-stroke-color': token('--paper'),
             'circle-stroke-width': 1.5,
           },
@@ -290,10 +306,10 @@ async function initMap() {
     map.setPaintProperty('land', 'fill-color', fillExpression());
     map.setPaintProperty('borders', 'line-color', token('--land-edge'));
     map.setPaintProperty('hover', 'line-color', token('--ink'));
-    map.setPaintProperty('selected', 'line-color', token('--select'));
-    map.setPaintProperty('selected-fill', 'fill-color', token('--select'));
-    map.setPaintProperty('selected-other', 'line-color', token('--select'));
-    map.setPaintProperty('markers', 'circle-color', token('--covered'));
+    map.setPaintProperty('selected', 'line-color', token('--map-select'));
+    map.setPaintProperty('selected-fill', 'fill-color', token('--map-select'));
+    map.setPaintProperty('selected-other', 'line-color', token('--map-select'));
+    map.setPaintProperty('markers', 'circle-color', fillExpression());
     map.setPaintProperty('markers', 'circle-stroke-color', token('--paper'));
   };
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', recolour);
@@ -374,6 +390,9 @@ document.addEventListener('click', (e) => {
   if (!e.target.closest('.search')) $('#search-results').hidden = true;
 });
 $('#back-button').addEventListener('click', () => select(null, { fly: false }));
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && sheetOpen() && e.target.id !== 'search-input') select(null, { fly: false });
+});
 $('#lens-select').addEventListener('change', (e) => {
   applyLens(e.target.value);
   select(null, { fly: false });

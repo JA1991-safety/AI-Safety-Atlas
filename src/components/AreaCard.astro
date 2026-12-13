@@ -26,7 +26,7 @@ const suggestUrl = `${SITE.repo}/issues/new?template=suggest-source.yml&title=${
 <article class="card" data-area={area.code} hidden aria-labelledby={`card-${area.code}`}>
   <header class="card-head">
     <p class="label">{area.region}</p>
-    <h2 id={`card-${area.code}`}>{area.name}</h2>
+    <h2 id={`card-${area.code}`} tabindex="-1">{area.name}</h2>
     <p class="card-status">
       {p && !p.editor_approved && <span class="pill pill-draft">Draft</span>}
       {p && p.editor_approved && <span class="pill">Reviewed</span>}
