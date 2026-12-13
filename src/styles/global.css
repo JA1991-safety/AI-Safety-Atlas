@@ -9,7 +9,7 @@
   --space: #eef2f2;
   --ink: #15212a;
   --ink-2: #47555f;
-  --ink-3: #6d7b84;
+  --ink-3: #5b6870; /* 4.9:1 or better on both paper colours (WCAG AA) */
   --rule: #cfd8db;
   --sea: #c9e0ee;
   --land: #f2efe8;
@@ -265,6 +265,32 @@ body::before {
   border-bottom-color: var(--select);
 }
 
+.nav-short {
+  display: none;
+}
+@media (max-width: 600px) {
+  /* one line on phones: drop the strapline and shorten the second link */
+  .masthead-inner {
+    flex-wrap: nowrap;
+    padding-block: 8px;
+  }
+  .wordmark-sub,
+  .nav-long,
+  .ribbon-more {
+    display: none;
+  }
+  .nav-short {
+    display: inline;
+  }
+  .wordmark-name {
+    font-size: 1.25rem;
+    white-space: nowrap;
+  }
+  .masthead nav {
+    gap: 14px;
+    flex-wrap: nowrap;
+  }
+}
 .preview-ribbon {
   background: var(--draft-bg);
   color: var(--draft-ink);
@@ -349,6 +375,9 @@ body::before {
 }
 .cite a {
   text-decoration: none;
+  /* a larger tap area without moving the text: padding grows the hit box, the negative margin cancels it */
+  padding: 8px 4px;
+  margin: -8px -3px;
 }
 
 .site-footer {
