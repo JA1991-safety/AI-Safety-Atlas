@@ -68,7 +68,7 @@ function renderGroups() {
         <ul class="area-list">${g.items
           .map(
             (a) => `<li><button type="button" class="area-button" data-select="${a.code}"><span>${a.name}</span>
-            <span class="mono area-meta">${a.status === 'pending' ? 'In preparation' : a.status === 'draft' ? 'Draft' : 'Published'}</span></button></li>`
+            <span class="mono area-meta">${a.status === 'pending' ? 'In preparation' : a.status === 'draft' ? 'Draft' : 'Approved'}</span></button></li>`
           )
           .join('')}</ul></div>`
     )
@@ -259,7 +259,7 @@ async function initMap() {
       ],
     },
     center: [12, 28],
-    zoom: narrow ? 0.4 : 1.75,
+    zoom: narrow ? 0.4 : 2.1, // fills the plate on desktop without cropping Europe and Africa
     minZoom: narrow ? 0 : 0.8,
     maxZoom: 6,
     renderWorldCopies: false,
@@ -269,7 +269,7 @@ async function initMap() {
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
 
   const tip = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 12 });
-  const statusText = { draft: 'Draft profile', published: 'Profile published', pending: 'Pilot area, in preparation' };
+  const statusText = { draft: 'Draft profile', published: 'Approved by editor', pending: 'Pilot area, in preparation' };
 
   const hit = (e) => {
     const f = map.queryRenderedFeatures(e.point, { layers: ['markers', 'land'] })[0];
