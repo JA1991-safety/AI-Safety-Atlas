@@ -36,13 +36,13 @@ const fullTitle = title === SITE.name ? `${SITE.name}: ${SITE.byline}` : `${titl
         </a>
         <nav aria-label="Main">
           <a href={`${base}index.html`} aria-current={current === 'map' ? 'page' : undefined}>Map</a>
-          <a href={`${base}about.html`} aria-current={current === 'about' ? 'page' : undefined}>About and method</a>
+          <a href={`${base}about.html`} aria-current={current === 'about' ? 'page' : undefined}><span class="nav-long">About and method</span><span class="nav-short">About</span></a>
         </nav>
       </div>
       {
         SITE.status === 'preview' && (
           <p class="preview-ribbon">
-            <strong>Pilot preview.</strong> Country content is a draft awaiting editor review and is not yet published.
+            <strong>Pilot preview, not yet public.</strong> <span class="ribbon-more">Profiles marked approved have passed editor review; the rest are drafts.</span>
           </p>
         )
       }
