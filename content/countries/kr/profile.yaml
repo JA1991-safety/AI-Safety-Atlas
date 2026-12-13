@@ -1,5 +1,5 @@
 # South Korea: area profile
-# Status: DRAFT, researched by Claude on 19 November 2026, awaiting editor review.
+# Status: APPROVED by the editor on 13 December 2026 (researched by Claude on 19 November 2026).
 # Every statement cites one or more sources from the list at the bottom of this file.
 # Direct quotes were copied from the source pages on the access date.
 # Sources from the Government of the Republic of Korea, its agencies, and organisations and media
@@ -11,8 +11,8 @@
 code: KR
 name: South Korea
 status: draft
-last_reviewed: 2026-11-19
-editor_approved: false
+last_reviewed: 2026-12-13
+editor_approved: true
 reviewers: []
 
 summary:
@@ -78,7 +78,7 @@ attitudes:
   meta:
     checked: 2026-12-12
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       The KPMG and University of Melbourne study gives fieldwork and sampling for all 47 countries
       together, not South Korea's own sample size. The SBS and Seoul National University survey
@@ -138,7 +138,7 @@ regulation:
   meta:
     checked: 2026-11-19
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       The AI Basic Act and its enforcement decree are described from law firm briefings and news
       reports; we did not read the decree itself. Two MLex reports, on the revised enforcement decree
@@ -224,7 +224,7 @@ culture:
   meta:
     checked: 2026-12-12
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       No local reviewer yet. Most sources are English editions of Korean media, several of them
       machine-translated. We have added Korean-language reports on civil society and the human rights
@@ -323,7 +323,7 @@ news:
   meta:
     checked: 2026-12-12
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
   items:
     - id: grace-period-review
       headline: Government considers extending the pause on fines under the AI Basic Act
@@ -523,7 +523,7 @@ principles:
   meta:
     checked: 2026-12-13
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       Quotations from the principles are our translation of the Korean text published by the
       government; the official English version was not read. How general anti-discrimination law
@@ -735,7 +735,7 @@ areas_for_improvement:
   meta:
     checked: 2026-11-19
     evidence_depth: moderate
-    review: draft
+    review: editor_approved
     gaps: >-
       Each area is one that a named source has identified. The IAPP article discusses the draft
       enforcement decree of September 2025, not the final text.
@@ -838,7 +838,7 @@ contacts:
   meta:
     checked: 2026-12-13
     evidence_depth: limited
-    review: draft
+    review: editor_approved
     gaps: >-
       A starting list. We have added a public human rights body, a digital rights research group, two
       Seoul National University centres, a KAIST research centre in Daejeon and a Korea University lab
