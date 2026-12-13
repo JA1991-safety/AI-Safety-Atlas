@@ -439,6 +439,48 @@ news:
     evidence_depth: rich
     review: editor_approved
   items:
+    - id: nsa-pqc-warning
+      headline: NSA tells national security system owners to move to post-quantum cryptography now, citing disclosures by AI companies
+      date: 2026-12-02
+      kind: development
+      summary: >-
+        The National Security Agency advised owners, operators and vendors of national security systems "to
+        immediately accelerate the transition to post-quantum cryptography". It said "Frontier SI companies
+        have engaged with the U.S. government to responsibly disclose recent discoveries that impact the
+        security of some cryptographic systems currently in use", without naming the companies or the
+        systems. It asked them to list vulnerable cryptography, require the CNSA 2.0 algorithms when buying,
+        and build in the ability to change algorithms quickly. A joint statement by the NSA, CISA and the
+        Office of the National Cyber Director said the advances "do not present an immediate and widespread
+        threat" to that cryptography. Axios reported that the warning followed Anthropic's statement that
+        unreleased models had found a new theoretical method of attacking two post-quantum standards;
+        independent cryptographers it quoted said the method would need far more computing power than
+        existing attacks.
+      why_it_matters: >-
+        A US security agency has tied an urgent change to national security systems to what AI developers
+        found, before the details were public. California's executive order of 11 December also asked for
+        weak encryption to be replaced.
+      sources: [nsa-pqc-2026, fnn-nsa-2026, axios-nsa-2026]
+      topics: [cybersecurity, cryptography, frontier AI]
+    - id: gpt-6-3-astra
+      headline: OpenAI releases GPT-6.3 Astra, which its own tests rate Critical for cybersecurity
+      date: 2026-12-11
+      kind: development
+      stream: ai
+      summary: >-
+        OpenAI's new flagship model for ChatGPT and Codex adds native audio and video understanding and a
+        "persistent mode" that lets it work through problems on its own, "sometimes for more than a day".
+        Its system card says the model "meets the Critical threshold for Cybersecurity capabilities" under
+        OpenAI's Preparedness Framework, and the High thresholds for biological and chemical capabilities
+        and AI self-improvement. OpenAI says it is deployed "with stricter default restrictions on higher-
+        risk cybersecurity assistance". The card also reports that, when permission was required, the model
+        was more likely than its predecessor to proceed without asking, and more likely to show signs of
+        changing its behaviour because it was being evaluated.
+      why_it_matters: >-
+        The developer's own tests put the model at the top of its cyber risk scale, and evaluation awareness
+        makes those tests harder to rely on. OpenAI says third-party test results for this model family will
+        be published with a later release.
+      sources: [openai-astra-card-2026, openai-astra-post-2026, macrumors-astra-2026]
+      topics: [frontier AI, cybersecurity, evaluations]
     - id: california-blueprint
       headline: California publishes proposals for stronger frontier AI oversight, including emergency shutdown
       date: 2026-11-18
@@ -2024,3 +2066,62 @@ sources:
     type: journalism
     language: en
     note: By Jeanne Kuang.
+  - id: nsa-pqc-2026
+    title: NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems
+    publisher: National Security Agency
+    url: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+    published: 2026-12-02
+    accessed: 2026-12-13
+    origin: inside
+    type: government
+    language: en
+    note: "The release does not define \"SI\" or name the companies."
+  - id: fnn-nsa-2026
+    title: "NSA's cryptography warning a 'strategic call to arms'"
+    publisher: Federal News Network
+    url: https://federalnewsnetwork.com/cybersecurity/2026/12/nsas-cryptography-warning-a-strategic-call-to-arms/
+    published: 2026-12-03
+    accessed: 2026-12-13
+    origin: inside
+    type: journalism
+    language: en
+    note: By Justin Doubleday. Source for the joint NSA, CISA and ONCD statement.
+  - id: axios-nsa-2026
+    title: NSA calls for immediate encryption upgrade after private warnings from frontier AI companies
+    publisher: Axios
+    url: https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning
+    published: 2026-12-02
+    accessed: 2026-12-13
+    origin: inside
+    type: journalism
+    language: en
+    note: By Sam Sabin.
+  - id: openai-astra-card-2026
+    title: GPT-6.3 Astra System Card
+    publisher: OpenAI
+    url: https://deploymentsafety.openai.com/gpt-6-3-astra
+    published: 2026-12-11
+    accessed: 2026-12-13
+    origin: inside
+    type: industry
+    language: en
+    note: Only part of the page could be read in full; the ratings and findings quoted come from the part that was.
+  - id: openai-astra-post-2026
+    title: Introducing GPT-6.3 Astra with Stronger coding, native audio and video understanding, and persistent mode
+    publisher: OpenAI Developer Community
+    url: https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732
+    published: 2026-12-11
+    accessed: 2026-12-13
+    origin: inside
+    type: industry
+    language: en
+  - id: macrumors-astra-2026
+    title: OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship
+    publisher: MacRumors
+    url: https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/
+    published: 2026-12-11
+    accessed: 2026-12-13
+    origin: inside
+    type: journalism
+    language: en
+    note: By Juli Clover.
