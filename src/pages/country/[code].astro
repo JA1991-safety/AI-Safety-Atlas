@@ -56,6 +56,13 @@ const nav = [
   ...(p.contacts ? [{ id: 'contacts', title: 'AI safety contacts' }] : []),
 ];
 const commitStatus = (c: any) => LABELS.commitment_status[c.status];
+// The header shows the newest section check, so it never looks older than the sections below it.
+const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles, p.areas_for_improvement, p.contacts]
+  .map((s: any) => s?.meta?.checked)
+  .filter(Boolean)
+  .map(String)
+  .sort()
+  .at(-1);
 ---
 <Base
   title={area.name}
@@ -68,7 +75,7 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
       <h1>{area.name}</h1>
       <div class="profile-status">
         {!p.editor_approved && <span class="pill pill-draft">Draft · awaiting editor review</span>}
-        <span class="mono">Last checked {fmtDate(p.last_reviewed)}</span>
+        <span class="mono">Last checked {fmtDate(lastChecked)}</span>
         <span class="mono">{p.sources.length} sources</span>
       </div>
     </header>
@@ -180,7 +187,7 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
             {LABELS.review[meta.regulation.meta.review]}
           </p>
         </header>
-        <ol class="register">
+        <ol class="register" data-collapse="6" data-noun="entries">
           {
             [...p.regulation.items]
               .map((r: any, i: number) => ({ ...r, n: i + 1 }))
@@ -295,7 +302,7 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
                 <h3 class="subhead">
                   {title} <span class="subhead-note">{sub}</span>
                 </h3>
-                <ol class="news">
+                <ol class="news" data-collapse="5" data-noun="stories">
                   {items.map((n: any) => (
                     <li id={`news-${n.id}`} class="news-item">
                       <div class="news-when">
@@ -340,7 +347,7 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
             {p.derived.sourceMix.international} international
           </p>
         </header>
-        <ol class="sources">
+        <ol class="sources" data-collapse="10" data-noun="sources">
           {
             p.sources.map((s: any, i: number) => (
               <li id={`src-${s.id}`}>
@@ -382,6 +389,7 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
         </p>
       </section>
     </div>
+    <a class="to-top" href="#top" hidden>Back to top</a>
   </main>
 <script is:inline>
   // Keep the section links and linked headings clear of the sticky masthead, whose height changes
@@ -403,6 +411,100 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
     } else {
       window.addEventListener('resize', set);
     }
+  })();
+</script>
+<script is:inline>
+  // Long registers start collapsed; the button reveals the rest. Without scripts every item shows.
+  // A link to a hidden item (a citation, a #news- link) opens its list first.
+  (function () {
+    var lists = document.querySelectorAll('[data-collapse]');
+    lists.forEach(function (ol) {
+      var keep = Number(ol.getAttribute('data-collapse'));
+      var items = ol.children;
+      var extra = items.length - keep;
+      if (extra < 3) return; // not worth hiding two items
+      for (var i = keep; i < items.length; i++) items[i].classList.add('is-extra');
+      ol.classList.add('is-collapsed');
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'show-more';
+      btn.setAttribute('aria-expanded', 'false');
+      var noun = ol.getAttribute('data-noun') || 'items';
+      var label = function () {
+        btn.textContent = ol.classList.contains('is-collapsed') ? 'Show ' + extra + ' more ' + noun : 'Show fewer ' + noun;
+      };
+      label();
+      btn.addEventListener('click', function () {
+        var opening = ol.classList.contains('is-collapsed');
+        ol.classList.toggle('is-collapsed');
+        btn.setAttribute('aria-expanded', String(opening));
+        label();
+        if (opening) {
+          var first = items[keep];
+          var target = first && first.querySelector('a, h3, h4');
+          if (first) { first.setAttribute('tabindex', '-1'); first.focus({ preventScroll: true }); }
+        } else {
+          ol.scrollIntoView({ block: 'start' });
+        }
+      });
+      ol.after(btn);
+      ol._open = function () {
+        if (!ol.classList.contains('is-collapsed')) return;
+        ol.classList.remove('is-collapsed');
+        btn.setAttribute('aria-expanded', 'true');
+        label();
+      };
+    });
+    function reveal(hash) {
+      if (!hash || hash.length < 2) return;
+      var el = document.getElementById(decodeURIComponent(hash.slice(1)));
+      var ol = el && el.closest('.is-collapsed');
+      if (ol && ol._open) { ol._open(); el.scrollIntoView(); }
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (a) reveal(a.getAttribute('href'));
+    });
+    window.addEventListener('hashchange', function () { reveal(location.hash); });
+    reveal(location.hash);
+  })();
+
+  // Highlight the section in view in the sticky menu, keep it scrolled into sight on phones,
+  // and show the back-to-top link once the reader is past the summary.
+  (function () {
+    var nav = document.querySelector('.section-nav');
+    var toTop = document.querySelector('.to-top');
+    if (!nav) return;
+    var links = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+    var targets = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+    var current = null;
+    function update() {
+      var line = (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--anchor-offset')) || 120) + 8;
+      var active = -1;
+      for (var i = 0; i < targets.length; i++) {
+        if (targets[i] && targets[i].getBoundingClientRect().top <= line) active = i;
+      }
+      var link = links[active] || null;
+      if (link !== current) {
+        if (current) current.removeAttribute('aria-current');
+        if (link) {
+          link.setAttribute('aria-current', 'true');
+          if (nav.scrollWidth > nav.clientWidth) {
+            nav.scrollTo({ left: link.offsetLeft - nav.clientWidth / 3, behavior: 'smooth' });
+          }
+        }
+        current = link;
+      }
+      if (toTop) toTop.hidden = window.scrollY < window.innerHeight * 1.5;
+    }
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () { ticking = false; update(); });
+    }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
   })();
 </script>
 </Base>
@@ -816,5 +918,56 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
     .section-nav::-webkit-scrollbar {
       display: none;
     }
+  }
+  /* Collapsed registers: the button sits under the list it controls. */
+  .is-collapsed > .is-extra {
+    display: none;
+  }
+  .show-more {
+    justify-self: start;
+    font: inherit;
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    color: var(--covered);
+    background: none;
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    padding: 10px 14px;
+    min-height: 44px;
+    cursor: pointer;
+  }
+  .show-more:hover {
+    border-color: var(--covered);
+  }
+  .section-nav a[aria-current] {
+    color: var(--ink);
+    box-shadow: inset 0 -2px 0 var(--select);
+  }
+  .to-top {
+    position: fixed;
+    right: calc(16px + env(safe-area-inset-right, 0px));
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    z-index: 15;
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    padding: 10px 16px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    box-shadow: 0 2px 10px rgb(0 0 0 / 0.12);
+  }
+  .to-top:hover {
+    border-color: var(--select);
   }
 </style>
