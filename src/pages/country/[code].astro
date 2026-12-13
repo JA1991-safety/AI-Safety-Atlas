@@ -422,7 +422,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
       var keep = Number(ol.getAttribute('data-collapse'));
       var items = ol.children;
       var extra = items.length - keep;
-      if (extra < 3) return; // not worth hiding two items
+      if (extra < 2) return; // not worth hiding a single item
       for (var i = keep; i < items.length; i++) items[i].classList.add('is-extra');
       ol.classList.add('is-collapsed');
       var btn = document.createElement('button');
