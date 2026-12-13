@@ -912,8 +912,16 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
       overflow-x: auto;
       scrollbar-width: none;
       white-space: nowrap;
-      mask-image: linear-gradient(to right, #000 85%, transparent);
-      -webkit-mask-image: linear-gradient(to right, #000 85%, transparent);
+    }
+    /* fade the last link into the bar's own background; a mask would let page text show through */
+    .section-nav::after {
+      content: '';
+      position: sticky;
+      right: 0;
+      flex: 0 0 32px;
+      margin-left: -32px;
+      background: linear-gradient(to right, transparent, var(--paper));
+      pointer-events: none;
     }
     .section-nav::-webkit-scrollbar {
       display: none;
