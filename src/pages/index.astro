@@ -177,7 +177,7 @@ const drafted = areas.filter((a) => profiles[a.code]).length;
                   <button type="button" class="area-button" data-select={a.code}>
                     <span>{a.name}</span>
                     <span class="mono area-meta">
-                      {profiles[a.code] ? `Draft · ${fmtDate(profiles[a.code].last_reviewed)}` : 'In preparation'}
+                      {profiles[a.code] ? `${profiles[a.code].editor_approved ? 'Approved' : 'Draft'} · ${fmtDate(profiles[a.code].last_reviewed)}` : 'In preparation'}
                     </span>
                   </button>
                 </li>
