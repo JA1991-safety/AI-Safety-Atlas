@@ -3,7 +3,7 @@
 import Cite from './Cite.astro';
 import { LABELS, fmtDate } from '../lib/site.mjs';
 
-const { p, idx } = Astro.props as any;
+const { p, idx, summary } = Astro.props as any;
 const sec = p.principles;
 const improvementsFor = (key: string) => (p.areas_for_improvement?.items ?? []).filter((g: any) => g.principles.includes(key));
 ---
@@ -13,6 +13,7 @@ const improvementsFor = (key: string) => (p.areas_for_improvement?.items ?? []).
     <p class="section-meta mono">
       Checked {fmtDate(sec.meta.checked)} · {LABELS.evidence_depth[sec.meta.evidence_depth]} · {LABELS.review[sec.meta.review]}
     </p>
+    <p class="section-summary" hidden>{summary}</p>
   </header>
 
   <p class="analysis-note framework-note">
