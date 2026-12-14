@@ -42,7 +42,7 @@ const fullTitle = title === SITE.name ? `${SITE.name}: ${SITE.byline}` : `${titl
       {
         SITE.status === 'preview' && (
           <p class="preview-ribbon">
-            <strong>Pilot preview, not yet public.</strong> <span class="ribbon-more">Profiles marked approved have passed editor review; the rest are drafts.</span>
+            <strong>Pilot preview, not yet public.</strong> <span class="ribbon-more">Profiles without a Draft label have passed editor review.</span>
           </p>
         )
       }
