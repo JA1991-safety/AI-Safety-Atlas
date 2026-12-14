@@ -264,8 +264,8 @@ export function loadProfile(code) {
   const splitNews = safetyNews.length >= NEWS_SPLIT_MIN && aiNews.length >= NEWS_SPLIT_MIN;
   const newsSections = splitNews
     ? [
-        { id: 'news', title: 'AI Safety News', stream: 'safety', items: safetyNews },
-        { id: 'ai-news', title: 'AI News', stream: 'ai', items: aiNews },
+        { id: 'news', title: 'AI safety news', stream: 'safety', items: safetyNews },
+        { id: 'ai-news', title: 'AI news', stream: 'ai', items: aiNews },
       ]
     : [{ id: 'news', title: 'News', stream: 'all', items: news }];
   const latest = (list) => list.filter((n) => n.kind === 'development').slice(0, 3);
