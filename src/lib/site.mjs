@@ -44,7 +44,6 @@ export const LABELS = {
     equivalent: 'Has an equivalent body',
     no: 'No dedicated institute found',
   },
-  frontier_developers: { yes: 'Hosts frontier AI developers', no: 'No frontier developers found' },
   national_polling: {
     yes: 'National polling available',
     international_only: 'Only international surveys',
