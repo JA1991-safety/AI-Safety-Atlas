@@ -474,26 +474,46 @@ body::before {
   white-space: nowrap;
 }
 
-/* Collapsed registers on country pages (the script adds these classes and the button, so they live here, not in scoped styles). */
-.is-collapsed > .is-extra {
-  display: none !important; /* must beat each list's own scoped display rule */
+/* Sections that open from their title (the country page script adds the button and body). */
+.section:has(> .section-body) {
+  gap: 0;
 }
-.show-more {
-  justify-self: start;
-  font: inherit;
-  font-family: var(--font-display);
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  font-size: 0.875rem;
-  color: var(--covered);
-  background: none;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
-  padding: 10px 14px;
+.section-body {
+  display: grid;
+  gap: 18px;
+}
+.section-body:not([hidden]) {
+  margin-top: 18px;
+}
+.section-toggle {
+  all: unset;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
   min-height: 44px;
   cursor: pointer;
 }
-.show-more:hover {
+.section-toggle:focus-visible {
+  outline: 2px solid var(--select);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+.fold-icon {
+  flex: none;
+  width: 0.7em;
+  height: 0.7em;
+  padding: 4px;
+  box-sizing: content-box;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  color: var(--covered);
+  transition: transform 0.15s ease;
+}
+.section-toggle[aria-expanded='false'] .fold-icon {
+  transform: rotate(-90deg);
+}
+.section-toggle:hover .fold-icon {
   border-color: var(--covered);
 }
