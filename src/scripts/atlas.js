@@ -42,7 +42,7 @@ function renderLegend() {
     counts[v] = (counts[v] || 0) + 1;
   }
   const rows = lens.categories
-    .filter((c) => counts[c.value] || lens.id === 'coverage')
+    .filter((c) => counts[c.value]) // empty categories would only add noise
     .map(
       (c) =>
         `<div class="legend-row"><span class="swatch" style="background:var(${c.color})"></span><span>${c.label}</span></div>`
@@ -366,7 +366,7 @@ function runSearch(q) {
       (s) => `<li><a href="${s.href}"><span class="result-where">${escapeHtml(s.areaName)} · ${escapeHtml(s.section)}</span><span>${snippet(s.text, firstTerm)}</span></a></li>`
     ),
   ];
-  list.innerHTML = items.length ? items.join('') : `<li class="search-empty">No matches in the profiles drafted so far.</li>`;
+  list.innerHTML = items.length ? items.join('') : `<li class="search-empty">No matches in the profiles so far.</li>`;
   list.hidden = false;
   input.setAttribute('aria-expanded', 'true');
 }
