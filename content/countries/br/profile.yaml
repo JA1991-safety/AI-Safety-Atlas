@@ -86,9 +86,10 @@ attitudes:
       Times Brasil, which does not give fieldwork dates or sample sizes. Survey wording differs, so
       figures from different polls should not be compared directly.
   headline_figures:
-    - value: "79%"
+    - value: "48%"
       label: >-
-        say using AI models to decide on hiring and firing is inadequate
+        of those who had heard of AI fear their profession will be replaced by it, down from 56% a year
+        earlier
       fieldwork: 17 and 18 June 2026
       sample: 2,004 people aged 16 and over across Brazil, interviewed face to face (Datafolha, reported by Folhapress)
       source: bahia-datafolha-2026
@@ -100,9 +101,9 @@ attitudes:
       source: ipsos-br-2026
   statements:
     - text: >-
-        In the Datafolha survey, 48% of those who had heard of AI were afraid their profession would be
-        replaced by it, down from 56% a year earlier. 68% disapproved of AI in decisions on medical
-        treatment, and 67% of automated decisions on credit.
+        In the Datafolha survey, 79% said using AI models to decide on hiring and firing is inadequate.
+        68% disapproved of AI in decisions on medical treatment, and 67% of automated decisions on
+        credit.
       sources: [bahia-datafolha-2026]
     - text: >-
         In the Ipsos survey, 52% of Brazilians said AI products and services make them excited and 41%
