@@ -423,6 +423,11 @@ body::before {
 .section-meta {
   color: var(--ink-3);
 }
+.section-summary {
+  max-width: var(--measure);
+  margin: 6px 0 0;
+  color: var(--ink-2);
+}
 .statements {
   margin: 0;
   padding-left: 1.1em;
@@ -526,6 +531,8 @@ body::before {
     margin-top: 18px;
   }
   .fold-icon,
+  .section-summary,
+  .open-all,
   .to-top {
     display: none !important;
   }
