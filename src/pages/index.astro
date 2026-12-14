@@ -124,6 +124,7 @@ for (const a of areas) {
 const payload = JSON.stringify({ areas: clientAreas, lenses, search }).replace(/</g, '\\u003c');
 const pilotCount = areas.filter((a) => a.pilot).length;
 const drafted = areas.filter((a) => profiles[a.code]).length;
+const approved = areas.filter((a) => profiles[a.code]?.editor_approved).length;
 ---
 <Base
   title="Common Ground"
@@ -161,7 +162,7 @@ const drafted = areas.filter((a) => profiles[a.code]).length;
 
     <aside id="panel" class="panel" aria-live="polite">
       <section id="intro" class="intro">
-        <p class="label">Pilot · {drafted} of {pilotCount} areas drafted</p>
+        <p class="label">Pilot · {drafted} of {pilotCount} areas profiled · {approved} approved by the editor</p>
         <h1>AI safety, country by country</h1>
         <p class="lede">
           What people think about AI, what governments have done, what the AI sector values, and the news that matters for AI
