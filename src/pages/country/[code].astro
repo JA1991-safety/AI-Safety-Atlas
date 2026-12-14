@@ -693,7 +693,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
     gap: 28px;
   }
   /* a thin rule ties each title to its date line and makes a page of closed sections quick to scan */
-  .profile-body > .section {
+  .profile-body > :global(.section) {
     border-top: 1px solid var(--rule);
     padding-top: 20px;
   }
