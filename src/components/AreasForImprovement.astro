@@ -4,7 +4,7 @@
 import Cite from './Cite.astro';
 import { LABELS, fmtDate } from '../lib/site.mjs';
 
-const { p, idx, areaNames } = Astro.props as any;
+const { p, idx, areaNames, summary } = Astro.props as any;
 const sec = p.areas_for_improvement;
 const nameOf = (c: string) => areaNames[c] ?? c;
 const shortOf = Object.fromEntries((p.principles?.items ?? []).map((i: any) => [i.key, i.short]));
@@ -12,10 +12,11 @@ const frameName = p.principles?.framework.name ?? 'the principles';
 ---
 <section id="improvement" class="section" aria-labelledby="h-improvement">
   <header class="section-head">
-    <h2 id="h-improvement">Areas for Improvement in AI Safety</h2>
+    <h2 id="h-improvement">Areas for improvement in AI safety</h2>
     <p class="section-meta mono">
       Checked {fmtDate(sec.meta.checked)} · {LABELS.evidence_depth[sec.meta.evidence_depth]} · {LABELS.review[sec.meta.review]}
     </p>
+    <p class="section-summary" hidden>{summary}</p>
   </header>
   <p class="analysis-note">
     <span class="pill pill-analysis">About this section</span>
