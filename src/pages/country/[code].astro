@@ -20,8 +20,21 @@ const base = '../';
 const idx = p.derived.sourceIndex;
 const byId = Object.fromEntries(p.sources.map((s: any) => [s.id, s]));
 const mix = p.derived.cultureMix;
-const development = p.news.items.filter((n: any) => n.kind === 'development');
-const foundational = p.news.items.filter((n: any) => n.kind === 'foundational');
+// News is one section, or two (AI safety news and AI news) when a profile has enough of both.
+const NEWS_INTRO: Record<string, string> = {
+  safety:
+    'News that is about AI safety or affects it: policy, institutions, safety testing, incidents, public opinion and political change. Each item says why it matters for AI safety, not whether it is good or bad.',
+  ai: 'Major AI news: frontier model releases, companies, investment and markets. It is here for context, and each item says why it matters for AI safety.',
+  all: 'News about AI and AI safety: policy, institutions, frontier models, companies, public opinion and political change. Each item says why it matters for AI safety, not whether it is good or bad.',
+};
+const newsSections = p.derived.newsSections.map((s: any) => ({
+  ...s,
+  intro: NEWS_INTRO[s.stream],
+  groups: [
+    ['Recent developments', 'Last 90 days', s.items.filter((n: any) => n.kind === 'development')],
+    ['Foundational', 'Older stories that explain the current picture', s.items.filter((n: any) => n.kind === 'foundational')],
+  ].filter((g: any) => g[2].length > 0),
+}));
 const sections = [
   { id: 'attitudes', title: 'Public attitudes', meta: p.attitudes.meta, tier: 'Medium review: figures checked against the poll release' },
   { id: 'regulation', title: 'Frameworks and regulation', meta: p.regulation.meta, tier: 'Medium review: claims checked against primary sources' },
@@ -31,7 +44,7 @@ const sections = [
 const meta = Object.fromEntries(sections.map((s) => [s.id, s]));
 // The principles and areas for improvement sit between regulation and culture; contacts come after news.
 const extra = [
-  p.principles && { id: 'principles', title: 'Five principles' },
+  p.principles && { id: 'principles', title: p.principles.framework.nav },
   p.areas_for_improvement && { id: 'improvement', title: 'Areas for improvement' },
 ].filter(Boolean) as { id: string; title: string }[];
 const nav = [
@@ -39,10 +52,51 @@ const nav = [
   sections[1],
   ...extra,
   sections[2],
-  sections[3],
+  ...newsSections.map((s: any) => ({ id: s.id, title: s.title })),
   ...(p.contacts ? [{ id: 'contacts', title: 'AI safety contacts' }] : []),
 ];
 const commitStatus = (c: any) => LABELS.commitment_status[c.status];
+// One-paragraph summaries shown under a closed section's title. They reuse approved text from the
+// section and add counts, so they make no new claims.
+const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+const sentence = (t: string) => (/[.!?]$/.test(t) ? t : `${t}.`);
+const newest = (list: any[]) => list.reduce((a: any, b: any) => (String(b.date) > String(a.date) ? b : a));
+const CONTACT_PLURAL: Record<string, string> = {
+  government: 'government', regulator: 'regulators', research_institute: 'research institutes',
+  university: 'university centres', civil_society: 'civil society groups', network: 'networks',
+};
+const listOf = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`);
+const att = p.attitudes;
+const attSources = new Set([...att.headline_figures.map((f: any) => f.source), ...att.statements.flatMap((s: any) => s.sources)]);
+const latestReg = newest(p.regulation.items);
+const summaries: Record<string, string> = {
+  attitudes: `${sentence(`${att.headline_figures[0].value} ${att.headline_figures[0].label}`)} ${plural(att.headline_figures.length + att.statements.length, 'finding')} from ${plural(attSources.size, 'source')}.`,
+  regulation: `${sentence(p.summary.regulation_line.text)} ${plural(p.regulation.items.length, 'entry', 'entries')}, the newest dated ${fmtDate(latestReg.date)}.`,
+  culture: `${sentence(p.culture.summary[0].text)} ${plural(p.culture.summary.length, 'finding')} and ${plural(p.culture.own_words.length, 'quotation')} in people's own words.`,
+  ...(p.principles && { principles: sentence(p.principles.framework.about.text) }),
+  ...(p.areas_for_improvement && {
+    improvement: `${p.areas_for_improvement.intro[0] ? sentence(p.areas_for_improvement.intro[0].text) + ' ' : ''}${plural(p.areas_for_improvement.items.length, 'area')}, each set beside what is already in place.`,
+  }),
+  ...(p.contacts && {
+    contacts: `${plural(p.contacts.items.length, 'organisation')}, listed alphabetically: ${listOf(
+      Object.keys(CONTACT_PLURAL).filter((t) => p.contacts.items.some((c: any) => c.type === t)).map((t) => CONTACT_PLURAL[t])
+    )}.`,
+  }),
+  ...Object.fromEntries(
+    newsSections.map((sec: any) => {
+      const recent = sec.items.filter((n: any) => n.kind === 'development').length;
+      const n = newest(sec.items);
+      return [sec.id, `${plural(sec.items.length, 'item')}, ${recent} from the last 90 days. Latest, ${fmtDate(n.date)}: ${sentence(n.headline)}`];
+    })
+  ),
+};
+// The header shows the newest section check, so it never looks older than the sections below it.
+const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles, p.areas_for_improvement, p.contacts]
+  .map((s: any) => s?.meta?.checked)
+  .filter(Boolean)
+  .map(String)
+  .sort()
+  .at(-1);
 ---
 <Base
   title={area.name}
@@ -55,7 +109,7 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
       <h1>{area.name}</h1>
       <div class="profile-status">
         {!p.editor_approved && <span class="pill pill-draft">Draft · awaiting editor review</span>}
-        <span class="mono">Last checked {fmtDate(p.last_reviewed)}</span>
+        <span class="mono">Last checked {fmtDate(lastChecked)}</span>
         <span class="mono">{p.sources.length} sources</span>
       </div>
     </header>
@@ -84,13 +138,6 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
           <dd>
             {p.facets.safety_institute.name ?? LABELS.safety_institute[p.facets.safety_institute.status]}
             <Cite ids={p.facets.safety_institute.sources} index={idx} />
-          </dd>
-        </div>
-        <div>
-          <dt class="label">Frontier developers</dt>
-          <dd>
-            {LABELS.frontier_developers[p.facets.frontier_developers.status]}
-            <Cite ids={p.facets.frontier_developers.sources} index={idx} />
           </dd>
         </div>
         <div>
@@ -127,6 +174,7 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
             Checked {fmtDate(meta.attitudes.meta.checked)} · {LABELS.evidence_depth[meta.attitudes.meta.evidence_depth]} ·
             {LABELS.review[meta.attitudes.meta.review]}
           </p>
+          <p class="section-summary" hidden>{summaries.attitudes}</p>
         </header>
         <div class="figures-row">
           {
@@ -166,8 +214,9 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
             Checked {fmtDate(meta.regulation.meta.checked)} · {LABELS.evidence_depth[meta.regulation.meta.evidence_depth]} ·
             {LABELS.review[meta.regulation.meta.review]}
           </p>
+          <p class="section-summary" hidden>{summaries.regulation}</p>
         </header>
-        <ol class="register">
+        <ol class="register" data-collapse="6">
           {
             [...p.regulation.items]
               .map((r: any, i: number) => ({ ...r, n: i + 1 }))
@@ -193,8 +242,8 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
         {meta.regulation.meta.gaps && <p class="gaps"><span class="label">Gaps</span> {meta.regulation.meta.gaps}</p>}
       </section>
 
-      {p.principles && <Principles p={p} idx={idx} />}
-      {p.areas_for_improvement && <AreasForImprovement p={p} idx={idx} areaNames={areaNames} />}
+      {p.principles && <Principles p={p} idx={idx} summary={summaries.principles} />}
+      {p.areas_for_improvement && <AreasForImprovement p={p} idx={idx} areaNames={areaNames} summary={summaries.improvement} />}
 
       {/* ---------- Culture ---------- */}
       <section id="culture" class="section" aria-labelledby="h-culture">
@@ -204,6 +253,7 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
             Checked {fmtDate(meta.culture.meta.checked)} · {LABELS.evidence_depth[meta.culture.meta.evidence_depth]} ·
             {LABELS.review[meta.culture.meta.review]}
           </p>
+          <p class="section-summary" hidden>{summaries.culture}</p>
         </header>
         <div class="mixbar-wrap">
           <p class="label">Whose voices this section rests on</p>
@@ -266,60 +316,58 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
         {meta.culture.meta.gaps && <p class="gaps"><span class="label">Gaps</span> {meta.culture.meta.gaps}</p>}
       </section>
 
-      {/* ---------- News ---------- */}
-      <section id="news" class="section" aria-labelledby="h-news">
-        <header class="section-head">
-          <h2 id="h-news">News</h2>
-          <p class="section-meta mono">
-            Checked {fmtDate(meta.news.meta.checked)} · {LABELS.review[meta.news.meta.review]}
-          </p>
-        </header>
-        <p class="mix-note">
-          News that is about AI safety or affects it: policy, institutions, frontier models, public opinion and political change.
-          Each item says why it matters for AI safety, not whether it is good or bad.
-        </p>
-        {
-          [
-            ['Recent developments', 'Last 90 days', development],
-            ['Foundational', 'Older stories that explain the current picture', foundational],
-          ].map(([title, sub, items]: any) => (
-            <>
-              <h3 class="subhead">
-                {title} <span class="subhead-note">{sub}</span>
-              </h3>
-              <ol class="news">
-                {items.map((n: any) => (
-                  <li id={`news-${n.id}`} class="news-item">
-                    <div class="news-when">
-                      <span class="mono">{fmtDate(n.date)}</span>
-                      {n.kind === 'development' && isNew(n.date, p.news.meta.checked) && <span class="pill pill-new">New</span>}
-                    </div>
-                    <div class="news-what">
-                      <h4>{n.headline}</h4>
-                      <p>
-                        {n.summary}
-                        <Cite ids={n.sources} index={idx} />
-                      </p>
-                      <p class="why">
-                        <span class="label">Why it matters</span> {n.why_it_matters}
-                      </p>
-                      {n.topics.length > 0 && (
-                        <p class="tags">
-                          {n.topics.map((t: string) => (
-                            <span class="tag">{t}</span>
-                          ))}
+      {/* ---------- News: one section, or AI safety news and AI news ---------- */}
+      {
+        newsSections.map((sec: any) => (
+          <section id={sec.id} class="section" aria-labelledby={`h-${sec.id}`}>
+            <header class="section-head">
+              <h2 id={`h-${sec.id}`}>{sec.title}</h2>
+              <p class="section-meta mono">
+                Checked {fmtDate(meta.news.meta.checked)} · {LABELS.review[meta.news.meta.review]}
+              </p>
+              <p class="section-summary" hidden>{summaries[sec.id]}</p>
+            </header>
+            <p class="mix-note">{sec.intro}</p>
+            {sec.groups.map(([title, sub, items]: any) => (
+              <>
+                <h3 class="subhead">
+                  {title} <span class="subhead-note">{sub}</span>
+                </h3>
+                <ol class="news" data-collapse="5">
+                  {items.map((n: any) => (
+                    <li id={`news-${n.id}`} class="news-item">
+                      <div class="news-when">
+                        <span class="mono">{fmtDate(n.date)}</span>
+                        {n.kind === 'development' && isNew(n.date, p.news.meta.checked) && <span class="pill pill-new">New</span>}
+                      </div>
+                      <div class="news-what">
+                        <h4>{n.headline}</h4>
+                        <p>
+                          {n.summary}
+                          <Cite ids={n.sources} index={idx} />
                         </p>
-                      )}
-                    </div>
-                  </li>
-                ))}
-              </ol>
-            </>
-          ))
-        }
-      </section>
+                        <p class="why">
+                          <span class="label">Why it matters</span> {n.why_it_matters}
+                        </p>
+                        {(n.topics.length > 0 || (sec.stream === 'all' && n.stream === 'ai')) && (
+                          <p class="tags">
+                            {sec.stream === 'all' && n.stream === 'ai' && <span class="tag tag-ai">AI news</span>}
+                            {n.topics.map((t: string) => (
+                              <span class="tag">{t}</span>
+                            ))}
+                          </p>
+                        )}
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </>
+            ))}
+          </section>
+        ))
+      }
 
-      {p.contacts && <Contacts p={p} idx={idx} area={area} />}
+      {p.contacts && <Contacts p={p} idx={idx} area={area} summary={summaries.contacts} />}
 
       {/* ---------- Sources ---------- */}
       <section id="sources" class="section" aria-labelledby="h-sources">
@@ -330,7 +378,7 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
             {p.derived.sourceMix.international} international
           </p>
         </header>
-        <ol class="sources">
+        <ol class="sources" data-collapse="10">
           {
             p.sources.map((s: any, i: number) => (
               <li id={`src-${s.id}`}>
@@ -372,7 +420,139 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
         </p>
       </section>
     </div>
+    <a class="to-top" href="#top" hidden>Back to top</a>
   </main>
+<script is:inline>
+  // Keep the section links and linked headings clear of the sticky masthead, whose height changes
+  // with screen width and with the preview ribbon.
+  (function () {
+    var root = document.documentElement;
+    var head = document.querySelector('.masthead');
+    var nav = document.querySelector('.section-nav');
+    if (!head || !nav) return;
+    function set() {
+      root.style.setProperty('--head-h', head.offsetHeight + 'px');
+      root.style.setProperty('--anchor-offset', head.offsetHeight + nav.offsetHeight + 16 + 'px');
+    }
+    set();
+    if ('ResizeObserver' in window) {
+      var ro = new ResizeObserver(set);
+      ro.observe(head);
+      ro.observe(nav);
+    } else {
+      window.addEventListener('resize', set);
+    }
+  })();
+</script>
+<script is:inline>
+  // Every profile section opens and closes from its title. Sections holding a long list start
+  // closed (data-collapse is the length a list may reach before that happens). Without scripts
+  // everything shows. A link to anything inside a closed section (a citation, the menu) opens it.
+  (function () {
+    var long = new Set();
+    var toggles = [];
+    document.querySelectorAll('[data-collapse]').forEach(function (ol) {
+      if (ol.children.length >= Number(ol.getAttribute('data-collapse')) + 2) long.add(ol.closest('.section'));
+    });
+    var chevron = '<svg class="fold-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    document.querySelectorAll('.section[id]').forEach(function (sec) {
+      var head = sec.querySelector(':scope > .section-head');
+      var h2 = head && head.querySelector('h2');
+      if (!h2) return;
+      var body = document.createElement('div');
+      body.className = 'section-body';
+      body.id = sec.id + '-body';
+      while (head.nextSibling) body.appendChild(head.nextSibling);
+      sec.appendChild(body);
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'section-toggle';
+      btn.setAttribute('aria-controls', body.id);
+      while (h2.firstChild) btn.appendChild(h2.firstChild);
+      btn.insertAdjacentHTML('beforeend', chevron);
+      h2.appendChild(btn);
+      var summary = head.querySelector('.section-summary');
+      function set(open) {
+        btn.setAttribute('aria-expanded', String(open));
+        if (summary) summary.hidden = open;
+        if (open) body.removeAttribute('hidden');
+        else body.setAttribute('hidden', 'until-found'); // find-in-page can still open it where supported
+      }
+      set(!long.has(sec));
+      btn.addEventListener('click', function () { set(btn.getAttribute('aria-expanded') !== 'true'); });
+      body.addEventListener('beforematch', function () { set(true); });
+      sec._open = function () { set(true); };
+      toggles.push({ btn: btn, set: set });
+    });
+    // "Open all" in the section menu opens every section (or closes them all once all are open).
+    var nav = document.querySelector('.section-nav');
+    if (nav && toggles.length) {
+      var all = document.createElement('button');
+      all.type = 'button';
+      all.className = 'open-all';
+      var allOpen = function () { return toggles.every(function (t) { return t.btn.getAttribute('aria-expanded') === 'true'; }); };
+      var label = function () { all.textContent = allOpen() ? 'Close all' : 'Open all'; };
+      all.addEventListener('click', function () {
+        var open = !allOpen();
+        toggles.forEach(function (t) { t.set(open); });
+        label();
+      });
+      toggles.forEach(function (t) { t.btn.addEventListener('click', label); });
+      label();
+      nav.appendChild(all);
+    }
+    function reveal(hash) {
+      if (!hash || hash.length < 2) return;
+      var el = document.getElementById(decodeURIComponent(hash.slice(1)));
+      var sec = el && el.closest('.section');
+      if (sec && sec._open) { sec._open(); el.scrollIntoView(); }
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (a) reveal(a.getAttribute('href'));
+    });
+    window.addEventListener('hashchange', function () { reveal(location.hash); });
+    reveal(location.hash);
+  })();
+
+  // Highlight the section in view in the sticky menu, keep it scrolled into sight on phones,
+  // and show the back-to-top link once the reader is past the summary.
+  (function () {
+    var nav = document.querySelector('.section-nav');
+    var toTop = document.querySelector('.to-top');
+    if (!nav) return;
+    var links = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+    var targets = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+    var current = null;
+    function update() {
+      var line = (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--anchor-offset')) || 120) + 8;
+      var active = -1;
+      for (var i = 0; i < targets.length; i++) {
+        if (targets[i] && targets[i].getBoundingClientRect().top <= line) active = i;
+      }
+      var link = links[active] || null;
+      if (link !== current) {
+        if (current) current.removeAttribute('aria-current');
+        if (link) {
+          link.setAttribute('aria-current', 'true');
+          if (nav.scrollWidth > nav.clientWidth) {
+            nav.scrollTo({ left: link.offsetLeft - nav.clientWidth / 3, behavior: 'smooth' });
+          }
+        }
+        current = link;
+      }
+      if (toTop) toTop.hidden = window.scrollY < window.innerHeight * 1.5;
+    }
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () { ticking = false; update(); });
+    }, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  })();
+</script>
 </Base>
 
 <style>
@@ -383,6 +563,7 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
     padding-left: var(--gutter);
     padding-right: var(--gutter-r);
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 28px;
   }
   .profile-head {
@@ -458,7 +639,7 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
   }
   .section-nav {
     position: sticky;
-    top: calc(env(safe-area-inset-top, 0px) + 54px);
+    top: calc(env(safe-area-inset-top, 0px) + var(--head-h, 54px));
     z-index: 5;
     display: flex;
     gap: 6px 18px;
@@ -479,24 +660,35 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
   .section-nav a:hover {
     color: var(--ink);
   }
+  .section-nav :global(.open-all) {
+    all: unset;
+    margin-left: auto;
+    cursor: pointer;
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    color: var(--ink);
+    padding: 2px 10px;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+  }
+  .section-nav :global(.open-all:hover) {
+    border-color: var(--select);
+  }
+  .section-nav :global(.open-all:focus-visible) {
+    outline: 2px solid var(--select);
+    outline-offset: 2px;
+  }
   .profile-body {
     display: grid;
-    gap: 48px;
+    gap: 28px;
   }
-  .section {
-    display: grid;
-    gap: 18px;
-    scroll-margin-top: 120px;
-  }
-  .section-head {
-    display: grid;
-    gap: 4px;
-  }
-  .section-head h2 {
-    font-size: var(--step-3);
-  }
-  .section-meta {
-    color: var(--ink-3);
+  /* a thin rule ties each title to its date line and makes a page of closed sections quick to scan */
+  .profile-body > :global(.section) {
+    border-top: 1px solid var(--rule);
+    padding-top: 20px;
   }
   .figures-row {
     display: grid;
@@ -565,7 +757,7 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
     gap: 16px;
     padding-block: 14px;
     border-top: 1px solid var(--rule);
-    scroll-margin-top: 120px;
+    scroll-margin-top: var(--anchor-offset, 120px);
   }
   .register-when {
     display: grid;
@@ -681,7 +873,7 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
     gap: 16px;
     padding-block: 16px;
     border-top: 1px solid var(--rule);
-    scroll-margin-top: 120px;
+    scroll-margin-top: var(--anchor-offset, 120px);
   }
   .news-item:target {
     background: color-mix(in srgb, var(--select) 12%, transparent);
@@ -725,7 +917,7 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
     gap: 10px;
     padding-block: 10px;
     border-top: 1px solid var(--rule);
-    scroll-margin-top: 120px;
+    scroll-margin-top: var(--anchor-offset, 120px);
   }
   .sources li:target {
     background: color-mix(in srgb, var(--select) 14%, transparent);
@@ -771,7 +963,57 @@ const commitStatus = (c: any) => LABELS.commitment_status[c.status];
       align-items: center;
     }
     .section-nav {
-      top: calc(env(safe-area-inset-top, 0px) + 84px);
+      top: calc(env(safe-area-inset-top, 0px) + var(--head-h, 84px));
+      /* one scrolling row on phones, so the sticky links take less of the screen */
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+      white-space: nowrap;
     }
+    /* fade the last link into the bar's own background; a mask would let page text show through */
+    .section-nav::after {
+      content: '';
+      position: sticky;
+      right: 0;
+      flex: 0 0 32px;
+      margin-left: -32px;
+      background: linear-gradient(to right, transparent, var(--paper));
+      pointer-events: none;
+    }
+    .section-nav::-webkit-scrollbar {
+      display: none;
+    }
+    .section-nav :global(.open-all) {
+      order: -1;
+      margin-left: 0;
+    }
+  }
+  .section-nav a[aria-current] {
+    color: var(--ink);
+    box-shadow: inset 0 -2px 0 var(--select);
+  }
+  .to-top {
+    position: fixed;
+    right: calc(16px + env(safe-area-inset-right, 0px));
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    z-index: 15;
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    padding: 10px 16px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    box-shadow: 0 2px 10px rgb(0 0 0 / 0.12);
+  }
+  .to-top:hover {
+    border-color: var(--select);
   }
 </style>

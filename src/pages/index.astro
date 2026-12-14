@@ -8,6 +8,8 @@ const { areas, profiles } = loadAll();
 const base = '';
 const today = new Date().toISOString().slice(0, 10);
 const daysAgo = (d: string) => Math.round((Date.parse(today) - Date.parse(d)) / 86400000);
+// The status line under each area in the list. The page script reuses it, so the two never differ.
+const listMeta = (p: any) => (p ? `${p.editor_approved ? 'Approved' : 'Draft'} · ${fmtDate(p.last_reviewed)}` : 'In preparation');
 
 // Data for the map, filters and search, embedded in the page as JSON.
 const clientAreas = areas.map((a) => {
@@ -21,11 +23,11 @@ const clientAreas = areas.map((a) => {
     marker: a.marker ?? null,
     href: `country/${a.code.toLowerCase()}.html`,
     status: p ? (p.editor_approved ? 'published' : 'draft') : 'pending',
+    meta: listMeta(p),
     facets: p
       ? {
           regulatory_approach: p.facets.regulatory_approach,
           safety_institute: p.facets.safety_institute.status,
-          frontier_developers: p.facets.frontier_developers.status,
           national_polling: p.facets.national_polling,
           recent: daysAgo(p.last_reviewed) <= 30 ? 'recent' : 'older',
           ...Object.fromEntries(
@@ -39,25 +41,25 @@ const clientAreas = areas.map((a) => {
   };
 });
 
-// Each lens colours the map by one comparable fact. Areas without a profile show as "not yet researched".
+// Each lens colours the map by one comparable fact; the first is the one the map opens on. Areas without a profile show as "not yet researched".
 const lenses = [
-  {
-    id: 'coverage',
-    label: 'Coverage',
-    question: 'Which areas have a profile?',
-    field: 'status',
-    categories: [
-      { value: 'published', label: 'Profile published', color: '--cat-1' },
-      { value: 'draft', label: 'Draft profile', color: '--map-draft' },
-      { value: 'pending', label: 'Pilot area, in preparation', color: '--map-pending' },
-    ],
-  },
   {
     id: 'regulatory_approach',
     label: 'Regulatory approach',
     question: 'How is AI regulated?',
     field: 'regulatory_approach',
     categories: Object.entries(LABELS.regulatory_approach).map(([value, label], i) => ({ value, label, color: `--cat-${i + 1}` })),
+  },
+  {
+    id: 'coverage',
+    label: 'Coverage',
+    question: 'Which areas have a profile?',
+    field: 'status',
+    categories: [
+      { value: 'published', label: 'Approved by editor', color: '--cat-1' },
+      { value: 'draft', label: 'Draft profile', color: '--map-draft' },
+      { value: 'pending', label: 'Pilot area, in preparation', color: '--map-pending' },
+    ],
   },
   {
     id: 'safety_institute',
@@ -68,16 +70,6 @@ const lenses = [
       { value: 'yes', label: 'Has an institute', color: '--cat-1' },
       { value: 'equivalent', label: 'Has an equivalent body', color: '--cat-2' },
       { value: 'no', label: 'None found', color: '--cat-4' },
-    ],
-  },
-  {
-    id: 'frontier_developers',
-    label: 'Frontier AI developers',
-    question: 'Which areas host frontier AI developers?',
-    field: 'frontier_developers',
-    categories: [
-      { value: 'yes', label: 'Hosts frontier developers', color: '--cat-1' },
-      { value: 'no', label: 'None found', color: '--cat-3' },
     ],
   },
   ...Object.entries(LABELS.commitment).map(([key, label]) => ({
@@ -118,12 +110,13 @@ for (const a of areas) {
   p.regulation.items.forEach((r: any, i: number) => add('Frameworks and regulation', `${r.title}. ${r.text}`, `reg-${i + 1}`));
   p.culture.summary.forEach((s: any) => add('Culture and industry', s.text, 'culture'));
   p.culture.own_words.forEach((q: any) => add('In their own words', `“${q.quote}” ${q.speaker}, ${q.role}`, 'own-words'));
-  p.news.items.forEach((n: any) => add('News', `${n.headline}. ${n.summary}`, `news-${n.id}`));
+  p.news.items.forEach((n: any) => add(p.derived.newsSectionOf[n.id].title, `${n.headline}. ${n.summary}`, `news-${n.id}`));
 }
 
 const payload = JSON.stringify({ areas: clientAreas, lenses, search }).replace(/</g, '\\u003c');
 const pilotCount = areas.filter((a) => a.pilot).length;
 const drafted = areas.filter((a) => profiles[a.code]).length;
+const approved = areas.filter((a) => profiles[a.code]?.editor_approved).length;
 ---
 <Base
   title="Common Ground"
@@ -141,7 +134,7 @@ const drafted = areas.filter((a) => profiles[a.code]).length;
           <input
             id="search-input"
             type="search"
-            placeholder="Search countries or topics, e.g. regulation, institute"
+            placeholder="Search countries or topics"
             autocomplete="off"
             aria-controls="search-results"
             aria-expanded="false"
@@ -161,14 +154,14 @@ const drafted = areas.filter((a) => profiles[a.code]).length;
 
     <aside id="panel" class="panel" aria-live="polite">
       <section id="intro" class="intro">
-        <p class="label">Pilot · {drafted} of {pilotCount} areas drafted</p>
+        <p class="label">Pilot · {drafted} of {pilotCount} areas profiled · {approved} approved by the editor</p>
         <h1>AI safety, country by country</h1>
         <p class="lede">
           What people think about AI, what governments have done, what the AI sector values, and the news that matters for AI
           safety, with a source for every statement.
         </p>
         <p class="intro-hint">Select an area on the map, or choose one below.</p>
-        <h2 class="label" id="lens-question">Which areas have a profile?</h2>
+        <h2 class="label" id="lens-question">{lenses[0].question}</h2>
         <div id="area-groups" class="area-groups">
           <ul class="area-list">
             {
@@ -177,7 +170,7 @@ const drafted = areas.filter((a) => profiles[a.code]).length;
                   <button type="button" class="area-button" data-select={a.code}>
                     <span>{a.name}</span>
                     <span class="mono area-meta">
-                      {profiles[a.code] ? `Draft · ${fmtDate(profiles[a.code].last_reviewed)}` : 'In preparation'}
+                      {listMeta(profiles[a.code])}
                     </span>
                   </button>
                 </li>
@@ -675,6 +668,12 @@ const drafted = areas.filter((a) => profiles[a.code]).length;
     font-size: var(--step--1);
   }
 
+  /* On desktop the panel's grouped list already carries the colour key, so the floating legend would repeat it. */
+  @media (min-width: 861px) {
+    .legend {
+      display: none;
+    }
+  }
   @media (max-width: 860px) {
     html:has(body.app),
     body.app {

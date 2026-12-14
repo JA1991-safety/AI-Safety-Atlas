@@ -9,7 +9,7 @@
   --space: #eef2f2;
   --ink: #15212a;
   --ink-2: #47555f;
-  --ink-3: #6d7b84;
+  --ink-3: #5b6870; /* 4.9:1 or better on both paper colours (WCAG AA) */
   --rule: #cfd8db;
   --sea: #c9e0ee;
   --land: #f2efe8;
@@ -265,6 +265,32 @@ body::before {
   border-bottom-color: var(--select);
 }
 
+.nav-short {
+  display: none;
+}
+@media (max-width: 600px) {
+  /* one line on phones: drop the strapline and shorten the second link */
+  .masthead-inner {
+    flex-wrap: nowrap;
+    padding-block: 8px;
+  }
+  .wordmark-sub,
+  .nav-long,
+  .ribbon-more {
+    display: none;
+  }
+  .nav-short {
+    display: inline;
+  }
+  .wordmark-name {
+    font-size: 1.25rem;
+    white-space: nowrap;
+  }
+  .masthead nav {
+    gap: 14px;
+    flex-wrap: nowrap;
+  }
+}
 .preview-ribbon {
   background: var(--draft-bg);
   color: var(--draft-ink);
@@ -316,6 +342,11 @@ body::before {
   color: var(--ink-2);
   white-space: nowrap;
 }
+.tag-ai {
+  color: var(--select-ink);
+  box-shadow: inset 0 0 0 1px var(--select-ink);
+  background: transparent;
+}
 .tag-inside {
   color: var(--tag-inside);
   box-shadow: inset 0 0 0 1px var(--tag-inside);
@@ -344,6 +375,9 @@ body::before {
 }
 .cite a {
   text-decoration: none;
+  /* a larger tap area without moving the text: padding grows the hit box, the negative margin cancels it */
+  padding: 8px 4px;
+  margin: -8px -3px;
 }
 
 .site-footer {
@@ -377,7 +411,7 @@ body::before {
 .section {
   display: grid;
   gap: 18px;
-  scroll-margin-top: 120px;
+  scroll-margin-top: var(--anchor-offset, 120px);
 }
 .section-head {
   display: grid;
@@ -388,6 +422,11 @@ body::before {
 }
 .section-meta {
   color: var(--ink-3);
+}
+.section-summary {
+  max-width: var(--measure);
+  margin: 6px 0 0;
+  color: var(--ink-2);
 }
 .statements {
   margin: 0;
@@ -423,6 +462,9 @@ body::before {
 .pill-analysis {
   color: var(--tag-outside);
 }
+.pill-own {
+  color: var(--tag-inside);
+}
 .chip {
   display: inline-block;
   font-family: var(--font-display);
@@ -435,4 +477,63 @@ body::before {
   background: var(--paper-2);
   color: var(--ink-2);
   white-space: nowrap;
+}
+
+/* Sections that open from their title (the country page script adds the button and body). */
+.section:has(> .section-body) {
+  gap: 0;
+}
+.section-body {
+  display: grid;
+  gap: 18px;
+}
+.section-body:not([hidden]) {
+  margin-top: 18px;
+}
+.section-toggle {
+  all: unset;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  cursor: pointer;
+}
+.section-toggle:focus-visible {
+  outline: 2px solid var(--select);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+.fold-icon {
+  flex: none;
+  width: 0.7em;
+  height: 0.7em;
+  padding: 4px;
+  box-sizing: content-box;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  color: var(--covered);
+  transition: transform 0.15s ease;
+}
+.section-toggle[aria-expanded='false'] .fold-icon {
+  transform: rotate(-90deg);
+}
+.section-toggle:hover .fold-icon {
+  border-color: var(--covered);
+}
+
+/* Print every section in full, whether or not it is open on screen. */
+@media print {
+  .section-body[hidden] {
+    display: grid !important;
+    content-visibility: visible !important;
+    margin-top: 18px;
+  }
+  .fold-icon,
+  .section-summary,
+  .open-all,
+  .to-top {
+    display: none !important;
+  }
 }

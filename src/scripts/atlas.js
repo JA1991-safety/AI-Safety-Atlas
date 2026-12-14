@@ -42,7 +42,7 @@ function renderLegend() {
     counts[v] = (counts[v] || 0) + 1;
   }
   const rows = lens.categories
-    .filter((c) => counts[c.value] || lens.id === 'coverage')
+    .filter((c) => counts[c.value]) // empty categories would only add noise
     .map(
       (c) =>
         `<div class="legend-row"><span class="swatch" style="background:var(${c.color})"></span><span>${c.label}</span></div>`
@@ -68,7 +68,7 @@ function renderGroups() {
         <ul class="area-list">${g.items
           .map(
             (a) => `<li><button type="button" class="area-button" data-select="${a.code}"><span>${a.name}</span>
-            <span class="mono area-meta">${a.status === 'pending' ? 'In preparation' : a.status === 'draft' ? 'Draft' : 'Published'}</span></button></li>`
+            <span class="mono area-meta">${a.meta}</span></button></li>`
           )
           .join('')}</ul></div>`
     )
@@ -259,7 +259,7 @@ async function initMap() {
       ],
     },
     center: [12, 28],
-    zoom: narrow ? 0.4 : 1.75,
+    zoom: narrow ? 0.4 : 2.1, // fills the plate on desktop without cropping Europe and Africa
     minZoom: narrow ? 0 : 0.8,
     maxZoom: 6,
     renderWorldCopies: false,
@@ -269,7 +269,7 @@ async function initMap() {
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
 
   const tip = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 12 });
-  const statusText = { draft: 'Draft profile', published: 'Profile published', pending: 'Pilot area, in preparation' };
+  const statusText = Object.fromEntries(data.lenses.find((l) => l.id === 'coverage').categories.map((c) => [c.value, c.label]));
 
   const hit = (e) => {
     const f = map.queryRenderedFeatures(e.point, { layers: ['markers', 'land'] })[0];
@@ -366,7 +366,7 @@ function runSearch(q) {
       (s) => `<li><a href="${s.href}"><span class="result-where">${escapeHtml(s.areaName)} · ${escapeHtml(s.section)}</span><span>${snippet(s.text, firstTerm)}</span></a></li>`
     ),
   ];
-  list.innerHTML = items.length ? items.join('') : `<li class="search-empty">No matches in the profiles drafted so far.</li>`;
+  list.innerHTML = items.length ? items.join('') : `<li class="search-empty">No matches in the profiles so far.</li>`;
   list.hidden = false;
   input.setAttribute('aria-expanded', 'true');
 }
@@ -413,7 +413,7 @@ window.addEventListener('hashchange', () => {
   if (areas.has(code)) select(code, { updateHash: false });
 });
 
-applyLens('coverage');
+applyLens(data.lenses[0].id);
 const initial = location.hash.slice(1).toUpperCase();
 if (areas.has(initial)) showCard(initial);
 initMap().catch((err) => {
