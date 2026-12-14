@@ -28,7 +28,6 @@ const clientAreas = areas.map((a) => {
       ? {
           regulatory_approach: p.facets.regulatory_approach,
           safety_institute: p.facets.safety_institute.status,
-          frontier_developers: p.facets.frontier_developers.status,
           national_polling: p.facets.national_polling,
           recent: daysAgo(p.last_reviewed) <= 30 ? 'recent' : 'older',
           ...Object.fromEntries(
@@ -71,16 +70,6 @@ const lenses = [
       { value: 'yes', label: 'Has an institute', color: '--cat-1' },
       { value: 'equivalent', label: 'Has an equivalent body', color: '--cat-2' },
       { value: 'no', label: 'None found', color: '--cat-4' },
-    ],
-  },
-  {
-    id: 'frontier_developers',
-    label: 'Frontier AI developers',
-    question: 'Which areas host frontier AI developers?',
-    field: 'frontier_developers',
-    categories: [
-      { value: 'yes', label: 'Hosts frontier developers', color: '--cat-1' },
-      { value: 'no', label: 'None found', color: '--cat-3' },
     ],
   },
   ...Object.entries(LABELS.commitment).map(([key, label]) => ({
