@@ -517,3 +517,16 @@ body::before {
 .section-toggle:hover .fold-icon {
   border-color: var(--covered);
 }
+
+/* Print every section in full, whether or not it is open on screen. */
+@media print {
+  .section-body[hidden] {
+    display: grid !important;
+    content-visibility: visible !important;
+    margin-top: 18px;
+  }
+  .fold-icon,
+  .to-top {
+    display: none !important;
+  }
+}
