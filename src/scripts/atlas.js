@@ -68,7 +68,7 @@ function renderGroups() {
         <ul class="area-list">${g.items
           .map(
             (a) => `<li><button type="button" class="area-button" data-select="${a.code}"><span>${a.name}</span>
-            <span class="mono area-meta">${a.status === 'pending' ? 'In preparation' : a.status === 'draft' ? 'Draft' : 'Approved'}</span></button></li>`
+            <span class="mono area-meta">${a.meta}</span></button></li>`
           )
           .join('')}</ul></div>`
     )
@@ -269,7 +269,7 @@ async function initMap() {
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
 
   const tip = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 12 });
-  const statusText = { draft: 'Draft profile', published: 'Approved by editor', pending: 'Pilot area, in preparation' };
+  const statusText = Object.fromEntries(data.lenses.find((l) => l.id === 'coverage').categories.map((c) => [c.value, c.label]));
 
   const hit = (e) => {
     const f = map.queryRenderedFeatures(e.point, { layers: ['markers', 'land'] })[0];
@@ -413,7 +413,7 @@ window.addEventListener('hashchange', () => {
   if (areas.has(code)) select(code, { updateHash: false });
 });
 
-applyLens('coverage');
+applyLens(data.lenses[0].id);
 const initial = location.hash.slice(1).toUpperCase();
 if (areas.has(initial)) showCard(initial);
 initMap().catch((err) => {
