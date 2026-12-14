@@ -20,7 +20,7 @@ const base = '../';
 const idx = p.derived.sourceIndex;
 const byId = Object.fromEntries(p.sources.map((s: any) => [s.id, s]));
 const mix = p.derived.cultureMix;
-// News is one section, or two (AI Safety News and AI News) when a profile has enough of both.
+// News is one section, or two (AI safety news and AI news) when a profile has enough of both.
 const NEWS_INTRO: Record<string, string> = {
   safety:
     'News that is about AI safety or affects it: policy, institutions, safety testing, incidents, public opinion and political change. Each item says why it matters for AI safety, not whether it is good or bad.',
@@ -56,6 +56,40 @@ const nav = [
   ...(p.contacts ? [{ id: 'contacts', title: 'AI safety contacts' }] : []),
 ];
 const commitStatus = (c: any) => LABELS.commitment_status[c.status];
+// One-paragraph summaries shown under a closed section's title. They reuse approved text from the
+// section and add counts, so they make no new claims.
+const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+const sentence = (t: string) => (/[.!?]$/.test(t) ? t : `${t}.`);
+const newest = (list: any[]) => list.reduce((a: any, b: any) => (String(b.date) > String(a.date) ? b : a));
+const CONTACT_PLURAL: Record<string, string> = {
+  government: 'government', regulator: 'regulators', research_institute: 'research institutes',
+  university: 'university centres', civil_society: 'civil society groups', network: 'networks',
+};
+const listOf = (xs: string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`);
+const att = p.attitudes;
+const attSources = new Set([...att.headline_figures.map((f: any) => f.source), ...att.statements.flatMap((s: any) => s.sources)]);
+const latestReg = newest(p.regulation.items);
+const summaries: Record<string, string> = {
+  attitudes: `${sentence(`${att.headline_figures[0].value} ${att.headline_figures[0].label}`)} ${plural(att.headline_figures.length + att.statements.length, 'finding')} from ${plural(attSources.size, 'source')}.`,
+  regulation: `${sentence(p.summary.regulation_line.text)} ${plural(p.regulation.items.length, 'entry', 'entries')}, the newest dated ${fmtDate(latestReg.date)}.`,
+  culture: `${sentence(p.culture.summary[0].text)} ${plural(p.culture.summary.length, 'finding')} and ${plural(p.culture.own_words.length, 'quotation')} in people's own words.`,
+  ...(p.principles && { principles: sentence(p.principles.framework.about.text) }),
+  ...(p.areas_for_improvement && {
+    improvement: `${p.areas_for_improvement.intro[0] ? sentence(p.areas_for_improvement.intro[0].text) + ' ' : ''}${plural(p.areas_for_improvement.items.length, 'area')}, each set beside what is already in place.`,
+  }),
+  ...(p.contacts && {
+    contacts: `${plural(p.contacts.items.length, 'organisation')}, listed alphabetically: ${listOf(
+      Object.keys(CONTACT_PLURAL).filter((t) => p.contacts.items.some((c: any) => c.type === t)).map((t) => CONTACT_PLURAL[t])
+    )}.`,
+  }),
+  ...Object.fromEntries(
+    newsSections.map((sec: any) => {
+      const recent = sec.items.filter((n: any) => n.kind === 'development').length;
+      const n = newest(sec.items);
+      return [sec.id, `${plural(sec.items.length, 'item')}, ${recent} from the last 90 days. Latest, ${fmtDate(n.date)}: ${sentence(n.headline)}`];
+    })
+  ),
+};
 // The header shows the newest section check, so it never looks older than the sections below it.
 const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles, p.areas_for_improvement, p.contacts]
   .map((s: any) => s?.meta?.checked)
@@ -147,6 +181,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
             Checked {fmtDate(meta.attitudes.meta.checked)} · {LABELS.evidence_depth[meta.attitudes.meta.evidence_depth]} ·
             {LABELS.review[meta.attitudes.meta.review]}
           </p>
+          <p class="section-summary" hidden>{summaries.attitudes}</p>
         </header>
         <div class="figures-row">
           {
@@ -186,6 +221,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
             Checked {fmtDate(meta.regulation.meta.checked)} · {LABELS.evidence_depth[meta.regulation.meta.evidence_depth]} ·
             {LABELS.review[meta.regulation.meta.review]}
           </p>
+          <p class="section-summary" hidden>{summaries.regulation}</p>
         </header>
         <ol class="register" data-collapse="6">
           {
@@ -213,8 +249,8 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
         {meta.regulation.meta.gaps && <p class="gaps"><span class="label">Gaps</span> {meta.regulation.meta.gaps}</p>}
       </section>
 
-      {p.principles && <Principles p={p} idx={idx} />}
-      {p.areas_for_improvement && <AreasForImprovement p={p} idx={idx} areaNames={areaNames} />}
+      {p.principles && <Principles p={p} idx={idx} summary={summaries.principles} />}
+      {p.areas_for_improvement && <AreasForImprovement p={p} idx={idx} areaNames={areaNames} summary={summaries.improvement} />}
 
       {/* ---------- Culture ---------- */}
       <section id="culture" class="section" aria-labelledby="h-culture">
@@ -224,6 +260,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
             Checked {fmtDate(meta.culture.meta.checked)} · {LABELS.evidence_depth[meta.culture.meta.evidence_depth]} ·
             {LABELS.review[meta.culture.meta.review]}
           </p>
+          <p class="section-summary" hidden>{summaries.culture}</p>
         </header>
         <div class="mixbar-wrap">
           <p class="label">Whose voices this section rests on</p>
@@ -286,7 +323,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
         {meta.culture.meta.gaps && <p class="gaps"><span class="label">Gaps</span> {meta.culture.meta.gaps}</p>}
       </section>
 
-      {/* ---------- News: one section, or AI Safety News and AI News ---------- */}
+      {/* ---------- News: one section, or AI safety news and AI news ---------- */}
       {
         newsSections.map((sec: any) => (
           <section id={sec.id} class="section" aria-labelledby={`h-${sec.id}`}>
@@ -295,6 +332,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
               <p class="section-meta mono">
                 Checked {fmtDate(meta.news.meta.checked)} · {LABELS.review[meta.news.meta.review]}
               </p>
+              <p class="section-summary" hidden>{summaries[sec.id]}</p>
             </header>
             <p class="mix-note">{sec.intro}</p>
             {sec.groups.map(([title, sub, items]: any) => (
@@ -336,7 +374,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
         ))
       }
 
-      {p.contacts && <Contacts p={p} idx={idx} area={area} />}
+      {p.contacts && <Contacts p={p} idx={idx} area={area} summary={summaries.contacts} />}
 
       {/* ---------- Sources ---------- */}
       <section id="sources" class="section" aria-labelledby="h-sources">
@@ -419,6 +457,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
   // everything shows. A link to anything inside a closed section (a citation, the menu) opens it.
   (function () {
     var long = new Set();
+    var toggles = [];
     document.querySelectorAll('[data-collapse]').forEach(function (ol) {
       if (ol.children.length >= Number(ol.getAttribute('data-collapse')) + 2) long.add(ol.closest('.section'));
     });
@@ -439,8 +478,10 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
       while (h2.firstChild) btn.appendChild(h2.firstChild);
       btn.insertAdjacentHTML('beforeend', chevron);
       h2.appendChild(btn);
+      var summary = head.querySelector('.section-summary');
       function set(open) {
         btn.setAttribute('aria-expanded', String(open));
+        if (summary) summary.hidden = open;
         if (open) body.removeAttribute('hidden');
         else body.setAttribute('hidden', 'until-found'); // find-in-page can still open it where supported
       }
@@ -448,7 +489,25 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
       btn.addEventListener('click', function () { set(btn.getAttribute('aria-expanded') !== 'true'); });
       body.addEventListener('beforematch', function () { set(true); });
       sec._open = function () { set(true); };
+      toggles.push({ btn: btn, set: set });
     });
+    // "Open all" in the section menu opens every section (or closes them all once all are open).
+    var nav = document.querySelector('.section-nav');
+    if (nav && toggles.length) {
+      var all = document.createElement('button');
+      all.type = 'button';
+      all.className = 'open-all';
+      var allOpen = function () { return toggles.every(function (t) { return t.btn.getAttribute('aria-expanded') === 'true'; }); };
+      var label = function () { all.textContent = allOpen() ? 'Close all' : 'Open all'; };
+      all.addEventListener('click', function () {
+        var open = !allOpen();
+        toggles.forEach(function (t) { t.set(open); });
+        label();
+      });
+      toggles.forEach(function (t) { t.btn.addEventListener('click', label); });
+      label();
+      nav.appendChild(all);
+    }
     function reveal(hash) {
       if (!hash || hash.length < 2) return;
       var el = document.getElementById(decodeURIComponent(hash.slice(1)));
@@ -608,9 +667,35 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
   .section-nav a:hover {
     color: var(--ink);
   }
+  .section-nav :global(.open-all) {
+    all: unset;
+    margin-left: auto;
+    cursor: pointer;
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    color: var(--ink);
+    padding: 2px 10px;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+  }
+  .section-nav :global(.open-all:hover) {
+    border-color: var(--select);
+  }
+  .section-nav :global(.open-all:focus-visible) {
+    outline: 2px solid var(--select);
+    outline-offset: 2px;
+  }
   .profile-body {
     display: grid;
-    gap: 48px;
+    gap: 28px;
+  }
+  /* a thin rule ties each title to its date line and makes a page of closed sections quick to scan */
+  .profile-body > .section {
+    border-top: 1px solid var(--rule);
+    padding-top: 20px;
   }
   .figures-row {
     display: grid;
@@ -904,6 +989,10 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
     }
     .section-nav::-webkit-scrollbar {
       display: none;
+    }
+    .section-nav :global(.open-all) {
+      order: -1;
+      margin-left: 0;
     }
   }
   .section-nav a[aria-current] {
