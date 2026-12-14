@@ -28,8 +28,8 @@ summary:
     - text: >-
         Without a general law, existing laws and sector regulators cover some uses of AI. The data
         protection authority, the ANPD, runs a pilot regulatory sandbox for AI, and the government has
-        proposed making it the coordinator of a national system for AI regulation.
-      sources: [tozzini-2026, legismap-sandbox-2026, dplnews-sia-2025]
+        proposed making it the designated authority of a national system for AI regulation.
+      sources: [tozzini-2026, legismap-sandbox-2026, planalto-pl6237]
     - text: >-
         Brazil has no AI safety institute. Two think tanks have proposed one, and the national metrology
         institute, Inmetro, works on methods for testing AI systems.
@@ -118,7 +118,7 @@ attitudes:
 
 regulation:
   meta:
-    checked: 2026-12-12
+    checked: 2026-12-14
     evidence_depth: moderate
     review: draft
     gaps: >-
@@ -153,13 +153,16 @@ regulation:
       date: 2025-12-08
       status: Sent to Congress by the government on 8 December 2025; attached to PL 2338/2023 in the Chamber of Deputies since March 2026
       text: >-
-        Would create a national system led by a Brazilian Council for AI, made up of the heads of up to
-        five ministries and the ANPD, with advisory bodies for civil society and for experts. The ANPD
-        would set binding general rules on transparency, algorithmic impact assessments and the
-        reporting of serious incidents, regulate AI that has no sector regulator, and accredit
-        institutions to access data for audit and research. Sector regulators would keep regulating
-        their own markets. The government says the bill sets up the institutions, which only the
-        executive may propose, while the rules on risk stay in PL 2338/2023.
+        Would create a national system whose top body for policy and coordination is a Brazilian
+        Council for AI, made up of the heads of up to five ministries and the ANPD, with advisory bodies
+        for civil society and for experts. The ANPD would be the system's designated authority. It could
+        set binding general rules on information about AI use, algorithmic impact assessments and the
+        reporting of serious incidents, which sector regulators would also have to follow. It would
+        regulate AI that has no sector regulator, and could accredit institutions to access data for
+        audit and research. Sector regulators would keep regulating their own markets. The bill
+        creates no fund; it lets federal bodies encourage research and training. DPL News reported the
+        government as saying the bill sets up the institutions, which only the executive may propose,
+        while the rules on risk stay in PL 2338/2023.
       sources: [planalto-pl6237, camara-pl6237, dplnews-sia-2025]
     - kind: law
       title: Sector rules on AI
@@ -400,8 +403,8 @@ news:
         sandbox is to produce evidence for regulatory policy. The project was a finalist in the 2026
         Global Privacy Assembly awards.
       why_it_matters: >-
-        Under the government's proposals, the ANPD would coordinate AI regulation.
-      sources: [legismap-sandbox-2026, dplnews-sia-2025]
+        Under the government's bill, the ANPD would be the designated authority for AI regulation.
+      sources: [legismap-sandbox-2026, planalto-pl6237]
       topics: [sandbox, transparency, data protection]
     - id: medical-rules
       headline: Rules on AI in medicine take effect
@@ -440,14 +443,15 @@ news:
       topics: [parliament, governance]
     - id: sia-bill
       headline: Government sends Congress a bill on a national AI system
-      date: 2025-12-11
+      date: 2025-12-08
       kind: foundational
       summary: >-
-        The bill would put the ANPD at the centre of a national system for regulating AI, alongside
-        ministries and sector regulators, and fund research, model development and training.
+        The bill would set up a national system for regulating AI under a council of ministers, with
+        the ANPD as its designated authority alongside sector regulators. It lets federal bodies
+        encourage research and training, but creates no fund.
       why_it_matters: >-
         It complements the AI bill on who would oversee AI.
-      sources: [dplnews-sia-2025, tozzini-2026]
+      sources: [planalto-pl6237, dplnews-sia-2025, tozzini-2026]
       topics: [regulation, governance]
     - id: aiso-proposal
       headline: Think tanks propose an AI safety and opportunities institute for Brazil
@@ -692,12 +696,13 @@ principles:
 
 areas_for_improvement:
   meta:
-    checked: 2026-11-19
+    checked: 2026-12-14
     evidence_depth: moderate
     review: draft
     gaps: >-
       Each area is one that a named source has identified. The government's bill on a national AI system
-      is described from news reports; we did not read its text.
+      is described from its published text. Its explanatory memorandum, a Word file on the Planalto
+      site, could not be opened, so the government's stated reasons are taken from news reports.
   intro:
     - text: >-
         Brazil has data protection law, sector rules, a regulatory sandbox and work on AI testing. Lawyers,
@@ -781,9 +786,9 @@ areas_for_improvement:
         sources: [tozzini-2026, casrai-pl2338-2026]
       identified:
         text: >-
-          The government's bill on a national AI system would let the ANPD set general rules on incident
-          reporting.
-        sources: [dplnews-sia-2025]
+          The government's bill on a national AI system would let the ANPD set binding general rules on
+          how serious incidents are reported.
+        sources: [planalto-pl6237]
       elsewhere:
         - text: >-
             A state law requiring large frontier developers to publish safety frameworks and report
@@ -808,9 +813,9 @@ contacts:
       based: Brasília
       about:
         text: >-
-          The data protection authority. It runs the regulatory sandbox for AI and would coordinate AI
-          regulation under the government's proposals.
-        sources: [legismap-sandbox-2026, dplnews-sia-2025]
+          The data protection authority. It runs the regulatory sandbox for AI and would be the
+          designated authority for AI regulation under the government's bill.
+        sources: [legismap-sandbox-2026, planalto-pl6237]
     - name: Ministry of Science, Technology and Innovation (MCTI)
       type: government
       url: https://www.gov.br/mcti/pt-br
@@ -1120,11 +1125,11 @@ sources:
     publisher: Presidência da República
     url: https://www.planalto.gov.br/ccivil_03/projetos/ato_2023_2026/2025/pl/pl-6237.htm
     published: 2025-12-08
-    accessed: 2026-12-12
+    accessed: 2026-12-14
     origin: inside
     type: legislation
     language: pt
-    note: Bill text. The explanatory memorandum is a Word file we could not read. Translated by us.
+    note: Bill text (Articles 1 to 14), read in full on 14 December 2026. The explanatory memorandum (EM 859/2025) is a Word file we could not open. Translated by us.
   - id: camara-pl6237
     title: PL 6237/2025 (ficha de tramitação)
     publisher: Câmara dos Deputados
