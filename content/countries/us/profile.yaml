@@ -143,10 +143,10 @@ regulation:
     review: editor_approved
     gaps: >-
       Whether agencies have completed every task in the December 2025 order, such as the Commerce Department's
-      list of state laws and the FTC's policy statement, is not yet confirmed from a primary source. The text of
-      the White House accord itself has not been read; it is described here from law firm and press summaries.
-      States have passed many more AI laws than are listed here, which are those on frontier models and the
-      most-discussed laws on chatbots, disclosure and automated decisions.
+      list of state laws, is not yet confirmed. The text of the White House accord itself has not been read; it
+      is described here from law firm and press summaries. States have passed many more AI laws than are listed
+      here, which are those on frontier models and the most-discussed laws on chatbots, disclosure, jobs and
+      automated decisions.
   items:
     - kind: strategy
       title: America's AI Action Plan
@@ -160,12 +160,14 @@ regulation:
     - kind: guidance
       title: NIST AI Risk Management Framework
       date: 2023-01-26
-      status: In use, being revised
+      status: In use; a draft of version 2.0 is open for comment until 8 February 2027
       text: >-
-        A framework "intended for voluntary use" that names seven characteristics of trustworthy AI.
-        NIST added a Generative AI Profile in July 2024, and says the framework is being revised as
-        part of the AI Action Plan.
-      sources: [nist-rmf, nist-rmf-characteristics]
+        Voluntary guidelines that name seven characteristics of trustworthy AI, with a profile for generative
+        AI. On 9 December 2026 NIST released a draft of version 2.0, renamed the Super Intelligence Risk
+        Management Framework, in response to the 2025 AI Action Plan. The draft lists eight characteristics:
+        "Fair, with harmful bias managed" becomes "Fair", and "Accurate, with Systematic Error Managed" is
+        added.
+      sources: [nist-rmf, nist-rmf-characteristics, nist-rmf2-draft-2026]
     - kind: institution
       title: The government's AI testing centre at NIST
       date: 2026-05-05
@@ -187,8 +189,10 @@ regulation:
         that policy, asks the Commerce Department to identify "onerous" state laws, allows some federal funding
         to depend on states' AI laws, and calls for a legislative recommendation to Congress. That
         recommendation may not propose preempting state laws on child safety, on data centre infrastructure
-        (apart from general permitting reforms) or on states' own use of AI.
-      sources: [wh-eo-14365-2025]
+        (apart from general permitting reforms) or on states' own use of AI. In July 2026 the FTC released a
+        proposed policy statement, also called for in the order, that federal law overrides state laws requiring
+        changes to an AI system's truthful outputs where the two conflict.
+      sources: [wh-eo-14365-2025, foley-fintech-2026]
     - kind: strategy
       title: Legislative recommendations to Congress
       date: 2026-03-20
@@ -271,6 +275,26 @@ regulation:
         label.
       sources: [cooley-states-2026, morganlewis-disclosure-2026]
     - kind: law
+      title: "California: rules on automated decisions under the Consumer Privacy Act"
+      date: 2025-09-23
+      status: Duties on automated decisions apply from 1 January 2027
+      text: >-
+        Rules by the California Privacy Protection Agency for businesses that use automated technology in
+        significant decisions, such as those on lending, housing, education, jobs or healthcare. Businesses
+        must give notice first, offer a way to opt out, with some exceptions, and explain how the decision was
+        made if asked.
+      sources: [whitecase-cppa-2025, foley-fintech-2026]
+    - kind: law
+      title: "Illinois and New York City: AI in decisions about jobs"
+      date: 2026-01-01
+      status: In force in Illinois since 1 January 2026 and in New York City since July 2023
+      text: >-
+        Illinois bars employers from using AI in ways that discriminate, or using zip codes as a stand-in for
+        protected groups, and requires them to tell workers when they use it. New York City requires a yearly
+        independent bias audit of automated tools used in hiring and promotion, and notice to candidates. In
+        December 2025 the state comptroller found that the city had no effective system for enforcing its law.
+      sources: [nelsonmullins-employment-2026]
+    - kind: law
       title: "New York: RAISE Act, as amended"
       date: 2026-03-27
       status: Takes effect 1 January 2027
@@ -304,13 +328,13 @@ regulation:
     - kind: law
       title: "Colorado: automated decision-making law replaces the 2024 AI Act"
       date: 2026-05-14
-      status: Takes effect 1 January 2027, subject to rulemaking and a legal challenge
+      status: Takes effect 1 January 2027; a court order delays enforcement until after a ruling on xAI's request for an injunction
       text: >-
-        Repeals Colorado's 2024 AI Act, including its duty of care against algorithmic
-        discrimination, and replaces it with notices before and after automated decision-making
-        technology is used for consequential decisions, and rights to correct personal data and ask
-        for meaningful human review.
-      sources: [skadden-colorado-2026, dwt-colorado-2026]
+        Repeals Colorado's 2024 AI Act, including its duty of care against algorithmic discrimination, and
+        replaces it with notices before and after automated decision-making technology is used for consequential
+        decisions, and rights to correct personal data and ask for meaningful human review. The Attorney
+        General's rules under it were filed as final on 9 December 2026.
+      sources: [skadden-colorado-2026, dwt-colorado-2026, foley-fintech-2026]
     - kind: enforcement
       title: Justice Department joins challenge to Colorado's AI Act
       date: 2026-04-24
@@ -365,8 +389,8 @@ culture:
         global AI dominance".
       sources: [wh-action-plan-2025, wh-eo-14365-2025]
     - text: >-
-        Federal policy prefers voluntary collaboration to new regulators. A June 2026 order rules out
-        mandatory licensing, the White House has asked Congress not to create a new AI rulemaking
+        Federal policy prefers voluntary collaboration to new regulators. A June 2026 order says it does not
+        authorise mandatory licensing, the White House has asked Congress not to create a new AI rulemaking
         body, and the Vice President spoke against a regulator modelled on the FDA or FAA.
       sources: [wh-eo-14409-2026, wh-framework-2026, defenseone-accord-2026]
     - text: >-
@@ -512,6 +536,22 @@ news:
         be published with a later release.
       sources: [openai-astra-card-2026, openai-astra-post-2026, macrumors-astra-2026]
       topics: [frontier AI, cybersecurity, evaluations]
+    - id: nist-draft-framework
+      headline: NIST proposes a second version of its AI risk framework
+      date: 2026-12-09
+      kind: development
+      summary: >-
+        The draft Super Intelligence Risk Management Framework 2.0 responds to the 2025 AI Action Plan and is
+        open for comment until 8 February 2027. It stays voluntary and keeps the structure of the 2023
+        framework. Where the first version had "Fair, with harmful bias managed", the draft has "Fair", and
+        describes a fair system as one whose outputs are "neutral and uninfluenced by favoritism or unlawful
+        discrimination". Bias is treated as systematic error, under a new characteristic called "Accurate, with
+        Systematic Error Managed".
+      why_it_matters: >-
+        The 2023 framework has been widely adopted, and its seven characteristics are the ones used on this
+        page.
+      sources: [nist-rmf2-draft-2026, nist-rmf2-news-2026, foley-rmf2-2026]
+      topics: [standards, guidance]
     - id: california-blueprint
       headline: California publishes proposals for stronger frontier AI oversight, including emergency shutdown
       date: 2026-11-18
@@ -804,7 +844,8 @@ principles:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      NIST is revising the framework, and the revised characteristics may differ. We have not read each federal
+      NIST's draft second version of the framework, released in December 2026, has eight characteristics. This
+      page uses the seven in force, and the draft has not been read in full. We have not read each federal
       agency's guidance on AI, and only some states' laws are covered.
   framework:
     name: the NIST characteristics of trustworthy AI
@@ -813,9 +854,9 @@ principles:
     about:
       text: >-
         NIST's AI Risk Management Framework, released in January 2023 for voluntary use, names seven
-        characteristics of trustworthy AI. NIST is revising it as part of the White House AI Action
-        Plan.
-      sources: [nist-rmf, nist-rmf-characteristics]
+        characteristics of trustworthy AI. A draft second version, released in December 2026, would shorten one
+        and add an eighth.
+      sources: [nist-rmf, nist-rmf-characteristics, nist-rmf2-draft-2026]
   intro:
     - text: >-
         Federal AI policy relies mainly on voluntary frameworks and agreements, while a growing
@@ -843,10 +884,10 @@ principles:
         sources: [nist-rmf, baker-frontier-2026]
       how_it_works:
         - text: >-
-            NIST published a Generative AI Profile of the framework in July 2024, and in July 2026
-            released a draft of guidance and templates for public-facing AI documentation for
-            comment.
-          sources: [nist-rmf, nist-si-standards]
+            NIST also has a profile of the framework for generative AI, and in July 2026 released draft guidance
+            and templates for public-facing AI documentation. The draft second version of the framework makes
+            accuracy a separate characteristic.
+          sources: [nist-rmf, ansi-zero-draft-2026, nist-rmf2-draft-2026]
       regulators: [NIST]
 
     - key: safe
@@ -863,7 +904,8 @@ principles:
           California requires large frontier developers to publish frameworks for managing catastrophic risk,
           and all frontier developers to report critical safety incidents. New York will from 2027, and Illinois
           in stages from 2027, adding yearly independent audits from 2028. Federal testing of frontier models is
-          voluntary, and a June 2026 order rules out mandatory licensing or pre-release approval.
+          voluntary, and a June 2026 order says it does not authorise mandatory licensing or pre-release
+          approval.
         sources: [fpf-sb53-2025, cooley-raise-2026, skadden-illinois-2026, wh-eo-14409-2026]
       how_it_works:
         - text: >-
@@ -889,8 +931,8 @@ principles:
       short: Security
       asks:
         text: >-
-          AI systems should maintain confidentiality, integrity and availability, withstand unexpected
-          adverse events, and degrade safely and gracefully when they fail.
+          AI systems should maintain confidentiality, integrity and availability, withstand unexpected adverse
+          events, and degrade safely and gracefully when this is necessary.
         sources: [nist-rmf-characteristics]
       footing: guidance_only
       footing_note:
@@ -954,12 +996,13 @@ principles:
           People should be able to understand the mechanisms behind an AI system's operation, and the
           meaning of its outputs in the context of its purpose.
         sources: [nist-rmf-characteristics]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          We found no federal law requiring explanations of AI decisions. Colorado's 2026 law will
-          require notices about automated decisions from 2027.
-        sources: [nist-rmf, skadden-colorado-2026]
+          Lenders must give specific reasons when they refuse credit, including when a machine learning model
+          made the decision. We found no federal law requiring explanations of AI decisions in general.
+          Colorado's 2026 law will require notices and explanations for some automated decisions from 2027.
+        sources: [foley-fintech-2026, skadden-colorado-2026]
       how_it_works:
         - text: >-
             From 2027, organisations in Colorado must give notice before automated decision-making
@@ -967,7 +1010,7 @@ principles:
             outcome. Developers must give deployers documentation on intended uses, known harmful
             uses, risks and categories of training data.
           sources: [skadden-colorado-2026]
-      regulators: [Colorado Attorney General]
+      regulators: [Consumer Financial Protection Bureau, Colorado Attorney General]
 
     - key: privacy
       name: Privacy-enhanced
@@ -1008,11 +1051,12 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          General laws on discrimination, fraud and consumer protection apply to conduct involving AI,
-          and the White House has recommended that Congress leave states' generally applicable laws in
-          place. Colorado's duty of care against algorithmic discrimination was repealed before it took
-          effect.
-        sources: [nextgov-coalition-2026, wh-framework-2026, skadden-colorado-2026]
+          General laws on discrimination, fraud and consumer protection apply to conduct involving AI, and
+          Illinois has barred discriminatory use of AI in decisions about jobs since January 2026. Since July
+          2026 a federal rule says that equal credit law does not allow lawsuits based on unequal effects alone;
+          the rule is being challenged in court. Colorado's duty of care against algorithmic discrimination was
+          repealed before it took effect.
+        sources: [nextgov-coalition-2026, nelsonmullins-employment-2026, foley-fintech-2026, skadden-colorado-2026]
       how_it_works:
         - text: >-
             The federal government also uses bias in a different sense: under the AI Action Plan,
@@ -1148,11 +1192,12 @@ areas_for_improvement:
       principles: [safe, privacy]
       in_place:
         text: >-
-          California's companion chatbot law requires disclosure that users are talking to AI, break
-          reminders for minors and protocols on suicide and self-harm content. The FTC is studying
-          companion chatbots, and the White House has recommended age assurance for AI platforms
-          likely to be used by minors.
-        sources: [cla-chatbots-2025, dla-ftc-chatbots-2025, wh-framework-2026]
+          Twelve states have passed laws on companion chatbots. Those in New York, California and Hawaii are in
+          force and the rest take effect in 2027. All require users to be told that they are talking to AI, and
+          steps to detect talk of suicide or self-harm and point to help. The FTC is studying companion
+          chatbots, and the White House has recommended age assurance for AI platforms likely to be used by
+          minors.
+        sources: [techpolicy-chatbots-2026, cla-chatbots-2025, dla-ftc-chatbots-2025, wh-framework-2026]
       identified:
         text: >-
           Parents and former users have sued OpenAI over how its chatbot handled conversations about
@@ -1392,14 +1437,6 @@ sources:
     publisher: National Institute of Standards and Technology
     url: https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/
     published: 2023-01-26
-    accessed: 2026-11-18
-    origin: inside
-    type: government
-    language: en
-  - id: nist-si-standards
-    title: Super Intelligence Standards
-    publisher: National Institute of Standards and Technology
-    url: https://www.nist.gov/super-intelligence/super-intelligence-standards
     accessed: 2026-11-18
     origin: inside
     type: government
@@ -2184,7 +2221,7 @@ sources:
     type: civil_society
     language: en
   - id: cooley-states-2026
-    title: "State AI Laws: Where Are They Now?"
+    title: "State AI Laws – Where Are They Now?"
     publisher: Cooley
     url: https://www.cooley.com/news/insight/2026/2026-04-24-state-ai-laws-where-are-they-now
     published: 2026-04-24
@@ -2200,4 +2237,76 @@ sources:
     accessed: 2026-12-24
     origin: inside
     type: industry
+    language: en
+  - id: nist-rmf2-draft-2026
+    title: "Super Intelligence Risk Management Framework (SI RMF 2.0), Initial Public Draft (NIST SP 2400-101)"
+    publisher: National Institute of Standards and Technology
+    url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf
+    published: 2026-12-09
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: nist-rmf2-news-2026
+    title: NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment
+    publisher: National Institute of Standards and Technology
+    url: https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks
+    published: 2026-12-09
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: foley-rmf2-2026
+    title: "From AI to \"SI\": What NIST's Draft Risk Management Framework 2.0 Means for Your AI Governance Program"
+    publisher: Foley & Lardner
+    url: https://www.foley.com/insights/publications/2026/12/from-ai-to-si-what-nists-draft-risk-management-framework-2-0-means-for-your-ai-governance-program/
+    published: 2026-12-11
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+  - id: ansi-zero-draft-2026
+    title: "NIST Seeks Public Comments on Initial \"Zero Draft\" for AI Documentation"
+    publisher: American National Standards Institute
+    url: https://www.ansi.org/standards-news/all-news/7-31-26-nist-seeks-public-comments-on-initial-zero-draft-for-ai-documentation
+    published: 2026-07-31
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+  - id: foley-fintech-2026
+    title: "AI in Fintech, Consumer Financial Services, and Small Business Finance: Looking Ahead to 2027"
+    publisher: Foley & Lardner
+    url: https://www.foley.com/insights/publications/2026/12/ai-in-fintech-consumer-financial-services-and-small-business-finance-looking-ahead-to-2027/
+    published: 2026-12-22
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+  - id: whitecase-cppa-2025
+    title: CPPA finalizes rules on ADMT, risk assessments, and cybersecurity audits requirements under the CCPA
+    publisher: White & Case
+    url: https://www.whitecase.com/insight-alert/cppa-finalizes-rules-admt-risk-assessments-and-cybersecurity-audits-requirements
+    published: 2025-09-25
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+  - id: nelsonmullins-employment-2026
+    title: "States Take Aim at AI in Employment Decisions: Illinois's Disclosure and Anti-Discrimination Requirements, Enforcement Gaps Under NYC's Local Law 144, and Connecticut's New AI Law"
+    publisher: Nelson Mullins Riley & Scarborough
+    url: https://www.nelsonmullins.com/insights/blogs/ai-task-force/ai/states-take-aim-at-ai-in-employment-decisions-illinois-s-disclosure-and-anti-discrimination-requirements-enforcement-gaps-under-nyc-s-local-law-144-and-connecticut-s-new-ai-law
+    published: 2026-06-16
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+  - id: techpolicy-chatbots-2026
+    title: "What 12 State 'Companion Bot' Laws Demand of AI Providers"
+    publisher: Tech Policy Press
+    url: https://www.techpolicy.press/what-12-state-companion-bot-laws-demand-of-ai-providers/
+    published: 2026-09-01
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
     language: en
