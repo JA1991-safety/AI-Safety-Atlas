@@ -1054,10 +1054,10 @@ areas_for_improvement:
           proposed_by: Artificial Intelligence Risk Evaluation Act (Senate bill)
           sources: [baker-frontier-2026]
         - text: >-
-            Legal obligations for providers of general-purpose AI models, with a voluntary code of
-            practice as one way to show compliance.
+            Legal obligations for providers of general-purpose AI models, with a voluntary code of practice to
+            help them comply.
           used_in: [EU]
-          sources: [euronews-gpai-2025]
+          sources: [ec-ai-act-page]
         - text: >-
             Safety duties for models trained with at least 10²⁶ operations, set out in a general AI
             law.
@@ -1879,15 +1879,6 @@ sources:
     url: https://www.actuia.com/en/news/ai-act-obligations-in-force-and-delays-under-omnibus-2026-1744/
     published: 2026-10-06
     accessed: 2026-12-24
-    origin: outside
-    type: journalism
-    language: en
-  - id: euronews-gpai-2025
-    title: "Meta rebuffs EU's AI Code of Practice"
-    publisher: Euronews
-    url: https://www.euronews.com/2025/07/18/meta-rebuffs-eus-ai-code-of-practice
-    published: 2025-07-18
-    accessed: 2026-11-18
     origin: outside
     type: journalism
     language: en

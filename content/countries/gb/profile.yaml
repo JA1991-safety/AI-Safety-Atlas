@@ -102,7 +102,7 @@ attitudes:
         that the government or regulators have the power to stop an AI product that poses serious
         harm, and 83% were concerned about public bodies sharing their data with private companies
         to train AI.
-      sources: [ada-turing-press-2025]
+      sources: [ada-turing-press-2025, ada-turing-method-2025]
     - text: >-
         The same survey found that half of respondents (50%) did not feel their views were
         represented in current decisions about AI.
@@ -152,12 +152,11 @@ regulation:
       date: 2024-02-06
       status: In place
       text: >-
-        The government asked existing regulators to apply five principles within their own areas:
-        safety, security and robustness; transparency and explainability; fairness; accountability
-        and governance; and contestability and redress. The principles are non-statutory. The
-        government also set out a case for "further targeted binding requirements" on the small
-        number of developers of highly capable general-purpose AI, and said it would legislate when
-        confident it was right to do so.
+        The government asked existing regulators to apply five principles within their own areas: safety,
+        security and robustness; appropriate transparency and explainability; fairness; accountability and
+        governance; and contestability and redress. The principles are non-statutory. The government also set
+        out a case for "further targeted binding requirements" on the small number of developers of highly
+        capable general-purpose AI, and said it would legislate when confident it was right to do so.
       sources: [gov-regulation-response-2024]
     - kind: institution
       title: AI Security Institute
@@ -260,8 +259,8 @@ regulation:
       date: 2025-01-31
       status: Published
       text: >-
-        Sets baseline security principles for organisations that develop and deploy AI. The UK
-        submitted it to the European standards body ETSI as the basis for a global standard.
+        Sets baseline security principles for organisations that develop and deploy AI. The government said it
+        would submit it to the European standards body ETSI as the basis for a global standard.
       sources: [gov-ai-cyber-code-2025]
     - kind: strategy
       title: ICO AI and biometrics strategy
@@ -319,10 +318,10 @@ culture:
         renamed to centre on security risks, and since July 2026 it sits in the Cabinet Office.
       sources: [gov-aisi-rename-2025, aisi-about, ggf-rewire-2026]
     - text: >-
-        Whether to legislate is an open debate. MPs and peers from several parties have called for a
-        ban on superintelligence and an international agreement. The government has said that bill
-        is not the right approach, and the Ada Lovelace Institute has welcomed targeted law in a
-        specific area, police facial recognition.
+        Whether to legislate is an open debate. MPs and peers from several parties have called for a ban on
+        superintelligence and an international agreement. The government has said the measures in a bill to do
+        so are not the right approach, but that it is exploring whether more targeted steps may be needed. The
+        Ada Lovelace Institute has welcomed targeted law in a specific area, police facial recognition.
       sources: [politicshome-sobel-2026, tnw-sobel-letter-2026, ada-frt-2026]
     - text: >-
         Copyright is a live dispute between AI developers and creative industries. Publishers
@@ -673,8 +672,9 @@ news:
       date: 2025-01-13
       kind: foundational
       summary: >-
-        The Prime Minister launched a plan to grow the AI sector and AI use, saying
-        the government would be pro-growth on regulation and would make sure the technology is safe.
+        The Prime Minister published a plan to grow the AI sector and AI use and committed the government to all
+        its recommendations. He said the government would be pro-growth on regulation and would make sure the
+        technology is safe.
       why_it_matters: >-
         It set out the government's AI priorities, with adoption and economic growth first,
         alongside its approach to regulation.
@@ -761,7 +761,7 @@ principles:
         text: >-
           AI systems should work in a robust, secure and safe way throughout their life, with risks
           identified, assessed and managed.
-        sources: [gov-regulation-response-2024]
+        sources: [gov-white-paper-2023, gov-regulation-response-2024]
       footing: partly_binding
       footing_note:
         text: >-
@@ -786,9 +786,9 @@ principles:
             on synthetic data and stronger monitoring after products reach the market.
           sources: [mhra-airlock-2025]
         - text: >-
-            The AI Cyber Security Code of Practice, published in January 2025, sets baseline security
-            principles for organisations that develop and deploy AI. The UK submitted it to the
-            European standards body ETSI as the basis for a global standard.
+            The AI Cyber Security Code of Practice, published in January 2025, sets baseline security principles
+            for organisations that develop and deploy AI. The government said it would submit it to the European
+            standards body ETSI as the basis for a global standard.
           sources: [gov-ai-cyber-code-2025]
       regulators: [Ofcom, MHRA, Health and Safety Executive, Office for Nuclear Regulation]
       evidence:
@@ -804,13 +804,13 @@ principles:
           sources: [ofcom-x-2026]
 
     - key: transparency
-      name: Transparency and explainability
+      name: Appropriate transparency and explainability
       short: Transparency
       asks:
         text: >-
           People should be told when and how AI is used, and organisations should be able to explain
           how a system reaches its outputs, in a way that suits the context and the risk.
-        sources: [gov-regulation-response-2024]
+        sources: [gov-white-paper-2023, gov-regulation-response-2024]
       footing: partly_binding
       footing_note:
         text: >-
@@ -848,7 +848,7 @@ principles:
         text: >-
           AI should not undermine people's legal rights, discriminate unfairly or create unfair market
           outcomes.
-        sources: [gov-regulation-response-2024]
+        sources: [gov-white-paper-2023, gov-regulation-response-2024]
       footing: binding
       footing_note:
         text: >-
@@ -881,7 +881,7 @@ principles:
         text: >-
           There should be clear lines of responsibility for AI across its life cycle, with governance
           that ensures effective oversight of how it is supplied and used.
-        sources: [gov-regulation-response-2024]
+        sources: [gov-white-paper-2023, gov-regulation-response-2024]
       footing: partly_binding
       footing_note:
         text: >-
@@ -923,7 +923,7 @@ principles:
         text: >-
           People affected by an AI decision should be able to contest a harmful decision or outcome
           and get redress where appropriate.
-        sources: [gov-regulation-response-2024]
+        sources: [gov-white-paper-2023, gov-regulation-response-2024]
       footing: partly_binding
       footing_note:
         text: >-
@@ -1030,10 +1030,10 @@ areas_for_improvement:
           used_in: [KR]
           sources: [cooley-korea-2026]
         - text: >-
-            Legal obligations for providers of general-purpose AI models, with a voluntary code of
-            practice as one way to show compliance.
+            Legal obligations for providers of general-purpose AI models, with a voluntary code of practice to
+            help them comply.
           used_in: [EU]
-          sources: [euronews-gpai-2025]
+          sources: [ec-ai-act-page]
         - text: >-
             Voluntary testing agreements, as in the UK. The US agreements have "no statutory basis".
           used_in: [US]
@@ -1151,8 +1151,8 @@ areas_for_improvement:
         sources: [aisi-trends-2025]
       elsewhere:
         - text: >-
-            Shared evaluation methods through the International Network for Advanced AI Measurement,
-            Evaluation and Science, which the UK coordinates.
+            Shared best practice on evaluating models, through the International Network for Advanced AI
+            Measurement, Evaluation and Science, which the UK coordinates.
           used_in: [Australia, CA, EU, France, JP, KE, KR, SG, US]
           sources: [gov-network-2025]
         - text: >-
@@ -1861,7 +1861,7 @@ sources:
     type: civil_society
     language: en
   - id: tnw-caisi-2026
-    title: US government to test AI models from Google, Microsoft and xAI before release
+    title: "Five AI labs now let the US government test their models before release. The arrangement is voluntary, has no legal basis, and is the closest thing America has to AI oversight."
     publisher: The Next Web
     url: https://thenextweb.com/news/us-ai-model-evaluation-google-microsoft-xai
     published: 2026-05-05
@@ -1869,7 +1869,6 @@ sources:
     origin: outside
     type: journalism
     language: en
-    note: Title paraphrased from the page address; check against the page.
   - id: hub-canada-2026
     title: Canada's AI minister outlines his vision for balancing innovation and safety
     publisher: The Hub
@@ -1904,15 +1903,6 @@ sources:
     url: https://www.actuia.com/en/news/ai-act-obligations-in-force-and-delays-under-omnibus-2026-1744/
     published: 2026-10-06
     accessed: 2026-12-24
-    origin: outside
-    type: journalism
-    language: en
-  - id: euronews-gpai-2025
-    title: Meta rebuffs EU's AI Code of Practice
-    publisher: Euronews
-    url: https://www.euronews.com/2025/07/18/meta-rebuffs-eus-ai-code-of-practice
-    published: 2025-07-18
-    accessed: 2026-11-18
     origin: outside
     type: journalism
     language: en
@@ -2231,3 +2221,22 @@ sources:
     origin: inside
     type: parliament
     language: en
+  - id: gov-white-paper-2023
+    title: "A pro-innovation approach to AI regulation (white paper)"
+    publisher: Department for Science, Innovation and Technology
+    url: https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach/white-paper
+    published: 2023-03-29
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: ada-turing-method-2025
+    title: "How do people feel about AI? Methodology"
+    publisher: Ada Lovelace Institute and The Alan Turing Institute
+    url: https://attitudestoai.uk/about-the-survey/methodology
+    published: 2025
+    accessed: 2026-12-24
+    origin: inside
+    type: poll
+    language: en
+    note: The survey drew on the National Centre for Social Research's opinion panel, whose members are recruited at random.
