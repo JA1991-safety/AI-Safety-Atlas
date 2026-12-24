@@ -302,7 +302,6 @@ regulation:
     - kind: international
       title: International agreements
       date: 2026-02-21
-      status: See filters
       text: >-
         The UK hosted the 2023 AI Safety Summit and its Bletchley Declaration, joined the Seoul Declaration in
         May 2024, signed the Council of Europe AI convention in September 2024, did not sign the Paris AI Action
