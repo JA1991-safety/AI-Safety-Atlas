@@ -468,15 +468,16 @@ news:
       topics: [compute, infrastructure, sovereignty]
     - id: germany-alliance
       headline: Canada and Germany sign an AI declaration and launch a Sovereign Technology Alliance
-      date: 2026-02-17
+      date: 2026-02-14
       kind: foundational
       stream: ai
       summary: >-
-        The two countries signed a "Joint Declaration of Intent on Artificial Intelligence" and
-        launched an alliance "for stronger co-operation among partners on advanced technologies".
+        In Munich, ministers signed a "Joint Declaration of Intent on Artificial Intelligence", covering secure
+        computing power, AI research and skills. They also launched an alliance "to strengthen cooperation among
+        trusted partners on advanced technologies".
       why_it_matters: >-
         Germany later joined Canada in funding LawZero's research on safe-by-design AI.
-      sources: [law360-germany-2026, lawzero-release-2026]
+      sources: [ised-germany-2026, lawzero-release-2026]
       topics: [international cooperation, sovereignty]
 
 principles:
@@ -1133,16 +1134,6 @@ sources:
     origin: inside
     type: journalism
     language: en
-  - id: law360-germany-2026
-    title: Canada, Germany sign AI declaration, launch Sovereign Technology Alliance
-    publisher: Law360 Canada
-    url: https://www.law360.ca/ca/articles/2442697
-    published: 2026-02-17
-    accessed: 2026-11-19
-    origin: inside
-    type: journalism
-    language: en
-    note: Only the opening paragraph is free to read.
   # Analysis, research institutes and companies
   - id: geist-strategy-2026
     title: "AI for All, Details to Follow: Government Releases a Big-Spending AI Strategy That Is Still Short on the Specifics That Matter"
@@ -1358,3 +1349,12 @@ sources:
     type: government
     language: en
     note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: ised-germany-2026
+    title: Canada and Germany sign AI joint declaration and launch Sovereign Technology Alliance
+    publisher: Innovation, Science and Economic Development Canada
+    url: https://www.canada.ca/en/innovation-science-economic-development/news/2026/02/canada-and-germany-sign-ai-joint-declaration-and-launch-sovereign-technology-alliance.html
+    published: 2026-02-14
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en

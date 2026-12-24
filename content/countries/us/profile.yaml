@@ -814,10 +814,10 @@ news:
       kind: development
       stream: ai
       summary: >-
-        Huang resigned after news reports raised national security concerns about his contacts with an executive
-        at a company that buys Nvidia's chips. The board had opened an independent investigation, and said it
-        had no reason to believe national security was compromised. Chief financial officer Colette Kress became
-        interim chief executive.
+        Huang resigned after news reports raised national security concerns about his contacts with a former
+        executive of a Singapore technology company. The company's announcement gave no reason. The board had
+        opened an independent investigation, and said it had no reason to believe national security was
+        compromised. Chief financial officer Colette Kress became interim chief executive.
       why_it_matters: >-
         Sales of Nvidia's AI chips to China are subject to US export controls, and members of Congress are
         looking into the national security questions.
@@ -1296,8 +1296,8 @@ contacts:
       based: Berkeley, California
       about:
         text: >-
-          "A multi-institution research group based at UC Berkeley, with academic affiliates at a
-          variety of other universities."
+          A "multi-institution research group based at UC Berkeley, with academic affiliates at a variety of
+          other universities".
         sources: [chai-about]
       links:
         - label: Newsletter

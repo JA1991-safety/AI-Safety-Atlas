@@ -43,10 +43,10 @@ summary:
       sources: [kpmg-trust-2025]
   regulation_line:
     text: >-
-      No general AI law: a law on AI use by federal government bodies, a non-binding national AI charter, data
-      protection law, binding rules in one financial free zone, and a new federal authority for AI and data
-      whose powers are still being defined.
-    sources: [national-decree-2026, tamimi-authority-2026, charter-pdf, mayerbrown-difc-2026]
+      No general AI law: a law on AI use by federal government bodies, media rules on AI-made images, a
+      non-binding national AI charter, data protection law, binding rules in one financial free zone, and a new
+      federal authority for AI and data whose powers are still being defined.
+    sources: [national-decree-2026, national-media-council-2025, tamimi-authority-2026, charter-pdf, mayerbrown-difc-2026]
 
 facets:
   regulatory_approach: sector_and_existing_law
@@ -197,6 +197,15 @@ regulation:
         appointing a responsible officer. The December 2026 update adds rules on certification, which some
         systems must meet from 1 January 2028.
       sources: [mayerbrown-difc-2026, mediaoffice-difc-2026, twobirds-tracker]
+    - kind: law
+      title: Media content standards and AI-made images
+      date: 2025-09-25
+      status: In force, according to a UAE Media Council statement of 25 September 2025
+      text: >-
+        The UAE Media Council says that using AI to depict national symbols or public figures without official
+        approval beforehand breaks media content standards. It treats using AI to spread misinformation, incite
+        hate speech or defame people as a media offence, which can bring fines and administrative penalties.
+      sources: [national-media-council-2025]
     - kind: guidance
       title: Central Bank guidance note on AI in financial services
       date: 2026-02-23
@@ -1283,3 +1292,12 @@ sources:
     type: regulator
     language: en
     note: The announcement; we did not read the guidance note itself.
+  - id: national-media-council-2025
+    title: UAE warns against use of AI to depict public figures for online misinformation
+    publisher: The National
+    url: https://www.thenationalnews.com/news/uae/2025/09/25/uae-warns-against-use-of-ai-to-depict-public-figures-for-online-misinformation
+    published: 2025-09-25
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: en

@@ -486,10 +486,11 @@ news:
       date: 2026-12-06
       kind: development
       summary: >-
-        The Next Web reported that Jonathan Reynolds told the BBC's Sunday with Laura Kuenssberg that a new
-        law to slow or regulate frontier AI could cut Britain off from the most advanced models, and that
-        the AI Security Institute often sees such models earlier than other countries. The report quotes
-        him: "The challenge would be if you were to take a regulatory, a legal step in that regard".
+        The Next Web reported that Jonathan Reynolds told the BBC's Sunday with Laura Kuenssberg that a new law
+        to slow or regulate frontier AI could cut Britain off from the most advanced models, and that, through
+        the AI Security Institute, the UK often sees such models earlier than similar countries. The report
+        quotes him: "The challenge would be if you were to take a regulatory, a legal step in that regard, and
+        as a result of that, lost access to the frontier models".
       why_it_matters: >-
         It sets the government's position against the committee's call for a bill, three weeks after the
         committee reported. We read a news report of the interview, not a transcript.
