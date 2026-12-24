@@ -89,10 +89,10 @@ attitudes:
     evidence_depth: rich
     review: editor_approved
     gaps: >-
-      The Leger and North Poll figures are reported through news coverage, not the pollsters' own
-      releases. The North Poll report does not state the year of fieldwork; it was published in
-      January 2026. Online panels cannot be given a margin of error in the usual way. Views in
-      Quebec and among Indigenous peoples are not shown separately.
+      The North Poll figures are reported through news coverage, not the pollster's own release. The North Poll
+      report does not state the year of fieldwork; it was published in January 2026. Online panels cannot be
+      given a margin of error in the usual way. Views in Quebec and among Indigenous peoples are not shown
+      separately.
   headline_figures:
     - value: "68%"
       label: >-
@@ -102,10 +102,10 @@ attitudes:
       sample: 1,803 adults, online (Angus Reid Forum)
       source: angus-reid-2026
     - value: "85%"
-      label: believe governments should regulate AI tools to ensure ethical and safe use
+      label: believe AI should be regulated by governments to ensure ethical and safe use
       fieldwork: 22 to 25 Aug 2025
-      sample: 1,518 people, online (Leger)
-      source: nsnews-leger-2025
+      sample: 1,518 adults, online panel (Leger)
+      source: leger-ai-2025
   statements:
     - text: >-
         In the same Angus Reid survey, 74% said no government is truly equipped to regulate AI
@@ -118,9 +118,8 @@ attitudes:
         would oppose a large AI data centre being built within a few blocks of their home.
       sources: [angus-reid-2026]
     - text: >-
-        In the Leger survey, 78% said AI tools threaten human jobs, and a majority said they had used
-        an AI tool.
-      sources: [nsnews-leger-2025]
+        In the Leger survey, 78% said AI threatens jobs, and 57% had used an AI tool, up from 47% in March 2025.
+      sources: [leger-ai-2025]
     - text: >-
         In a North Poll Strategies survey of 1,687 Canadians, reported in January 2026, 60% said they
         would prefer the government to be sceptical of AI rather than supportive. The same share
@@ -1074,17 +1073,6 @@ sources:
     origin: inside
     type: poll
     language: en
-  - id: nsnews-leger-2025
-    title: Poll suggests 85% of Canadians want governments to regulate AI
-    publisher: North Shore News
-    url: https://www.nsnews.com/science-news/poll-suggests-85-of-canadians-want-governments-to-regulate-ai-11136552
-    published: 2025-08-27
-    accessed: 2026-11-19
-    origin: inside
-    type: journalism
-    language: en
-    via: The Canadian Press
-    note: Reports a Leger survey.
   - id: bnn-northpoll-2026
     title: Critics, pollsters warn Canadians are wary of AI, want government to set guardrails
     publisher: BNN Bloomberg
@@ -1484,3 +1472,12 @@ sources:
     type: government
     language: fr
     note: Covers public bodies.
+  - id: leger-ai-2025
+    title: Views on Artificial Intelligence
+    publisher: Leger
+    url: https://leger360.com/views-on-artificial-intelligence/
+    published: 2025-08-28
+    accessed: 2026-12-24
+    origin: inside
+    type: poll
+    language: en

@@ -819,9 +819,21 @@ contacts:
     evidence_depth: limited
     review: editor_approved
     gaps: >-
-      A starting list. Japanese civil society groups working on AI safety, and university research
-      groups, are not yet listed because we did not find sources on them in English.
+      A starting list. Other Japanese civil society groups working on AI safety, and university research groups,
+      are not yet listed because we did not find sources on them in English.
   items:
+    - name: AI Safety Tokyo
+      type: network
+      url: https://aisafety.tokyo/
+      based: Shibuya, Tokyo
+      about:
+        text: >-
+          A special interest group, founded in January 2023, that wants to get "academics, students and
+          professionals in Japan thinking about and working in AI safety". It holds a monthly seminar in English.
+        sources: [aist-about, aist-seminars-2026]
+      links:
+        - label: Seminars
+          url: https://aisafety.tokyo/benkyoukai
     - name: Japan AI Safety Institute (J-AISI)
       type: government
       url: https://aisi.go.jp/
@@ -1270,3 +1282,20 @@ sources:
     type: industry
     language: en
     note: Law firm briefing.
+  - id: aist-about
+    title: About
+    publisher: AI Safety Tokyo
+    url: https://aisafety.tokyo/about
+    accessed: 2026-12-24
+    origin: inside
+    type: civil_society
+    language: en
+  - id: aist-seminars-2026
+    title: Benkyoukai
+    publisher: AI Safety Tokyo
+    url: https://aisafety.tokyo/benkyoukai
+    accessed: 2026-12-24
+    origin: inside
+    type: civil_society
+    language: en
+    note: The group's list of seminars, the latest on 16 December 2026.

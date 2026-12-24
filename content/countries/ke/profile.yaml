@@ -912,6 +912,17 @@ contacts:
           A research centre at Strathmore University that publishes analysis of Kenya's AI strategy and
           governance.
         sources: [cipit-strategy-2025, cipit-cabinet-2026]
+    - name: ILINA Program
+      type: civil_society
+      url: https://www.ilinaprogram.org/
+      about:
+        text: >-
+          Describes itself as "an African-led organisation dedicated to advancing AI safety through research,
+          policy engagement and talent development". It has run seminars for students in Nairobi and online.
+        sources: [ilina-home-2026, ilina-seminar-2024]
+      links:
+        - label: Research
+          url: https://www.ilinaprogram.org/research
     - name: Kenya ICT Action Network (KICTANet)
       type: network
       url: https://www.kictanet.or.ke/
@@ -1457,3 +1468,21 @@ sources:
     type: industry
     language: en
     note: Law firm briefing.
+  - id: ilina-home-2026
+    title: ILINA Program
+    publisher: ILINA Program
+    url: https://www.ilinaprogram.org/
+    accessed: 2026-12-24
+    origin: inside
+    type: civil_society
+    language: en
+  - id: ilina-seminar-2024
+    title: Applications Open for ILINA 3.0
+    publisher: Effective Altruism Forum
+    url: https://forum.effectivealtruism.org/posts/5FF72GePbtBmXK4za/applications-open-for-ilina-3-0
+    published: 2024-03-07
+    accessed: 2026-12-24
+    origin: inside
+    type: civil_society
+    language: en
+    note: By Gathoni Ireri, for the ILINA Program.

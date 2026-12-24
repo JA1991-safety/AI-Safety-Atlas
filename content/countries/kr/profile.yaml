@@ -914,7 +914,7 @@ contacts:
         sources: [zdnet-aisi-staff-2026]
     - name: Korea Information Society Development Institute (KISDI)
       type: research_institute
-      url: https://www.kisdi.re.kr/eng/main.do
+      url: https://www.kisdi.re.kr/eng/index.do
       about:
         text: >-
           A government research institute that worked on the 2026 national AI ethics principles and

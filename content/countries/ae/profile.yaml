@@ -877,8 +877,9 @@ contacts:
     evidence_depth: limited
     review: editor_approved
     gaps: >-
-      A starting list. We found no independent civil society organisation working on AI safety in the UAE
-      in our sources. The Technology Innovation Institute is not listed because it develops AI models.
+      A starting list. We found no independent civil society organisation working on AI safety in the UAE in our
+      sources. AI Safety UAE, a community group, is not listed because it also sells training and audits, and
+      the Technology Innovation Institute because it develops AI models.
   items:
     - name: Office of Artificial Intelligence, Digital Economy and Remote Work Applications
       type: government

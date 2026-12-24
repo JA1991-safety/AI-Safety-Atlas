@@ -36,7 +36,7 @@ summary:
     - text: >-
         In a Milieu Insight survey in June 2025, 80% of respondents said they use AI tools for personal
         purposes; 61% were worried about misinformation and 54% about becoming too dependent on AI.
-      sources: [techedt-milieu-2025]
+      sources: [milieu-ai-2025, techedt-milieu-2025]
   regulation_line:
     text: >-
       No general AI law. Voluntary frameworks for generative and agentic AI, testing tools and accredited
@@ -81,11 +81,11 @@ attitudes:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      Few polls ask about AI risks or regulation. The Milieu Insight figures are reported through Tech Edition,
-      not Milieu's own release, and the article does not state the year of fieldwork; it was published in
-      September 2025. The RSIS figures for agreement add its "somewhat" and "strongly" answers. The Stanford AI
-      Index figure comes from a 2025 Ipsos survey, and we have not read Ipsos's own release. No poll we found
-      asks about frontier AI.
+      Few polls ask about AI risks or regulation. Milieu Insight's own article does not give its figures on
+      worries, so they come from Tech Edition, whose article of September 2025 does not state the year of
+      fieldwork. The RSIS figures for agreement add its "somewhat" and "strongly" answers. The Stanford AI Index
+      figure comes from a 2025 Ipsos survey, and we have not read Ipsos's own release. No poll we found asks
+      about frontier AI.
   headline_figures:
     - value: "61%"
       label: >-
@@ -888,8 +888,8 @@ contacts:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      A starting list, described from each organisation's own pages or official sources. University
-      research groups other than RSIS, and civil society groups, are not yet listed.
+      A starting list, described from each organisation's own pages or official sources. Most university
+      research groups, and most civil society groups, are not yet listed.
   items:
     - name: AI Verify Foundation
       type: network
@@ -936,6 +936,20 @@ contacts:
           Its Future Issues and Technology cluster has published surveys of public opinion on AI and AI
           governance in Singapore.
         sources: [rsis-opinion-2025, rsis-engagement-2026]
+    - name: Singapore AI Safety Hub (SASH)
+      type: civil_society
+      url: https://www.aisafety.sg/
+      based: Singapore
+      about:
+        text: >-
+          An independent nonprofit, founded in 2024, that describes itself as "a research and field-building
+          organisation". It holds events and runs the Singapore AI Safety Fellowship and a co-working space.
+        sources: [sash-about-2026, sash-home-2026]
+      links:
+        - label: Programmes
+          url: https://www.aisafety.sg/programs
+        - label: Contact
+          url: https://www.aisafety.sg/contact
     - name: Singapore AI Safety Institute
       type: research_institute
       url: https://sgaisi.sg/
@@ -1401,3 +1415,29 @@ sources:
     type: journalism
     language: en
     note: By Vanessa Paige Chelvan and Gabrielle Chan.
+  - id: milieu-ai-2025
+    title: AI in daily life—use, trust, and limits
+    publisher: Milieu Insight
+    url: https://mili.eu/ai-in-everyday-life-how-we-use-it-trust-it-and-where-we-draw-the-line/
+    published: 2025-08-15
+    accessed: 2026-12-24
+    origin: inside
+    type: poll
+    language: en
+    note: The company's own article on its survey of 1,000 people in Singapore.
+  - id: sash-about-2026
+    title: About SASH
+    publisher: Singapore AI Safety Hub
+    url: https://www.aisafety.sg/about
+    accessed: 2026-12-24
+    origin: inside
+    type: civil_society
+    language: en
+  - id: sash-home-2026
+    title: SASH
+    publisher: Singapore AI Safety Hub
+    url: https://www.aisafety.sg/
+    accessed: 2026-12-24
+    origin: inside
+    type: civil_society
+    language: en
