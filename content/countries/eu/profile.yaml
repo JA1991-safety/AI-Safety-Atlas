@@ -50,9 +50,8 @@ facets:
   frontier_developers:
     status: "yes"
     note: >-
-      Mistral AI, a European developer of general-purpose AI models, signed the EU's code of
-      practice in 2025 and raised €3 billion in 2026. Other signatories include developers based
-      outside the EU.
+      Mistral AI, a European developer of general-purpose AI models, signed the EU's code of practice in 2025
+      and raised €3 billion in 2026. Other signatories include Amazon, Google, Microsoft and OpenAI.
     sources: [euronews-code-signatories-2025, euronews-mistral-2026]
   national_polling: "yes"
   commitments:
@@ -75,7 +74,7 @@ facets:
     - key: new_delhi_declaration
       status: endorsed
       date: 2026-02-20
-      sources: [ec-new-delhi-2026]
+      sources: [ec-new-delhi-2026, pib-new-delhi-2026]
 
 attitudes:
   meta:
@@ -254,7 +253,7 @@ culture:
       voice: government
     - quote: "we are pressing the pause button on the AI Act and we are reducing red tape."
       speaker: Arba Kokalari
-      role: Member of the European Parliament, co-rapporteur on the AI Act amendments
+      role: Member of the European Parliament, co-rapporteur for the Internal Market and Consumer Protection committee
       date: 2026-06-16
       source: sofiaglobe-ep-vote-2026
       voice: parliament
@@ -270,7 +269,7 @@ culture:
       date: 2026-09-08
       source: euronews-mistral-2026
       voice: industry
-    - quote: "MEPs move to ban sexually explicit deepfakes addresses serious harms faced by consumers."
+    - quote: "The move to ban sexually explicit deepfakes is an important addition to the AI omnibus, addressing serious harms faced by consumers."
       speaker: Agustín Reyna
       role: Director General, BEUC, the European Consumer Organisation
       date: 2026-03-26
@@ -284,7 +283,7 @@ culture:
       voice: civil_society
     - quote: "These decisions must rest with public authorities."
       speaker: Charbel-Raphaël Ségerie
-      role: Executive Director, CeSIA (French Center for AI Safety)
+      role: Executive Director, CeSIA (Centre pour la Sécurité de l'IA)
       date: 2026-11-10
       source: tnw-paris-call-2026
       voice: safety_research
@@ -369,10 +368,10 @@ news:
       date: 2026-11-08
       kind: development
       summary: >-
-        Politico reported that 16 of the 27 member states had not completed the designation of the
-        national authorities that enforce the AI Act, and that six had no market surveillance
-        authority. MEP Sergey Lagodinsky asked the Commission to open formal proceedings, saying:
-        "Stop blaming the EU for missing the race if you miss your own deadlines".
+        The Commission confirmed to Politico that 16 of the 27 member states had missed the deadline to name the
+        national authorities that enforce the AI Act. Six had not chosen a market surveillance authority, and
+        ten had only made provisional choices. MEP Sergey Lagodinsky asked the Commission to open formal
+        proceedings, saying: "Stop blaming the EU for missing the race if you miss your own deadlines".
       why_it_matters: >-
         National authorities share responsibility for enforcing the AI Act, so gaps affect how evenly
         it is applied across the EU.
@@ -448,9 +447,9 @@ news:
       date: 2026-01-26
       kind: foundational
       summary: >-
-        The Commission opened a Digital Services Act investigation into X over "manipulated sexually
-        explicit images" made with its Grok chatbot. Executive Vice-President Virkkunen called
-        non-consensual sexual deepfakes of women and children "a violent, unacceptable form of
+        The Commission opened a Digital Services Act investigation into X over "manipulated sexually explicit
+        images" made with Grok, the chatbot of its parent company, xAI. Executive Vice-President Virkkunen
+        called non-consensual sexual deepfakes of women and children "a violent, unacceptable form of
         degradation".
       why_it_matters: >-
         It shows the EU using platform law, as well as the AI Act, against harms from generative AI.
@@ -562,9 +561,8 @@ principles:
       regulators: [European AI Office, National market surveillance authorities]
       evidence:
         - text: >-
-            In the 2026 survey of heads of small and mid-sized companies, 90% said people take the
-            decisions where AI or algorithmic management is used, and 2% said decisions were fully
-            automated.
+            In the 2026 survey of heads of small and mid-sized companies, 90% said that people take the
+            decisions, while 2% of decisions were fully automated.
           sources: [dgempl-flash-2026]
 
     - key: robustness-safety
@@ -683,8 +681,8 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          Some harms to society are covered: the AI Act's bans, and the Digital Services Act, which
-          the Commission is using to investigate sexual deepfakes made with an AI chatbot on X. We
+          The AI Act bans uses that threaten people's safety, livelihoods and rights, and the Commission is
+          using the Digital Services Act to investigate sexual deepfakes made with the Grok chatbot on X. We
           found no binding rule in our sources on AI's environmental footprint.
         sources: [ec-ai-act-page, pbs-grok-2026]
       how_it_works:
@@ -776,8 +774,8 @@ areas_for_improvement:
         sources: [captain-compliance-2026]
       elsewhere:
         - text: >-
-            Existing sector regulators applying shared cross-sector principles, with a government
-            commitment to legislate if needed.
+            Existing sector regulators applying shared cross-sector principles, with a government commitment to
+            legislate once it is confident that doing so is right.
           used_in: [GB]
           sources: [gov-regulation-response-2024]
 
@@ -825,8 +823,8 @@ areas_for_improvement:
         sources: [etuc-letter-2025, tpp-ep-debate-2026]
       elsewhere:
         - text: >-
-            A state attorney general using general consumer law to sue a frontier developer over
-            safety testing.
+            A state attorney general suing a frontier developer for unfair competition and public nuisance, over
+            what it told the public about the safety of its products.
           used_in: [US]
           sources: [kpbs-ca-openai-2026]
 
@@ -897,7 +895,7 @@ contacts:
           url: https://cdt.org/contact/
         - label: Subscribe
           url: https://cdt.org/subscribe/
-    - name: CeSIA (French Center for AI Safety)
+    - name: CeSIA (Centre pour la Sécurité de l'IA)
       type: civil_society
       url: https://cesia.org/en/
       about:
@@ -1434,7 +1432,7 @@ sources:
   - id: cesia-about
     title: About us
     publisher: CeSIA (Centre pour la Sécurité de l'IA)
-    url: https://cesia.org/en/qui-sommes-nous
+    url: https://cesia.org/en/about/
     accessed: 2026-11-19
     origin: inside
     type: civil_society
@@ -1541,3 +1539,13 @@ sources:
     type: poll
     language: en
     note: Opens a PDF. The survey was carried out in February and March 2026.
+  - id: pib-new-delhi-2026
+    title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+    published: 2026-02-21
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
