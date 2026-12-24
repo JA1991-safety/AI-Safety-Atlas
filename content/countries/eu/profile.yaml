@@ -525,7 +525,7 @@ principles:
         The High-Level Expert Group on AI, set up by the European Commission in June 2018, published Ethics
         Guidelines for Trustworthy AI in April 2019. They name seven requirements, and the group says that "all
         are of equal importance".
-      sources: [ec-hleg-guidelines, futurium-hleg]
+      sources: [ec-hleg-guidelines, hleg-guidelines-2019]
   intro:
     - text: >-
         The EU regulates AI mainly through the AI Act, a general law with duties set by level of
@@ -534,7 +534,7 @@ principles:
     - text: >-
         Below, each requirement is shown with how the guidelines describe it, how far the law backs
         it, the laws and bodies that carry it today, and figures on how it works in practice.
-      sources: [futurium-hleg]
+      sources: [hleg-guidelines-2019]
   items:
     - key: human-oversight
       name: Human agency and oversight
@@ -543,7 +543,7 @@ principles:
         text: >-
           "AI systems should support human autonomy and decision-making", and people should be able
           to oversee them.
-        sources: [futurium-hleg]
+        sources: [hleg-guidelines-2019]
       footing: partly_binding
       footing_note:
         text: >-
@@ -571,7 +571,7 @@ principles:
         text: >-
           AI systems should be secure, resilient and accurate, and should "reliably behave as
           intended".
-        sources: [futurium-hleg]
+        sources: [hleg-guidelines-2019]
       footing: partly_binding
       footing_note:
         text: >-
@@ -604,7 +604,7 @@ principles:
         text: >-
           "AI systems must guarantee privacy and data protection throughout a system's entire
           lifecycle", and the quality and integrity of data should be ensured.
-        sources: [futurium-hleg]
+        sources: [hleg-guidelines-2019]
       footing: partly_binding
       footing_note:
         text: >-
@@ -626,7 +626,7 @@ principles:
         text: >-
           Data, systems and decisions should be "documented to the best possible standard to allow
           for traceability", and people should know when they are dealing with an AI system.
-        sources: [futurium-hleg]
+        sources: [hleg-guidelines-2019]
       footing: binding
       footing_note:
         text: >-
@@ -653,7 +653,7 @@ principles:
         text: >-
           "Identifiable and discriminatory bias should be removed in the collection phase where
           possible", and AI systems should be accessible to all.
-        sources: [futurium-hleg]
+        sources: [hleg-guidelines-2019]
       footing: partly_binding
       footing_note:
         text: >-
@@ -676,7 +676,7 @@ principles:
           AI's effects on society, democracy and the environment should be considered. The
           guidelines say it "must be ensured that this occurs in the most environmentally friendly
           way possible".
-        sources: [futurium-hleg]
+        sources: [hleg-guidelines-2019]
       footing: partly_binding
       footing_note:
         text: >-
@@ -699,7 +699,7 @@ principles:
         text: >-
           Mechanisms should be in place to ensure "responsibility and accountability for AI systems
           and their outcomes", including auditability and redress.
-        sources: [futurium-hleg]
+        sources: [hleg-guidelines-2019]
       footing: partly_binding
       footing_note:
         text: >-
@@ -1000,16 +1000,16 @@ sources:
     origin: inside
     type: government
     language: en
-  - id: futurium-hleg
-    title: Requirements of Trustworthy AI
-    publisher: High-Level Expert Group on AI, European AI Alliance (European Commission)
-    url: https://ec.europa.eu/futurium/en/ai-alliance-consultation/guidelines/1.html
+  - id: hleg-guidelines-2019
+    title: Ethics Guidelines for Trustworthy AI (full text)
+    publisher: High-Level Expert Group on AI, set up by the European Commission
+    url: https://www.aepd.es/sites/default/files/2019-12/ai-ethics-guidelines.pdf
     published: 2019-04-08
     accessed: 2026-12-24
     origin: inside
     type: government
     language: en
-    note: Chapter of the Ethics Guidelines for Trustworthy AI setting out the seven requirements, on the archived European AI Alliance site.
+    note: The copy kept by Spain's data protection authority (AEPD). The seven requirements start on page 14.
   - id: ec-speech-2148
     title: Speech by Executive Vice-President Virkkunen to the AI Scientific Panel (SPEECH/26/2148)
     publisher: European Commission
