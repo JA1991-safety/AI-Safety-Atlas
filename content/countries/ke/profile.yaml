@@ -890,7 +890,7 @@ sources:
     origin: inside
     type: government
     language: en
-    note: Copy of the strategy hosted by the Global Partnership for Sustainable Development Data. Read in full on 21 November 2026 from a copy supplied by the project team; the guiding principles are in section 4.3, p. 63.
+    note: Copy of the strategy hosted by the Global Partnership for Sustainable Development Data. Read in full on 21 November 2026; the guiding principles are in section 4.3, p. 63.
   - id: odpc-guidance-2026
     title: Guidance Note on Artificial Intelligence
     publisher: Office of the Data Protection Commissioner
@@ -1177,7 +1177,7 @@ sources:
     origin: outside
     type: poll
     language: en
-    note: Kenya 2026 row read from a screenshot supplied by the project team, as the page could not be fetched automatically. Multistage area probability sample, 102 sampling units; design effect 2.50; weighted by gender, age, education, region and urbanicity.
+    note: Kenya's 2026 figures were read from a screenshot of the page. Multistage area probability sample, 102 sampling units; design effect 2.50; weighted by gender, age, education, region and urbanicity.
   # Outside Kenya
   - id: dpa-bill-2026
     title: Artificial Intelligence Bill, including AI authority governance was introduced to Senate
