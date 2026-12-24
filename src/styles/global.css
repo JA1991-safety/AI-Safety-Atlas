@@ -272,8 +272,7 @@ body::before {
     padding-block: 8px;
   }
   .wordmark-sub,
-  .nav-long,
-  .ribbon-more {
+  .nav-long {
     display: none;
   }
   .nav-short {
@@ -363,7 +362,7 @@ body::before {
 /* citations */
 .cite {
   font-family: var(--font-mono);
-  font-size: 0.75em;
+  font-size: max(0.75em, 11px);
   vertical-align: super;
   line-height: 0;
   text-decoration: none;
