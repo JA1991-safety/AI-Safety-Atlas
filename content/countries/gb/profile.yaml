@@ -9,6 +9,7 @@ code: GB
 name: United Kingdom
 status: draft
 last_reviewed: 2026-11-21
+updated: 2026-12-24
 editor_approved: true
 reviewers: []
 
@@ -55,9 +56,13 @@ facets:
   national_polling: "yes"
   commitments:
     - key: bletchley_declaration
-      status: signed
+      status: joined
       date: 2023-11-01
       sources: [gov-bletchley-2023]
+    - key: seoul_declaration
+      status: joined
+      date: 2024-05-21
+      sources: [gov-seoul-2024]
     - key: coe_convention
       status: signed
       date: 2024-09-05
@@ -69,7 +74,7 @@ facets:
     - key: new_delhi_declaration
       status: endorsed
       date: 2026-02-21
-      sources: [pti-new-delhi-2026]
+      sources: [pib-new-delhi-2026]
 
 attitudes:
   meta:
@@ -287,10 +292,10 @@ regulation:
       date: 2026-02-21
       status: See filters
       text: >-
-        The UK hosted the 2023 AI Safety Summit and its Bletchley Declaration, signed the Council of
-        Europe AI convention in September 2024, did not sign the Paris AI Action Summit statement in
-        February 2025, and endorsed the New Delhi Declaration on AI Impact in February 2026.
-      sources: [gov-bletchley-2023, gov-coe-convention-2024, lbc-paris-2025, pti-new-delhi-2026]
+        The UK hosted the 2023 AI Safety Summit and its Bletchley Declaration, joined the Seoul Declaration in
+        May 2024, signed the Council of Europe AI convention in September 2024, did not sign the Paris AI Action
+        Summit statement in February 2025, and endorsed the New Delhi Declaration on AI Impact in February 2026.
+      sources: [gov-bletchley-2023, gov-seoul-2024, gov-coe-convention-2024, lbc-paris-2025, pib-new-delhi-2026]
 
 culture:
   meta:
@@ -622,7 +627,7 @@ news:
         France, to endorse the declaration at India's AI Impact Summit.
       why_it_matters: >-
         It shows the UK's participation in the summit series it started at Bletchley Park in 2023.
-      sources: [pti-new-delhi-2026]
+      sources: [pib-new-delhi-2026]
       topics: [international cooperation, summits]
     - id: tech-prosperity-deal
       headline: UK and US sign Technology Prosperity Deal
@@ -1611,16 +1616,6 @@ sources:
     type: journalism
     language: en
     note: Other reports give different signatory counts; this figure is TNW's.
-  - id: pti-new-delhi-2026
-    title: New Delhi Declaration on AI Impact adopted; US, UK, China among nations to endorse vision for collaborative AI
-    publisher: ThePrint
-    url: https://theprint.in/economy/new-delhi-declaration-on-ai-impact-adopted-us-uk-china-among-nations-to-endorse-vision-for-collaborative-ai/2860413/
-    published: 2026-02-21
-    accessed: 2026-11-18
-    origin: outside
-    type: journalism
-    language: en
-    via: Press Trust of India
   - id: nyt-aisi-2026
     title: Inside the British lab hunting for dangers lurking in AI
     publisher: The Star (Malaysia)
@@ -2189,3 +2184,22 @@ sources:
     type: industry
     language: en
     note: "A security firm's running timeline, last updated 12 December 2026; used only for the dates services returned."
+  - id: pib-new-delhi-2026
+    title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+    published: 2026-02-21
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: gov-seoul-2024
+    title: "Seoul Declaration for safe, innovative and inclusive AI by participants attending the Leaders' Session: AI Seoul Summit, 21 May 2024"
+    publisher: Department for Science, Innovation and Technology (UK)
+    url: https://gov.uk/government/publications/seoul-declaration-for-safe-innovative-and-inclusive-ai-ai-seoul-summit-2024/seoul-declaration-for-safe-innovative-and-inclusive-ai-by-participants-attending-the-leaders-session-ai-seoul-summit-21-may-2024
+    published: 2024-05-21
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en

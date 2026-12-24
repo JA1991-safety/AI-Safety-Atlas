@@ -13,6 +13,7 @@ code: JP
 name: Japan
 status: draft
 last_reviewed: 2026-12-12
+updated: 2026-12-24
 editor_approved: true
 reviewers: []
 
@@ -62,11 +63,11 @@ facets:
   national_polling: "yes"
   commitments:
     - key: bletchley_declaration
-      status: signed
+      status: joined
       date: 2023-11-01
       sources: [gov-bletchley-2023]
     - key: seoul_declaration
-      status: signed
+      status: joined
       date: 2024-05-21
       sources: [gov-seoul-2024]
     - key: coe_convention
@@ -80,7 +81,7 @@ facets:
     - key: new_delhi_declaration
       status: endorsed
       date: 2026-02
-      sources: [theprint-new-delhi-2026]
+      sources: [pib-new-delhi-2026]
 
 attitudes:
   meta:
@@ -224,7 +225,7 @@ regulation:
         Japan signed the 2023 Bletchley Declaration and the 2024 Seoul Declaration, signed the Council
         of Europe AI convention and joined the Paris AI Action Summit statement in February 2025, and
         endorsed the New Delhi Declaration in February 2026.
-      sources: [gov-bletchley-2023, gov-seoul-2024, gac-coe-2025, elysee-paris-2025, theprint-new-delhi-2026]
+      sources: [gov-bletchley-2023, gov-seoul-2024, gac-coe-2025, elysee-paris-2025, pib-new-delhi-2026]
 
 culture:
   meta:
@@ -1154,15 +1155,6 @@ sources:
     origin: outside
     type: government
     language: en
-  - id: theprint-new-delhi-2026
-    title: AI Summit ends with 88 nations adopting New Delhi Declaration, calls for cooperation, sovereignty
-    publisher: ThePrint
-    url: https://theprint.in/tech/ai-summit-ends-with-88-nations-adopting-new-delhi-declaration-calls-for-cooperation-sovereignty/2860446
-    published: 2026-02-21
-    accessed: 2026-11-19
-    origin: outside
-    type: journalism
-    language: en
   - id: nl-frontier-call-2026
     title: A Call for Control of Frontier AI Models
     publisher: Government of the Netherlands
@@ -1202,3 +1194,13 @@ sources:
     type: industry
     language: en
     note: Law firm briefing on Singapore.
+  - id: pib-new-delhi-2026
+    title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+    published: 2026-02-21
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.

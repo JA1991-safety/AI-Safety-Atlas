@@ -10,6 +10,7 @@ code: US
 name: United States
 status: draft
 last_reviewed: 2026-11-28
+updated: 2026-12-24
 editor_approved: true
 reviewers: []
 
@@ -58,11 +59,11 @@ facets:
   national_polling: "yes"
   commitments:
     - key: bletchley_declaration
-      status: signed
+      status: joined
       date: 2023-11-01
       sources: [gov-bletchley-2023]
     - key: seoul_declaration
-      status: signed
+      status: joined
       date: 2024-05-21
       sources: [gov-seoul-2024]
     - key: coe_convention
@@ -76,7 +77,7 @@ facets:
     - key: new_delhi_declaration
       status: endorsed
       date: 2026-02-21
-      sources: [pti-new-delhi-2026]
+      sources: [pib-new-delhi-2026]
 
 attitudes:
   meta:
@@ -316,7 +317,7 @@ regulation:
         Council of Europe AI convention in September 2024, did not sign the Paris AI Action Summit
         statement in February 2025, and endorsed the New Delhi Declaration on AI Impact in February
         2026.
-      sources: [gov-bletchley-2023, gov-seoul-2024, cleary-coe-2024, aljazeera-paris-2025, pti-new-delhi-2026]
+      sources: [gov-bletchley-2023, gov-seoul-2024, cleary-coe-2024, aljazeera-paris-2025, pib-new-delhi-2026]
 
 culture:
   meta:
@@ -1793,16 +1794,6 @@ sources:
     origin: outside
     type: journalism
     language: en
-  - id: pti-new-delhi-2026
-    title: New Delhi Declaration on AI Impact adopted; US, UK, China among nations to endorse vision for collaborative AI
-    publisher: ThePrint
-    url: https://theprint.in/economy/new-delhi-declaration-on-ai-impact-adopted-us-uk-china-among-nations-to-endorse-vision-for-collaborative-ai/2860413/
-    published: 2026-02-21
-    accessed: 2026-11-18
-    origin: outside
-    type: journalism
-    language: en
-    via: Press Trust of India
   # International and other countries (for approaches used elsewhere)
   - id: gov-bletchley-2023
     title: "The Bletchley Declaration by Countries Attending the AI Safety Summit, 1-2 November 2023"
@@ -2125,3 +2116,13 @@ sources:
     type: journalism
     language: en
     note: By Juli Clover.
+  - id: pib-new-delhi-2026
+    title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+    published: 2026-02-21
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.

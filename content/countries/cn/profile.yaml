@@ -12,6 +12,7 @@ code: CN
 name: China
 status: draft
 last_reviewed: 2026-12-12
+updated: 2026-12-24
 editor_approved: true
 reviewers: []
 
@@ -57,7 +58,7 @@ facets:
   national_polling: international_only
   commitments:
     - key: bletchley_declaration
-      status: signed
+      status: joined
       date: 2023-11-01
       sources: [gov-bletchley-2023]
     - key: seoul_declaration
@@ -70,7 +71,7 @@ facets:
     - key: new_delhi_declaration
       status: endorsed
       date: 2026-02-21
-      sources: [theprint-new-delhi-2026]
+      sources: [pib-new-delhi-2026]
 
 attitudes:
   meta:
@@ -191,9 +192,10 @@ regulation:
       date: "2022"
       status: In force
       text: >-
-        Since 2022 China has issued targeted rules for recommendation algorithms and deep synthesis
-        (including deepfakes); the generative AI and labelling measures build on them.
-      sources: [china-briefing-2026, cac-genai-2023]
+        Rules on recommendation algorithms have been in force since 1 March 2022, and rules on deep synthesis,
+        which covers AI-generated or altered faces, voices and video, since 10 January 2023. The generative AI
+        and labelling measures build on them.
+      sources: [cac-algorithms-2021, cac-deep-synthesis-2022, china-briefing-2026, cac-genai-2023]
     - kind: guidance
       title: Implementation Opinions on AI agents
       date: 2026-05
@@ -257,7 +259,7 @@ regulation:
         of the Seoul Declaration in May 2024. In July 2026 it issued action plans on international AI
         cooperation and on international AI ethics governance, and launched a 29-country AI cooperation
         body at the World AI Conference.
-      sources: [gov-bletchley-2023, elysee-paris-2025, theprint-new-delhi-2026, gov-seoul-2024, ctils-ethics-plan-2026, shanghai-cooperation-plan-2026, sixthtone-waic-2026]
+      sources: [gov-bletchley-2023, elysee-paris-2025, pib-new-delhi-2026, gov-seoul-2024, ctils-ethics-plan-2026, shanghai-cooperation-plan-2026, sixthtone-waic-2026]
 
 culture:
   meta:
@@ -383,11 +385,10 @@ culture:
         independently testing frontier AI models.
       sources: [carnegie-cnaisda-2025]
     - text: >-
-        Madeline Carr, professor of global politics and cybersecurity at University College London,
-        argued in September 2026 that China is often framed as the AI danger, yet "has already
-        established an extensive system of AI rules, assessment, filing, technical standards and
-        government oversight".
-      sources: [carr-rules-2026]
+        Professor Madeline Carr of University College London wrote in September 2026 that China is often
+        portrayed as the difficult partner in AI governance, yet it "has already established an extensive system
+        of AI rules, assessment, filing, technical standards and government oversight".
+      sources: [ucl-carr-2026]
     - text: >-
         Scott Moore of the University of Pennsylvania wrote in December 2026 that in multilateral
         settings "Beijing has signaled profound concern for AI safety", though such rhetoric lets it
@@ -587,8 +588,8 @@ news:
       kind: foundational
       stream: ai
       summary: >-
-        DeepSeek-V4.1-Flash is a mixture-of-experts model with native visual understanding. DeepSeek says
-        a new architecture gives higher performance and faster, cheaper inference.
+        DeepSeek-V4.1-Flash is a mixture-of-experts model with native visual understanding. DeepSeek says a new
+        architecture gives higher performance and faster inference.
       why_it_matters: >-
         Concordia AI found that an earlier model, DeepSeek-V4, was released with no safety evaluation results.
       sources: [caixin-deepseek-2026, concordia-2026]
@@ -1429,18 +1430,6 @@ sources:
       By Pablo Diego-Rosell, from Gallup's research with Microsoft. About 1,000 adults aged 15 and over
       per country, by telephone, face to face or online, April to July 2026; the mode used in China is
       not stated. Opinion questions were asked of adults who had heard of AI.
-  - id: carr-rules-2026
-    title: "Madeline Carr – China is framed as the AI danger, but unlike the US, it already has safety rules"
-    publisher: Brave New Europe
-    url: https://braveneweurope.com/geopolitics/madeline-carr-china-is-framed-as-the-ai-danger-but-unlike-the-us-it-already-has-safety-rules/
-    published: 2026-09-29
-    accessed: 2026-12-12
-    origin: outside
-    type: academic
-    language: en
-    note: >-
-      By Madeline Carr, University College London. Cross-posted from The Conversation, whose page
-      could not be read from here.
   - id: fp-moore-2026
     title: "AI Safety Can't Wait for Washington and Beijing to Get Along"
     publisher: Foreign Policy
@@ -1607,15 +1596,6 @@ sources:
     origin: outside
     type: government
     language: en
-  - id: theprint-new-delhi-2026
-    title: AI Summit ends with 88 nations adopting New Delhi Declaration, calls for cooperation, sovereignty
-    publisher: ThePrint
-    url: https://theprint.in/tech/ai-summit-ends-with-88-nations-adopting-new-delhi-declaration-calls-for-cooperation-sovereignty/2860446
-    published: 2026-02-21
-    accessed: 2026-11-19
-    origin: outside
-    type: journalism
-    language: en
   - id: nl-frontier-call-2026
     title: A Call for Control of Frontier AI Models
     publisher: Government of the Netherlands
@@ -1695,3 +1675,43 @@ sources:
     origin: outside
     type: journalism
     language: en
+  - id: pib-new-delhi-2026
+    title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+    published: 2026-02-21
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: ucl-carr-2026
+    title: "Comment: US tech leaders are urgently calling for rules on AI – China already has them"
+    publisher: University College London
+    url: https://www.ucl.ac.uk/news/2026/sep/comment-us-tech-leaders-are-urgently-calling-rules-ai-china-already-has-them
+    published: 2026-09-29
+    accessed: 2026-12-24
+    origin: outside
+    type: academic
+    language: en
+    note: By Madeline Carr. First published in The Conversation.
+  - id: cac-deep-synthesis-2022
+    title: 互联网信息服务深度合成管理规定
+    publisher: Cyberspace Administration of China
+    url: https://www.cac.gov.cn/2022-12/11/c_1672221949354811.htm
+    published: 2022-12-11
+    accessed: 2026-12-24
+    origin: inside
+    type: legislation
+    language: zh
+    note: Provisions on deep synthesis in internet information services, issued with the industry and public security ministries. In force since 10 January 2023. Translated by us.
+  - id: cac-algorithms-2021
+    title: 互联网信息服务算法推荐管理规定
+    publisher: State Council Gazette
+    url: https://www.gov.cn/gongbao/content/2022/content_5682428.htm
+    published: "2022"
+    accessed: 2026-12-24
+    origin: inside
+    type: legislation
+    language: zh
+    note: Provisions on algorithmic recommendation in internet information services, issued by four departments and dated 31 December 2021. In force since 1 March 2022. Translated by us.

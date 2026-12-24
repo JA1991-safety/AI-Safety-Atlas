@@ -14,17 +14,17 @@ code: BR
 name: Brazil
 status: draft
 last_reviewed: 2026-12-14
+updated: 2026-12-24
 editor_approved: true
 reviewers: []
 
 summary:
   overview:
     - text: >-
-        Brazil has no general AI law. The AI bill, PL 2338/2023, passed the Senate in December 2024 and
-        is before the Chamber of Deputies, where a vote was postponed several times in 2026. The
-        government has said it wants the bill passed in 2026; on 12 December 2026 it was still awaiting
-        the rapporteur's report in committee.
-      sources: [casrai-pl2338-2026, chambarelli-2026, brasil247-2026, camara-pl2338-ficha]
+        Brazil has no general AI law. The AI bill, PL 2338/2023, passed the Senate in December 2024 and is
+        before the Chamber of Deputies. The Chamber approved urgency for it on 16 December 2026, and five days
+        later put the vote off until early February 2027.
+      sources: [casrai-pl2338-2026, chambarelli-2026, mobiletime-urgency-2026, latintimes-delay-2026]
     - text: >-
         Without a general law, existing laws and sector regulators cover some uses of AI. The data
         protection authority, the ANPD, runs a pilot regulatory sandbox for AI, and the government has
@@ -60,7 +60,7 @@ facets:
   national_polling: "yes"
   commitments:
     - key: bletchley_declaration
-      status: signed
+      status: joined
       date: 2023-11-01
       sources: [gov-bletchley-2023]
     - key: seoul_declaration
@@ -73,7 +73,7 @@ facets:
     - key: new_delhi_declaration
       status: endorsed
       date: 2026-02-21
-      sources: [theprint-new-delhi-2026]
+      sources: [pib-new-delhi-2026]
 
 attitudes:
   meta:
@@ -131,7 +131,7 @@ regulation:
     - kind: bill
       title: AI bill (PL 2338/2023)
       date: 2024-12-10
-      status: Passed by the Senate on 10 December 2024; before a special committee of the Chamber of Deputies, awaiting the rapporteur's report, when checked on 12 December 2026
+      status: Passed by the Senate on 10 December 2024; urgency approved in the Chamber of Deputies on 16 December 2026, with the vote put off until early February 2027
       text: >-
         As passed by the Senate, the bill bans AI that exploits vulnerabilities or induces harmful behaviour,
         predicts crime from personality or past behaviour, produces child sexual abuse material, powers
@@ -147,7 +147,7 @@ regulation:
         pay rights holders for training on protected works. Fines reach R$50 million or 2% of revenue in Brazil
         per breach. Most of the law would take effect two years after publication, and the bans and rules for
         general-purpose AI after 180 days.
-      sources: [camara-pl2338-text, camara-pl2338-ficha, casrai-pl2338-2026]
+      sources: [camara-pl2338-text, camara-pl2338-ficha, casrai-pl2338-2026, mobiletime-urgency-2026, latintimes-delay-2026]
     - kind: bill
       title: Bill on a national system for AI development, regulation and governance (PL 6237/2025)
       date: 2025-12-08
@@ -167,12 +167,12 @@ regulation:
       date: 2026-08-26
       status: In force
       text: >-
-        A 2025 resolution of the telecoms regulator, Anatel, sets eight mandatory principles for AI in
-        the sector, including reliability, fairness, non-discrimination, privacy, transparency and
-        explainability. Since 26 August 2026 a resolution of the Federal Council of Medicine treats AI as
-        a support tool, keeps final authority with the physician, and bars AI from communicating
-        diagnoses directly to patients.
-      sources: [tozzini-2026]
+        A 2025 resolution of the telecoms regulator, Anatel, sets eight mandatory principles for AI in the
+        sector, including reliability, fairness, non-discrimination, privacy, transparency and explainability.
+        Since 26 August 2026 a resolution of the Federal Council of Medicine treats AI as a support tool, keeps
+        final authority with the physician, and does not let AI give patients a diagnosis without a person's
+        involvement.
+      sources: [tozzini-2026, cfm-ai-2026]
     - kind: institution
       title: ANPD regulatory sandbox for AI
       date: 2026-03-18
@@ -235,7 +235,7 @@ regulation:
         Seoul Declaration in May 2024. In July 2026 Brazil was among 29 founding members of an international AI
         cooperation organisation launched by China, and in November 2026 it joined the Antalya Pledge on AI at
         the COP31 climate conference.
-      sources: [gov-bletchley-2023, elysee-paris-2025, theprint-new-delhi-2026, gov-seoul-2024, gazeta-waico-2026, brasildefato-antalya-2026]
+      sources: [gov-bletchley-2023, elysee-paris-2025, pib-new-delhi-2026, gov-seoul-2024, gazeta-waico-2026, brasildefato-antalya-2026]
 
 culture:
   meta:
@@ -335,7 +335,7 @@ culture:
 
 news:
   meta:
-    checked: 2026-12-12
+    checked: 2026-12-24
     evidence_depth: moderate
     review: editor_approved
   items:
@@ -371,26 +371,25 @@ news:
       date: 2026-11-11
       kind: development
       summary: >-
-        The two-day forum at the Ministry of Foreign Affairs covered how to check whether AI meets quality
-        and safety requirements, including testing methods, failure detection, robustness and reference
-        standards. The ANPD and the health regulator, Anvisa, took part.
+        The two-day forum at the Itamaraty Palace in Brasília was called to discuss how to check whether AI
+        meets quality and safety requirements, including testing methods, failure detection, robustness and
+        reference standards. The programme included the ANPD and the health regulator, Anvisa.
       why_it_matters: >-
         Brazil has no AI safety institute; Inmetro's AI centre is one of the public bodies working on how
         AI is tested.
       sources: [agenciagov-forum-2026]
       topics: [testing, standards, international]
     - id: ai-bill-chamber
-      headline: Government seeks a vote on the AI bill in the Chamber of Deputies this year
-      date: 2026-11-01
+      headline: Chamber approves urgency for the AI bill, then puts off the vote until February
+      date: 2026-12-21
       kind: development
       summary: >-
-        Brasil 247 reported that the government wants the bill passed in 2026. The rapporteur in the
-        Chamber is Aguinaldo Ribeiro. In August the rapporteur said a vote should come at the end of the
-        year; the vote had been postponed several times.
+        The Chamber of Deputies approved urgency for PL 2338/2023 on 16 December, with 298 votes in favour. On 21 December
+        its president, Hugo Motta, moved the vote on the bill to early February 2027 after business groups asked for more
+        time to review the text. The rapporteur, Aguinaldo Ribeiro, plans a revised report before then.
       why_it_matters: >-
-        Until the Chamber votes, Brazil has no general AI law; if it amends the text, the bill returns to
-        the Senate.
-      sources: [brasil247-2026, chambarelli-2026]
+        Until the Chamber votes, Brazil has no general AI law; if it amends the text, the bill returns to the Senate.
+      sources: [mobiletime-urgency-2026, latintimes-delay-2026, chambarelli-2026]
       topics: [regulation, AI bill]
     - id: sandbox-report
       headline: ANPD publishes its second monitoring report on the AI regulatory sandbox
@@ -409,12 +408,11 @@ news:
       date: 2026-08-26
       kind: foundational
       summary: >-
-        The Federal Council of Medicine's resolution keeps final authority over diagnosis and treatment
-        with physicians, and bars AI from communicating diagnoses, prognoses or treatment decisions
-        directly to patients.
+        The Federal Council of Medicine's resolution keeps final authority over diagnosis and treatment with
+        physicians. AI is a support tool, and may not give patients a diagnosis without a person's involvement.
       why_it_matters: >-
         It is one of the sector rules that apply to AI while there is no general law.
-      sources: [tozzini-2026]
+      sources: [cfm-ai-2026, tozzini-2026]
       topics: [health, human oversight]
     - id: waico
       headline: Brazil becomes a founding member of a China-led AI cooperation organisation
@@ -467,8 +465,8 @@ news:
       date: 2024-12-10
       kind: foundational
       summary: >-
-        The Senate approved PL 2338/2023 with amendments and sent it to the Chamber of Deputies, which set
-        up a special committee to examine it.
+        The Senate approved PL 2338/2023 with amendments and sent it to the Chamber of Deputies, which set up a
+        special committee to examine it.
       why_it_matters: >-
         It is the closest Brazil has come to a general AI law.
       sources: [casrai-pl2338-2026, chambarelli-2026]
@@ -515,7 +513,7 @@ news:
     - id: redata
       headline: Tax breaks for data centres become law
       date: 2026-09-15
-      kind: development
+      kind: foundational
       stream: ai
       summary: >-
         The REDATA law cuts taxes on qualifying data centre equipment. In return, companies must offer at least
@@ -1112,11 +1110,11 @@ sources:
     title: PL 2338/2023 (ficha de tramitação)
     publisher: Câmara dos Deputados
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262
-    accessed: 2026-12-12
+    accessed: 2026-12-24
     origin: inside
     type: parliament
     language: pt
-    note: Progress record. Latest action read was dated 13 November 2026; status "Aguardando Parecer do(a) Relator(a) na Comissão Especial sobre Inteligência Artificial". Rapporteur Aguinaldo Ribeiro.
+    note: Progress record. On 24 December 2026 its status was "Aguardando Deliberação no Plenário" (awaiting a decision on the floor). Rapporteur Aguinaldo Ribeiro.
   - id: planalto-pl6237
     title: Projeto de Lei n.º 6.237, de 2025
     publisher: Presidência da República
@@ -1344,15 +1342,6 @@ sources:
     origin: outside
     type: government
     language: en
-  - id: theprint-new-delhi-2026
-    title: AI Summit ends with 88 nations adopting New Delhi Declaration, calls for cooperation, sovereignty
-    publisher: ThePrint
-    url: https://theprint.in/tech/ai-summit-ends-with-88-nations-adopting-new-delhi-declaration-calls-for-cooperation-sovereignty/2860446
-    published: 2026-02-21
-    accessed: 2026-11-19
-    origin: outside
-    type: journalism
-    language: en
   - id: nl-frontier-call-2026
     title: A Call for Control of Frontier AI Models
     publisher: Government of the Netherlands
@@ -1392,3 +1381,43 @@ sources:
     origin: outside
     type: civil_society
     language: en
+  - id: pib-new-delhi-2026
+    title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+    published: 2026-02-21
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: mobiletime-urgency-2026
+    title: Câmara aprova requerimento de urgência para PL do Marco Legal de IA
+    publisher: Mobile Time
+    url: https://mobiletime.com.br/noticias/16/12/2026/camara-urgencia-votar-ia
+    published: 2026-12-16
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: pt
+    note: By Isabel Butcher. Translated by us.
+  - id: latintimes-delay-2026
+    title: Brazil's Chamber of Deputies Delays AI Regulation Bill Vote Until February 2027
+    publisher: Latin Times
+    url: https://www.latintimes.com/brazil-ai-bill-vote-delayed-february-2027-603248
+    published: 2026-12-22
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+    note: By Paula Celestino.
+  - id: cfm-ai-2026
+    title: Regras sobre uso da IA na medicina entram em vigor nesta quarta-feira, 26 de agosto
+    publisher: Federal Council of Medicine
+    url: https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto
+    published: 2026-08-26
+    accessed: 2026-12-24
+    origin: inside
+    type: regulator
+    language: pt
+    note: On Resolution No. 2,454/2026. Translated by us.

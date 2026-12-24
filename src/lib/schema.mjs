@@ -82,7 +82,7 @@ export const COMMITMENT_KEYS = [
 export const Commitment = z
   .object({
     key: z.enum(COMMITMENT_KEYS),
-    status: z.enum(['signed', 'ratified', 'endorsed', 'not_signed', 'unknown']),
+    status: z.enum(['signed', 'joined', 'ratified', 'endorsed', 'not_signed', 'unknown']),
     date: PartialDate.optional(),
     sources: z.array(z.string()).min(1),
   })
@@ -239,7 +239,8 @@ export const Profile = z
     code: z.string().regex(/^[A-Z]{2}$/),
     name: z.string(),
     status: z.enum(['draft', 'published']),
-    last_reviewed: FullDate,
+    last_reviewed: FullDate, // when the editor approved the page
+    updated: FullDate.optional(), // when its text last changed
     editor_approved: z.boolean(),
     reviewers: z
       .array(

@@ -291,6 +291,3 @@ export function loadAll() {
   return { areas, profiles };
 }
 
-export function isNew(date, ref = new Date().toISOString().slice(0, 10)) {
-  return daysBetween(date, ref) <= NEW_BADGE_DAYS;
-}

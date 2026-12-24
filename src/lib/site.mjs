@@ -3,6 +3,8 @@ export const SITE = {
   name: 'Common Ground',
   byline: 'A Global Look at AI Safety',
   editor: 'James Armitage',
+  author_url: 'https://jamesarmitage.uk',
+  url: 'https://ja1991-safety.github.io/AI-Safety-Atlas/common-ground/',
   repo: 'https://github.com/JA1991-safety/AI-Safety-Atlas',
   // 'preview' shows a banner on every page saying content is a draft awaiting review.
   status: 'preview',
@@ -10,6 +12,9 @@ export const SITE = {
 
 export const correctionUrl = (area, section) =>
   `${SITE.repo}/issues/new?template=correction.yml&title=${encodeURIComponent(`Correction: ${area}${section ? ` (${section})` : ''}`)}`;
+
+/** Country name as it reads in a sentence: "the United Kingdom", but "Brazil". */
+export const inText = (name) => (/^(United|European) /.test(name) ? `the ${name}` : name);
 
 export const LABELS = {
   footing: {
@@ -58,9 +63,10 @@ export const LABELS = {
   },
   commitment_status: {
     signed: 'Signed',
+    joined: 'Joined',
     ratified: 'Ratified',
     endorsed: 'Endorsed',
-    not_signed: 'Did not sign',
+    not_signed: 'Not on the official list',
     unknown: 'Not known',
   },
   origin: {

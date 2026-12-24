@@ -12,6 +12,7 @@ code: NG
 name: Nigeria
 status: draft
 last_reviewed: 2026-11-21
+updated: 2026-12-24
 editor_approved: true
 reviewers: []
 
@@ -58,7 +59,7 @@ facets:
   national_polling: international_only
   commitments:
     - key: bletchley_declaration
-      status: signed
+      status: joined
       date: 2023-11-01
       sources: [gov-bletchley-2023]
     - key: seoul_declaration
@@ -68,6 +69,9 @@ facets:
       status: signed
       date: 2025-02-11
       sources: [elysee-paris-2025]
+    - key: new_delhi_declaration
+      status: not_signed
+      sources: [pib-new-delhi-2026]
 
 attitudes:
   meta:
@@ -177,9 +181,11 @@ regulation:
       date: 2025-02-11
       status: See filters
       text: >-
-        Nigeria signed the 2023 Bletchley Declaration and the Paris AI Action Summit statement in February
-        2025. It was not among the participants in the Seoul Declaration in May 2024.
-      sources: [gov-bletchley-2023, elysee-paris-2025, gov-seoul-2024]
+        Nigeria joined the 2023 Bletchley Declaration and signed the Paris AI Action Summit statement in
+        February 2025. It was not among the participants in the Seoul Declaration in May 2024, but the next day
+        joined a wider ministerial statement on AI safety, innovation and inclusivity. It is not on India's list
+        of endorsers of the New Delhi Declaration of February 2026.
+      sources: [gov-bletchley-2023, elysee-paris-2025, gov-seoul-2024, gov-seoul-ministerial-2024, pib-new-delhi-2026]
 
 culture:
   meta:
@@ -1158,3 +1164,22 @@ sources:
     type: journalism
     language: en
     note: By Juliet Omelo.
+  - id: pib-new-delhi-2026
+    title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+    published: 2026-02-21
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: gov-seoul-ministerial-2024
+    title: "Seoul Ministerial Statement for advancing AI safety, innovation and inclusivity: AI Seoul Summit 2024"
+    publisher: Department for Science, Innovation and Technology (UK)
+    url: https://www.gov.uk/government/publications/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024
+    published: 2024-05-22
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en

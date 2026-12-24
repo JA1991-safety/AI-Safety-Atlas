@@ -11,6 +11,7 @@ code: EU
 name: European Union
 status: draft
 last_reviewed: 2026-11-21
+updated: 2026-12-24
 editor_approved: true
 reviewers: []
 
@@ -57,11 +58,11 @@ facets:
   national_polling: "yes"
   commitments:
     - key: bletchley_declaration
-      status: signed
+      status: joined
       date: 2023-11-01
       sources: [gov-bletchley-2023]
     - key: seoul_declaration
-      status: signed
+      status: joined
       date: 2024-05-21
       sources: [gov-seoul-2024]
     - key: coe_convention

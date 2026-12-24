@@ -12,6 +12,7 @@ code: CA
 name: Canada
 status: draft
 last_reviewed: 2026-11-28
+updated: 2026-12-24
 editor_approved: true
 reviewers: []
 
@@ -54,18 +55,17 @@ facets:
   frontier_developers:
     status: "yes"
     note: >-
-      Cohere builds AI models for businesses and governments, and signed the Paris Call for AI
-      Safety and Security in November 2026. The Government of Canada invested in its 2026 funding
-      round.
+      Cohere provides AI to regulated industries and governments, and signed the Paris Call for AI Safety and
+      Security in November 2026. The Government of Canada is among the investors in its 2026 funding round.
     sources: [lightreading-cohere-2026, elysee-paris-call-2026]
   national_polling: "yes"
   commitments:
     - key: bletchley_declaration
-      status: signed
+      status: joined
       date: 2023-11-01
       sources: [gov-bletchley-2023]
     - key: seoul_declaration
-      status: signed
+      status: joined
       date: 2024-05-21
       sources: [gov-seoul-2024]
     - key: coe_convention
@@ -79,7 +79,7 @@ facets:
     - key: new_delhi_declaration
       status: endorsed
       date: 2026-02
-      sources: [theprint-new-delhi-2026]
+      sources: [pib-new-delhi-2026]
 
 attitudes:
   meta:
@@ -163,8 +163,8 @@ regulation:
       text: >-
         Would create a Digital Safety Commission of Canada and set duties for social media services and some AI
         chatbots. Chatbots would have to interrupt users who express suicidal thoughts and point them to crisis
-        services, and must not pose as humans. Children under 16 could not hold accounts on designated social
-        media services, though a service could seek an exemption.
+        services, and must not pose as humans in ways likely to mislead users. Children under 16 could not hold
+        accounts on designated social media services, though a service could seek an exemption.
       sources: [heritage-c34-2026, dlapiper-c34-2026, legisinfo-c34]
     - kind: bill
       title: Artificial Intelligence and Data Act (part of Bill C-27)
@@ -211,7 +211,7 @@ regulation:
         Europe AI convention in February 2025, joined the Paris AI Action Summit statement, endorsed the New
         Delhi Declaration in February 2026, and signed the Paris Call for AI Safety and Security in November
         2026.
-      sources: [gov-bletchley-2023, gov-seoul-2024, gac-coe-2025, elysee-paris-2025, theprint-new-delhi-2026, elysee-paris-call-2026]
+      sources: [gov-bletchley-2023, gov-seoul-2024, gac-coe-2025, elysee-paris-2025, pib-new-delhi-2026, elysee-paris-call-2026]
 
 culture:
   meta:
@@ -432,16 +432,15 @@ news:
       date: 2025-02-11
       kind: foundational
       summary: >-
-        Canada signed alongside Japan at a ceremony during the AI Action Summit in Paris. The
-        government said it was "proud to sign the first international convention on AI and human
-        rights".
+        Canada signed alongside Japan on the margins of the AI Action Summit in Paris. Mélanie Joly, the foreign
+        minister, said Canada was "proud to sign the first international convention on AI and human rights".
       why_it_matters: >-
         It is the first international treaty on AI, covering human rights, democracy and the rule of
         law.
       sources: [gac-coe-2025]
       topics: [international cooperation, human rights]
     - id: cohere-series-e
-      headline: Cohere opens a funding round of up to C$7 billion
+      headline: Cohere announces the first close of a funding round of up to C$7 billion
       date: 2026-10-29
       kind: development
       stream: ai
@@ -1286,15 +1285,6 @@ sources:
     origin: outside
     type: government
     language: en
-  - id: theprint-new-delhi-2026
-    title: AI Summit ends with 88 nations adopting New Delhi Declaration, calls for cooperation, sovereignty
-    publisher: ThePrint
-    url: https://theprint.in/tech/ai-summit-ends-with-88-nations-adopting-new-delhi-declaration-calls-for-cooperation-sovereignty/2860446
-    published: 2026-02-21
-    accessed: 2026-11-19
-    origin: outside
-    type: journalism
-    language: en
   - id: gov-bletchley-2023
     title: "The Bletchley Declaration by Countries Attending the AI Safety Summit, 1-2 November 2023"
     publisher: Prime Minister's Office, 10 Downing Street
@@ -1359,3 +1349,13 @@ sources:
     type: parliament
     language: en
     note: Bill status page; lists the second reading debate on 30 November 2026 (sitting 175).
+  - id: pib-new-delhi-2026
+    title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+    published: 2026-02-21
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
