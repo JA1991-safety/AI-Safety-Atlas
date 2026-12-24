@@ -23,14 +23,14 @@ summary:
         reporting.
       sources: [gov-regulation-response-2024, lewis-silkin-2026-09, commons-sitc-2024, ada-regulating-2023, cltr-incidents-2024]
     - text: >-
-        Its state body for advanced AI risk, the AI Security Institute, focuses on serious risks with
-        security implications, such as chemical and biological weapons, cyber-attacks and crime. It
-        received a further £120m in October 2026.
+        Its state body for advanced AI risk, the AI Security Institute, focuses on serious risks with security
+        implications, such as chemical and biological weapons, cyber-attacks and crime. In October 2026 the
+        government announced a further £120m for it.
       sources: [gov-aisi-rename-2025, gov-ai-package-2026]
     - text: >-
         A change of Prime Minister in July 2026 moved AI strategy and the AI Security Institute into
         the Cabinet Office and created the first AI minister to attend Cabinet.
-      sources: [npr-burnham-2026, ggf-rewire-2026]
+      sources: [npr-burnham-2026, ggf-rewire-2026, akin-ai-minister-2026]
     - text: >-
         Surveys show broad public support for regulation. In a national survey published in 2025, 72% of UK
         adults said laws and regulation would make them more comfortable with AI.
@@ -211,10 +211,11 @@ regulation:
       date: 2026-07-20
       status: In place
       text: >-
-        The new Prime Minister, Andy Burnham, closed the Department for Science, Innovation and
-        Technology. AI strategy, public sector AI adoption and the AI Security Institute moved to the
-        Cabinet Office, and an AI Taskforce was set up in a new Office for the Prime Minister and the
-        Cabinet. Kanishka Narayan became AI minister, attending Cabinet.
+        The new Prime Minister, Andy Burnham, announced that the Department for Science, Innovation and
+        Technology would close. AI strategy, public sector AI adoption and the AI Security Institute were to
+        move to the Cabinet Office, and a new Office for the Prime Minister and the Cabinet was to host an AI
+        Taskforce. Kanishka Narayan became AI minister, in the Cabinet Office and the business department,
+        attending Cabinet.
       sources: [ggf-rewire-2026, akin-ai-minister-2026]
     - kind: bill
       title: Artificial Superintelligence Bill
@@ -229,7 +230,7 @@ regulation:
     - kind: strategy
       title: AI security and growth package
       date: 2026-10-24
-      status: Announced with the Autumn Budget
+      status: Announced ahead of the Autumn Budget
       text: >-
         Measures include a £165m National AI Biosecurity Initiative with a £100m AI Biosecurity Lab
         (supported by up to £200m of model credits from OpenAI and Anthropic), an extra £120m for the
@@ -404,7 +405,7 @@ culture:
         and reported that it had found major safety gaps in every leading AI model it tested.
       sources: [nyt-aisi-2026]
     - text: >-
-        A US law firm's tracker described the creation of a Cabinet-level AI minister as "a sign of
+        A US law firm's tracker says the creation of a Cabinet-level AI minister "has been reported as a sign of
         the UK government's increased focus on AI".
       sources: [akin-ai-minister-2026]
 
@@ -487,12 +488,12 @@ news:
       kind: development
       summary: >-
         At the Liaison Committee, Andy Burnham said "humans must always retain control over AI systems",
-        announced an AI Cabinet Committee that he will chair, and set out four guardrails that he wants
-        agreed internationally as a "Manchester Compact on AI" through the G20, which he first proposed in a
-        speech on 16 November. The government published a letter to the Prime Minister from the AI Security
-        Institute on the same day, and said the institute would publish draft international standards before
-        the G20 meeting in Miami. The institute's letter warns that AI companies are using AI to build
-        their next models, and that for current safety techniques "There is no reliable evidence they will
+        announced an AI Cabinet Committee that he will chair, and set out four guardrails that he wants agreed
+        internationally through the G20 as a "Manchester Compact on AI", a goal he had set in a speech on 16
+        November. The government published a letter to the Prime Minister from the AI Security Institute on the
+        same day, and said the institute would publish details of new international standards for discussion
+        before the next G20 meeting, in Miami. The institute's letter warns that AI companies are using AI to
+        build their next models, and that for current safety techniques "There is no reliable evidence they will
         be adequate for substantially more capable systems."
       why_it_matters: >-
         It is the clearest statement yet of the government's approach to frontier AI under the new Prime
@@ -560,8 +561,8 @@ news:
       date: 2026-10-12
       kind: development
       summary: >-
-        A minister said the UK had been given access to safety-test the latest AI models, under
-        voluntary agreements with developers. Reuters reported that the White House had earlier asked
+        AI Minister Kanishka Narayan said the UK had been given access to safety-test the latest AI models,
+        under voluntary agreements with developers. Reuters reported that the White House had earlier asked
         OpenAI and Anthropic to hold back new models from British testers pending a US review.
       why_it_matters: >-
         Testing of the most capable models depends on developers' cooperation, which parliamentarians
@@ -586,10 +587,10 @@ news:
       date: 2026-07-20
       kind: foundational
       summary: >-
-        Keir Starmer resigned and Andy Burnham became Labour Prime Minister. On his first day he
-        closed the Department for Science, Innovation and Technology, moved AI strategy and the AI
-        Security Institute into the Cabinet Office and appointed Kanishka Narayan as AI minister
-        attending Cabinet.
+        Keir Starmer resigned and Andy Burnham became Labour Prime Minister. On his first day he announced the
+        closure of the Department for Science, Innovation and Technology, with AI strategy and the AI Security
+        Institute moving into the Cabinet Office, and appointed Kanishka Narayan as AI minister attending
+        Cabinet.
       why_it_matters: >-
         Who leads AI policy, and from which department, shapes the UK's priorities and its role in
         international AI safety cooperation.
@@ -649,11 +650,10 @@ news:
       date: 2025-02-14
       kind: foundational
       summary: >-
-        The institute narrowed its focus to serious risks with security implications and said it
-        would not focus on bias or freedom of speech.
+        The government said the new name reflected the institute's focus on serious risks with security
+        implications, and that it would not focus on bias or freedom of speech.
       why_it_matters: >-
-        It defined the scope of the UK's main public AI safety body around security risks rather than
-        bias or speech.
+        It set out the scope of the UK's public AI safety body: security risks rather than bias or speech.
       sources: [gov-aisi-rename-2025]
       topics: [institutions, national security]
     - id: paris-statement
@@ -768,7 +768,7 @@ principles:
           Product safety, medical device and online safety law apply in their own sectors. No law sets
           safety requirements for the most capable general-purpose models, and the AI Security
           Institute, which tests them, is not a regulator and relies on voluntary agreements.
-        sources: [commons-sitc-2024, reuters-aisi-access-2026]
+        sources: [commons-guardrails-2026, reuters-aisi-access-2026]
       how_it_works:
         - text: >-
             The AI Security Institute tests advanced models, including before release, under voluntary
@@ -852,9 +852,9 @@ principles:
       footing: binding
       footing_note:
         text: >-
-          Equality, data protection and consumer law apply to decisions made with AI as to any other
-          decision. Whether a regulator can enforce them depends on the sector, and many regulators
-          cannot require compliance with every principle.
+          Equality, human rights and data protection law apply to decisions made with AI as to any other
+          decision. Whether a regulator can enforce them depends on the sector, and many regulators cannot
+          require compliance with every principle.
         sources: [ada-regulating-2023, gov-regulators-approaches-2024]
       how_it_works:
         - text: >-
@@ -1006,8 +1006,8 @@ areas_for_improvement:
       principles: [safety, accountability]
       in_place:
         text: >-
-          The AI Security Institute tests advanced models under voluntary agreements with developers.
-          In October 2026 a minister said the UK had access to test the latest models.
+          The AI Security Institute tests advanced models under voluntary agreements with developers. In October
+          2026 the AI Minister said the UK had access to test the latest models.
         sources: [reuters-aisi-access-2026]
       identified:
         text: >-
@@ -1182,7 +1182,8 @@ areas_for_improvement:
           used_in: [CN]
           sources: [loeb-china-labelling-2025]
         - text: >-
-            A duty to label content produced by generative AI, in force since January 2026.
+            A duty to label content produced by generative AI, in a law in force since January 2026 with a
+            year's grace before fines.
           used_in: [KR]
           sources: [cooley-korea-2026]
         - text: >-
