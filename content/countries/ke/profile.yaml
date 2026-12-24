@@ -54,9 +54,9 @@ facets:
   frontier_developers:
     status: "no"
     note: >-
-      We found no developer of frontier AI models based in Kenya in our sources. Kenyan companies offer
-      GPU computing and cloud services for AI, and a model for indigenous languages was due to be
-      completed in November 2026.
+      We found no developer of frontier AI models based in Kenya in our sources. Kenyan companies offer GPU
+      computing and cloud services for AI, and a model for indigenous languages was due to be completed in
+      November 2026. We found no report of its release when we checked on 24 December.
     sources: [citizen-gpu-2025, af-sovereign-2026]
   national_polling: "yes"
   commitments:
@@ -256,7 +256,7 @@ culture:
       voice: government
     - quote: "When I returned to the country, we were told one data centre requires 1,000 MW and yet we have 2,300 MW."
       speaker: William Ruto
-      role: Speaking to Kenyans in Doha, as reported by Citizen Digital
+      role: President, speaking to Kenyans in Doha, as reported by Citizen Digital
       date: 2025-11
       source: citizen-datacentre-2026
       voice: government
@@ -329,8 +329,8 @@ news:
       date: 2026-11-09
       kind: development
       summary: >-
-        William Ruto nominated Lydia Sitienei Chelagat to succeed Immaculate Kassait, whose term is ending;
-        the nomination was pending in the National Assembly when checked.
+        President William Ruto nominated Lydia Sitienei Chelagat to succeed Immaculate Kassait, whose term is
+        ending; the nomination was pending in the National Assembly when checked.
       why_it_matters: >-
         The Office of the Data Protection Commissioner is the main regulator for AI that uses personal
         data, and is finalising guidance on AI.
@@ -452,8 +452,8 @@ news:
       stream: ai
       summary: >-
         Bitange Ndemo, a former Permanent Secretary for ICT, said at Pwani Innovation Week that Kenya's
-        sovereign AI model, which aims to digitise indigenous languages, was due to be completed in
-        November 2026.
+        sovereign AI model, which aims to digitise indigenous languages, was due to be completed in November
+        2026. We found no report of its release when we checked on 24 December.
       why_it_matters: >-
         Models trained on local languages are one way to reduce reliance on systems built elsewhere.
       sources: [af-sovereign-2026]

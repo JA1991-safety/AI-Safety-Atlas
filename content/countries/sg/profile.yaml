@@ -319,10 +319,10 @@ news:
       date: 2026-10-14
       kind: development
       summary: >-
-        At Singapore International Cyber Week, Josephine Teo said a system built by GovTech and the
-        police scans more than 600,000 websites daily, and that GovTech is working with Google DeepMind
-        on real-time scam detection on devices. "Our response should not be to turn away from AI because
-        scammers misuse it."
+        At Singapore International Cyber Week, the digital development minister, Josephine Teo, said a system
+        built by GovTech and the police scans more than 600,000 websites daily, and that GovTech is working with
+        Google DeepMind on real-time scam detection on devices. "Our response should not be to turn away from AI
+        because scammers misuse it."
       why_it_matters: >-
         Scams are the AI harm people in Singapore mention most often.
       sources: [csa-sicw-2026, rsis-opinion-2025]
@@ -332,9 +332,9 @@ news:
       date: 2026-10-02
       kind: development
       summary: >-
-        Josephine Teo wrote that safeguards matter more as AI models gain access to data, tools and
-        processes, and called for "a multi-layered approach comprising stronger cyber defences, clear
-        limits on what AI can do", human oversight, and the ability to test and monitor AI.
+        The digital development minister, Josephine Teo, wrote that safeguards matter more as AI models gain
+        access to data, tools and processes, and called for "a multi-layered approach comprising stronger cyber
+        defences, clear limits on what AI can do", human oversight, and the ability to test and monitor AI.
       why_it_matters: >-
         It sets out the government's view on how to govern more autonomous AI systems.
       sources: [malaymail-guardrails-2026]
@@ -395,9 +395,9 @@ news:
       date: 2026-05-18
       kind: foundational
       summary: >-
-        Opening the International Scientific Exchange for AI Safety, Josephine Teo said "Safety therefore
-        cannot be treated as an afterthought" and announced a programme to accredit third-party AI
-        testers. Firms including EY, PwC and Resaro expressed early interest.
+        Opening the International Scientific Exchange for AI Safety, the digital development minister, Josephine
+        Teo, said "Safety therefore cannot be treated as an afterthought" and announced a programme to accredit
+        third-party AI testers. Firms including EY, PwC and Resaro expressed early interest.
       why_it_matters: >-
         It created the accreditation programme that certified its first testers in October 2026.
       sources: [mddi-ise-2026, edb-aitap-2026]
@@ -823,9 +823,9 @@ areas_for_improvement:
         sources: [baker-agentic-2026, ag-imda-2026, sgaisi-about]
       identified:
         text: >-
-          Josephine Teo said in May 2026 that "Experts are surfacing other security concerns like loss of
-          control", and that "Governments may otherwise regulate too slowly or react in ways that are not
-          effective."
+          The digital development minister, Josephine Teo, said in May 2026 that "Experts are surfacing other
+          security concerns like loss of control", and that "Governments may otherwise regulate too slowly or
+          react in ways that are not effective."
         sources: [mddi-ise-2026]
       elsewhere:
         - text: >-

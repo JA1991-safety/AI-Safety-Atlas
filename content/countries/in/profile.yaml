@@ -217,8 +217,8 @@ culture:
         Indian companies and research groups, and subsidises access to computing power.
       sources: [communicationstoday-models-2026, newsbytes-models-2026]
     - text: >-
-        India hosted the AI Impact Summit in February 2026. Narendra Modi described the IndiaAI Safety
-        Institute as a dedicated mechanism for responsible AI.
+        India hosted the AI Impact Summit in February 2026. Prime Minister Narendra Modi described the IndiaAI
+        Safety Institute as a dedicated mechanism for responsible AI.
       sources: [lokmat-modi-2026, pib-new-delhi-2026]
     - text: >-
         Since October 2026 the minister responsible has spoken of new rules, citing deepfakes and psychological harms,
@@ -246,7 +246,7 @@ culture:
       voice: government
     - quote: "With the launch of the IndiaAI Safety Institute in January 2025, the country created a dedicated mechanism"
       speaker: Narendra Modi
-      role: In an interview with the news agency ANI
+      role: Prime Minister, in an interview with the news agency ANI
       date: 2026-02-17
       source: lokmat-modi-2026
       voice: government
@@ -535,8 +535,8 @@ principles:
         sources: [guidelines-pdf-2025, casrai-guidelines-2026]
       how_it_works:
         - text: >-
-            Narendra Modi has called for a global compact on AI built on human oversight, safety by design
-            and transparency.
+            Prime Minister Narendra Modi has called for a global compact on AI built on human oversight, safety
+            by design and transparency.
           sources: [lokmat-modi-2026]
         - text: >-
             The planned consultation paper on AI regulation is to take a human-first approach, according

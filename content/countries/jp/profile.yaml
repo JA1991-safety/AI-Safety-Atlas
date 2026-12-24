@@ -37,8 +37,9 @@ summary:
         institute in evaluating advanced models.
       sources: [computerweekly-plan-2026, sbsstar-plan-2026]
     - text: >-
-        In a Kioicho Strategy Institute survey in June 2026, 58% said some regulation of AI is needed
-        but should not be strengthened too much, and 20% said it should be strengthened.
+        In a Kioicho Strategy Institute survey in June 2026, 58% said some regulation of AI is needed but should
+        not be strengthened too much, and 20% said it should be strengthened. It was an unweighted online
+        survey, so it may not reflect all adults.
       sources: [ksi-poll-2026]
   regulation_line:
     text: >-
@@ -114,8 +115,9 @@ attitudes:
   statements:
     - text: >-
         In the KPMG and University of Melbourne global study, carried out online from November 2024 to
-        mid-January 2025, 68% of respondents in Japan said AI regulation is required and 23% that current safeguards are sufficient. 28% said
-        they were willing to trust AI, and 70% were concerned about negative outcomes from AI.
+        mid-January 2025, 68% of respondents in Japan said AI regulation is required and 23% that current
+        safeguards are sufficient. 28% said they were willing to trust AI, and 70% were concerned about negative
+        outcomes from AI.
       sources: [kpmg-trust-2025, kpmg-global-2025]
     - text: >-
         In a Yomiuri Shimbun mail survey in March and April 2024, 89% said the government should

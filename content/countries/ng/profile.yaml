@@ -34,8 +34,8 @@ summary:
         Declaration in 2023 and the Paris AI Action Summit statement in 2025.
       sources: [oecd-nais, gov-bletchley-2023, elysee-paris-2025]
     - text: >-
-        Nigerians are more often excited than concerned about AI. In a 2026 Pew survey, 25% said AI in daily
-        life made them more excited than concerned and 21% more concerned; in a BCG survey, 91% said they used
+        Slightly more Nigerians are excited than concerned about AI. In a 2026 Pew survey, 25% said AI in daily
+        life made them more excited than concerned and 21% more concerned. In a BCG survey, 91% said they used
         AI at least weekly.
       sources: [pew-topline-2026, bd-bcg-2026]
   regulation_line:
@@ -211,8 +211,8 @@ culture:
         agents.
       sources: [nairametrics-ndpa-2026, bd-cbn-2026]
     - text: >-
-        Use of AI is high, and in the Pew survey more Nigerians were excited than concerned about it. Skills
-        and jobs are a common theme in public debate.
+        Use of AI is high, and in the Pew survey slightly more Nigerians were excited than concerned about it.
+        Skills and jobs are a common theme in public debate.
       sources: [pew-topline-2026, bd-bcg-2026, techsoma-tijani-2025]
   own_words:
     - quote: "Nigeria will not merely adopt artificial intelligence—we will help shape it"
@@ -363,8 +363,9 @@ news:
       kind: development
       stream: ai
       summary: >-
-        The government's challenge invited Nigerian teams to build working tools on N-ATLAS, the
-        government's open-source multilingual model, with finals scheduled for 8 to 10 November 2026.
+        The government's challenge invited Nigerian teams to build working tools on N-ATLAS, the government's
+        open-source multilingual model, with finals scheduled for 8 to 10 November 2026. We found no report of
+        the results when we checked on 24 December.
       why_it_matters: >-
         It encourages the use of a locally adapted model for Nigerian languages in public services and
         business.

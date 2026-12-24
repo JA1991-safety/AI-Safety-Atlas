@@ -29,9 +29,9 @@ summary:
         been published when we checked.
       sources: [caixin-law-2026, taipeitimes-ndrc-2026, china-briefing-2026]
     - text: >-
-        A national AI Safety Governance Framework, updated in September 2026, adds risks from AI agents.
-        It is guidance, not law. A 2026 count found published safety test results for 3.6% of Chinese AI
-        model releases.
+        A national AI Safety Governance Framework, updated in September 2026, adds risks from AI agents. It is
+        guidance, not law. A 2026 count found published safety test results for 31 of 857 Chinese AI model
+        releases, or 3.6%.
       sources: [cac-framework-2026, caib-framework-2026, semianalysis-pace-2026]
     - text: >-
         International surveys find high public confidence in AI in China. In a 2026 Microsoft and Gallup
@@ -283,8 +283,8 @@ culture:
         framework.
       sources: [concordia-2026, cac-framework-2026]
     - text: >-
-        China presents itself as a supporter of multilateral AI governance. It hosted the World AI
-        Conference in Shanghai in July 2026, where Xi Jinping called for wider access to open-source AI.
+        China presents itself as a supporter of multilateral AI governance. It hosted the World AI Conference in
+        Shanghai in July 2026, where President Xi Jinping called for wider access to open-source AI.
       sources: [sixthtone-waic-2026, shanghai-cooperation-plan-2026]
     - text: >-
         The rules on AI companions respond to concerns such as harm to children's physical and mental health.
@@ -671,8 +671,8 @@ news:
       kind: foundational
       stream: ai
       summary: >-
-        More than 1,100 companies showed products and in-person visits passed 400,000. Xi Jinping attended
-        for the first time, and China launched an AI cooperation body with 29 countries.
+        More than 1,100 companies showed products and in-person visits passed 400,000. President Xi Jinping
+        attended for the first time, and China launched an AI cooperation body with 29 countries.
       why_it_matters: >-
         The conference is China's main stage for AI industry and governance announcements.
       sources: [sixthtone-waic-2026]
