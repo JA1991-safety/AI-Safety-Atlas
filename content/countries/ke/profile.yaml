@@ -20,15 +20,16 @@ reviewers: []
 summary:
   overview:
     - text: >-
-        Kenya has no AI-specific law. A Senate bill proposing an AI regulator and penalties has stalled: in
+        Kenya has no general AI law. A Senate bill proposing an AI regulator and penalties has stalled: in
         October 2026 the Senate's ICT committee recommended not proceeding with it. A draft national policy on
         AI and emerging technologies went out for public comment in July 2026.
       sources: [techweez-bill-2026, techafrica-status-2026, itedge-policy-2026]
     - text: >-
-        Data protection law applies to AI that uses personal data. In July 2026 the data protection
-        regulator published draft guidance on AI, including impact assessments for higher-risk uses such
-        as credit scoring and recruitment screening.
-      sources: [odpc-guidance-2026, ppc-odpc-2026]
+        Data protection law applies to AI that uses personal data. In July 2026 the data protection regulator
+        published draft guidance on AI, including impact assessments for higher-risk uses such as credit scoring
+        and recruitment screening. In late 2026 the Central Bank set binding rules on AI for lenders that do not
+        take deposits and for payment companies.
+      sources: [odpc-guidance-2026, ppc-odpc-2026, bowmans-lenders-2026, cbk-psp-2026]
     - text: >-
         Kenya's AI strategy for 2025 to 2030 says existing legal frameworks are inadequate for AI. A
         Cabinet committee on AI was set up in June 2026, and in November 2026 Kenya signed the Paris Call
@@ -41,9 +42,10 @@ summary:
       sources: [pew-topline-2026, techtrends-bcg-2026]
   regulation_line:
     text: >-
-      No AI-specific law: data protection law and draft regulatory guidance apply, a Senate AI bill has
-      stalled in committee, and a draft national AI policy is under preparation.
-    sources: [odpc-guidance-2026, techweez-bill-2026, itedge-policy-2026]
+      No general AI law: data protection law, Central Bank rules for some lenders and payment companies, and
+      draft regulatory guidance apply. A Senate AI bill has stalled in committee, and a draft national AI policy
+      is under preparation.
+    sources: [odpc-guidance-2026, bowmans-lenders-2026, cbk-psp-2026, techweez-bill-2026, itedge-policy-2026]
 
 facets:
   regulatory_approach: sector_and_existing_law
@@ -130,7 +132,7 @@ regulation:
       generative AI and enforcement and its annexes were read in summary only. The AI bill's dates are from the
       Senate's bill digest. The committee's recommendation is described from two news reports, one of which
       quotes the committee's report; we did not read the report itself. We did not read the draft AI policy
-      itself.
+      itself. The rules for lenders are described from a law firm briefing.
   items:
     - kind: bill
       title: Artificial Intelligence Bill, 2026 (Senate)
@@ -153,6 +155,34 @@ regulation:
         meaningful human review of decisions made solely by automated processing. The Office of the Data
         Protection Commissioner (ODPC) enforces the Act.
       sources: [odpc-guidance-2026]
+    - kind: law
+      title: Central Bank of Kenya (Non-Deposit Taking Credit Providers) Regulations, 2026
+      date: 2026-10-07
+      status: Published by the Central Bank; existing lenders must apply for a licence or registration by 29 March 2027
+      text: >-
+        Cover lenders that do not take deposits, including digital lenders. Those that use AI in lending must keep
+        human oversight and address how AI-driven decisions can be explained and the risk of bias. All must
+        report significant fraud or cyber incidents within 24 hours.
+      sources: [bowmans-lenders-2026]
+    - kind: law
+      title: Central Bank directive on signing up customers and merchants
+      date: 2026-12
+      status: Reported on 21 December 2026; mandatory for licensed payment companies
+      text: >-
+        Payment companies may not accept or keep a customer or merchant on the strength of an AI decision alone.
+        People must review complex, high-risk, rejected or disputed cases, AI systems must be independently
+        tested before use and regularly afterwards, and remote biometric checks must be able to detect deepfakes.
+        Events that may seriously affect the safety or security of these services must be reported to the
+        Central Bank within 24 hours.
+      sources: [cbk-psp-2026, techafrica-psp-2026]
+    - kind: guidance
+      title: Draft guidance note on AI in the banking sector
+      date: 2026-09-10
+      status: Draft; open for comment from 10 September to 7 November 2026
+      text: >-
+        From the Central Bank. It would make a bank's board ultimately accountable for its use of AI, and
+        require serious AI incidents to be reported within a day.
+      sources: [dpa-cbk-ai-2026, techafrica-psp-2026]
     - kind: guidance
       title: ODPC Guidance Note on Artificial Intelligence
       date: 2026-07
@@ -523,9 +553,10 @@ principles:
       sources: [ke-strategy-2025, kictanet-sop-doc-2025, kictanet-sop-2025]
   intro:
     - text: >-
-        Kenya has no AI-specific law. Data protection law backs some principles where AI uses personal
-        data; the others rest on the national strategy, draft policy and draft guidance.
-      sources: [odpc-guidance-2026, itedge-policy-2026]
+        Kenya has no general AI law. Data protection law backs some principles where AI uses personal data, and
+        Central Bank rules back some for lenders and payment companies. The others rest on the national
+        strategy, draft policy and draft guidance.
+      sources: [odpc-guidance-2026, bowmans-lenders-2026, cbk-psp-2026, itedge-policy-2026]
     - text: >-
         Below, each principle is shown with what it asks, how far Kenyan law backs it, the bodies and tools
         that carry it today, and evidence on how it works in practice.
@@ -540,12 +571,13 @@ principles:
           and equal access to AI benefits for all Kenyans, regardless of their background or
           circumstances."
         sources: [ke-strategy-2025]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          Set out in the national strategy, which is not law. We found no AI-specific duty on fairness or
-          non-discrimination.
-        sources: [ke-strategy-2025, techweez-bill-2026]
+          Lenders that do not take deposits must address the risk of bias when they use AI. We found no
+          AI-specific duty on fairness for others. The principle itself is set out in the national strategy,
+          which is not law.
+        sources: [bowmans-lenders-2026, ke-strategy-2025, techweez-bill-2026]
       how_it_works:
         - text: >-
             "Ethics, Equity, and Inclusion" is one of the four enablers of the national AI strategy.
@@ -590,10 +622,12 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          Under the Data Protection Act, people have a right to meaningful human review of decisions made
-          solely by automated processing, and the ODPC's draft guidance says organisations deploying AI
-          "shall ensure" their privacy notices disclose its use. Outside data protection we found no duty.
-        sources: [odpc-guidance-2026]
+          Under the Data Protection Act, people have a right to meaningful human review of decisions made solely
+          by automated processing, and the ODPC's draft guidance says organisations deploying AI "shall ensure"
+          their privacy notices disclose its use. Lenders that do not take deposits must keep human oversight of
+          AI and address how its decisions can be explained, and payment companies may not rely on AI alone to
+          accept customers.
+        sources: [odpc-guidance-2026, bowmans-lenders-2026, cbk-psp-2026]
       how_it_works:
         - text: >-
             Privacy notices are to say that AI is used, what data goes in, and what the outputs are and
@@ -607,7 +641,7 @@ principles:
             The ODPC's draft guidance asks organisations running AI to monitor it in operation, audit it
             periodically, keep an AI incident register and have an AI governance committee or equivalent.
           sources: [odpc-guidance-2026]
-      regulators: [Office of the Data Protection Commissioner (ODPC)]
+      regulators: [Office of the Data Protection Commissioner (ODPC), Central Bank of Kenya]
       evidence:
         - text: >-
             In the Media Council of Kenya survey, most respondents could not identify AI-generated content.
@@ -624,9 +658,10 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          The Data Protection Act applies to AI that processes personal data. We found no binding duty on
-          the safety of AI systems; the strategy and the draft AI policy propose safety measures.
-        sources: [odpc-guidance-2026, techweez-bill-2026, itedge-policy-2026]
+          The Data Protection Act applies to AI that processes personal data. Payment companies must have the AI
+          they use to accept customers tested independently. We found no general duty on the safety of AI
+          systems. The strategy and the draft AI policy propose safety measures.
+        sources: [odpc-guidance-2026, cbk-psp-2026, techweez-bill-2026, itedge-policy-2026]
       how_it_works:
         - text: >-
             The ODPC's draft guidance asks for data protection impact assessments before high-risk AI is
@@ -826,9 +861,11 @@ areas_for_improvement:
       principles: [ethics, accountability]
       in_place:
         text: >-
-          We found no duty to report AI incidents in our sources. The draft AI policy proposes incident
+          Payment companies must report events that may seriously affect their sign-up or payment services to
+          the Central Bank, and lenders that do not take deposits must report significant fraud or cyber
+          incidents. We found no general duty to report AI incidents. The draft AI policy proposes incident
           reporting.
-        sources: [itedge-policy-2026]
+        sources: [cbk-psp-2026, bowmans-lenders-2026, itedge-policy-2026]
       identified:
         text: >-
           Incident reporting is one of the lifecycle measures the government proposes in its draft AI
@@ -1371,3 +1408,42 @@ sources:
     type: government
     language: en
     note: Lists Kenya among the network's ten members.
+  - id: bowmans-lenders-2026
+    title: "Kenya: Non-deposit taking credit provider regulations are here – what lenders need to know"
+    publisher: Bowmans
+    url: https://bowmanslaw.com/insights/kenya-non-deposit-taking-credit-provider-regulations-are-here-what-lenders-need-to-know/
+    published: 2026-10-07
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+    note: Law firm briefing.
+  - id: cbk-psp-2026
+    title: Regulatory Directive to Payment Service Providers on Customer and Merchant Onboarding
+    publisher: Central Bank of Kenya
+    url: https://centralbank.go.ke/wp-content/uploads/page/Regulatory-Directive-to-Payment-Service-Providers-on-Customer-and-Merchant-Onboarding.pdf
+    published: 2026-12
+    accessed: 2026-12-24
+    origin: inside
+    type: regulator
+    language: en
+    note: The part we read gives no date. The section on AI was read in extracts.
+  - id: techafrica-psp-2026
+    title: Kenya's Central Bank Puts Limits on AI-Only Customer and Merchant Onboarding
+    publisher: TechAfrica News
+    url: https://techafricanews.com/2026/12/21/kenyas-central-bank-puts-limits-on-ai-only-customer-and-merchant-onboarding/
+    published: 2026-12-21
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+  - id: dpa-cbk-ai-2026
+    title: Guidance Note on Artificial Intelligence in the Banking Sector
+    publisher: Digital Policy Alert
+    url: https://digitalpolicyalert.org/change/21468-guidance-note-on-artificial-intelligence-in-the-banking-sector
+    published: 2026-11-07
+    accessed: 2026-12-24
+    origin: outside
+    type: civil_society
+    language: en
+    note: Entry in a database of digital policy changes.
