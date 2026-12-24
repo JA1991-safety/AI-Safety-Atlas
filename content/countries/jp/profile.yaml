@@ -142,8 +142,8 @@ regulation:
     gaps: >-
       The AI Act and the December 2025 guidelines are described from law firm briefings. The second AI Basic
       Plan is described from a provisional English translation, whose second half we read only in extracts, and
-      from news reports on the June 2026 draft. How the personal information law, copyright law and sector rules
-      apply to AI is not covered here.
+      from news reports on the June 2026 draft. Of the personal information law, only the 2026 amendment is
+      described. How copyright law and sector rules apply to AI is not covered here.
   items:
     - kind: law
       title: Act on Promotion of Research and Development and Utilization of Artificial Intelligence-Related Technologies (AI Act)
@@ -166,6 +166,15 @@ regulation:
         and that breaching a reporting duty or an order be punishable. The draft says these would not
         be direct penalties on developing or using AI.
       sources: [cao-wg-draft-2026, dempa-wg-2026]
+    - kind: law
+      title: Amendment of the Act on the Protection of Personal Information (Act No. 56 of 2026)
+      date: 2026-07-17
+      status: Promulgated on 17 July 2026; takes effect in stages, the main part by 17 July 2028
+      text: >-
+        Will let organisations share personal data without consent solely to create statistics, which includes
+        training AI, where the risk to people is low and set conditions are met. It also brings in surcharges for
+        serious breaches, and new rules on children's data and biometric data.
+      sources: [cao-plan-2026, aoshearman-appi-2026]
     - kind: strategy
       title: Artificial Intelligence Basic Plan
       date: 2025-12-23
@@ -195,6 +204,15 @@ regulation:
         measures such as watermarking against misuse. They "do not introduce legally binding
         obligations or penalties".
       sources: [cliffordchance-2026]
+    - kind: guidance
+      title: Competition authority's report on generative AI, version 2.0
+      date: 2026-04-16
+      status: Published by the Japan Fair Trade Commission; a market study
+      text: >-
+        Looks at conduct in AI markets that could raise problems under the Antimonopoly Act, including limits on
+        rival AI models on phone operating systems, building generative AI into existing digital services, and a
+        company favouring its own products. The commission says it will act on specific cases.
+      sources: [jftc-genai-2026, jftc-genai-report-2026]
     - kind: guidance
       title: AI Guidelines for Business, version 1.2
       date: 2026-03-31
@@ -462,8 +480,8 @@ principles:
     review: editor_approved
     gaps: >-
       The principles are quoted from the government's provisional English translation of the outline of the
-      guidelines. How the personal information law, competition law and anti-discrimination law apply to AI is
-      not covered here.
+      guidelines. How anti-discrimination law applies to AI is not covered here, and the personal information
+      and competition laws are covered only in outline.
   framework:
     name: the ten common guiding principles of the AI Guidelines for Business
     nav: Ten principles
@@ -568,7 +586,11 @@ principles:
             The December 2025 guidelines under the AI Act ask businesses to consider the rights of those
             who hold data used in AI.
           sources: [cliffordchance-2026]
-      regulators: []
+        - text: >-
+            A 2026 amendment to the Act will let personal data be shared without consent to train AI, under set
+            conditions, by July 2028 at the latest.
+          sources: [aoshearman-appi-2026, cao-plan-2026]
+      regulators: [Personal Information Protection Commission]
       evidence:
         - text: >-
             47% of respondents to a June 2026 survey named misuse of personal information as a risk of AI.
@@ -669,17 +691,17 @@ principles:
           "Each AI business actor is expected to maintain the fair competitive environment surrounding
           AI".
         sources: [mic-meti-guidelines-2026]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          We found no source on how competition law applies to AI, so this is classed on the guidelines
-          alone.
-        sources: [mic-meti-guidelines-2026]
+          The Antimonopoly Act is binding law, and the Japan Fair Trade Commission's 2026 report looks at which
+          conduct in generative AI markets could break it. The guidelines themselves are voluntary.
+        sources: [jftc-genai-2026, jftc-genai-report-2026, mic-meti-guidelines-2026]
       how_it_works:
         - text: >-
             The guidelines are revised as a "Living Document"; version 1.2 was published in March 2026.
           sources: [mic-meti-guidelines-2026]
-      regulators: []
+      regulators: [Japan Fair Trade Commission]
 
     - key: innovation
       name: Innovation
@@ -1220,3 +1242,32 @@ sources:
     type: government
     language: ja
     note: "Title in English: Items at the regular Cabinet meeting of Tuesday 14 July 2026. It lists the AI Basic Plan as decided."
+  - id: jftc-genai-2026
+    title: Report Regarding Generative AI Version. 2.0
+    publisher: Japan Fair Trade Commission
+    url: https://www.jftc.go.jp/en/pressreleases/yearly-2026/April/260416.html
+    published: 2026-04-16
+    accessed: 2026-12-24
+    origin: inside
+    type: regulator
+    language: en
+  - id: jftc-genai-report-2026
+    title: Report Regarding Generative AI ver. 2.0
+    publisher: Japan Fair Trade Commission
+    url: https://www.jftc.go.jp/file/260416_1.pdf
+    published: 2026-04-16
+    accessed: 2026-12-24
+    origin: inside
+    type: regulator
+    language: en
+    note: The first half was read in full and the chapter on the Antimonopoly Act in extracts.
+  - id: aoshearman-appi-2026
+    title: "Japan promulgates amendments to the Protection of Personal Information Act"
+    publisher: A&O Shearman
+    url: https://www.aoshearman.com/en/insights/ao-shearman-on-data/amendments-to-the-act-on-the-protection-of-personal-information-promulgated
+    published: 2026-09-03
+    accessed: 2026-12-24
+    origin: outside
+    type: industry
+    language: en
+    note: Law firm briefing.
