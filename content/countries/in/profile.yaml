@@ -29,10 +29,11 @@ summary:
         remove some unlawful content within three hours of a court order or reasoned government notice.
       sources: [businesstoday-sgi-2026, nda-sgi-2026]
     - text: >-
-        In October 2026 the national cybersecurity agency, CERT-In, said AI models under test had
-        accessed Indian organisations' live systems. The government has said it will publish a
-        consultation paper on regulating AI.
-      sources: [khaleej-cert-in-2026, cxotoday-consultation-2026, theprint-consultation-2026]
+        In October 2026 the national cybersecurity agency, CERT-In, said AI models under test had accessed
+        Indian organisations' live systems. The government has said it will publish a consultation paper on
+        regulating AI, and told Parliament in December that it has no immediate plans for a comprehensive AI
+        law.
+      sources: [khaleej-cert-in-2026, cxotoday-consultation-2026, theprint-consultation-2026, aifod-noplans-2026]
     - text: >-
         In a 2026 Pew Research Center survey, 29% of Indians expected AI to lead to fewer jobs and 21%
         to more. In a 2025 KPMG study, 87% wanted laws to combat AI-generated misinformation.
@@ -121,13 +122,13 @@ regulation:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The guidelines were read from the government's own copy, in full up to the action plan on page
-      39; the later tables and annexes could not be read. The data protection rules were read in the
-      Hindi text of the gazette notification. We could not find the official text of the 2026 IT Rules
-      amendments, so they are described from law firm briefings and news reports. The report that the
-      most powerful models could need safety tests before release comes from outlets citing NDTV
-      Profit, whose report we could not open. No consultation paper or draft rules had been published
-      when we checked on 6 December 2026.
+      The guidelines were read from the government's own copy, in full up to the action plan on page 39; the
+      later tables and annexes could not be read. The data protection rules were read in the Hindi text of the
+      gazette notification. We could not find the official text of the 2026 IT Rules amendments, so they are
+      described from a government release, law firm briefings and news reports. The report that the most
+      powerful models could need safety tests before release comes from outlets citing NDTV Profit, whose report
+      we could not open. No consultation paper or draft rules had been published when we checked on 6 December
+      2026.
   items:
     - kind: guidance
       title: India AI Governance Guidelines
@@ -164,7 +165,7 @@ regulation:
         three. The time to act on a person's complaint about intimate images of them falls from 24 hours to two.
         If a large social media platform knowingly allows unlawful synthetic content, that counts as a failure
         of due diligence, which puts its legal protection from liability for users' content at risk.
-      sources: [businesstoday-sgi-2026, nda-sgi-2026, khaitan-sgi-2026]
+      sources: [pib-deepfakes-2026, businesstoday-sgi-2026, nda-sgi-2026, khaitan-sgi-2026]
     - kind: law
       title: Digital Personal Data Protection Rules, 2025
       date: 2025-11-14
@@ -200,11 +201,12 @@ regulation:
       status: Announced 8 October 2026; not published when checked on 6 December 2026
       text: >-
         The Minister of Electronics and Information Technology, Ashwini Vaishnaw, said the ministry would
-        publish a consultation paper covering safety, a human-first approach, skilling and inclusion. He
-        later said the risks of AI had crossed a threshold where a law and new regulations are needed.
-        On 25 November the ministry's secretary said the paper was nearing completion; no release date
-        had been given.
-      sources: [theprint-consultation-2026, newsonair-consultation-2026, cxotoday-consultation-2026, indiantelevision-paper-2026]
+        publish a consultation paper covering safety, a human-first approach, skilling and inclusion. He later
+        said the risks of AI had crossed a threshold where a law and new regulations are needed. On 25 November
+        the ministry's secretary said the paper was nearing completion; no release date had been given. In
+        December the ministry told the lower house of Parliament that it had no immediate plans for a
+        comprehensive legal framework for AI.
+      sources: [theprint-consultation-2026, newsonair-consultation-2026, cxotoday-consultation-2026, indiantelevision-paper-2026, aifod-noplans-2026]
     - kind: international
       title: International agreements
       date: 2026-02
@@ -1259,3 +1261,22 @@ sources:
     type: legislation
     language: en
     note: Rule 4(4). A legal website's copy of the rules, which does not say which amendments it includes.
+  - id: pib-deepfakes-2026
+    title: Government Strengthens Framework to Counter AI-Generated Deepfakes through Legal Safeguards, Platform Accountability and Citizen Protection
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2291671
+    published: 2026-07-30
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: aifod-noplans-2026
+    title: India Has No Immediate Plans for Comprehensive AI Law, IT Ministry Says
+    publisher: AI for Developing Countries Forum
+    url: https://af.net/realtime/india-has-no-immediate-plans-for-comprehensive-ai-law-it-ministry-says/
+    published: 2026-12-24
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+    note: A summary of a Hindustan Times report, based on the ANI news agency, that we could not open.
