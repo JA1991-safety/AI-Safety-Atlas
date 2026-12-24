@@ -102,7 +102,7 @@ attitudes:
     - value: "85%"
       label: believe governments should regulate AI tools to ensure ethical and safe use
       fieldwork: 22 to 25 Aug 2025
-      sample: 1,518 adults, online (Leger)
+      sample: 1,518 people, online (Leger)
       source: nsnews-leger-2025
   statements:
     - text: >-
@@ -196,11 +196,10 @@ regulation:
       date: 2026-05-06
       status: Concluded; OpenAI's commitments are being monitored
       text: >-
-        The federal, Quebec, British Columbia and Alberta privacy regulators found that ChatGPT's
-        initial training did not comply with privacy law, citing overcollection, a lack of valid
-        consent and transparency, and inaccurate information about people. OpenAI said it had
-        "significantly limited the personal information and sensitive information that is used to
-        train new ChatGPT models".
+        The federal, Quebec, British Columbia and Alberta privacy regulators found that ChatGPT's initial
+        training did not comply with privacy law, citing overcollection, a lack of valid consent and
+        transparency, and inaccurate information about people. They said OpenAI had since "significantly limited
+        the personal information and sensitive information that is used to train new ChatGPT models".
       sources: [opc-openai-2026]
     - kind: international
       title: International agreements
@@ -445,9 +444,9 @@ news:
       kind: development
       stream: ai
       summary: >-
-        The company says the round values it at C$35.7 billion and is "the largest private financing
-        round ever undertaken by a Canadian technology company". Schwarz Group led the round, and the
-        Government of Canada is among the new investors.
+        The company is seeking up to C$7 billion, which it says would value it at C$35.7 billion, and calls the
+        round "the largest private financing round ever undertaken by a Canadian technology company". Schwarz
+        Group led the round, and the Government of Canada is among the new investors.
       why_it_matters: >-
         The government is now an investor in a Canadian AI model developer that has signed the Paris
         Call's commitments on frontier AI safety.
@@ -1080,14 +1079,14 @@ sources:
     language: en
   - id: cp24-tumbler-ridge-2026
     title: Ottawa says Tumbler Ridge ChatGPT report raises 'serious questions' about OpenAI
-    publisher: CP24
+    publisher: CTV News, via CP24
     url: https://www.cp24.com/news/canada/2026/09/26/ottawa-says-tumbler-ridge-chatgpt-report-raises-serious-questions-about-openai/
     published: 2026-09-25
     accessed: 2026-11-19
     origin: inside
     type: journalism
     language: en
-    note: CTV News story. Refers to a Mother Jones report published on 24 September 2026.
+    note: Refers to a Mother Jones report published on 24 September 2026.
   - id: cp-openai-account-2026
     title: "Tumbler Ridge shooter evaded ban with second ChatGPT account: OpenAI"
     publisher: CP24
@@ -1212,7 +1211,7 @@ sources:
     origin: inside
     type: civil_society
     language: en
-    via: PR Newswire, republished by TNGlobal
+    via: PR Newswire, republished by TNGlobal on 17 September 2026
   - id: lawzero-safety-case-2026
     title: "An AI that Predicts but has no Hidden Agenda: LawZero Lays out a Formal Safety Case for its \"Scientist AI\""
     publisher: LawZero

@@ -98,7 +98,7 @@ attitudes:
     - value: "87%"
       label: >-
         say they have confidence in AI
-      fieldwork: "2025"
+      fieldwork: Not given; released in November 2025
       sample: Respondents in China, in an Edelman Trust Barometer flash poll (reported by Politics Today)
       source: politicstoday-edelman-2025
   statements:
@@ -278,10 +278,9 @@ culture:
         management across the life of AI systems.
       sources: [chinadaily-he-rong-2026, concordia-fyp-2026]
     - text: >-
-        Concordia AI describes a shift in regulation from controlling what AI says to controlling what
-        AI agents do, with new guidance on agents in 2026 and agent risks added to the national safety
-        framework.
-      sources: [concordia-2026, cac-framework-2026]
+        Concordia AI describes a shift in regulation from controlling what AI says to controlling what AI agents
+        do, with official guidance on agents issued in May 2026.
+      sources: [concordia-2026]
     - text: >-
         China presents itself as a supporter of multilateral AI governance. It hosted the World AI Conference in
         Shanghai in July 2026, where President Xi Jinping called for wider access to open-source AI.
@@ -419,8 +418,7 @@ news:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      Several items rest on reports read only up to a paywall (Caixin, The Decoder). Alibaba's
-      documentation does not date the Qwen4-Max launch; a secondary report gives 16 November.
+      Several items rest on reports read only up to a paywall (Caixin, The Decoder).
   items:
     - id: minimax-m4
       headline: MiniMax releases M4, tuned for Chinese chips, and holds back the weights for safety reviews
@@ -556,18 +554,18 @@ news:
       sources: [cac-cybersecurity-2026, chinadaily-cybersecurity-2025]
       topics: [legislation, cybersecurity]
     - id: qwen4
-      headline: Alibaba launches Qwen4-Max and the first open-weight Qwen 4 model
-      date: 2026-11
+      headline: Alibaba launches Qwen4-Max, then a smaller Qwen4 model with open weights
+      date: 2026-11-16
       kind: development
       stream: ai
       summary: >-
-        Qwen4-Max, which Alibaba calls "the first model in the Qwen4 family", is available only through
-        Alibaba's cloud service, with a context of one million tokens. In December a smaller model,
+        Alibaba calls Qwen4-Max its most capable Qwen model to date. It is offered through the company's own
+        cloud and apps, and can take in one million tokens at a time. In December a smaller model,
         Qwen4-35B-A3B, was released with open weights under the Apache 2.0 licence.
       why_it_matters: >-
-        Alibaba's Qwen models are among the most widely used open-weight families. The open model's
-        Hugging Face page has no safety section.
-      sources: [qwen-docs-2026, hf-qwen4-2026]
+        Qwen was the most downloaded family of open models in the world in August 2026, according to Hugging
+        Face figures reported by TNW. The open model's Hugging Face page has no safety section.
+      sources: [alibaba-qwen4-2026, hf-qwen4-2026, tnw-qwen-2026]
       topics: [models, open source]
     - id: meituan
       headline: Meituan releases a large AI model trained on Chinese-made chips
@@ -1148,11 +1146,12 @@ sources:
     title: China's AI Safety Evaluations Ecosystem
     publisher: Concordia AI
     url: https://aisafetychina.substack.com/p/chinas-ai-safety-evaluations-ecosystem
+    published: 2024-09-13
     accessed: 2026-11-19
     origin: inside
     type: civil_society
     language: en
-    note: Undated; covers evaluations up to about September 2024.
+    note: Covers evaluations up to about September 2024.
   # Polls
   - id: politicstoday-edelman-2025
     title: Trust in AI Far Higher in China Than in the West, Poll Shows
@@ -1168,11 +1167,12 @@ sources:
     title: "Less than 10% of Chinese public worried about AI destroying jobs: survey"
     publisher: South China Morning Post
     url: https://www.scmp.com/economy/china-economy/article/3354861/less-10-chinese-public-worried-about-ai-destroying-jobs-survey
+    published: 2026-05-26
     accessed: 2026-11-19
     origin: outside
     type: poll
     language: en
-    note: Only the opening of the article could be read; it reports a University College London survey. Date not shown.
+    note: Only the opening of the article could be read; it reports a University College London survey.
   - id: chinatalk-optimism-2026
     title: China's AI optimism isn't what it seems
     publisher: ChinaTalk
@@ -1329,15 +1329,6 @@ sources:
     type: journalism
     language: en
     note: By Cheng Yu.
-  - id: qwen-docs-2026
-    title: "Latest model: Qwen4-Max"
-    publisher: Alibaba Cloud (Qwen Cloud documentation)
-    url: https://docs.qwencloud.com/developer-guides/getting-started/latest-model
-    accessed: 2026-12-12
-    origin: inside
-    type: industry
-    language: en
-    note: Undated. The preview model was retired on 25 November 2026; a secondary report gives the launch as 16 November.
   - id: hf-qwen4-2026
     title: Qwen/Qwen4-35B-A3B
     publisher: Qwen (Alibaba) on Hugging Face
@@ -1716,3 +1707,22 @@ sources:
     type: legislation
     language: zh
     note: Provisions on algorithmic recommendation in internet information services, issued by four departments and dated 31 December 2021. In force since 1 March 2022. Translated by us.
+  - id: alibaba-qwen4-2026
+    title: "Alibaba Unveils Qwen4-Max: New AI Teammate for Work, Creativity, and Discovery"
+    publisher: Alibaba Cloud
+    url: https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max
+    published: 2026-11-16
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+  - id: tnw-qwen-2026
+    title: Qwen is the world's most downloaded open model, by a smaller margin than Alibaba says
+    publisher: TNW
+    url: https://thenextweb.com/news/alibaba-qwen-downloads-hugging-face-open-models
+    published: 2026-08-16
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+    note: By Ana Maria Constantin.

@@ -26,13 +26,14 @@ summary:
         later put the vote off until early February 2027.
       sources: [casrai-pl2338-2026, chambarelli-2026, mobiletime-urgency-2026, latintimes-delay-2026]
     - text: >-
-        Without a general law, existing laws and sector regulators cover some uses of AI. The data
-        protection authority, the ANPD, runs a pilot regulatory sandbox for AI, and the government has
-        proposed making it the designated authority of a national system for AI regulation.
-      sources: [tozzini-2026, legismap-sandbox-2026, planalto-pl6237]
+        Without a general law, existing laws and sector regulators cover some uses of AI. The data protection
+        authority, the ANPD, has run a pilot regulatory sandbox for AI, and the government has proposed making
+        it the designated authority of a national system for AI regulation.
+      sources: [tozzini-2026, anpd-sandbox-final-2026, planalto-pl6237]
     - text: >-
-        We found no AI safety institute in Brazil. Two think tanks have proposed one, and the national metrology
-        institute, Inmetro, works on methods for testing AI systems.
+        We found no AI safety institute in Brazil. Two think tanks have proposed one. The national metrology
+        institute, Inmetro, set up an AI centre in 2025 and takes part in government and technical discussions
+        on testing AI.
       sources: [cebri-aiso-2025, agenciagov-forum-2026]
     - text: >-
         Brazilians are divided about AI. In a 2026 Ipsos survey, 56% said AI brings more benefits than
@@ -41,9 +42,9 @@ summary:
       sources: [ipsos-br-2026, bahia-datafolha-2026]
   regulation_line:
     text: >-
-      No general AI law: a bill passed by the Senate is before the Chamber of Deputies, while data
-      protection law, sector rules and a regulatory sandbox apply in the meantime.
-    sources: [casrai-pl2338-2026, tozzini-2026, legismap-sandbox-2026]
+      No general AI law: a bill passed by the Senate is before the Chamber of Deputies. Data protection law and
+      sector rules apply in the meantime, and the data protection authority has piloted a regulatory sandbox.
+    sources: [casrai-pl2338-2026, tozzini-2026, anpd-sandbox-final-2026]
 
 facets:
   regulatory_approach: sector_and_existing_law
@@ -144,9 +145,10 @@ regulation:
         system may carry systemic risk, document tests, foreseeable and residual risks and a summary of training
         data before release. Serious safety incidents must be reported, within a period that sector regulators
         would set. The ANPD would coordinate a national system with sector regulators. Developers would have to
-        pay rights holders for training on protected works. Fines reach R$50 million or 2% of revenue in Brazil
-        per breach. Most of the law would take effect two years after publication, and the bans and rules for
-        general-purpose AI after 180 days.
+        pay rights holders for training on protected works, if they live in Brazil or in a country that offers
+        the same right. Fines reach R$50 million or 2% of revenue in Brazil per breach. Most of the law would
+        take effect two years after publication, and the bans, the rules for general-purpose AI and the
+        copyright rules after 180 days.
       sources: [camara-pl2338-text, camara-pl2338-ficha, casrai-pl2338-2026, mobiletime-urgency-2026, latintimes-delay-2026]
     - kind: bill
       title: Bill on a national system for AI development, regulation and governance (PL 6237/2025)
@@ -176,13 +178,15 @@ regulation:
     - kind: institution
       title: ANPD regulatory sandbox for AI
       date: 2026-03-18
-      status: Pilot; its first testing cycle began in March 2026 and runs until December 2026
+      status: Pilot; began in March 2026, and a final report has been published
       text: >-
-        The ANPD and the University of São Paulo's Centre for AI and Machine Learning (Ciaam/USP) follow
-        three companies as they develop and test AI that uses personal data in finance, mobility and
-        health. The focus is on transparency, explainability and compliance with data protection law.
-        Monitoring reports were published in July and October 2026.
-      sources: [legismap-sandbox-2026, tozzini-2026]
+        The ANPD and the University of São Paulo's Centre for AI and Machine Learning (CIAAM/USP) tested three
+        companies' AI: a system that recommends routes to metro passengers, a decision-support tool for doctors,
+        and a layer that protects data in exchanges with generative AI. The focus was on algorithmic
+        transparency, explainability and personal data. The final report stresses the difference between
+        measures that are planned or declared and results that have been checked. A second sandbox is planned
+        for 2027.
+      sources: [anpd-sandbox-final-2026, convergencia-sandbox-2026]
     - kind: guidance
       title: Ethical impact self-assessment for AI in government (AIE)
       date: 2026-11-13
@@ -257,10 +261,10 @@ culture:
         industry association has asked for the most restrictive articles to be removed.
       sources: [aimagine-2026, chambarelli-2026]
     - text: >-
-        Officials and regulators stress transparency and testing. The ANPD's director has called
-        algorithmic transparency central to responsible AI, and Inmetro has hosted a forum with
-        European experts on testing AI.
-      sources: [legismap-telebrasil-2026, agenciagov-forum-2026]
+        Officials and regulators stress transparency and testing. Lorena Giuberti, a director of the ANPD, has
+        said that clarity about automated decisions is fundamental, and Inmetro has hosted a forum with European
+        experts on testing AI.
+      sources: [convergencia-transparency-2025, agenciagov-forum-2026]
     - text: >-
         Jobs are a common theme. Surveys find concern about AI replacing work, and Brazil's
         representative at COP31 said it defended keeping jobs when it joined the Antalya Pledge.
@@ -286,15 +290,6 @@ culture:
       date: 2026-08
       source: cdo-supercomputer-2026
       voice: government
-    - quote: "há certa tendência de convergência no debate regulatório"
-      speaker: Lorena Coutinho
-      role: Director, National Data Protection Authority (ANPD), at the TeleBrasil Summit
-      date: 2026-05-19
-      source: legismap-telebrasil-2026
-      original_language: pt
-      translation: >-
-        There is a certain tendency towards convergence in the regulatory debate.
-      voice: public_body
     - quote: "Você precisa ter referências para comparar suas soluções de IA"
       speaker: Charles Prado
       role: Coordinator of Inmetro's AI centre (CIAI)
@@ -375,8 +370,8 @@ news:
         meets quality and safety requirements, including testing methods, failure detection, robustness and
         reference standards. The programme included the ANPD and the health regulator, Anvisa.
       why_it_matters: >-
-        Brazil has no AI safety institute; Inmetro's AI centre is one of the public bodies working on how
-        AI is tested.
+        Brazil has no AI safety institute. Inmetro takes part, through the AI centre it created in 2025, in
+        government and technical discussions on testing AI.
       sources: [agenciagov-forum-2026]
       topics: [testing, standards, international]
     - id: ai-bill-chamber
@@ -392,16 +387,18 @@ news:
       sources: [mobiletime-urgency-2026, latintimes-delay-2026, chambarelli-2026]
       topics: [regulation, AI bill]
     - id: sandbox-report
-      headline: ANPD publishes its second monitoring report on the AI regulatory sandbox
-      date: 2026-10-09
+      headline: ANPD reports on the testing of three companies' AI in its regulatory sandbox
+      date: 2026-10
       kind: development
       summary: >-
-        The report covers the testing of three companies' AI systems. The ANPD says the main aim of the
-        sandbox is to produce evidence for regulatory policy. The project was a finalist in the 2026
-        Global Privacy Assembly awards.
+        The data protection authority's second monitoring report covers a route recommender for metro
+        passengers, a medical chatbot and a security layer for AI agents. The route recommender scored 45
+        out of 100, below the 50 needed to continue, and was allowed to go on with conditions. A final
+        report has since been published.
       why_it_matters: >-
-        Under the government's bill, the ANPD would be the designated authority for AI regulation.
-      sources: [legismap-sandbox-2026, planalto-pl6237]
+        The second report says the testing had not yet produced conclusive grounds for a new rule. Under
+        the government's bill, the ANPD would be the designated authority for AI regulation.
+      sources: [ppcland-sandbox-2026, anpd-sandbox-cycle2-2026, anpd-sandbox-final-2026, planalto-pl6237]
       topics: [sandbox, transparency, data protection]
     - id: medical-rules
       headline: Rules on AI in medicine take effect
@@ -562,7 +559,7 @@ principles:
     - text: >-
         Brazil has no general AI law. Some principles are backed by data protection law and by rules in
         particular sectors, such as telecoms and medicine; the others rest on plans, guidance and pilots.
-      sources: [tozzini-2026, legismap-sandbox-2026]
+      sources: [tozzini-2026, anpd-sandbox-final-2026]
     - text: >-
         Below, each principle is shown with what it asks, how far Brazilian law backs it, the bodies and
         tools that carry it today, and evidence on how it works in practice.
@@ -606,12 +603,12 @@ principles:
           Data protection law applies to AI that uses personal data, and the telecoms regulator has made
           principles including fairness, non-discrimination and privacy mandatory in its sector. There is
           no general AI law.
-        sources: [legismap-sandbox-2026, tozzini-2026]
+        sources: [anpd-sandbox-final-2026, tozzini-2026]
       how_it_works:
         - text: >-
-            The ANPD's sandbox tests whether AI systems that use personal data comply with data protection
-            law.
-          sources: [legismap-sandbox-2026]
+            The ANPD's pilot sandbox tested the transparency, explainability and data protection of three
+            companies' AI systems.
+          sources: [anpd-sandbox-final-2026]
         - text: >-
             Anatel's 2025 resolution sets principles for AI in telecoms that operators must follow.
           sources: [tozzini-2026]
@@ -632,12 +629,13 @@ principles:
         sources: [tozzini-2026]
       how_it_works:
         - text: >-
-            Transparency and explainability are the focus of the ANPD's sandbox, whose testing method was
-            developed with the University of São Paulo.
-          sources: [legismap-sandbox-2026]
+            Algorithmic transparency and explainability were the focus of the ANPD's pilot sandbox, whose
+            testing method was developed by the University of São Paulo's Centre for AI and Machine Learning.
+          sources: [anpd-sandbox-final-2026]
         - text: >-
-            The ANPD's director has described algorithmic transparency as central to responsible AI.
-          sources: [legismap-telebrasil-2026]
+            Lorena Giuberti, a director of the ANPD, has said that turning clarity about automated decisions
+            into effective practice is one of the greatest regulatory challenges today.
+          sources: [convergencia-transparency-2025]
       regulators: [National Data Protection Authority (ANPD), Anatel]
 
     - key: safety
@@ -656,9 +654,10 @@ principles:
         sources: [tozzini-2026, cebri-aiso-2025]
       how_it_works:
         - text: >-
-            Inmetro's AI centre works on reference standards and methods for testing AI, including failure
-            detection and robustness.
-          sources: [agenciagov-forum-2026]
+            The coordinator of Inmetro's AI centre says references are fundamental for testing the safety,
+            robustness and resilience of AI. The centre lists proficiency testing among its services, and
+            checking AI used in MRI scans among its projects.
+          sources: [agenciagov-forum-2026, inmetro-ciai-slides]
         - text: >-
             Federal bodies can use an ethical impact self-assessment to identify the risks of the AI they
             develop and use.
@@ -734,8 +733,8 @@ areas_for_improvement:
       principles: [safety]
       in_place:
         text: >-
-          Inmetro's AI centre, created in 2025, works on methods for testing AI. Brazil has no AI safety
-          institute.
+          Inmetro takes part, through the AI centre it created in 2025, in government and technical discussions
+          on testing AI. Brazil has no AI safety institute.
         sources: [agenciagov-forum-2026, cebri-aiso-2025]
       identified:
         text: >-
@@ -758,9 +757,10 @@ areas_for_improvement:
       principles: [safety, transparency]
       in_place:
         text: >-
-          Inmetro hosted a forum with European experts on testing methods and standards in November 2026,
-          and the ANPD's sandbox uses a testing method developed with the University of São Paulo.
-        sources: [agenciagov-forum-2026, legismap-sandbox-2026]
+          Inmetro hosted a forum with European experts on testing methods and standards in November 2026, and
+          the ANPD's pilot sandbox used a testing method developed by the University of São Paulo's Centre for
+          AI and Machine Learning.
+        sources: [agenciagov-forum-2026, anpd-sandbox-final-2026]
       identified:
         text: >-
           Charles Prado, coordinator of Inmetro's AI centre, said organisations need references against
@@ -810,9 +810,9 @@ contacts:
       based: Brasília
       about:
         text: >-
-          The data protection authority. It runs the regulatory sandbox for AI and would be the
+          The data protection authority. It has run a pilot regulatory sandbox for AI and would be the
           designated authority for AI regulation under the government's bill.
-        sources: [legismap-sandbox-2026, planalto-pl6237]
+        sources: [anpd-sandbox-final-2026, planalto-pl6237]
     - name: Ministry of Science, Technology and Innovation (MCTI)
       type: government
       url: https://www.gov.br/mcti/pt-br
@@ -826,8 +826,9 @@ contacts:
       url: https://www.gov.br/inmetro/pt-br
       about:
         text: >-
-          The national metrology institute. Its AI centre works on methods and standards for testing AI.
-        sources: [agenciagov-forum-2026]
+          The national metrology institute. Its AI centre aims to advance AI "so that Brazilians can safely use
+          products and services that integrate AI".
+        sources: [inmetro-ciai-slides]
     - name: Institute for Technology and Society of Rio (ITS Rio)
       type: research_institute
       url: https://itsrio.org/en/en-home
@@ -919,25 +920,6 @@ sources:
     type: government
     language: pt
     note: "Announcement of the Brazil-Europe Forum on Data Governance, Regulation and AI Standards, 11 and 12 November 2026."
-  - id: legismap-sandbox-2026
-    title: ANPD publica 2º Relatório Parcial de Monitoramento do Sandbox Regulatório em Inteligência Artificial
-    publisher: Legismap (republishing an ANPD news item)
-    url: https://legismap.com.br/conteudos/artigos-e-noticias/anpd-publica-2-relatorio-parcial-de-monitoramento-do-sandbox-regulatorio-em-inteligencia-artificial
-    published: 2026-10-09
-    accessed: 2026-11-19
-    origin: inside
-    type: regulator
-    language: pt
-  - id: legismap-telebrasil-2026
-    title: "ANPD | Regulação da Inteligência Artificial em pauta no Painel TeleBrasil Summit 2026"
-    publisher: Legismap (republishing an ANPD news item)
-    url: https://legismap.com.br/conteudos/artigos-e-noticias/regulacao-da-inteligencia-artificial-em-pauta-no-painel-telebrasil-summit-2026
-    published: 2026-05-20
-    accessed: 2026-11-19
-    origin: inside
-    type: regulator
-    language: pt
-    note: The article gives the director's name once as Lorena Giuberti and elsewhere as Lorena Coutinho.
   # Brazilian media and organisations
   - id: brasil247-2026
     title: Governo Lula acelera regulamentação da inteligência artificial e das big techs no Congresso
@@ -1422,3 +1404,59 @@ sources:
     type: regulator
     language: pt
     note: On Resolution No. 2,454/2026. Translated by us.
+  - id: anpd-sandbox-final-2026
+    title: "Relatório Final: Projeto Piloto de Sandbox Regulatório de Inteligência Artificial e Proteção de Dados"
+    publisher: National Data Protection Authority (ANPD)
+    url: https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-relatorio-final-v1-0.pdf/@@display-file/file
+    published: 2026
+    accessed: 2026-12-24
+    origin: inside
+    type: regulator
+    language: pt
+    note: Opens a PDF. Undated; the latest events it mentions are from October 2026.
+  - id: anpd-sandbox-cycle2-2026
+    title: "2º Relatório Parcial de Monitoramento: Fase de Teste, Ciclo 2"
+    publisher: National Data Protection Authority (ANPD)
+    url: https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-2deg-relatorio-parcial-de-monitoramento-ciclo-2v0-1.pdf/@@display-file/file
+    published: 2026
+    accessed: 2026-12-24
+    origin: inside
+    type: regulator
+    language: pt
+    note: Opens a PDF. Undated; PPC Land reported on it on 10 October 2026.
+  - id: ppcland-sandbox-2026
+    title: Brazil's ANPD keeps Synapse in AI sandbox despite scoring 45 of 100
+    publisher: PPC Land
+    url: https://ppc.land/brazils-anpd-keeps-synapse-in-ai-sandbox-despite-scoring-45-of-100/
+    published: 2026-10-10
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+  - id: convergencia-sandbox-2026
+    title: ANPD prepara novo sandbox regulatório e monta centro próprio de IA
+    publisher: Convergência Digital
+    url: https://convergenciadigital.com.br/governo/anpd-prepara-novo-sandbox-regulatorio-e-monta-centro-proprio-de-ia/
+    published: 2026-09-02
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: pt
+  - id: convergencia-transparency-2025
+    title: "ANPD: Foco da regulação de inteligência artificial deve ser transparência algorítmica"
+    publisher: Convergência Digital
+    url: https://convergenciadigital.com.br/governo/anpd-foco-da-regulacao-de-inteligencia-artificial-deve-ser-transparencia-algoritmica/
+    published: 2025-12-01
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: pt
+  - id: inmetro-ciai-slides
+    title: Artificial Intelligence Center INMETRO (presentation)
+    publisher: Inmetro
+    url: https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/eventos/2ArtificialInteligenceCenterCharlesPradoIAInmetro.pdf
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+    note: Undated slides.

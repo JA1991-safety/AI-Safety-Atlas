@@ -34,7 +34,7 @@ summary:
     - text: >-
         In a 2026 Eurobarometer survey, 80% of Europeans favoured careful regulation of AI, and 87%
         saw disinformation, AI-generated content and deepfakes as a threat to democratic processes.
-      sources: [htn-eurobarometer-2026, aoc-eurobarometer-2026]
+      sources: [ec-eurobarometer-572]
   regulation_line:
     text: >-
       A general AI law, the AI Act, with duties set by level of risk. Rules for general-purpose models enforced
@@ -83,32 +83,30 @@ attitudes:
     evidence_depth: rich
     review: editor_approved
     gaps: >-
-      The 2026 Special Eurobarometer figures are reported here through a Commission report and news
-      coverage, not the full survey release. YouGov's release does not give fieldwork dates or
-      sample sizes. Views differ between member states, and only a few national figures are
-      included.
+      YouGov's release does not give fieldwork dates or sample sizes. Views differ between member states, and
+      only a few national figures are included.
   headline_figures:
     - value: "80%"
       label: favour careful regulation of AI; 15% favour developing it without restrictions
       fieldwork: Feb to Mar 2026
-      sample: More than 26,000 people in the 27 member states (Special Eurobarometer)
-      source: htn-eurobarometer-2026
+      sample: 26,494 people in the 27 member states (Special Eurobarometer 572)
+      source: ec-eurobarometer-572
     - value: "87%"
       label: >-
         say disinformation, foreign interference, AI-generated content and deepfakes are a threat
         to democratic processes
       fieldwork: Feb to Mar 2026
-      sample: Special Eurobarometer, all 27 member states
-      source: aoc-eurobarometer-2026
+      sample: 26,494 people in the 27 member states (Special Eurobarometer 572)
+      source: ec-eurobarometer-572
   statements:
     - text: >-
-        In the same survey, 40% used generative AI tools at least weekly, and 69% of users said their
-        use had increased. Privacy (39%) and accuracy (36%) were the barriers most often named.
-      sources: [htn-eurobarometer-2026]
+        In the same survey, around four in ten used generative AI tools at least weekly, and 69% of users said
+        their use had increased. Privacy (39%) and accuracy (36%) were the barriers most often named.
+      sources: [ec-eurobarometer-572]
     - text: >-
         74% said that supporting EU companies to develop European-owned AI tools should be a
         priority.
-      sources: [htn-eurobarometer-2026]
+      sources: [ec-eurobarometer-572]
     - text: >-
         The Commission's State of the Digital Decade 2026 report says 59% of Europeans use AI tools
         in their personal lives, and more than one third use them at work.
@@ -216,7 +214,7 @@ culture:
         presidency's October 2026 summit took the theme "Harnessing AI to Revolutionise Europe's
         Competitiveness", and in a 2026 Eurobarometer survey 82% of Europeans said the EU should reduce its
         dependence on digital technologies from outside it.
-      sources: [irish-presidency-guide, aoc-eurobarometer-2026]
+      sources: [irish-presidency-guide, ec-eurobarometer-572]
     - text: >-
         Industry has pushed to simplify the rules. In July 2025 the heads of 46 European companies,
         including ASML, Mistral AI, Airbus and Siemens Energy, asked for a two-year "clock stop" on
@@ -526,9 +524,9 @@ principles:
     basis: own
     about:
       text: >-
-        The High-Level Expert Group on AI, set up by the European Commission in June 2018, published
-        Ethics Guidelines for Trustworthy AI in April 2019. They name seven requirements, which the
-        group says are "all of equal importance".
+        The High-Level Expert Group on AI, set up by the European Commission in June 2018, published Ethics
+        Guidelines for Trustworthy AI in April 2019. They name seven requirements, and the group says that "all
+        are of equal importance".
       sources: [ec-hleg-guidelines, futurium-hleg]
   intro:
     - text: >-
@@ -757,7 +755,7 @@ areas_for_improvement:
           used_in: [GB]
           sources: [gov-one-year-on-2026]
         - text: >-
-            A government testing centre that tests frontier models under voluntary agreements with
+            A government testing centre that evaluates frontier models before release, under agreements with
             developers.
           used_in: [US]
           sources: [nist-caisi-2026]
@@ -1007,7 +1005,7 @@ sources:
   - id: futurium-hleg
     title: Requirements of Trustworthy AI
     publisher: High-Level Expert Group on AI, European AI Alliance (European Commission)
-    url: https://ec.europa.eu/futurium/en/ai-alliance-consultation/guidelines/1.html
+    url: https://ec.europa.eu/futurium/en/ai-alliance-consultation/guidelines/1
     published: 2019-04-08
     accessed: 2026-11-19
     origin: inside
@@ -1092,15 +1090,6 @@ sources:
     url: https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security
     published: 2026-11-09
     accessed: 2026-12-24
-    origin: inside
-    type: government
-    language: en
-  - id: aoc-eurobarometer-2026
-    title: "Special Eurobarometer: Digital Decade 2026"
-    publisher: Consorci AOC (Catalonia)
-    url: https://www.aoc.cat/en/blog/2026/eurobarometre-especial-decada-digital-2026/
-    published: 2026-09-17
-    accessed: 2026-11-19
     origin: inside
     type: government
     language: en
@@ -1242,16 +1231,6 @@ sources:
     type: journalism
     language: en
     via: Reuters
-  - id: htn-eurobarometer-2026
-    title: European survey reveals 40 percent using generative AI tools at least weekly
-    publisher: HTN (Health Tech Newspaper)
-    url: https://htn.co.uk/2026/06/24/european-survey-reveals-40-percent-using-generative-ai-tools-at-least-weekly/
-    published: 2026-06-24
-    accessed: 2026-11-19
-    origin: outside
-    type: journalism
-    language: en
-    note: Reports Special Eurobarometer 572, Digital Decade 2026.
   - id: yougov-europe-2025
     title: "European Political Monthly: where do Europeans stand on artificial intelligence?"
     publisher: YouGov
@@ -1552,3 +1531,13 @@ sources:
     type: industry
     language: en
     note: Gives the Commission's list of six member states, and its own count of eight, which adds Latvia and the Netherlands.
+  - id: ec-eurobarometer-572
+    title: "Special Eurobarometer 572: Digital Decade, report"
+    publisher: European Commission (Eurobarometer)
+    url: https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=106581
+    published: 2026
+    accessed: 2026-12-24
+    origin: inside
+    type: poll
+    language: en
+    note: Opens a PDF. The survey was carried out in February and March 2026.
