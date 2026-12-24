@@ -180,13 +180,14 @@ regulation:
     - kind: law
       title: Data (Use and Access) Act 2025
       date: 2025-06-19
-      status: In force
+      status: In force in stages since 2025; the rules on automated decisions since 5 February 2026
       text: >-
-        Contains provisions on copyright works and AI systems, under which the government reported to
-        Parliament on copyright and AI. It also changed the rules on solely automated decisions with
-        significant effects: organisations must give people information about them and let them
-        contest them.
-      sources: [leg-data-act-2025, gov-copyright-report-2026, ico-adm-safeguards-2026]
+        Contains provisions on copyright works and AI systems, under which the government reported to Parliament
+        on copyright and AI. It also changed the rules on solely automated decisions with significant effects:
+        organisations must give people information about them and let them contest them. Under the Act, the
+        Information Commission replaced the Information Commissioner's Office on 30 September 2026. This page
+        calls both the ICO.
+      sources: [leg-data-act-2025, gov-copyright-report-2026, leg-data-act-s80-2025, gov-data-act-stages-2026]
     - kind: guidance
       title: Copyright and AI report
       date: 2026-03-18
@@ -267,10 +268,10 @@ regulation:
       date: 2025-06-05
       status: In place
       text: >-
-        The data protection regulator set out its focus on transparency, bias and discrimination, and
-        rights and redress, with plans for a statutory code of practice on AI and automated
-        decision-making.
-      sources: [insideprivacy-ico-2025]
+        The data protection regulator set out its focus on transparency, bias and discrimination, and rights and
+        redress. It published final guidance on automated decisions on 9 December 2026, and plans to consult on
+        a statutory code of practice on AI and automated decision-making in spring 2027.
+      sources: [insideprivacy-ico-2025, lewis-silkin-adm-2026]
     - kind: international
       title: UK becomes coordinator of the international AI measurement network
       date: 2025-12-09
@@ -819,7 +820,7 @@ principles:
           Data protection law requires information about solely automated decisions with significant effects,
           and central government must publish records of certain algorithmic tools it uses. We found no UK law
           that requires AI-generated content to be labelled. China, South Korea and the EU have such rules.
-        sources: [ico-adm-safeguards-2026, gds-atrs-2025, loeb-china-labelling-2025, cooley-korea-2026, ec-ai-act-page]
+        sources: [leg-data-act-s80-2025, gds-atrs-2025, loeb-china-labelling-2025, cooley-korea-2026, ec-ai-act-page]
       how_it_works:
         - text: >-
             Central government departments must publish a record under the Algorithmic Transparency Recording
@@ -828,9 +829,9 @@ principles:
             government said it aimed to extend it across more of the public sector.
           sources: [gds-atrs-2025]
         - text: >-
-            Since the Data (Use and Access) Act 2025, organisations that make solely automated
-            decisions with significant effects must give people information about those decisions.
-          sources: [ico-adm-safeguards-2026]
+            Under rules in force since 5 February 2026, organisations that make solely automated decisions with
+            significant effects must give people information about those decisions.
+          sources: [leg-data-act-s80-2025, ico-adm-safeguards-2026]
       regulators: [ICO, FCA, CMA]
       evidence:
         - text: >-
@@ -932,19 +933,19 @@ principles:
           Data protection law gives rights to challenge solely automated decisions with significant effects. We
           found no AI-specific route to redress, such as an ombudsman, for other decisions. The Ada Lovelace
           Institute has said that redress can be costly and unrealistic for many of the people affected.
-        sources: [ico-adm-safeguards-2026, ada-regulating-2023]
+        sources: [leg-data-act-s80-2025, ada-regulating-2023]
       how_it_works:
         - text: >-
-            For solely automated decisions with significant effects, organisations must let people
-            make representations, obtain human intervention, meaning a review that could change the
-            decision, and contest it. They must respond within one month, extendable by two months
-            for complex cases.
-          sources: [ico-adm-safeguards-2026]
+            For solely automated decisions with significant effects, organisations must let people make
+            representations, obtain human intervention and contest the decision. The regulator's guidance says
+            they must respond within one month, extendable by two months for complex cases.
+          sources: [leg-data-act-s80-2025, lewis-silkin-adm-2026, ico-adm-safeguards-2026]
         - text: >-
-            Solely automated decisions using special category data, such as health or ethnicity,
-            remain prohibited unless the person gives explicit consent, the decision is needed for a
-            contract, or it is required or authorised by law.
-          sources: [ico-adm-special-2026]
+            Solely automated decisions with significant effects may not use special category data, such as
+            health or ethnicity, without the person's explicit consent. The exception is a decision that is
+            needed for a contract, or required or authorised by law, and that also meets a substantial public
+            interest condition.
+          sources: [leg-data-act-s80-2025, lewis-silkin-adm-2026, ico-adm-special-2026]
       regulators: [ICO]
 
 areas_for_improvement:
@@ -1099,10 +1100,10 @@ areas_for_improvement:
           proposed_by: Ada Lovelace Institute
           sources: [ada-regulating-2023]
         - text: >-
-            Binding rules for particular services, such as filing generative AI services with a
-            central regulator before launch.
+            Binding rules for particular services. Public generative AI services with "public opinion attributes
+            or social mobilisation capacity" need a security assessment and must file their algorithms.
           used_in: [CN]
-          sources: [dpa-china-filings-2026]
+          sources: [cac-genai-2023]
 
     - id: regulator-capacity
       title: Regulators' funding and skills
@@ -1256,8 +1257,8 @@ contacts:
       based: London and Washington, DC
       about:
         text: >-
-          A think tank that aims to help decision-makers in government and industry with the
-          governance of AI. Its UK arm is a company limited by guarantee.
+          A think tank that aims to help decision-makers in government and industry "navigate the transition to
+          a world with advanced AI". Its UK arm is a company limited by guarantee.
         sources: [govai-about]
       links:
         - label: Opportunities
@@ -1813,6 +1814,7 @@ sources:
     origin: inside
     type: regulator
     language: en
+    note: Read as a draft of March 2026. The regulator published its final guidance on 9 December 2026.
   - id: ico-adm-special-2026
     title: When can we use special category data in our ADM?
     publisher: Information Commissioner's Office
@@ -1822,6 +1824,7 @@ sources:
     origin: inside
     type: regulator
     language: en
+    note: Read as a draft of March 2026. The regulator published its final guidance on 9 December 2026.
   - id: eweek-testing-2026
     title: UK Weighs Statutory AI Pre-Deployment Testing Amid Agent Security Incidents
     publisher: eWeek
@@ -1944,15 +1947,6 @@ sources:
     accessed: 2026-11-18
     origin: outside
     type: industry
-    language: en
-  - id: dpa-china-filings-2026
-    title: Cyberspace Administration of China announced registered generative AI service information for January to February 2026
-    publisher: Digital Policy Alert
-    url: https://digitalpolicyalert.org/event/38517-cyberspace-administration-of-china-announced-registered-generative-ai-service-information-for-january-to-february-2026
-    published: 2026-03-17
-    accessed: 2026-11-18
-    origin: outside
-    type: civil_society
     language: en
   - id: loeb-china-labelling-2025
     title: China's AI Labeling Measures and Mandatory National Standards Take Effect September 1
@@ -2242,3 +2236,45 @@ sources:
     type: poll
     language: en
     note: The survey drew on the National Centre for Social Research's opinion panel, whose members are recruited at random.
+  - id: cac-genai-2023
+    title: 生成式人工智能服务管理暂行办法
+    publisher: Cyberspace Administration of China
+    url: https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm
+    published: 2023-07-13
+    accessed: 2026-12-12
+    origin: outside
+    type: legislation
+    language: zh
+    note: >-
+      Title in English: Interim Measures for the Management of Generative AI Services (Order No. 15),
+      issued by the CAC with six other departments. Full text, 24 articles.
+  - id: leg-data-act-s80-2025
+    title: "Data (Use and Access) Act 2025, section 80: Automated decision-making"
+    publisher: legislation.gov.uk (The National Archives)
+    url: https://www.legislation.gov.uk/ukpga/2025/18/section/80
+    published: 2025-06-19
+    accessed: 2026-12-24
+    origin: inside
+    type: legislation
+    language: en
+    note: Puts new Articles 22A to 22D into the UK GDPR. In force for all purposes from 5 February 2026.
+  - id: gov-data-act-stages-2026
+    title: "Data Use and Access Act 2025: plans for commencement"
+    publisher: Department for Business, Innovation, Science and Trade
+    url: https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement
+    published: 2025-07-25
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+    note: Last updated 18 December 2026. Lists when each part of the Act took effect.
+  - id: lewis-silkin-adm-2026
+    title: "Automated decision making under the UK GDPR: ICO's final guidance"
+    publisher: Lewis Silkin
+    url: https://www.lewissilkin.com/insights/2026/12/17/automated-decision-making-under-the-uk-gdpr-icos-final-guidance-102of3y
+    published: 2026-12-17
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+    note: Law firm briefing.
