@@ -17,11 +17,11 @@ reviewers: []
 summary:
   overview:
     - text: >-
-        The US has no general federal AI law. Federal policy favours voluntary collaboration with
-        developers and a single national framework that would limit state AI laws, while California
-        and New York have passed laws for developers of the most capable models. Members of Congress
-        and others have identified areas for improvement, including binding rules for those models,
-        incident reporting and protections for children who use chatbots.
+        The US has no general federal AI law. Federal policy favours voluntary collaboration with developers and
+        a single national framework that would limit state AI laws, while California, New York, Illinois and
+        Connecticut have passed laws for developers of the most capable models. Members of Congress and others
+        have identified areas for improvement, including binding rules for those models, incident reporting and
+        protections for children who use chatbots.
       sources: [baker-frontier-2026, wh-framework-2026, fpf-sb53-2025, cooley-raise-2026, foley-blue-wave-2026, kelleydrye-chatbots-2026]
     - text: >-
         The government's AI testing centre at NIST tests frontier models under voluntary agreements
@@ -142,11 +142,11 @@ regulation:
     evidence_depth: rich
     review: editor_approved
     gaps: >-
-      Whether agencies have completed every task in the December 2025 order, such as the Commerce
-      Department's list of state laws and the FTC's policy statement, is not yet confirmed from a
-      primary source. The text of the White House accord itself has not been read; it is described
-      here from law firm and press summaries. Only the states with the most-discussed AI laws are
-      covered.
+      Whether agencies have completed every task in the December 2025 order, such as the Commerce Department's
+      list of state laws and the FTC's policy statement, is not yet confirmed from a primary source. The text of
+      the White House accord itself has not been read; it is described here from law firm and press summaries.
+      States have passed many more AI laws than are listed here, which are those on frontier models and the
+      most-discussed laws on chatbots, disclosure and automated decisions.
   items:
     - kind: strategy
       title: America's AI Action Plan
@@ -182,12 +182,12 @@ regulation:
       date: 2025-12-11
       status: Signed
       text: >-
-        The order sets a policy of a "minimally burdensome national policy framework for AI". It
-        directs the Attorney General to set up an AI Litigation Task Force to challenge state AI laws
-        that conflict with that policy, asks the Commerce Department to identify "onerous" state laws,
-        allows some federal funding to depend on states' AI laws, and calls for draft legislation. It
-        excludes state laws on child safety, data centre infrastructure and states' own use of AI
-        from the proposed preemption.
+        The order sets a policy of a "minimally burdensome national policy framework for AI". It directs the
+        Attorney General to set up an AI Litigation Task Force to challenge state AI laws that conflict with
+        that policy, asks the Commerce Department to identify "onerous" state laws, allows some federal funding
+        to depend on states' AI laws, and calls for a legislative recommendation to Congress. That
+        recommendation may not propose preempting state laws on child safety, on data centre infrastructure
+        (apart from general permitting reforms) or on states' own use of AI.
       sources: [wh-eo-14365-2025]
     - kind: strategy
       title: Legislative recommendations to Congress
@@ -215,10 +215,10 @@ regulation:
       date: 2026-09-29
       status: Voluntary commitments
       text: >-
-        The President and leaders of six AI companies signed the "White House Accord on Super
-        Intelligence: Joint Commitment on Frontier Responsibilities". It sets out four layers of
-        oversight for companies training and deploying frontier models, and says that "over time, it
-        may make sense to codify these steps into laws or regulations".
+        The President and leaders of six AI companies signed the "White House Accord on Super Intelligence",
+        subtitled "Joint Commitment on Frontier Responsibilities". It sets out four layers of oversight for
+        companies training and deploying frontier models, and says that "over time, it may make sense to codify
+        these steps into laws or regulations".
       sources: [aandp-si-2026, defenseone-accord-2026]
     - kind: machinery
       title: AI renamed "super intelligence" in federal usage
@@ -261,15 +261,46 @@ regulation:
         prevent content about suicide and self-harm.
       sources: [cla-chatbots-2025]
     - kind: law
+      title: "California: AI disclosure and training data laws (SB 942 and AB 2013)"
+      date: 2024-09-28
+      status: Training data duties in force since 1 January 2026; disclosure duties since 2 August 2026
+      text: >-
+        Developers must publish a summary of the data used to train generative AI. Providers of AI image,
+        video and audio tools with more than a million monthly visitors or users must offer a free tool that
+        detects content their system made, build a hidden marker into that content, and let users add a visible
+        label.
+      sources: [cooley-states-2026, morganlewis-disclosure-2026]
+    - kind: law
       title: "New York: RAISE Act, as amended"
       date: 2026-03-27
       status: Takes effect 1 January 2027
       text: >-
-        Brought closer to California's law by amendments signed in March 2026. It adds a new
-        oversight office in the Department of Financial Services with rulemaking powers, requires
-        incident reports within 72 hours, and sets penalties of up to $1 million for a first violation
-        and $3 million for later ones. It does not include whistleblower protections.
+        Brought closer to California's law by amendments signed in March 2026. It adds a new oversight office in
+        the Department of Financial Services with rulemaking powers, requires incident reports within 72 hours,
+        and sets penalties of up to $1 million for a first violation and $3 million for later ones. The
+        amendments removed the original law's own whistleblower protections.
       sources: [cooley-raise-2026]
+    - kind: law
+      title: "Illinois: Artificial Intelligence Safety Measures Act (SB 315)"
+      date: 2026-07-06
+      status: Takes effect 1 January 2027, with audits and published frameworks from 1 January 2028
+      text: >-
+        Uses the same thresholds as California's law: more than 10²⁶ operations and annual revenue above $500
+        million. Developers must report critical safety incidents within 72 hours and publish transparency
+        reports. From 2028 the largest must also publish a safety framework and have an independent
+        auditor check each year whether they comply with the law. Penalties are up to $1 million for a first violation
+        and $3 million for later ones.
+      sources: [skadden-illinois-2026, baker-frontier-2026]
+    - kind: law
+      title: "Connecticut: SB 5 (Public Act 26-15)"
+      date: 2026-05
+      status: In force in stages from October 2026 to January 2028
+      text: >-
+        Protects employees of frontier developers who raise safety concerns, sets rules for companion
+        chatbots from January 2027, and requires notice when AI materially influences decisions on hiring,
+        promotion, discipline or dismissal. It also covers social media and records of where AI-made content
+        comes from.
+      sources: [fpf-connecticut-2026, baker-frontier-2026]
     - kind: law
       title: "Colorado: automated decision-making law replaces the 2024 AI Act"
       date: 2026-05-14
@@ -339,11 +370,11 @@ culture:
         body, and the Vice President spoke against a regulator modelled on the FDA or FAA.
       sources: [wh-eo-14409-2026, wh-framework-2026, defenseone-accord-2026]
     - text: >-
-        Federal and state approaches pull in different directions. California, New York and Colorado
-        have passed AI laws, while the federal government seeks a national standard that would
-        preempt burdensome state laws, and the Justice Department has joined a challenge to Colorado's
-        original AI Act.
-      sources: [fpf-sb53-2025, cooley-raise-2026, wh-framework-2026, jenner-doj-colorado-2026]
+        Federal and state approaches pull in different directions. States including California, New York,
+        Colorado, Illinois and Connecticut have passed AI laws, while the federal government seeks a national
+        standard that would preempt burdensome state laws, and the Justice Department has joined a challenge to
+        Colorado's original AI Act.
+      sources: [baker-frontier-2026, wh-framework-2026, jenner-doj-colorado-2026]
     - text: >-
         AI safety has become an election issue. AI-related super PACs spent about $79 million across
         68 seats in 2026. Groups funded by industry investors and a network backed by Anthropic
@@ -584,12 +615,13 @@ news:
       date: 2026-10-04
       kind: development
       summary: >-
-        The President said the group would coordinate federal work so that the US "continues to lead
-        the World in Super Intelligence", and engage with consumers, public interest and religious
-        groups, critical infrastructure providers and companies. The White House did not give ABC
-        News further details.
+        The President said the group would coordinate federal work so that the US "continues to lead the World
+        in Super Intelligence", and engage with consumers, public interest and religious groups, critical
+        infrastructure providers and companies. The White House did not immediately respond when ABC News asked
+        for details.
       why_it_matters: >-
-        It brings intelligence, competition and defence officials into AI coordination.
+        Its leaders include the Director of National Intelligence, the FTC Chairman and a senior defence
+        official.
       sources: [abc-si-force-2026]
       topics: [machinery of government, national security]
     - id: white-house-accord
@@ -684,9 +716,9 @@ news:
         Google DeepMind, Microsoft and xAI joined Anthropic and OpenAI in agreements that let the
         government's AI testing centre evaluate models before deployment.
       why_it_matters: >-
-        Most leading US developers now share models with the government before release, on a
-        voluntary basis.
-      sources: [nist-caisi-2026, axios-caisi-2026]
+        Five leading developers now have voluntary agreements that let the government test models before
+        release.
+      sources: [nist-caisi-2026, axios-caisi-2026, csa-caisi-2026]
       topics: [testing, frontier AI]
     - id: national-framework-recommendations
       headline: White House asks Congress to preempt burdensome state AI laws
@@ -708,8 +740,20 @@ news:
         The Governor signed SB 53, which requires the largest developers to publish safety frameworks
         and report critical safety incidents.
       why_it_matters: >-
-        It set a model that New York and a federal discussion draft have since followed.
-      sources: [fpf-sb53-2025, fpf-great-american-2026]
+        It set a model that New York, Illinois and a federal discussion draft have since followed.
+      sources: [fpf-sb53-2025, skadden-illinois-2026, fpf-great-american-2026]
+      topics: [states, frontier AI, legislation]
+    - id: illinois-frontier-law
+      headline: Illinois becomes the first state to require yearly independent audits of frontier AI developers
+      date: 2026-07-06
+      kind: foundational
+      summary: >-
+        Governor JB Pritzker signed the Artificial Intelligence Safety Measures Act. From 2028 the largest
+        developers must have an independent third party check each year whether they comply with it.
+      why_it_matters: >-
+        It is the third state law on the safety of frontier models, after California's and New York's, and goes
+        further than either on outside checks.
+      sources: [skadden-illinois-2026]
       topics: [states, frontier AI, legislation]
     - id: paris-statement
       headline: US does not sign the Paris AI Action Summit statement
@@ -760,9 +804,8 @@ principles:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      NIST is revising the framework, and the revised characteristics may differ. We have not read
-      each federal agency's guidance on AI, and state laws are covered only for California, New
-      York and Colorado.
+      NIST is revising the framework, and the revised characteristics may differ. We have not read each federal
+      agency's guidance on AI, and only some states' laws are covered.
   framework:
     name: the NIST characteristics of trustworthy AI
     nav: Seven characteristics
@@ -818,10 +861,10 @@ principles:
       footing_note:
         text: >-
           California requires large frontier developers to publish frameworks for managing catastrophic risk,
-          and all frontier developers to report critical safety incidents. New York will from 2027. Federal
-          testing of frontier models is voluntary, and a June 2026 order rules out mandatory licensing or
-          pre-release approval.
-        sources: [fpf-sb53-2025, cooley-raise-2026, wh-eo-14409-2026]
+          and all frontier developers to report critical safety incidents. New York will from 2027, and Illinois
+          in stages from 2027, adding yearly independent audits from 2028. Federal testing of frontier models is
+          voluntary, and a June 2026 order rules out mandatory licensing or pre-release approval.
+        sources: [fpf-sb53-2025, cooley-raise-2026, skadden-illinois-2026, wh-eo-14409-2026]
       how_it_works:
         - text: >-
             The government's AI testing centre evaluates frontier models under voluntary agreements,
@@ -886,11 +929,11 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          California requires frontier developers to publish transparency reports and companion
-          chatbots to tell users they are talking to AI. Federal measures are largely voluntary, and a
-          December 2025 order asked the Federal Communications Commission to consider a federal
-          reporting and disclosure standard that would preempt conflicting state laws.
-        sources: [fpf-sb53-2025, cla-chatbots-2025, baker-frontier-2026, wh-eo-14365-2025]
+          California requires frontier developers to publish transparency reports, companion chatbots to tell
+          users they are talking to AI, and large providers to mark AI-made images, video and audio. Federal
+          measures are largely voluntary, and a December 2025 order asked the Federal Communications Commission
+          to consider a federal reporting and disclosure standard that would preempt conflicting state laws.
+        sources: [fpf-sb53-2025, cla-chatbots-2025, morganlewis-disclosure-2026, baker-frontier-2026, wh-eo-14365-2025]
       how_it_works:
         - text: >-
             Large frontier developers in California publish an annual frontier AI framework, and a
@@ -898,9 +941,9 @@ principles:
             require them to file a disclosure statement with its Department of Financial Services.
           sources: [fpf-sb53-2025, cooley-raise-2026]
         - text: >-
-            California's law protects employees and contractors who report catastrophic risks. New
-            York's amended law does not include these protections.
-          sources: [fpf-sb53-2025, cooley-raise-2026]
+            California, Illinois and Connecticut protect people working for frontier developers who report
+            risks. New York's amended law no longer has its own protections of this kind.
+          sources: [fpf-sb53-2025, skadden-illinois-2026, fpf-connecticut-2026, cooley-raise-2026]
       regulators: [California Attorney General, New York Department of Financial Services, FCC]
 
     - key: explainable
@@ -1004,9 +1047,10 @@ areas_for_improvement:
       principles: [safe, accountable-transparent]
       in_place:
         text: >-
-          California's frontier AI law has applied since January 2026, and New York's takes effect in
-          January 2027. The White House has recommended that Congress set a national standard.
-        sources: [fpf-sb53-2025, cooley-raise-2026, wh-framework-2026]
+          California's frontier AI law has applied since January 2026. New York's and Illinois's take effect in
+          January 2027, and Connecticut has a narrower one. The White House has recommended that Congress set a
+          national standard.
+        sources: [baker-frontier-2026, wh-framework-2026]
       identified:
         text: >-
           A Baker McKenzie briefing notes that no comprehensive federal law addresses catastrophic harm
@@ -1037,10 +1081,11 @@ areas_for_improvement:
       principles: [safe, secure-resilient]
       in_place:
         text: >-
-          Five developers have testing agreements with the government's AI testing centre, and the
-          June 2026 order sets up voluntary access before release. Signatories of the White House
-          accord committed to independent external auditors or evaluators.
-        sources: [nist-caisi-2026, wh-eo-14409-2026, aandp-si-2026]
+          Five developers have testing agreements with the government's AI testing centre, and the June 2026
+          order sets up voluntary access before release. Signatories of the White House accord committed to
+          independent external auditors or evaluators. Illinois will require yearly independent audits of
+          whether large developers comply with its law from 2028.
+        sources: [nist-caisi-2026, wh-eo-14409-2026, aandp-si-2026, skadden-illinois-2026]
       identified:
         text: >-
           A Cloud Security Alliance research note says the centre's authority "rests entirely on
@@ -1074,11 +1119,10 @@ areas_for_improvement:
       principles: [safe, accountable-transparent]
       in_place:
         text: >-
-          California requires frontier developers to report critical safety incidents to its Office of
-          Emergency Services within 15 days, or 24 hours where there is imminent danger of death or
-          serious injury. From 2027 New York will also require incident reports, on a shorter
-          timeline.
-        sources: [fpf-sb53-2025, cooley-raise-2026]
+          California requires frontier developers to report critical safety incidents to its Office of Emergency
+          Services within 15 days, or 24 hours where there is imminent danger of death or serious injury. From
+          2027 New York and Illinois will also require incident reports, on a shorter timeline.
+        sources: [fpf-sb53-2025, cooley-raise-2026, skadden-illinois-2026]
       identified:
         text: >-
           There is no federal reporting duty. House Democratic committee leaders have asked five
@@ -2121,3 +2165,39 @@ sources:
     type: government
     language: en
     note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: skadden-illinois-2026
+    title: Illinois Enacts AI Safety Law, Becoming First State to Mandate Independent Third-Party Audits of Frontier AI Developers
+    publisher: Skadden, Arps, Slate, Meagher & Flom
+    url: https://www.skadden.com/insights/publications/2026/07/illinois-enacts-ai-safety-law-becoming-first-state
+    published: 2026-07-22
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+  - id: fpf-connecticut-2026
+    title: "SB 5 in Five: What to Know About Connecticut's New AI Law"
+    publisher: Future of Privacy Forum
+    url: https://fpf.org/blog/sb-5-in-five-what-to-know-about-connecticuts-new-ai-law/
+    published: 2026-05-27
+    accessed: 2026-12-24
+    origin: inside
+    type: civil_society
+    language: en
+  - id: cooley-states-2026
+    title: "State AI Laws: Where Are They Now?"
+    publisher: Cooley
+    url: https://www.cooley.com/news/insight/2026/2026-04-24-state-ai-laws-where-are-they-now
+    published: 2026-04-24
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+  - id: morganlewis-disclosure-2026
+    title: New California AI Disclosure Rules Become Operative
+    publisher: Morgan Lewis
+    url: https://morganlewis.com/pubs/2026/08/new-california-ai-disclosure-rules-become-operative
+    published: 2026-08-03
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
