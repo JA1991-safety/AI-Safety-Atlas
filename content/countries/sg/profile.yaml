@@ -19,10 +19,10 @@ reviewers: []
 summary:
   overview:
     - text: >-
-        Singapore has no law written specifically for AI. It relies on national strategies, voluntary
-        frameworks published by the Infocomm Media Development Authority (IMDA), and existing law such
-        as the Personal Data Protection Act.
-      sources: [duane-morris-2026, eversheds-mgf-2024]
+        Singapore has no general AI law. It relies on national strategies, voluntary frameworks, many of them
+        from the Infocomm Media Development Authority (IMDA), guidance for particular sectors, and existing law
+        such as the Personal Data Protection Act.
+      sources: [duane-morris-2026, eversheds-mgf-2024, ag-mas-2026]
     - text: >-
         Testing is central to its approach. The Singapore AI Safety Institute works on AI evaluation
         and testing, and in October 2026 the AI Verify Foundation accredited its first five
@@ -39,9 +39,10 @@ summary:
       sources: [techedt-milieu-2025]
   regulation_line:
     text: >-
-      No AI-specific law. Voluntary frameworks for generative and agentic AI, testing tools and
-      accredited testers, data protection law, and an online safety law enforced by a new commission.
-    sources: [duane-morris-2026, wong-mgf-2024, baker-agentic-2026, ag-imda-2026, rajah-osc-2026]
+      No general AI law. Voluntary frameworks for generative and agentic AI, testing tools and accredited
+      testers, guidelines for financial institutions, data protection law, a ban on deepfakes of election
+      candidates, and an online safety law enforced by a new commission.
+    sources: [duane-morris-2026, wong-mgf-2024, baker-agentic-2026, ag-imda-2026, ag-mas-2026, ann-elections-2025, rajah-osc-2026]
 
 facets:
   regulatory_approach: sector_and_existing_law
@@ -52,10 +53,10 @@ facets:
   frontier_developers:
     status: "no"
     note: >-
-      We found no developer of frontier AI models based in Singapore in our sources. Singapore has
-      developed open-source models, SEA-LION and MERaLiOn, and NVIDIA opened an AI research lab there
-      in 2026.
-    sources: [edb-nais-2026]
+      We found no developer of frontier AI models based in Singapore in our sources. A public research
+      institute, part of A*STAR, develops MERaLiON, a model for Southeast Asian languages, and in May 2026
+      NVIDIA said it was launching an AI research lab in Singapore.
+    sources: [techedt-partners-2026]
   national_polling: "yes"
   commitments:
     - key: bletchley_declaration
@@ -101,9 +102,9 @@ attitudes:
       source: rsis-opinion-2025
   statements:
     - text: >-
-        Asked in the RSIS survey whether AI can be trusted, 38.1% were neutral and 37.5% somewhat
-        agreed. Scams and other cybercrime were the harm mentioned most often, in 46.3% of answers to
-        an open question about harms.
+        Asked in the RSIS survey whether AI can be ethically trusted, 38.1% were neutral and 37.5% somewhat
+        agreed. Scams and other cybercrime were the harm mentioned most often, in 46.3% of answers to an open
+        question about harms.
       sources: [rsis-opinion-2025]
     - text: >-
         A later RSIS analysis of the same survey found that support for AI regulation was "most strongly
@@ -124,14 +125,14 @@ regulation:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The frameworks for generative and agentic AI are described from law firm briefings, not the frameworks
-      themselves. How the Cybersecurity Act and sector rules from regulators such as the Monetary Authority of
-      Singapore apply to AI is not covered here. The online safety law is described from a law firm summary.
+      The framework for agentic AI and the financial regulator's guidelines are described from law firm
+      briefings, not the documents themselves. How the Cybersecurity Act and rules in other sectors apply to AI
+      is not covered here. The online safety law is described from a law firm summary.
   items:
     - kind: strategy
       title: National AI Strategy, refreshed
       date: 2026-05-20
-      status: Published; the strategy was first updated as NAIS 2.0 in December 2023
+      status: Published; NAIS 2.0 was launched in December 2023
       text: >-
         Sets ten refreshed priorities. Under the aim of a trusted environment, the government says "As
         AI risks become more complex, we will further strengthen layered AI governance", and will build
@@ -155,7 +156,7 @@ regulation:
         Published by IMDA and the AI Verify Foundation, it sets nine dimensions for addressing concerns
         about generative AI "while continuing to facilitate innovation". It was Singapore's first
         governance framework for generative AI.
-      sources: [wong-mgf-2024, eversheds-mgf-2024]
+      sources: [imda-mgf-2024, wong-mgf-2024, eversheds-mgf-2024]
     - kind: guidance
       title: Model AI Governance Framework for Agentic AI
       date: 2026-01-22
@@ -164,7 +165,7 @@ regulation:
         Sets four dimensions for organisations using AI agents: assess and bound risks upfront, make
         humans meaningfully accountable, implement technical controls and processes, and enable
         end-user responsibility.
-      sources: [baker-agentic-2026]
+      sources: [baker-agentic-2026, duane-morris-2026]
     - kind: guidance
       title: Agentic testing starter kit and AI tester accreditation
       date: 2026-10-14
@@ -173,6 +174,16 @@ regulation:
         IMDA published a starter kit for testing agentic AI systems for safety and reliability, and the
         AI Verify Foundation accredited five testing firms under its AI Tester Accreditation Programme.
       sources: [ag-imda-2026]
+    - kind: guidance
+      title: Guidelines on Artificial Intelligence Risk Management for financial institutions
+      date: 2026-10-07
+      status: Issued by the Monetary Authority of Singapore; take effect in stages, from 7 October 2027 to 7 October 2028
+      text: >-
+        Set out what the regulator expects of all financial institutions that use AI, including generative AI
+        and AI agents. They cover board oversight, an inventory of AI uses, risk assessments, and controls such
+        as human oversight, testing and monitoring. Institutions keep primary accountability for the AI they
+        use from third parties.
+      sources: [ag-mas-2026]
     - kind: institution
       title: Singapore AI Safety Institute
       date: 2024-05-22
@@ -182,6 +193,14 @@ regulation:
         2024. It works on technical testing, studies of AI's impact on society, and international partnerships.
       sources: [ntu-dtc-aisi-2024, sgaisi-about]
     - kind: institution
+      title: National AI Council
+      date: 2026-02
+      status: Established in February 2026
+      text: >-
+        Chaired by the Prime Minister, Lawrence Wong, "to provide strategic direction and drive Singapore's AI
+        agenda".
+      sources: [mddi-nais-2026, computerweekly-council-2026]
+    - kind: institution
       title: Frontier AI Resilience and Security Taskforce (FAIRS)
       date: 2026-10-14
       status: Formed; report due by the first half of 2027
@@ -190,14 +209,24 @@ regulation:
         AI-enabled cyber threats.
       sources: [ag-imda-2026]
     - kind: law
+      title: Elections (Integrity of Online Advertising) (Amendment) Act
+      date: 2025-01
+      status: In force since January 2025
+      text: >-
+        During an election period, bans publishing online election advertising that is digitally generated or
+        manipulated and that realistically shows a candidate saying or doing something they did not. This
+        includes content made with generative AI. It applied for the first time at the 2025 general election.
+      sources: [star-elections-2025, ann-elections-2025]
+    - kind: law
       title: Online Safety (Relief and Accountability) Act 2025
       date: 2026-06-29
       status: Online Safety Commission operating since 29 June 2026
       text: >-
-        Lets victims of online harms, starting with harassment, doxxing, stalking and intimate image
-        abuse, report to the Online Safety Commission, which can direct that the harm be stopped or
-        limited. Other harms are being added in phases.
-      sources: [rajah-osc-2026]
+        Lets victims of online harms, starting with harassment, doxxing, stalking, intimate image abuse and
+        image-based child abuse, report to the Online Safety Commission, which can direct that the harm be
+        stopped, for example by having content taken down. The Act covers 13 kinds of harm, and the rest will be
+        added in phases.
+      sources: [rajah-osc-2026, mlaw-osc-2026]
     - kind: international
       title: International agreements
       date: 2026-09-22
@@ -326,6 +355,19 @@ news:
         Scams are the AI harm people in Singapore mention most often.
       sources: [csa-sicw-2026, rsis-opinion-2025]
       topics: [scams, cybersecurity]
+    - id: mas-guidelines
+      headline: Financial regulator issues guidelines on managing AI risk
+      date: 2026-10-07
+      kind: development
+      summary: >-
+        The Monetary Authority of Singapore set out what it expects of all financial institutions that use AI,
+        including generative AI and AI agents: board oversight, an inventory of AI uses, risk assessments, and
+        controls such as human oversight, testing and monitoring. They take effect in stages from October 2027
+        to October 2028.
+      why_it_matters: >-
+        It sets out how one sector should manage AI, in a country that relies mostly on voluntary frameworks.
+      sources: [ag-mas-2026, duane-morris-2026]
+      topics: [finance, guidance, oversight]
     - id: guardrails-post
       headline: Minister says safeguards must grow with what AI can do
       date: 2026-10-02
@@ -343,11 +385,12 @@ news:
       date: 2026-09-26
       kind: development
       summary: >-
-        In Singapore's national statement to the UN General Assembly, Foreign Minister Vivian
-        Balakrishnan called for common global AI rules and safeguards, with the UN playing a central
-        role, and raised the idea of an international institution that could set standards for AI.
+        In Singapore's national statement to the UN General Assembly, Foreign Minister Vivian Balakrishnan
+        called for common global AI rules and safeguards. He asked for all options to be explored, including a
+        UN framework convention, and said an international institution may also be needed for some of the work
+        of setting common technical standards.
       why_it_matters: >-
-        It adds a proposal for binding international rules to Singapore's voluntary approach at home.
+        It adds the idea of an international treaty to Singapore's mostly voluntary approach at home.
       sources: [star-un-2026]
       topics: [international cooperation, United Nations]
     - id: frontier-call
@@ -355,10 +398,10 @@ news:
       date: 2026-09-22
       kind: development
       summary: >-
-        Singapore was among the signatories of a joint statement led by Norway and Finland, which says
-        "AI must remain under human direction, oversight and control." At a later virtual meeting
-        co-hosted by Finland and Norway, Singapore proposed a voluntary international pilot for
-        reporting serious incidents and near misses involving frontier AI.
+        Singapore was among the signatories of a joint statement led by Norway and Finland, which says "AI must
+        remain under human direction, oversight and control." At a virtual leaders' meeting co-hosted by Finland
+        and Norway, reported in October, Prime Minister Lawrence Wong proposed a voluntary international pilot
+        for reporting serious incidents and near misses involving frontier AI.
       why_it_matters: >-
         The statement asks companies for mandatory testing before release and independent evaluation,
         which go further than Singapore's own voluntary frameworks.
@@ -381,13 +424,13 @@ news:
       date: 2026-06-29
       kind: foundational
       summary: >-
-        The commission, set up under the Online Safety (Relief and Accountability) Act 2025, began
-        handling reports of online harms including harassment, doxxing, stalking and intimate image
-        abuse, with other harms to follow.
+        The commission, set up under the Online Safety (Relief and Accountability) Act 2025, began handling
+        reports of five online harms: harassment, doxxing, stalking, intimate image abuse and image-based child
+        abuse. Other harms are to follow.
       why_it_matters: >-
-        It gives victims of online harms a route to have content stopped or limited, whether or not AI
-        was involved.
-      sources: [rajah-osc-2026]
+        It gives victims of online harms a route to have harmful content taken down, whether or not AI was
+        involved.
+      sources: [rajah-osc-2026, mlaw-osc-2026]
       topics: [online safety, redress]
     - id: ise-testers
       headline: Singapore announces accreditation for third-party AI testers
@@ -396,10 +439,10 @@ news:
       summary: >-
         Opening the International Scientific Exchange for AI Safety, the digital development minister, Josephine
         Teo, said "Safety therefore cannot be treated as an afterthought" and announced a programme to accredit
-        third-party AI testers. Firms including EY, PwC and Resaro expressed early interest.
+        third-party AI testers.
       why_it_matters: >-
-        It created the accreditation programme that certified its first testers in October 2026.
-      sources: [mddi-ise-2026, edb-aitap-2026]
+        The programme accredited its first five testing firms in October 2026.
+      sources: [mddi-ise-2026, edb-aitap-2026, ag-imda-2026]
       topics: [testing, assurance]
     - id: agentic-framework
       headline: Singapore publishes a governance framework for agentic AI
@@ -411,7 +454,7 @@ news:
         controls, and enable end users to act responsibly.
       why_it_matters: >-
         It extends Singapore's frameworks from generative AI to AI agents.
-      sources: [baker-agentic-2026]
+      sources: [baker-agentic-2026, duane-morris-2026]
       topics: [agentic AI, guidance]
     - id: switch-measures
       headline: Singapore announces programmes to help companies build AI products
@@ -419,8 +462,8 @@ news:
       kind: development
       stream: ai
       summary: >-
-        At the SWITCH innovation festival, Gan Kim Yong launched a Champions of AI programme with 24
-        companies, including DBS, OCBC, UOB, ST Engineering and Singtel, along with agentic AI workshops
+        At the Singapore Week of Innovation and Technology, Gan Kim Yong launched a Champions of AI programme
+        with 24 companies, including DBS, OCBC, UOB, ST Engineering and Singtel, along with agentic AI workshops
         for small businesses.
       why_it_matters: >-
         The workshops cover agentic AI, for which Singapore published a voluntary governance framework
@@ -428,19 +471,19 @@ news:
       sources: [star-switch-2026, baker-agentic-2026]
       topics: [adoption, companies]
     - id: edb-roundup
-      headline: Databricks, Waymo and Google Cloud expand in Singapore
-      date: 2026-10-29
+      headline: Waymo plans driverless ride-hailing in Singapore from 2028
+      date: 2026-09-17
       kind: development
       stream: ai
       summary: >-
-        In a round-up for July to September, the Economic Development Board reported that Databricks is
-        investing more than S$445 million over three years, that Waymo chose Singapore for its first
-        service in Southeast Asia, planning driverless ride-hailing from 2028, and that Google Cloud
-        opened a Singapore engineering centre.
+        Waymo said it is laying the foundation, with the Ministry of Transport and the Land Transport Authority,
+        for a driverless ride-hailing service in 2028. The Economic Development Board's round-up for July to
+        September also lists Google Cloud's first engineering centre in Southeast Asia and Databricks' plan to
+        train 20,000 people in data and AI skills.
       why_it_matters: >-
-        Before driverless service begins, Waymo is to carry out mapping and validation driving in 2027
-        with the Ministry of Transport and the Land Transport Authority.
-      sources: [edb-roundup-2026]
+        Driverless cars put AI in charge of a safety-critical task on public roads. Waymo says trained
+        specialists will first drive the cars manually in 2027, to adapt its system to local roads and weather.
+      sources: [waymo-sg-2026, edb-roundup-2026]
       topics: [investment, companies]
     - id: nais-partnerships
       headline: Singapore refreshes its AI strategy and signs partnerships with OpenAI and Google
@@ -448,12 +491,13 @@ news:
       kind: foundational
       stream: ai
       summary: >-
-        At ATxSummit, the government signed a memorandum of understanding with OpenAI, which "has
-        committed more than S$300 million" to Singapore's AI ecosystem, and announced a national AI
-        partnership with Google. NVIDIA launched an AI research lab in Singapore.
+        At ATxSummit, the government announced a national AI partnership with Google and a memorandum of
+        understanding with OpenAI, which "is committing more than S$300 million to strengthen Singapore's AI
+        ecosystem". NVIDIA is launching an AI research lab in Singapore.
       why_it_matters: >-
-        It was the first government partnership between Singapore and OpenAI.
-      sources: [edb-nais-2026, mddi-nais-2026]
+        They were announced with the refreshed national AI strategy, which also promises to strengthen AI
+        governance and testing.
+      sources: [techedt-partners-2026, edb-nais-2026, mddi-nais-2026]
       topics: [strategy, companies, partnerships]
     - id: research-funding
       headline: Singapore commits over S$1 billion to public AI research
@@ -465,8 +509,8 @@ news:
         funding research centres, AI capabilities and talent. "Research serves as a key activity driver
         in our AI efforts," the ministry said.
       why_it_matters: >-
-        Other countries, including South Korea, Saudi Arabia and the UAE, are also pursuing their own
-        sovereign AI efforts.
+        Other countries, including South Korea, Saudi Arabia, the UAE, Japan, Canada and India, are also
+        building up AI of their own.
       sources: [star-research-2026]
       topics: [research, investment]
 
@@ -476,8 +520,8 @@ principles:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The framework's dimensions are quoted from a law firm summary, not the framework itself, which could not
-      be read. How the Cybersecurity Act and sector rules apply to AI is not covered here.
+      The framework's dimensions are quoted from the framework's own executive summary. How the Cybersecurity
+      Act and rules in sectors other than finance apply to AI is not covered here.
   framework:
     name: the nine dimensions of the Model AI Governance Framework for Generative AI
     nav: Nine dimensions
@@ -487,33 +531,34 @@ principles:
         IMDA and the AI Verify Foundation published the Model AI Governance Framework for Generative AI
         on 30 May 2024. It sets nine dimensions for "a systematic and balanced approach to address
         generative AI concerns while continuing to facilitate innovation". The framework is not binding.
-      sources: [wong-mgf-2024, eversheds-mgf-2024]
+      sources: [imda-mgf-2024, wong-mgf-2024, eversheds-mgf-2024]
   intro:
     - text: >-
-        Singapore has no AI-specific law. The Personal Data Protection Act applies where AI uses personal
-        data, and regulators such as the Monetary Authority of Singapore issue guidance on AI in their
-        own sectors.
-      sources: [duane-morris-2026, eversheds-mgf-2024]
+        Singapore has no general AI law. The Personal Data Protection Act applies where AI uses personal data,
+        and regulators such as the Monetary Authority of Singapore issue guidance on AI in their own sectors.
+      sources: [duane-morris-2026, eversheds-mgf-2024, ag-mas-2026]
     - text: >-
-        Below, each dimension is shown with what the framework asks, how far the law backs it, the
-        bodies and tools that carry it today, and evidence on how it works in practice.
-      sources: [wong-mgf-2024]
+        Below, each dimension is shown with the framework's own summary of what it asks, how far the law backs
+        it, the bodies and tools that carry it today, and evidence on how it works in practice.
+      sources: [imda-mgf-2024]
   items:
     - key: accountability
       name: Accountability
       short: Accountability
       asks:
         text: >-
-          Responsibility should be shared across those who build and use AI, by "instituting the right
-          incentive structure for different players".
-        sources: [wong-mgf-2024]
+          "Putting in place the right incentive structure for different players in the AI system development
+          life cycle to be responsible to end-users".
+        sources: [imda-mgf-2024]
       footing: partly_binding
       footing_note:
         text: >-
-          The Personal Data Protection Act holds organisations accountable for personal data, and the
-          data protection regulator's guidance says this applies "even when AI decisions are automated
-          or outsourced". No law sets accountability duties for AI in general.
-        sources: [duane-morris-2026]
+          The Personal Data Protection Act holds organisations accountable for personal data, and the data
+          protection regulator's guidance says this applies "even when AI decisions are automated or
+          outsourced". Singapore has not adopted "a single, binding AI statute". The financial regulator's
+          guidelines, which take effect in October 2027, say that financial institutions keep primary
+          accountability for the AI they use from third parties.
+        sources: [duane-morris-2026, ag-mas-2026]
       how_it_works:
         - text: >-
             The 2026 framework for agentic AI asks organisations to "Make humans meaningfully
@@ -526,14 +571,15 @@ principles:
       short: Data
       asks:
         text: >-
-          The framework asks for "data quality control measures" and for "more trusted datasets".
-        sources: [wong-mgf-2024]
+          "Ensuring data quality and addressing potentially contentious training data in a pragmatic way, as
+          data is core to model development".
+        sources: [imda-mgf-2024]
       footing: partly_binding
       footing_note:
         text: >-
-          Data protection law "applies across the AI lifecycle" where personal data is involved. Other
-          data used to build AI is covered only by guidance.
-        sources: [duane-morris-2026]
+          Data protection law "applies across the AI lifecycle" where personal data is involved. For other data
+          used to build AI, our sources describe only guidance.
+        sources: [duane-morris-2026, imda-mgf-2024]
       how_it_works:
         - text: >-
             In March 2024 the Personal Data Protection Commission issued advisory guidelines on the use
@@ -547,14 +593,14 @@ principles:
       short: Development
       asks:
         text: >-
-          The framework calls for "enhancing transparency in relation to baseline safety and hygiene
-          measures".
-        sources: [wong-mgf-2024]
+          "Enhancing transparency around baseline safety and hygiene measures based on industry best practices
+          in development, evaluation and disclosure".
+        sources: [imda-mgf-2024]
       footing: guidance_only
       footing_note:
         text: >-
-          Only frameworks and guidance ask for this. The IMDA frameworks are described as "formally
-          non-binding".
+          Our sources describe frameworks and guidance on this, not law. Duane Morris & Selvam calls the IMDA
+          frameworks "formally non-binding".
         sources: [duane-morris-2026]
       how_it_works:
         - text: >-
@@ -562,9 +608,9 @@ principles:
             "Implement technical controls and processes".
           sources: [baker-agentic-2026]
         - text: >-
-            IMDA published a starter kit for testing applications built on large language models in
-            January 2026.
-          sources: [edb-aitap-2026]
+            IMDA has published a starter kit for testing applications built on large language models and, in
+            October 2026, another for testing AI agents.
+          sources: [ag-imda-2026]
       regulators: [Infocomm Media Development Authority (IMDA)]
 
     - key: incident-reporting
@@ -572,8 +618,9 @@ principles:
       short: Incident reporting
       asks:
         text: >-
-          Organisations should "establish structures and processes to enable incident reporting".
-        sources: [wong-mgf-2024]
+          "Implementing an incident management system for timely notification, remediation and continuous
+          improvements, as no AI system is foolproof".
+        sources: [imda-mgf-2024]
       footing: guidance_only
       footing_note:
         text: >-
@@ -597,15 +644,16 @@ principles:
       short: Testing
       asks:
         text: >-
-          The framework says "third-party testing and assurance helps to provide external validation
-          and added trust".
-        sources: [wong-mgf-2024]
+          "Providing external validation and added trust through third-party testing, and developing common AI
+          testing standards for consistency".
+        sources: [imda-mgf-2024]
       footing: guidance_only
       footing_note:
         text: >-
-          Testing is voluntary. The accreditation programme aims to help businesses choose accredited
-          testers; we found no law in our sources that requires AI systems to be tested.
-        sources: [ag-imda-2026]
+          Testing is voluntary. The accreditation programme aims to help businesses choose accredited testers.
+          The financial regulator expects financial institutions to have controls for testing the AI they use by
+          October 2028. We found no law in our sources that requires AI systems to be tested.
+        sources: [ag-imda-2026, ag-mas-2026]
       how_it_works:
         - text: >-
             The AI Verify Foundation, a not-for-profit subsidiary of IMDA, develops AI testing tools with
@@ -626,8 +674,8 @@ principles:
       short: Security
       asks:
         text: >-
-          The framework notes that "generative AI models are threatened by novel threat vectors".
-        sources: [wong-mgf-2024]
+          "Addressing new threat vectors that arise through generative AI models".
+        sources: [imda-mgf-2024]
       footing: guidance_only
       footing_note:
         text: >-
@@ -655,30 +703,31 @@ principles:
       short: Provenance
       asks:
         text: >-
-          The framework calls for "being transparent to end-users about where content comes from".
-        sources: [wong-mgf-2024]
-      footing: guidance_only
+          "Transparency about where content comes from as useful signals for end-users".
+        sources: [imda-mgf-2024]
+      footing: partly_binding
       footing_note:
         text: >-
-          We found no law in our sources that requires AI-generated content to be labelled. Police can
-          direct online services to restrict impersonation scam content "regardless of whether it was
-          generated through AI".
-        sources: [mha-deepfake-2026]
+          An elections law bans realistic AI-made content that misrepresents a candidate during an election
+          period. We found no law in our sources that requires AI-generated content in general to be labelled.
+          Where police reasonably suspect that content furthers a scam, they can direct online services to
+          restrict it, "regardless of whether it was generated through AI".
+        sources: [ann-elections-2025, mha-deepfake-2026]
       how_it_works:
         - text: >-
-            Under the Online Criminal Harms Act, the police can issue directions to online service
-            providers to restrict access to scam content for users in Singapore.
+            Under the Online Criminal Harms Act, the police can issue directions to online service providers to
+            restrict access for users in Singapore to content reasonably suspected of furthering a scam.
           sources: [mha-deepfake-2026]
-      regulators: []
+      regulators: [Elections Department Singapore, Singapore Police Force]
 
     - key: safety-research
       name: Safety and Alignment R&D
       short: Safety research
       asks:
         text: >-
-          The framework calls for "accelerating research and development (R&D) through global
-          cooperation".
-        sources: [wong-mgf-2024]
+          "Accelerating R&D through global cooperation among AI Safety Institutes to improve model alignment
+          with human intention and values".
+        sources: [imda-mgf-2024]
       footing: guidance_only
       footing_note:
         text: >-
@@ -706,8 +755,9 @@ principles:
       short: Public good
       asks:
         text: >-
-          The framework calls for "harnessing AI to benefit the public by democratising access".
-        sources: [wong-mgf-2024]
+          "Responsible AI includes harnessing AI to benefit the public by democratising access, improving public
+          sector adoption, upskilling workers and developing AI systems sustainably".
+        sources: [imda-mgf-2024]
       footing: guidance_only
       footing_note:
         text: >-
@@ -742,9 +792,9 @@ areas_for_improvement:
       principles: [incident-reporting, security]
       in_place:
         text: >-
-          The generative AI framework asks organisations to set up incident reporting, on a voluntary
-          basis.
-        sources: [wong-mgf-2024, eversheds-mgf-2024]
+          The generative AI framework, which is not binding, asks for an incident management system with timely
+          notification.
+        sources: [imda-mgf-2024, eversheds-mgf-2024]
       identified:
         text: >-
           Singapore has proposed a voluntary international pilot for reporting serious frontier AI
@@ -763,13 +813,13 @@ areas_for_improvement:
       principles: [accountability, testing-assurance]
       in_place:
         text: >-
-          Voluntary frameworks for generative and agentic AI, testing tools, and accredited testers.
-        sources: [wong-mgf-2024, baker-agentic-2026, ag-imda-2026]
+          Voluntary frameworks for generative and agentic AI, testing tools, accredited testers, and guidelines
+          on AI risk for financial institutions that take effect from October 2027.
+        sources: [wong-mgf-2024, baker-agentic-2026, ag-imda-2026, ag-mas-2026]
       identified:
         text: >-
-          Foreign Minister Vivian Balakrishnan told the UN General Assembly in September 2026 that
-          countries "must explore all options, including the idea of a UN Framework Convention on AI
-          Safeguards".
+          Foreign Minister Vivian Balakrishnan told the UN General Assembly in September 2026: "We must explore
+          all options, including the idea of a UN Framework Convention on AI Safeguards."
         sources: [star-un-2026]
       elsewhere:
         - text: >-
@@ -792,14 +842,15 @@ areas_for_improvement:
       principles: [content-provenance, security]
       in_place:
         text: >-
-          Police can direct online services to restrict scam content, and the government uses AI to find
-          and disrupt scam websites.
+          Police can direct online services to restrict content they reasonably suspect of furthering a scam,
+          and the government uses AI to find and disrupt scam websites.
         sources: [mha-deepfake-2026, csa-sicw-2026]
       identified:
         text: >-
           Asked in Parliament in July 2026 how many reports and enforcement actions involved AI-generated
-          deepfakes, the Ministry of Home Affairs said "The Singapore Police Force (SPF) does not track
-          the requested data", because identifying such content needs detailed forensic work.
+          deepfakes, the Ministry of Home Affairs said "The Singapore Police Force (SPF) does not track the
+          requested data", and that telling AI-generated content apart typically takes more detailed forensic
+          work, which may still not be conclusive.
         sources: [mha-deepfake-2026]
       elsewhere:
         - text: >-
@@ -874,8 +925,8 @@ contacts:
       url: https://www.pdpc.gov.sg/
       about:
         text: >-
-          Administers the Personal Data Protection Act, and issued advisory guidelines on the use of
-          personal data in AI systems in March 2024.
+          Administers the Personal Data Protection Act, and issued advisory guidelines on the use of personal
+          data in AI recommendation and decision systems in March 2024.
         sources: [duane-morris-2026]
     - name: S. Rajaratnam School of International Studies (RSIS)
       type: university
@@ -1275,3 +1326,79 @@ sources:
     origin: inside
     type: academic
     language: en
+  - id: imda-mgf-2024
+    title: Model AI Governance Framework for Generative AI
+    publisher: IMDA and AI Verify Foundation
+    url: https://aiverifyfoundation.sg/wp-content/uploads/2024/06/Model-AI-Governance-Framework-for-Generative-AI-6-June-2024.pdf
+    published: 2024
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+    note: The document carries no date. Law firms give 30 May 2024 as its publication date; this copy is marked 6 June 2024.
+  - id: ag-mas-2026
+    title: MAS publishes AI risk management guidelines setting out supervisory expectations on responsible AI adoption
+    publisher: Allen & Gledhill
+    url: https://www.allenandgledhill.com/sg/publication/articles/34686/mas-publishes-ai-risk-management-guidelines-setting-out-supervisory-expectations-on-responsible-ai-adoption
+    published: 2026-10-21
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+  - id: computerweekly-council-2026
+    title: Singapore to form National AI Council, expands tax breaks to ease AI adoption
+    publisher: Computer Weekly
+    url: https://www.computerweekly.com/news/366638920/Singapore-to-form-National-AI-Council-expands-tax-breaks-to-ease-AI-adoption
+    published: 2026-02-13
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+    note: By Aaron Tan.
+  - id: mlaw-osc-2026
+    title: Online Safety Commission and Online Safety (Relief and Accountability) Act 2025 to Start on 29 June 2026
+    publisher: Ministry of Law
+    url: https://www.mlaw.gov.sg/online-safety-commission-and-online-safety-relief-and-accountability-act-2025-to-start-on-29-june-2026/
+    published: 2026-05-14
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: techedt-partners-2026
+    title: Singapore expands AI deployment efforts with OpenAI, NVIDIA, Google and industry partners
+    publisher: Tech Edition
+    url: https://www.techedt.com/singapore-expands-ai-deployment-efforts-with-openai-nvidia-google-and-industry-partners
+    published: 2026-05-20
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: en
+    note: By Nurin Sofia.
+  - id: waymo-sg-2026
+    title: "Singapore, Next Stop: Bringing Scalable, Safe Autonomous Mobility to the Lion City"
+    publisher: Waymo
+    url: https://waymo.com/blog/2026/09/waymo-in-singapore/
+    published: 2026-09-17
+    accessed: 2026-12-24
+    origin: outside
+    type: industry
+    language: en
+  - id: star-elections-2025
+    title: Singapore enforces law to tackle fake online election ads
+    publisher: The Star
+    url: https://www.thestar.com.my/aseanplus/aseanplus-news/2025/01/26/singapore-enforces-law-to-tackle-fake-online-election-ads
+    published: 2025-01-26
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+  - id: ann-elections-2025
+    title: Law banning deepfakes of candidates in place for first time in Singapore elections, among other guidelines
+    publisher: Asia News Network (from The Straits Times)
+    url: https://asianews.network/law-banning-deepfakes-of-candidates-in-place-for-first-time-in-ge2025-among-other-guidelines-eld/
+    published: 2025-04-16
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: en
+    note: By Vanessa Paige Chelvan and Gabrielle Chan.
