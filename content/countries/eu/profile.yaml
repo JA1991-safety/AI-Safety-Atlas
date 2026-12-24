@@ -682,9 +682,10 @@ principles:
       footing_note:
         text: >-
           The AI Act bans uses that threaten people's safety, livelihoods and rights, and the Commission is
-          using the Digital Services Act to investigate sexual deepfakes made with the Grok chatbot on X. We
-          found no binding rule in our sources on AI's environmental footprint.
-        sources: [ec-ai-act-page, pbs-grok-2026]
+          using the Digital Services Act to investigate sexual deepfakes made with the Grok chatbot on X. Under
+          the AI Act, developers of general-purpose AI models must document how much energy their models use, or
+          estimate it.
+        sources: [ec-ai-act-page, pbs-grok-2026, whitecase-energy-2025]
       how_it_works:
         - text: >-
             The European Ombudsman dismissed a complaint about the energy reporting provisions of the
@@ -1549,3 +1550,13 @@ sources:
     type: government
     language: en
     note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: whitecase-energy-2025
+    title: Energy efficiency requirements under the EU AI Act
+    publisher: White & Case
+    url: https://www.whitecase.com/insight-alert/energy-efficiency-requirements-under-eu-ai-act
+    published: 2025-04-14
+    accessed: 2026-12-24
+    origin: outside
+    type: industry
+    language: en
+    note: Law firm briefing. Models launched before 2 August 2025 have until 2 August 2027 to comply.
