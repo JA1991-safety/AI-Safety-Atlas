@@ -56,6 +56,10 @@ nav.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--ink)}
 .claims strong{font-family:var(--display);font-size:1.05rem}
 .claims span{color:var(--muted);font-size:.95rem}
 
+.sect.first{border-top:0;padding-top:0}
+.back{display:none}
+.summary[hidden]{display:none}
+@media (max-width:1080px){.back{display:inline-flex;align-self:flex-start;background:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.92rem}}
 .filter{display:flex;flex-direction:column;gap:10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.92rem}
@@ -249,7 +253,7 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
 
 <div class="wrap" role="main">
   <div class="top">
-    <span class="label">Mockup, version 2 · Operations context for AI safety founders</span>
+    <span class="label">Operations context for AI safety founders</span>
     <h1>AI safety needs an operating system.</h1>
     <p class="label">By James Armitage and Dani Raymond</p>
   </div>
@@ -262,39 +266,10 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
 
   <section class="view" id="view-map">
     <p class="big">An organisation is only as impactful as the change it creates in the real world.</p>
-    <div class="intro">
-      <div class="prose">
-        <p>AI safety recruiters often talk about giving operations people <em>context</em> on AI safety. This page does the reverse. It gives people in AI safety context on operations: what the profession covers, where its edges are, and how its meaning shifts from one kind of organisation to another.</p>
-        <p>Knowing what an organisation should do is different from having the capability to do it consistently, at scale and under pressure. Operations is the discipline that builds that capability, and it is what turns research, policy ideas and good intentions into results.</p>
-        <p>Operations is not one job. In a five-person research group it can mean everything that is not the research. In a large company or a government department it usually means the opposite end of the spectrum: the people who deliver the service to customers, while finance, HR and IT are separate professions. Both uses are correct. They describe different parts of the same field.</p>
-        <p>What connects them is a way of working. Operations people care about whether the thing happens in the real world, at the quality and cost intended, and whether the organisation is set up so that it keeps happening. They build the conditions for success and they see delivery through. That is why a good operations hire multiplies the output of everyone around them.</p>
-      </div>
-      <ul class="claims">
-        <li><strong>It is a broad field.</strong><span>The map below has 31 areas across four bands. No single person is expert in all of them, and most roles cover a slice.</span></li>
-        <li><strong>It is not only back office.</strong><span>Much of the map is direct delivery and change: running programmes, serving customers, leading transformation, investigating fraud.</span></li>
-        <li><strong>It oversees specialists without replacing them.</strong><span>An operations lead will often run finance but will not file the tax return. Each tile shows where that line usually sits.</span></li>
-      </ul>
-    </div>
-
-    <div class="sect">
+    <div class="sect first">
       <div class="secthead">
-        <span class="label">What operations is</span>
-        <h2>The discipline of designing, building, running and improving how an organisation works</h2>
-        <p>Operations people ask the same four questions of any commitment an organisation makes. The loop never finishes, because the organisation and its risks keep changing.</p>
-      </div>
-      <ol class="cycle">
-        <li><strong>Design</strong><span>Decide how the work should flow, who decides what, and what good looks like.</span></li>
-        <li><strong>Build</strong><span>Put the people, systems, contracts and budgets in place to make that design real.</span></li>
-        <li><strong>Execute</strong><span>Run it every day, at the quality intended, including on the bad days.</span></li>
-        <li><strong>Improve</strong><span>Measure what happened, learn from it, and change the design.</span></li>
-      </ol>
-    </div>
-
-    <div class="sect">
-      <div class="secthead">
-        <span class="label">The functions operations connects</span>
-        <h2>Specific disciplines, working as one system</h2>
-        <p>Operations is the connective tissue that lets an organisation work as one system rather than a set of separate teams. It is still made of specific functions, each with its own skills and its own limits. Select any area to see what operations typically does and does not do there. The In practice tab shows how the areas depend on each other in real AI safety work.</p>
+                <h2>Specific disciplines, working as one system</h2>
+        <p>Select any area to see what operations typically does, and does not do, there.</p>
       </div>
     <div class="filter">
       <span class="label" id="orglabel">Show what "operations" usually covers in</span>
@@ -312,6 +287,34 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
       </div>
       <aside class="detail" id="detail" aria-live="polite"></aside>
     </div>
+    </div>
+
+    <div class="intro">
+      <div class="prose">
+        <p>AI safety recruiters often talk about giving operations people <em>context</em> on AI safety. This page does the reverse. It gives people in AI safety context on operations: what the profession covers, where its edges are, and how its meaning shifts from one kind of organisation to another.</p>
+        <p>Knowing what an organisation should do is different from having the capability to do it consistently, at scale and under pressure. Operations is the discipline that builds that capability, and it is what turns research, policy ideas and good intentions into results.</p>
+        <p>Operations is not one job. In a five-person research group it can mean everything that is not the research. In a large company or a government department it usually means the opposite end of the spectrum: the people who deliver the service to customers, while finance, HR and IT are separate professions. Both uses are correct. They describe different parts of the same field.</p>
+        <p>What connects them is a way of working. Operations people care about whether the thing happens in the real world, at the quality and cost intended, and whether the organisation is set up so that it keeps happening. They build the conditions for success and they see delivery through. That is why a good operations hire multiplies the output of everyone around them.</p>
+      </div>
+      <ul class="claims">
+        <li><strong>It is a broad field.</strong><span>The map above has 31 areas across four bands. No single person is expert in all of them, and most roles cover a slice.</span></li>
+        <li><strong>It is not only back office.</strong><span>Much of the map is direct delivery and change: running programmes, serving customers, leading transformation, investigating fraud.</span></li>
+        <li><strong>It oversees specialists without replacing them.</strong><span>An operations lead will often run finance but will not file the tax return. Each tile shows where that line usually sits.</span></li>
+      </ul>
+    </div>
+
+    <div class="sect">
+      <div class="secthead">
+        <span class="label">What operations is</span>
+        <h2>The discipline of designing, building, running and improving how an organisation works</h2>
+        <p>Operations people ask the same four questions of any commitment an organisation makes. The loop never finishes, because the organisation and its risks keep changing.</p>
+      </div>
+      <ol class="cycle">
+        <li><strong>Design</strong><span>Decide how the work should flow, who decides what, and what good looks like.</span></li>
+        <li><strong>Build</strong><span>Put the people, systems, contracts and budgets in place to make that design real.</span></li>
+        <li><strong>Execute</strong><span>Run it every day, at the quality intended, including on the bad days.</span></li>
+        <li><strong>Improve</strong><span>Measure what happened, learn from it, and change the design.</span></li>
+      </ol>
     </div>
 
     <div class="sect">
@@ -380,7 +383,7 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
           <label class="label" for="freetext">Describe your problem</label>
           <textarea id="freetext" placeholder="e.g. We are growing from 8 to 25 people next year and I am still approving every expense and running payroll myself."></textarea>
           <button class="btn" id="matchbtn" type="button">Find the closest problems</button>
-          <p class="note" id="matchnote">In this mockup the text box matches keywords against the list below. A full version could interpret free text properly.</p>
+          <p class="note" id="matchnote">This box looks for matching words, so it will miss some things. The list below covers the most common problems.</p>
         </div>
         <div class="block">
           <span class="label" id="problabel">Or pick one or more</span>
@@ -394,7 +397,7 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
   <section class="view" id="view-sources" hidden>
     <div class="sources">
       <h2>Sources and assumptions</h2>
-      <p>This is a mockup to test the format. The structure and interactions are meant to be final-ish. The content is a first draft for an experienced operations professional to correct.</p>
+      <p>This page is written from experience and from the sources below. If something does not match what you see in your organisation, please tell us.</p>
       <h3>What the AI safety examples draw on</h3>
       <ul>
         <li><a href="https://80000hours.org/career-reviews/scaling-organisations/" target="_blank" rel="noopener">80,000 Hours, "Scaling organisations making AI go well"</a>. Reports that COOs, chiefs of staff, operations directors and senior programme and people managers are among the hardest roles for AI safety organisations to fill, and notes that work like payroll and tax is usually delegated to staff or consultants.</li>
@@ -405,12 +408,12 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
       </ul>
       <h3>Assumptions to check</h3>
       <ul>
-        <li>The five examples in the In practice tab come from the brief for this version. The spans under each, and which operational elements carry them, are a first draft.</li>
+        <li>The five examples in the In practice tab are illustrations. The spans under each, and which operational elements carry them, are our judgement.</li>
         <li>The connections in the system diagram are illustrative. They show the kind of dependency that exists, and are not a complete list.</li>
         <li>Marketing and investor relations were added in this version. Investor relations is written to cover both investors in companies and major funders of non-profits.</li>
         <li>The ownership ratings for each organisation type are judgement calls based on common practice, not survey data. They show the typical pattern and real organisations vary.</li>
-        <li>Research operations (compute, model access, research project management) is included from general knowledge of the field. The job adverts read for this draft did not describe it in detail.</li>
-        <li>The public-sector end of the map (front-line delivery, investigation and counter-fraud, policy implementation) is written generically. It has not been checked against any individual's career history.</li>
+        <li>Research operations (compute, model access, research project management) is included from general knowledge of the field, because the job adverts we read did not describe it in detail.</li>
+        <li>The public-sector end of the map (front-line delivery, investigation and counter-fraud, policy implementation) is written generically.</li>
         <li>The six organisation types are a starting set. Frontier AI labs are grouped with large companies.</li>
         <li>The hiring guide's backgrounds and interview questions are suggestions, not validated predictors.</li>
       </ul>
@@ -803,6 +806,7 @@ function renderSummary(){
     const own=AREAS.filter(a=>lvl(a,org)===2).length, sh=AREAS.filter(a=>lvl(a,org)===1).length;
     count=`Operations usually owns ${own} of ${AREAS.length} areas and shares ${sh} more`;
   }
+  $("summary").hidden=org==="all";
   $("summary").innerHTML=`<span class="label">${o.name}</span><span class="count">${count}</span><p>${o.text}</p>`;
   $("legend").innerHTML=org==="all"?`<span>Select any area to see what operations typically does and does not do there.</span>`:
     [2,1,0].map(l=>`<span class="band-a"><i class="dot lv${l}" style="--band:var(--muted)"></i>${LV[l]}</span>`).join("");
@@ -816,7 +820,7 @@ function renderDetail(){
   const a=BYID[sel], band=BANDS.find(b=>b.id===a.b), d=$("detail");
   d.className="detail band-"+a.b;
   const li=x=>x.map(t=>`<li><span>${t}</span></li>`).join("");
-  d.innerHTML=`<div class="block"><span class="label">${band.name}</span><h2>${a.n}</h2><p>${a.s}</p></div>
+  d.innerHTML=`<button type="button" class="back" data-back>← Back to the map</button><div class="block"><span class="label">${band.name}</span><h2>${a.n}</h2><p>${a.s}</p></div>
   <div class="block"><h3>What operations typically does</h3><ul class="does">${a.does.map(t=>`<li>${t}</li>`).join("")}</ul></div>
   <div class="block"><h3>What it typically does not do</h3><ul class="doesnt">${a.not.map(t=>`<li>${t}</li>`).join("")}</ul></div>
   <div class="block"><h3>Skills that matter here</h3><div class="tags">${a.sk.map(t=>`<span class="tag">${t}</span>`).join("")}</div></div>
@@ -1041,6 +1045,7 @@ function renderNet(){
 document.addEventListener("keydown",e=>{const n=e.target.closest&&e.target.closest("[data-node]");if(n&&(e.key==="Enter"||e.key===" ")){e.preventDefault();net={type:"node",id:n.dataset.node};renderNet();}});
 
 document.addEventListener("click",e=>{
+  if(e.target.closest("[data-back]")){const b=$("tile-"+sel);b.scrollIntoView({block:"center"});b.focus({preventScroll:true});return;}
   const cs=e.target.closest("[data-case]"); if(cs){curCase=cs.dataset.case;removed=new Set();renderBridge();return;}
   const sp=e.target.closest("[data-span]"); if(sp){const i=+sp.dataset.span;removed.has(i)?removed.delete(i):removed.add(i);renderBridge();return;}
   const nc=e.target.closest("[data-netcase]"); if(nc){net={type:"case",id:nc.dataset.netcase};lastCase=net.id;renderNet();return;}
@@ -1053,6 +1058,12 @@ document.addEventListener("click",e=>{
     $("detail").scrollIntoView({block:"nearest"});return;}
 });
 $("matchbtn").addEventListener("click",match);
+// Every choice redraws its control, so hand keyboard focus back to the new copy, or to the panel the choice opened.
+["click","keydown"].forEach(t=>document.addEventListener(t,()=>{
+  const e=document.activeElement; if(!e||e===document.body||!Object.keys(e.dataset).length)return;
+  const same=e.id?"#"+e.id:`.${e.classList[0]}[data-${Object.keys(e.dataset)[0]}="${Object.values(e.dataset)[0]}"]`, go=e.dataset.goto;
+  setTimeout(()=>{if(!go&&document.activeElement!==document.body)return; const n=go?$("detail"):document.querySelector(same); if(!n)return; if(go)n.tabIndex=-1; n.focus({preventScroll:true});});
+},true));
 window.addEventListener("hashchange",show);
 const saved=store.get("ofm-org"); if(saved&&ORGS.some(o=>o.id===saved))org=saved;
 renderAll();renderProblems();renderResults();renderBridge();renderNet();show();

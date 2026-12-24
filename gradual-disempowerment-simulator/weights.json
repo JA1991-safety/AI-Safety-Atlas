@@ -3,7 +3,7 @@
  "maxLoss": 70,
  "keepGain": 6,
  "drift": 1,
- "guard": 40,
+ "guard": 50,
  "scen": {
   "draft": {
    "sig": 0.6,

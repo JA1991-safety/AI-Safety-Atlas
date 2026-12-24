@@ -135,8 +135,8 @@ body{padding-bottom:96px}
 /* ---------- Share, list, suggest ---------- */
 .band{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:start;border-top:3px solid var(--ink);padding-top:28px}
 .sharecard{background:var(--accent);color:var(--accent-ink);border:2px solid var(--ink);border-radius:4px;padding:28px;box-shadow:6px 6px 0 var(--ink);display:flex;flex-direction:column;gap:16px;transform:rotate(-.6deg)}
-.sharecard .big{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(30px,4.4vw,44px);line-height:.98}
-.sharecard mark{background:var(--hl);color:var(--hl-ink);padding:0 .12em}
+.sharecard .big{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(30px,4.4vw,44px);line-height:1.28}
+.sharecard mark{background:var(--accent-ink);color:var(--accent);padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .sharecard .who{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:22px;letter-spacing:.02em}
 .sharecard ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15px}
 .sharecard .foot{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
@@ -262,6 +262,7 @@ function toggle(id){
   const i=picks.indexOf(id);
   if(i>-1)picks.splice(i,1); else if(picks.length<3)picks.push(id);
   renderSlots();
+  if(document.activeElement===document.body)document.querySelector(`.topic[data-id="${id}"]`).focus({preventScroll:true});
   if(!$("#results").hidden){ if(picks.length) renderResults(false); else {$("#results").hidden=true;$(".dock").hidden=false} }
 }
 $("#groups").innerHTML=GROUPS.map(g=>`<div class="group"><span class="eyebrow">${g.name}</span><div class="cards">${
@@ -329,7 +330,7 @@ function renderResults(scroll=true){
   r.querySelectorAll("[data-suggest]").forEach(a=>a.onclick=()=>{$("#s-risk").value=a.dataset.suggest});
   $("#copy").onclick=copyCard; $("#again").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
   applyFilter(); renderCard(); onScroll();
-  if(scroll) r.scrollIntoView({behavior:"smooth"});
+  if(scroll){const h=r.querySelector("h2");h.tabIndex=-1;h.focus({preventScroll:true});r.scrollIntoView({behavior:"smooth"})}
 }
 function applyFilter(){document.querySelectorAll(".org").forEach(o=>o.classList.toggle("dim",filter!=="all"&&!o.dataset.tags.split(" ").includes(filter)))}
 function orgsFor(id){const mine=saved.filter(s=>s.risk===id);return mine.length?mine:RISKS[id].orgs}
@@ -340,7 +341,7 @@ function renderCard(){
     <div class="big">${joinNames(picks.map(id=>`<mark>${LOOKUP[id].punch.toLowerCase().replace(/\bai(s?)\b/g,"AI$1")}</mark>`))}.</div>
     <span class="who">Here's who's fighting it</span>
     <ul>${picks.map(id=>`<li><b>Fighting ${LOOKUP[id].punch.toLowerCase().replace(/\bai(s?)\b/g,"AI$1")}:</b> ${orgsFor(id).map(o=>o.n).join(", ")}</li>`).join("")}</ul>
-    <span class="foot">Find yours · I give a f*** about</span>`;
+    <span class="foot" style="text-transform:none">Find yours: ja1991-safety.github.io/AI-Safety-Atlas/i-give-a-f-about</span>`;
 }
 async function copyText(txt,out){
   try{await navigator.clipboard.writeText(txt);out.textContent="Copied. Paste it anywhere."}
@@ -348,7 +349,7 @@ async function copyText(txt,out){
 }
 function copyCard(){
   copyText("I give a f*** about "+joinNames(picks.map(id=>LOOKUP[id].punch.toLowerCase().replace(/\bai(s?)\b/g,"AI$1")))+".\n\nHere's who's fighting it:\n"+
-    picks.map(id=>"• Fighting "+LOOKUP[id].punch.toLowerCase().replace(/\bai(s?)\b/g,"AI$1")+": "+orgsFor(id).map(o=>o.n+" ("+o.u+")").join(", ")).join("\n"), $("#copied"));
+    picks.map(id=>"• Fighting "+LOOKUP[id].punch.toLowerCase().replace(/\bai(s?)\b/g,"AI$1")+": "+orgsFor(id).map(o=>o.n+" ("+o.u+")").join(", ")).join("\n")+"\n\nFind yours: https://ja1991-safety.github.io/AI-Safety-Atlas/i-give-a-f-about/", $("#copied"));
 }
 
 /* ---------- My list ---------- */
@@ -384,7 +385,7 @@ $("#suggestform").addEventListener("submit",async e=>{
   if(!SUGGEST_ENDPOINT){out.textContent=`Thanks! This is a mockup, so nothing was sent. On the live site, "${data.organisation}" would go straight to our inbox to check and add.`;return}
   const btn=$("#s-send");btn.disabled=true;out.textContent="Sending…";
   try{const r=await fetch(SUGGEST_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(payload)});
-    if(!r.ok)throw 0; out.textContent=`Thanks! We'll take a look at ${data.organisation}.`; e.target.reset()}
+    const a=await r.json().catch(()=>({})); if(!r.ok||String(a.success)==="false")throw 0; out.textContent=`Thanks! We'll take a look at ${data.organisation}.`; e.target.reset()}
   catch(err){out.textContent="That didn't send. Check your connection and try again."}
   btn.disabled=false;
 });

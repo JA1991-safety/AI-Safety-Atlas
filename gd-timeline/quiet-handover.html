@@ -168,7 +168,7 @@ body.playing .detail h2{font-size:clamp(32px,4.4vw,52px)}
     <div>
       <h1>The Quiet Handover</h1>
       <p class="thesis">One plausible path from today's acceleration to superintelligence, told in six phases. Each milestone is something that happens, a choice that is made, or a point where no choice is made. Step through to see how six measures of human agency change as they add up.</p>
-      <span class="mock">Working mockup · milestones are illustrative examples for discussion</span> <a class="mock" href="decision-points.html" style="border-style:solid;text-decoration:none">Full list of decision points →</a>
+      <span class="mock">Working mockup · milestones are illustrative examples for discussion</span>
     </div>
     <div class="controls">
       <div class="seg" role="group" aria-label="Path">
@@ -501,7 +501,9 @@ function renderTrack(){
     h+=`<button class="mk ${m.kind}${inPath?"":" off"}${cur&&cur.id===m.id?" current":""}" style="left:${p.x}px;top:${p.y}px" data-id="${m.id}" title="${esc(phaseOf(m.year).name+" · "+m.title)}" aria-label="${esc(phaseOf(m.year).name+": "+m.title)}"><i></i></button>`;
   });
   if(cur&&at[cur.id]) h+=`<div class="cursor" style="left:${at[cur.id].x}px"></div>`;
+  const held=t.contains(document.activeElement)&&document.activeElement.dataset.id;
   t.innerHTML=h;
+  if(held){const b=t.querySelector(`[data-id="${held}"]`);if(b)b.focus({preventScroll:true})}
   t.querySelectorAll(".mk").forEach(b=>b.onclick=()=>{const i=list().findIndex(m=>m.id===b.dataset.id); if(i>=0){idx=i;render();}});
   const c=t.querySelector(".mk.current"); if(c){const sc=t.parentElement; const left=c.offsetLeft; if(left<sc.scrollLeft+40||left>sc.scrollLeft+sc.clientWidth-40) sc.scrollLeft=left-sc.clientWidth/2;}
 }
@@ -522,7 +524,9 @@ function renderDetail(){
     <div><div class="eyebrow" style="margin-bottom:6px">Effect on the world</div><div class="effects">${effectChips(m.effects)||'<span class="note">No direct effect</span>'}</div></div>
     ${ev?`<div><div class="eyebrow" style="margin-bottom:6px">Evidence and precedent</div><ul class="evidence">${ev}</ul></div>`:""}
     <div class="nav"><button class="btn" data-go="-1" ${idx===0?"disabled":""}>← Previous</button><button class="btn" data-go="1" ${idx===ms.length-1?"disabled":""}>Next →</button></div>`;
-  el.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>step(+b.dataset.go));
+  el.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{step(+b.dataset.go);
+    // The panel is rebuilt on each step, so put focus on the new title and bring it into view if it has scrolled off.
+    const h=el.querySelector("h2");h.tabIndex=-1;h.focus({preventScroll:true});if(el.getBoundingClientRect().top<0)el.scrollIntoView({block:"start"})});
 }
 
 function tierFor(v){return v>=65?0:v>=50?1:v>=35?2:3;}
