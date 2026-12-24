@@ -36,7 +36,7 @@ summary:
     - text: >-
         In a 2026 Pew Research Center survey, 29% of Indians expected AI to lead to fewer jobs and 21%
         to more. In a 2025 KPMG study, 87% wanted laws to combat AI-generated misinformation.
-      sources: [theprint-pew-2026, kpmg-india-2025]
+      sources: [pew-topline-2026, kpmg-india-2025]
   regulation_line:
     text: >-
       No AI-specific law: voluntary national guidelines, rules on labelling AI-generated content,
@@ -80,11 +80,11 @@ attitudes:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      We found no government survey of public attitudes to AI. The only India-only survey we found is
-      by Forrester, a research company, and covers metropolitan areas; it is reported through Outlook
-      Business. The Pew figures are reported through Indian news coverage. The KPMG summary for India
-      gives no sample size; the study surveyed 1,001 to 1,098 adults online in each of 47 countries.
-      Survey wording differs, so figures from different polls should not be compared directly.
+      We found no government survey of public attitudes to AI. The only India-only survey we found is by
+      Forrester, a research company, and covers metropolitan areas; it is reported through Outlook Business. The
+      Pew figures were read from the survey's own tables. The KPMG summary for India gives no sample size; the
+      study surveyed 1,001 to 1,098 adults online in each of 47 countries. Survey wording differs, so figures
+      from different polls should not be compared directly.
   headline_figures:
     - value: "76%"
       label: >-
@@ -96,7 +96,7 @@ attitudes:
       label: >-
         of adults in metropolitan India say AI poses a serious threat to society
       fieldwork: "2025"
-      sample: About 1,500 adults in metropolitan India (Forrester)
+      sample: About 1,500 people in India; the figure is for adults in metropolitan areas (Forrester)
       source: outlook-forrester-2025
   statements:
     - text: >-
@@ -113,7 +113,7 @@ attitudes:
     - text: >-
         In the Pew survey, 35% of Indians said they were unsure how AI would affect jobs, and 12% expected
         little difference.
-      sources: [theprint-pew-2026]
+      sources: [pew-topline-2026]
 
 regulation:
   meta:
@@ -371,12 +371,12 @@ news:
       date: 2026-09-17
       kind: development
       summary: >-
-        In a Pew Research Center survey published in September 2026, Indians were more likely to expect AI
-        to reduce the number of jobs than to increase it, and many were unsure. ThePrint reports that
-        Indians also expect AI to widen the gap between rich and poor.
+        In a Pew Research Center survey published in September 2026, Indians were more likely to expect AI to
+        reduce the number of jobs (29%) than to increase it (21%), and 35% were not sure. More also expected AI
+        to widen the gap between rich and poor (23%) than to narrow it (12%).
       why_it_matters: >-
         It bears on the "People First" sutra and the government's planned focus on skilling.
-      sources: [theprint-pew-2026, theprint-consultation-2026]
+      sources: [pew-topline-2026, theprint-pew-2026, theprint-consultation-2026]
       topics: [public attitudes, jobs]
     - id: sgi-rules
       headline: Rules on labelling AI-generated content take effect
@@ -419,9 +419,9 @@ news:
       date: 2025-01-31
       kind: foundational
       summary: >-
-        The institute was announced under the IndiaAI Mission, to work with research institutions and
-        partners. The Observer Research Foundation describes it as "conceived to run virtually", with
-        partner institutions each hosting a cell.
+        The institute was announced under the IndiaAI Mission, to work with research institutions and partners.
+        The Observer Research Foundation describes it as "conceived to run virtually", with each partner
+        institution to host a cell.
       why_it_matters: >-
         It is India's public body for AI safety research and testing.
       sources: [indiaai-aisi-2025, orf-aisi-2025]
@@ -690,8 +690,9 @@ areas_for_improvement:
       principles: [safety, trust]
       in_place:
         text: >-
-          The IndiaAI Safety Institute works virtually with partner institutions. The guidelines say it
-          "should be resourced to provide technical expertise on trust and safety issues".
+          The IndiaAI Safety Institute was designed to run virtually, through cells hosted by partner
+          institutions. The guidelines say it "should be resourced to provide technical expertise on trust and
+          safety issues".
         sources: [orf-aisi-2025, guidelines-pdf-2025]
       identified:
         text: >-
@@ -1215,4 +1216,13 @@ sources:
     accessed: 2026-12-24
     origin: inside
     type: government
+    language: en
+  - id: pew-topline-2026
+    title: "Spring 2026 Global Attitudes Survey: topline questionnaire on views of AI"
+    publisher: Pew Research Center
+    url: https://www.pewresearch.org/wp-content/uploads/sites/20/2026/09/pg_2026.09.17_global-views-of-ai_topline.pdf
+    published: 2026-09-17
+    accessed: 2026-12-24
+    origin: outside
+    type: poll
     language: en
