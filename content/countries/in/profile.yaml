@@ -145,26 +145,35 @@ regulation:
       date: 2026-02-20
       status: Notified 10 February 2026; in force since 20 February 2026
       text: >-
-        Require online platforms to label synthetically generated content prominently and to embed
-        metadata. Large social media platforms must ask users to declare AI-generated content and verify
-        their declarations. Platforms that offer AI tools must take measures to prevent some synthetic
-        content, including child sexual abuse material, non-consensual intimate imagery and false
-        documents. The time to act on a court order or a reasoned government notice falls from 36 hours
-        to three, and to two hours for non-consensual intimate imagery. Knowingly allowing unlawful
-        synthetic content counts as a failure of due diligence, which puts platforms' legal protection
-        from liability for users' content at risk.
+        Require online platforms to label synthetically generated content prominently and, where technically
+        feasible, to embed metadata. Large social media platforms must ask users to declare AI-generated content
+        and verify their declarations. Platforms that offer AI tools must take measures to prevent some
+        synthetic content, including child sexual abuse material, non-consensual intimate imagery and false
+        documents. The time to act on a court order or a reasoned government notice falls from 36 hours to
+        three. The time to act on a person's complaint about intimate images of them falls from 24 hours to two.
+        If a large social media platform knowingly allows unlawful synthetic content, that counts as a failure
+        of due diligence, which puts its legal protection from liability for users' content at risk.
       sources: [businesstoday-sgi-2026, nda-sgi-2026, khaitan-sgi-2026]
     - kind: law
       title: Digital Personal Data Protection Rules, 2025
       date: 2025-11-14
-      status: Notified 13 November 2025; most duties apply from May 2027
+      status: Notified 13 November 2025; most duties apply 18 months later, from May 2027
       text: >-
-        Put the Digital Personal Data Protection Act, 2023 into operation. They set rules on notice and
-        consent. From May 2027, significant data fiduciaries must carry out a data protection impact
-        assessment and audit every year, and take care that algorithmic software they use is not likely
-        to put people's rights at risk. The Data Protection Board, which hears cases as a digital
-        office, was set up straight away.
+        Put the Digital Personal Data Protection Act, 2023 into operation. They set rules on notice and consent.
+        From May 2027, significant data fiduciaries must carry out a data protection impact assessment and audit
+        every year, and take care that algorithmic software they use is not likely to put people's rights at
+        risk. The rules on the Data Protection Board, which works as a digital office, applied straight away.
       sources: [dpdp-rules-2025, tribune-dpdp-2025]
+    - kind: institution
+      title: AI Governance and Economic Group (AIGEG)
+      date: 2026-04-16
+      status: Set up by the Ministry of Electronics and Information Technology; announced 16 April 2026
+      text: >-
+        A high-level group of ministries that the government calls its "central institutional mechanism for AI
+        governance policy development and coordination", as the 2025 guidelines had recommended. The Minister of
+        Electronics and Information Technology chairs it. A Technology and Policy Expert Committee, announced two
+        days later and chaired by the ministry's secretary, advises it.
+      sources: [pib-aigeg-2026, pib-tpec-2026]
     - kind: institution
       title: IndiaAI Safety Institute
       date: 2025-01
@@ -507,19 +516,16 @@ principles:
       footing: guidance_only
       footing_note:
         text: >-
-          A principle of the voluntary guidelines, which propose new bodies to coordinate AI policy.
-        sources: [guidelines-pdf-2025, casrai-guidelines-2026]
+          A principle of the voluntary guidelines. The coordinating bodies they proposed were set up in April
+          2026.
+        sources: [guidelines-pdf-2025, pib-aigeg-2026, pib-tpec-2026]
       how_it_works:
         - text: >-
-            The guidelines propose a high-level AI Governance Group, supported by a Technology and Policy
-            Expert Committee, to coordinate AI policy across government.
-          sources: [guidelines-pdf-2025, tribune-guidelines-2025]
+            The AI Governance and Economic Group, chaired by the Minister of Electronics and Information
+            Technology, coordinates AI policy across government. A Technology and Policy Expert Committee
+            advises it.
+          sources: [pib-aigeg-2026, pib-tpec-2026]
       regulators: [Ministry of Electronics and Information Technology]
-      evidence:
-        - text: >-
-            According to CASRAI, the AI Governance Group had not yet been constituted when it reviewed
-            the guidelines in 2026.
-          sources: [casrai-guidelines-2026]
 
     - key: people-first
       name: People First
@@ -607,7 +613,7 @@ principles:
             assessments and audits.
           sources: [dpdp-rules-2025]
         - text: >-
-            Platforms that knowingly allow unlawful synthetic content risk losing their legal
+            Large social media platforms that knowingly allow unlawful synthetic content risk losing their legal
             protection from liability for users' content.
           sources: [nda-sgi-2026, khaitan-sgi-2026]
       regulators: [Data Protection Board of India, Ministry of Electronics and Information Technology]
@@ -628,8 +634,9 @@ principles:
         sources: [businesstoday-sgi-2026, nda-sgi-2026]
       how_it_works:
         - text: >-
-            Labels must be prominently visible, and platforms must embed metadata to identify synthetic
-            content. Large social media platforms must ask users to declare AI-generated content.
+            Labels must be prominently visible, and platforms must embed metadata to identify synthetic content
+            where technically feasible. Large social media platforms must ask users to declare AI-generated
+            content.
           sources: [businesstoday-sgi-2026, nda-sgi-2026]
       regulators: [Ministry of Electronics and Information Technology]
 
@@ -1189,5 +1196,23 @@ sources:
     published: 2024-05-22
     accessed: 2026-12-24
     origin: outside
+    type: government
+    language: en
+  - id: pib-aigeg-2026
+    title: Government Constitutes AI Governance and Economic Group (AIGEG) to Lead India's National AI Governance Strategy
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2252739
+    published: 2026-04-16
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: pib-tpec-2026
+    title: Government Constitutes Technology and Policy Expert Committee (TPEC) to Provide Expert Advisory Support to India's AI Governance Architecture
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2253322
+    published: 2026-04-18
+    accessed: 2026-12-24
+    origin: inside
     type: government
     language: en
