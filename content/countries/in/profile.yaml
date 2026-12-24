@@ -140,6 +140,17 @@ regulation:
         systems and India-specific AI risk frameworks. They recommend amending the IT Act on how AI
         systems are classified and how liability is assigned.
       sources: [guidelines-pdf-2025, tribune-guidelines-2025, casrai-guidelines-2026]
+    - kind: guidance
+      title: Reserve Bank guidance on responsible adoption of AI in the financial sector
+      date: 2026-12-10
+      status: Issued by the Reserve Bank of India on 10 December 2026; voluntary
+      text: >-
+        Applies seven sutras close to those of the national guidelines to banks, other financial firms,
+        fintech companies and their technology suppliers. It asks boards to oversee the use of AI, asks firms to
+        keep human judgement where AI may materially affect people, and says AI "should not reinforce
+        discrimination or exclusion". It leaves existing law unchanged, and says the Reserve Bank will look at
+        whether more formal directions are needed.
+      sources: [rbi-raai-2026]
     - kind: law
       title: Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Amendment Rules, 2026
       date: 2026-02-20
@@ -320,10 +331,10 @@ news:
       date: 2026-10-28
       kind: development
       summary: >-
-        NDTV Profit reported, citing officials, that the government was considering requiring the most
-        powerful AI models to be tested, possibly in a sandbox, before release. A later summary of its
-        reporting said a consultation paper would open 60 days of public feedback. No draft had been
-        published when we checked on 6 December 2026.
+        News summaries citing NDTV said the government was considering requiring the most powerful AI models to
+        be tested, possibly in a sandbox, before release. A summary in November, citing NDTV Profit, said a
+        consultation paper would open 60 days of public feedback. No draft had been published when we checked on
+        6 December 2026.
       why_it_matters: >-
         Testing is now voluntary; the guidelines say the safety institute can "perform safety testing".
       sources: [newsbytes-ndtv-2026, af-draft-rules-2026, guidelines-pdf-2025]
@@ -492,10 +503,11 @@ principles:
     basis: own
     about:
       text: >-
-        The India AI Governance Guidelines, issued by the Ministry of Electronics and Information
-        Technology in November 2025, set out seven principles, or sutras, adapted from a Reserve Bank of
-        India committee report on AI in finance. The guidelines are a voluntary framework, not a law.
-      sources: [guidelines-pdf-2025, tribune-guidelines-2025, casrai-guidelines-2026]
+        The India AI Governance Guidelines, issued by the Ministry of Electronics and Information Technology in
+        November 2025, set out seven principles, or sutras, adapted from a Reserve Bank of India committee
+        report on AI in finance. The guidelines are a voluntary framework, not a law. In December 2026 the
+        Reserve Bank issued its own voluntary guidance on AI in finance, built on much the same sutras.
+      sources: [guidelines-pdf-2025, tribune-guidelines-2025, casrai-guidelines-2026, rbi-raai-2026]
   intro:
     - text: >-
         India has no AI-specific law. Some sutras are backed by existing laws, such as the rules on
@@ -534,11 +546,12 @@ principles:
         text: >-
           "Human-centric design, human oversight, and human empowerment."
         sources: [guidelines-pdf-2025]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          We found no general legal duty of human oversight of AI in our sources.
-        sources: [guidelines-pdf-2025, casrai-guidelines-2026]
+          The IT Rules require large social media platforms to keep human oversight of the automated tools they
+          use to find unlawful content. We found no general legal duty of human oversight of AI in our sources.
+        sources: [it-rules-2021, guidelines-pdf-2025]
       how_it_works:
         - text: >-
             Prime Minister Narendra Modi has called for a global compact on AI built on human oversight, safety
@@ -581,12 +594,13 @@ principles:
         text: >-
           "Promote inclusive development and avoid discrimination."
         sources: [guidelines-pdf-2025]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          We found no AI-specific duty on fairness in our sources. The guidelines recommend reviewing
-          gaps in existing laws.
-        sources: [guidelines-pdf-2025]
+          The IT Rules require large social media platforms to review those automated tools for accuracy,
+          fairness and bias. We found no general duty on fairness in AI in our sources. The guidelines recommend
+          reviewing gaps in existing laws.
+        sources: [it-rules-2021, guidelines-pdf-2025]
       how_it_works:
         - text: >-
             The guidelines' action plan includes India-specific AI risk frameworks.
@@ -1226,3 +1240,22 @@ sources:
     origin: outside
     type: poll
     language: en
+  - id: rbi-raai-2026
+    title: Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026
+    publisher: Reserve Bank of India
+    url: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13782
+    published: 2026-12-10
+    accessed: 2026-12-24
+    origin: inside
+    type: regulator
+    language: en
+    note: Read in full up to paragraph 54, and in extracts after that.
+  - id: it-rules-2021
+    title: "IT Rules 2021: Intermediaries Guidelines and Digital Media Ethics Code"
+    publisher: Info. Technology Law (itlaw.in)
+    url: https://itlaw.in/bareact/it-rules-2021-intermediaries-guidelines-and-digital-media-ethics-code/page/4
+    accessed: 2026-12-24
+    origin: inside
+    type: legislation
+    language: en
+    note: Rule 4(4). A legal website's copy of the rules, which does not say which amendments it includes.

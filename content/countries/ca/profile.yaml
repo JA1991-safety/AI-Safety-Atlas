@@ -19,15 +19,17 @@ reviewers: []
 summary:
   overview:
     - text: >-
-        We found no law written specifically for AI in Canada. A proposed Artificial Intelligence and Data Act
-        ended when Parliament was prorogued in January 2025. The national AI strategy launched in June 2026
-        relies on privacy and online safety bills, and the government has no plans for AI-specific regulation.
-      sources: [gowling-c36-2026, geist-strategy-2026]
+        Canada has no comprehensive AI law. A proposed Artificial Intelligence and Data Act ended when
+        Parliament was prorogued in January 2025. Rules on some uses are in force: a directive on automated
+        decisions by federal departments, and provincial laws on automated decisions, job adverts, the use of
+        people's images and algorithmic pricing.
+      sources: [torys-canada-2026, gowling-c36-2026, tbs-directive-2025, rcgt-law25, osler-hiring-2026]
     - text: >-
-        Two bills before Parliament touch AI: Bill C-36 on privacy, which would require explanations
-        of automated decisions, and Bill C-34, the Safe Social Media Act, which would place duties on
-        some AI chatbots and was sent to committee in October 2026.
-      sources: [gowling-c36-2026, heritage-c34-2026, dlapiper-c34-2026, legisinfo-c34]
+        The national AI strategy launched in June 2026 relies on two bills, and the government has no plans for
+        AI-specific regulation. Bill C-36, on privacy, would require explanations of automated decisions. Bill
+        C-34, the Safe Social Media Act, would place duties on some AI chatbots and was sent to committee in
+        October 2026.
+      sources: [geist-strategy-2026, gowling-c36-2026, heritage-c34-2026, dlapiper-c34-2026, legisinfo-c34]
     - text: >-
         The Canadian AI Safety Institute, created in November 2024 with $50 million over five years,
         funds research on the risks of advanced AI. It is reviewing OpenAI's practices after a mass
@@ -41,10 +43,10 @@ summary:
       sources: [angus-reid-2026]
   regulation_line:
     text: >-
-      No AI-specific law found. A voluntary code for generative AI, privacy law enforced by federal and
-      provincial commissioners, and bills on privacy and online safety, including AI chatbots, before
-      Parliament.
-    sources: [ised-code-2023, opc-openai-2026, gowling-c36-2026, heritage-c34-2026, legisinfo-c34]
+      No comprehensive AI law. A directive on automated decisions by federal departments, provincial rules on
+      some uses of AI, privacy law and a voluntary code for generative AI, with bills on privacy and online
+      safety before Parliament.
+    sources: [torys-canada-2026, tbs-directive-2025, ised-code-2023, opc-openai-2026, gowling-c36-2026, heritage-c34-2026, legisinfo-c34]
 
 facets:
   regulatory_approach: sector_and_existing_law
@@ -131,11 +133,10 @@ regulation:
     evidence_depth: rich
     review: editor_approved
     gaps: >-
-      The text of the national strategy and of Bills C-34 and C-36 has not been read in full; they
-      are described from government releases, Parliament's bill page, law firm briefings and
-      commentary. Sources differ on the name of the commission that would enforce the privacy bill.
-      Provincial laws, including Quebec's privacy law, and the federal Directive on Automated
-      Decision-Making are not yet covered.
+      The text of the national strategy and of Bills C-34 and C-36 has not been read in full; they are described
+      from government releases, Parliament's bill page, law firm briefings and commentary. Sources differ on the
+      name of the commission that would enforce the privacy bill. Provincial rules are described from law firm
+      briefings, and there may be others.
   items:
     - kind: strategy
       title: AI for All, Canada's national AI strategy
@@ -182,6 +183,54 @@ regulation:
         Sets six principles for organisations that develop or manage advanced generative AI systems.
         A guide for managers of AI systems was added in March 2025.
       sources: [ised-code-2023, ised-code-2025]
+    - kind: machinery
+      title: Directive on Automated Decision-Making
+      date: 2019-04-01
+      status: In force for federal departments; last updated June 2025
+      text: >-
+        Covers automated systems that make, or help to make, administrative decisions about people in federal
+        departments. Departments must publish an impact assessment first, tell people that a system is used and
+        explain the decision, test for accuracy and unintended bias, monitor the results, allow for human
+        involvement, and tell people how to challenge a decision. For higher-impact systems a person must make
+        the final decision.
+      sources: [tbs-directive-2025]
+    - kind: law
+      title: "Quebec: automated decisions under privacy law (Law 25)"
+      date: 2023-09-22
+      status: In force since 22 September 2023
+      text: >-
+        When a public body or company bases a decision about someone only on automated processing of their personal
+        information, it must tell them so, at the latest when it gives them the decision. The person can ask which
+        information was used and the main reasons for the decision, have errors corrected, and put their case to a
+        member of staff who can review the decision.
+      sources: [rcgt-law25, clyde-law25-2023, quebec-automated-2026]
+    - kind: law
+      title: "Ontario: AI in job adverts"
+      date: 2026-01-01
+      status: In force since 1 January 2026
+      text: >-
+        Under the Employment Standards Act, employers with 25 or more employees must say in publicly advertised
+        job postings whether AI is used to screen, assess or select applicants. The law firm Osler notes that
+        the province has not yet given guidance on what its broad definition of AI covers.
+      sources: [osler-hiring-2026]
+    - kind: law
+      title: "Quebec and Manitoba: use of people's images, and algorithmic pricing"
+      date: 2026-06-12
+      status: Both in force
+      text: >-
+        Quebec's Bill 24, in force since 12 June 2026, bans the commercial use of a person's identity or image
+        without consent, a measure aimed at deepfakes and AI-generated content. Manitoba's Bill 49, in effect
+        since 1 July 2026, requires openness about personalised algorithmic pricing.
+      sources: [torys-canada-2026]
+    - kind: guidance
+      title: AI guidelines for financial institutions
+      date: 2026-03
+      status: Published; both take effect on 1 May 2027
+      text: >-
+        Quebec's financial regulator, the Autorité des marchés financiers, published a guideline on AI in March
+        2026, covering governance, risk management and consumer protection. The federal regulator's Guideline
+        E-23 on model risk management covers AI models used by federally regulated banks and insurers.
+      sources: [torys-canada-2026, blg-e23-2025]
     - kind: institution
       title: Canadian Artificial Intelligence Safety Institute (CAISI)
       date: 2024-11
@@ -486,9 +535,7 @@ principles:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      How federal and provincial human rights law, consumer protection law and Quebec's privacy law apply to AI
-      is not covered here. The federal Directive on Automated Decision-Making, which applies to government use
-      of AI, is not yet covered.
+      How federal and provincial human rights law and consumer protection law apply to AI is not covered here.
   framework:
     name: the voluntary code's six principles
     nav: Six principles
@@ -502,10 +549,10 @@ principles:
       sources: [ised-code-2023, ised-code-2025]
   intro:
     - text: >-
-        Canada has no AI-specific law. Privacy law, enforced by federal and provincial privacy
-        commissioners, applies to AI that uses personal information, and bills before Parliament
-        would add rules on automated decisions and AI chatbots.
-      sources: [opc-openai-2026, gowling-c36-2026, legisinfo-c34]
+        Canada has no comprehensive AI law. A directive binds federal departments that automate decisions.
+        Privacy law, enforced by federal and provincial privacy commissioners, applies to AI that uses personal
+        information, and bills before Parliament would add rules on automated decisions and AI chatbots.
+      sources: [torys-canada-2026, tbs-directive-2025, opc-openai-2026, gowling-c36-2026, legisinfo-c34]
     - text: >-
         Below, each principle is shown with how the code describes it, how far the law backs it, the
         laws and bodies that carry it today, and evidence on how it works in practice.
@@ -523,15 +570,16 @@ principles:
       footing_note:
         text: >-
           Privacy law applies to the personal information used in AI systems. Regulators found a lack of
-          accountability among the problems with how ChatGPT was first trained. No law sets accountability
-          duties for AI systems in general.
-        sources: [opc-openai-2026, gowling-c36-2026]
+          accountability among the problems with how ChatGPT was first trained. In federal departments, a named
+          senior official is responsible for each automated decision system. No law sets accountability duties
+          for AI systems in general.
+        sources: [opc-openai-2026, gowling-c36-2026, tbs-directive-2025, torys-canada-2026]
       how_it_works:
         - text: >-
             Federal, Quebec, British Columbia and Alberta privacy regulators investigated ChatGPT jointly. Bill
             C-36 would replace the federal private-sector privacy law and raise penalties.
           sources: [opc-openai-2026, gowling-c36-2026]
-      regulators: [Office of the Privacy Commissioner of Canada, Provincial privacy commissioners]
+      regulators: [Office of the Privacy Commissioner of Canada, Provincial privacy commissioners, Treasury Board of Canada Secretariat]
 
     - key: safety
       name: Safety
@@ -540,13 +588,14 @@ principles:
         text: >-
           Developers and managers should make sure that systems "are subject to risk assessments".
         sources: [ised-code-2023]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          No law in force requires risk assessments of AI systems. Bill C-34 would require some AI
-          chatbots to reduce the risk of communicating harmful content; it is before a House of Commons
+          Federal departments must publish an impact assessment before they use an automated decision system,
+          and keep assessing its risks. We found no general duty on other organisations. Bill C-34 would require
+          some AI chatbots to reduce the risk of communicating harmful content; it is before a House of Commons
           committee.
-        sources: [heritage-c34-2026, legisinfo-c34]
+        sources: [tbs-directive-2025, heritage-c34-2026, legisinfo-c34]
       how_it_works:
         - text: >-
             The Canadian AI Safety Institute studies the risks of advanced AI, including "risks posed
@@ -573,19 +622,20 @@ principles:
           The code asks that "potential impacts with regard to fairness and equity are assessed and
           addressed".
         sources: [ised-code-2023]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          We found no rule in our sources that sets fairness duties specific to AI. How general human rights law
+          Federal departments must test automated decision systems for unintended bias before use, and monitor
+          them for unfair outcomes. We found no general duty on other organisations. How human rights law
           applies to AI is not covered here.
-        sources: [canlawyer-chrc-2026]
+        sources: [tbs-directive-2025, canlawyer-chrc-2026]
       how_it_works:
         - text: >-
             The Canadian Human Rights Commission has called for human rights impact evaluations before
             AI is rolled out in services, benefits, employment, education, housing, health care,
             policing and justice.
           sources: [canlawyer-chrc-2026]
-      regulators: [Canadian Human Rights Commission]
+      regulators: [Canadian Human Rights Commission, Treasury Board of Canada Secretariat]
 
     - key: transparency
       name: Transparency
@@ -598,10 +648,11 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          Privacy law requires organisations to be open about how they use personal information:
-          regulators found that ChatGPT's initial training lacked valid consent and transparency. No
-          law in force requires AI-generated content to be labelled.
-        sources: [opc-openai-2026, dlapiper-c34-2026]
+          Privacy law requires organisations to be open about how they use personal information: regulators
+          found that ChatGPT's initial training lacked valid consent and transparency. Federal departments must
+          say when a decision is automated and explain it, and Ontario employers must say in job adverts when
+          they use AI to screen applicants. No law in force requires AI-generated content to be labelled.
+        sources: [opc-openai-2026, tbs-directive-2025, osler-hiring-2026, dlapiper-c34-2026]
       how_it_works:
         - text: >-
             Bill C-36 would require organisations to disclose their use of automated decision systems,
@@ -621,13 +672,15 @@ principles:
           "System use is monitored after deployment, and updates are implemented as needed to address
           any risks that materialize."
         sources: [ised-code-2023]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          We found no law in force in our sources that requires monitoring of AI systems after
-          deployment. Under Bill C-34, "automated crisis responses alone will not suffice" for chatbots
-          when users are at risk.
-        sources: [dlapiper-c34-2026]
+          Federal departments must monitor the results of automated decision systems and allow for human
+          involvement. In Quebec, people can put their case to a member of staff who can review a decision made
+          only by automated processing of their personal information. We found no general duty to monitor other
+          AI systems after deployment. Under Bill C-34, "automated crisis responses alone will not suffice" for
+          chatbots when users are at risk.
+        sources: [tbs-directive-2025, rcgt-law25, dlapiper-c34-2026]
       how_it_works:
         - text: >-
             The Canadian AI Safety Institute's research covers systems "that may be dangerous or hinder
@@ -645,12 +698,13 @@ principles:
         text: >-
           Systems should "operate as intended" and be "secure against cyber attacks".
         sources: [ised-code-2023]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          The voluntary code asks for this, and we found no binding duty. The Canadian AI Safety Institute runs
+          Federal departments must test automated decision systems for accuracy before use and protect them from
+          tampering. We found no general duty on other organisations. The Canadian AI Safety Institute runs
           research and joint testing with other countries' institutes.
-        sources: [ised-code-2023, ised-caisi]
+        sources: [tbs-directive-2025, ised-code-2023, ised-caisi]
       how_it_works:
         - text: >-
             The National Research Council carries out government-directed projects for the institute,
@@ -673,8 +727,8 @@ areas_for_improvement:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      Each area is one that a named source has identified. Bills C-34 and C-36 may change in
-      Parliament. Provincial approaches are not yet covered.
+      Each area is one that a named source has identified. Bills C-34 and C-36 may change in Parliament. Only
+      some provincial rules are covered.
   intro:
     - text: >-
         Canada relies on a voluntary code, privacy law and bills before Parliament. Legal scholars,
@@ -688,9 +742,9 @@ areas_for_improvement:
       principles: [safety, accountability, human-oversight]
       in_place:
         text: >-
-          A voluntary code for generative AI, privacy law, and bills on privacy and online safety, one
-          of which covers some AI chatbots.
-        sources: [ised-code-2023, gowling-c36-2026, heritage-c34-2026]
+          A voluntary code for generative AI, privacy law, a directive for federal departments, provincial rules
+          on some uses, and bills on privacy and online safety, one of which covers some AI chatbots.
+        sources: [ised-code-2023, tbs-directive-2025, torys-canada-2026, gowling-c36-2026, heritage-c34-2026]
       identified:
         text: >-
           Michael Geist wrote that "The government has no plans for AI-specific regulation" and that
@@ -767,9 +821,11 @@ areas_for_improvement:
       principles: [transparency]
       in_place:
         text: >-
-          Bill C-36 would require explanations of automated decisions, Bill C-34 would require labels on
-          synthetic content, and the strategy proposes a certification programme.
-        sources: [gowling-c36-2026, heritage-c34-2026, dlapiper-c34-2026, gowling-strategy-2026]
+          Federal departments must explain automated decisions, and Ontario employers must say when AI screens
+          job applicants. Bill C-36 would require explanations of automated decisions, Bill C-34 would require
+          labels on synthetic content, and the strategy proposes a certification programme. The government
+          consulted on AI transparency from July to September 2026.
+        sources: [tbs-directive-2025, osler-hiring-2026, gowling-c36-2026, heritage-c34-2026, dlapiper-c34-2026, gowling-strategy-2026, torys-canada-2026]
       identified:
         text: >-
           Michael Geist wrote that the strategy sets no clear transparency requirements and does not
@@ -787,8 +843,9 @@ areas_for_improvement:
       principles: [fairness-equity, accountability]
       in_place:
         text: >-
-          The voluntary code asks signatories to assess and address impacts on fairness and equity.
-        sources: [ised-code-2023]
+          The voluntary code asks signatories to assess and address impacts on fairness and equity. Federal
+          departments must check automated decision systems against human rights law.
+        sources: [ised-code-2023, tbs-directive-2025]
       identified:
         text: >-
           The Canadian Human Rights Commission called for human rights impact evaluations before
@@ -1358,3 +1415,73 @@ sources:
     origin: inside
     type: government
     language: en
+  - id: torys-canada-2026
+    title: Legal landscape of artificial intelligence in Canada
+    publisher: Torys
+    url: https://www.torys.com/our-latest-thinking/torys-quarterly/q4-2026/legal-landscape-of-artificial-intelligence-in-canada
+    published: 2026
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+    note: Law firm briefing, in the Autumn 2026 issue of Torys Quarterly.
+  - id: tbs-directive-2025
+    title: Directive on Automated Decision-Making
+    publisher: Treasury Board of Canada Secretariat
+    url: https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32592
+    published: 2025-06-24
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+    note: First in force on 1 April 2019; the date is that of the last change.
+  - id: osler-hiring-2026
+    title: "AI in hiring: Ontario employers grappling with new job posting disclosure requirement"
+    publisher: Osler, Hoskin & Harcourt
+    url: https://www.osler.com/en/insights/blogs/employment-and-labour-law-blog/ai-in-hiring-ontario-employers-grappling-with-new-job-posting-disclosure-requirement/
+    published: 2026-02-03
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+    note: Law firm briefing.
+  - id: blg-e23-2025
+    title: "OSFI responds to the growing use of AI: Key updates to guideline E-23"
+    publisher: Borden Ladner Gervais (BLG)
+    url: https://www.blg.com/insights/2025/11/osfi-responds-to-the-growing-use-of-ai-key-updates-to-guideline-e-23
+    published: 2025-11
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+    note: Law firm briefing.
+  - id: rcgt-law25
+    title: "Law 25: the Issue of Automated Decisions"
+    publisher: Raymond Chabot Grant Thornton
+    url: https://www.rcgt.com/en/insights/expert-advice/law-25-issue-automated-decisions/
+    published: 2024-10-24
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+    note: Briefing by a Quebec advisory firm.
+  - id: clyde-law25-2023
+    title: "Law 25: Québec's second wave of new privacy amendments is here"
+    publisher: Clyde & Co
+    url: https://www.clydeco.com/en/insights/2023/09/law-25-quebec-s-second-wave-of-new-privacy-amendme
+    published: 2023-09-21
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+    note: Law firm briefing.
+  - id: quebec-automated-2026
+    title: Décision fondée exclusivement sur un traitement automatisé
+    publisher: Gouvernement du Québec
+    url: https://www.quebec.ca/gouvernement/travailler-gouvernement/normes-gouvernance-pratiques-internes/protection-des-renseignements-personnels/technologie-et-droit-a-la-protection-des-renseignements-personnels/decision-traitement-automatise
+    published: 2026-12-15
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: fr
+    note: Covers public bodies.

@@ -24,10 +24,11 @@ summary:
         won, and the government has suspended them for at least a year while businesses adjust.
       sources: [cooley-korea-2026, asiae-labelling-2026]
     - text: >-
-        A revision in force since 21 July 2026 details the labelling and high-impact AI rules. In August
-        2026 the Ministry of Science and ICT announced seven national AI ethics principles, which it
-        describes as nonbinding.
-      sources: [asiae-revision-2026, koreatimes-ethics-2026]
+        A revision in force since 21 July 2026 details the labelling and high-impact AI rules. Separate laws
+        give people rights over important decisions made entirely by automated systems and ban AI deepfakes in
+        election campaigns. In August 2026 the Ministry of Science and ICT announced seven national AI ethics
+        principles, which it describes as nonbinding.
+      sources: [asiae-revision-2026, bakermckenzie-korea-adm, koreatimes-ethics-2026]
     - text: >-
         The Korea AI Safety Institute, which opened in November 2024, assessed 34 AI models from January
         to August 2026. Its head has said it is short of both staff and computing resources.
@@ -39,9 +40,10 @@ summary:
       sources: [kpmg-korea-2025, sbs-trust-poll-ko-2026, hankyung-sbs-poll-2026]
   regulation_line:
     text: >-
-      A general AI law in force since January 2026, with fines suspended during a guidance period,
-      nonbinding national ethics principles, and a safety institute that evaluates AI models.
-    sources: [cooley-korea-2026, asiae-labelling-2026, koreatimes-ethics-2026, digitaltoday-aisi-models-2026]
+      A general AI law in force since January 2026, with fines suspended during a guidance period, privacy
+      rights over automated decisions, nonbinding national ethics principles, and a safety institute that
+      evaluates AI models.
+    sources: [cooley-korea-2026, asiae-labelling-2026, bakermckenzie-korea-adm, koreatimes-ethics-2026, digitaltoday-aisi-models-2026]
 
 facets:
   regulatory_approach: binding_horizontal
@@ -141,11 +143,11 @@ regulation:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The AI Basic Act and its enforcement decree are described from law firm briefings and news
-      reports; we did not read the decree itself. Two MLex reports, on the revised enforcement decree
-      and on a business group's call for amendments, could not be read. How the Personal Information
-      Protection Act and sector rules apply to AI is covered only through the privacy regulator's
-      guidance.
+      The AI Basic Act and its enforcement decree are described from law firm briefings and news reports; we did
+      not read the decree itself. Two MLex reports, on the revised enforcement decree and on a business group's
+      call for amendments, could not be read. The rights on automated decisions and the election rule are
+      described from a law firm handbook last reviewed in January 2025. How sector rules apply to AI is not
+      covered.
   items:
     - kind: law
       title: Act on the Development of Artificial Intelligence and Establishment of Trust (AI Basic Act)
@@ -178,6 +180,25 @@ regulation:
         watermark, or a notice combined with machine-readable metadata. Deepfakes must be clearly
         labelled "without exception".
       sources: [asiae-labelling-2026]
+    - kind: law
+      title: "Personal Information Protection Act: automated decisions (Article 37-2)"
+      date: 2024-03-15
+      status: In force since 15 March 2024
+      text: >-
+        People can refuse a decision made entirely by an automated system, including AI, when it significantly
+        affects their rights or obligations, unless they agreed to it, the law provides for it or a contract
+        needs it. They have a right to information about such decisions and can ask for a person to review them.
+        Similar rules in the Credit Information Act apply to credit scoring.
+      sources: [bakermckenzie-korea-adm, asiae-adm-2024]
+    - kind: law
+      title: "Public Official Election Act: AI deepfakes (Article 82-8)"
+      date: 2024-01
+      status: In force since January 2024
+      text: >-
+        Bans making or sharing AI-generated sounds, images or videos that are hard to tell from reality for
+        election campaigning, from 90 days before election day. Outside that period they must be labelled as made
+        with AI.
+      sources: [bakermckenzie-korea-adm]
     - kind: bill
       title: Bill to require disclosure of conversational AI systems
       date: 2026-09-01
@@ -567,9 +588,10 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          The AI Basic Act requires human oversight of high-impact AI systems. For other AI, only the
-          principles ask for this.
-        sources: [cooley-korea-2026]
+          The AI Basic Act requires human oversight of high-impact AI systems. Privacy law lets people refuse
+          important decisions made entirely by automated systems, or ask for a person to review them, with some
+          exceptions. For other AI, only the principles ask for this.
+        sources: [cooley-korea-2026, bakermckenzie-korea-adm]
       how_it_works:
         - text: >-
             Operators of high-impact AI, in areas such as healthcare, hiring and biometric analysis, must
@@ -721,8 +743,9 @@ principles:
         text: >-
           The AI Basic Act requires users to be told in advance when a product uses high-impact or generative
           AI, and AI-generated content to be labelled. Fines and fact-finding investigations are generally
-          suspended for at least a year.
-        sources: [cooley-korea-2026, asiae-labelling-2026]
+          suspended for at least a year. Privacy law also gives people a right to information about decisions
+          made entirely by automated systems.
+        sources: [cooley-korea-2026, asiae-labelling-2026, bakermckenzie-korea-adm]
       how_it_works:
         - text: >-
             Under the ministry's transparency guidelines, content shared outside a service needs a
@@ -1543,3 +1566,22 @@ sources:
     type: government
     language: en
     note: Lists the Republic of Korea among the network's ten members.
+  - id: bakermckenzie-korea-adm
+    title: "South Korea: Artificial Intelligence, Profiling and Automated Decision Making"
+    publisher: Baker McKenzie
+    url: https://resourcehub.bakermckenzie.com/en/resources/global-data-and-cyber-handbook/asia-pacific/south-korea/topics/artificial-intelligence-profiling-and-automated-decision-making
+    published: 2025-01-01
+    accessed: 2026-12-24
+    origin: outside
+    type: industry
+    language: en
+    note: Law firm handbook page, last reviewed on 1 January 2025.
+  - id: asiae-adm-2024
+    title: Building Privacy Protection Safeguards in AI Development... Strengthening Qualification Requirements for Responsible Personnel
+    publisher: The Asia Business Daily
+    url: https://www.asiae.co.kr/en/article/2024030615570594962
+    published: 2024-03-06
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: en
