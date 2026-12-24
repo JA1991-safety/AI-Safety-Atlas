@@ -171,9 +171,9 @@ regulation:
       date: 2026-07-21
       status: Draft; open for public comment from 21 July to 4 August 2026
       text: >-
-        Proposes a risk-based approach with incident reporting, human oversight and protections for
-        children; shared liability across developers, deployers and users; rules for providers abroad
-        whose systems affect Kenya; and a roadmap for new legislation. Lawyers at Bowmans note that it
+        Proposes a risk-based approach with incident reporting, human oversight and protections for children;
+        later legislation to allocate liability across developers, deployers and users; rules for providers
+        abroad whose systems affect Kenya; and a roadmap for new legislation. Lawyers at Bowmans note that it
         "does not itself create legally binding obligations".
       sources: [itedge-policy-2026, dpa-policy-2026]
     - kind: strategy
@@ -360,7 +360,7 @@ news:
       kind: development
       summary: >-
         In the Pew Research Center's 2026 survey, more Kenyans said the growing use of AI made them more
-        concerned than excited, and most were unsure how AI would affect jobs.
+        concerned than excited, and the largest group were not sure whether AI would bring more jobs or fewer.
       why_it_matters: >-
         It is one of few surveys of attitudes to AI in Kenya with comparable figures for other countries.
       sources: [pew-topline-2026]
@@ -600,8 +600,8 @@ principles:
             mean for the person.
           sources: [odpc-guidance-2026]
         - text: >-
-            The draft AI policy proposes shared liability, insurance and redress across developers,
-            deployers, operators, vendors and users.
+            The draft AI policy says future legislation will allocate liability, insurance and redress across
+            developers, deployers, operators, vendors and users.
           sources: [itedge-policy-2026]
         - text: >-
             The ODPC's draft guidance asks organisations running AI to monitor it in operation, audit it

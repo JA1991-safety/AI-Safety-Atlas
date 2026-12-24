@@ -24,10 +24,11 @@ summary:
         found no report that it has been passed.
       sources: [thisday-salisu-2026, dpa-report-2026]
     - text: >-
-        The Nigeria Data Protection Act 2023 applies to AI that uses personal data, including a right not
-        to be subject to solely automated decisions. The data protection regulator plans to review the Act
-        to address AI.
-      sources: [aa-madueke-2026, nairametrics-ndpa-2026]
+        The Nigeria Data Protection Act 2023 applies to AI that uses personal data, including a right not to be
+        subject to solely automated decisions. A directive in force since September 2025 adds duties to test and
+        monitor AI tools. The Central Bank and the telecoms regulator have also set rules on AI for financial
+        institutions and internet providers.
+      sources: [aa-madueke-2026, dpa-report-2026, kpmg-cbn-aml-2026, ncc-internet-code-2026]
     - text: >-
         The National AI Strategy, published in September 2025, proposes an independent AI governance body, a
         national AI risk management framework and an AI ethics expert group. Nigeria joined the Bletchley
@@ -37,12 +38,13 @@ summary:
         Slightly more Nigerians are excited than concerned about AI. In a 2026 Pew survey, 25% said AI in daily
         life made them more excited than concerned and 21% more concerned. In a BCG survey, 91% said they used
         AI at least weekly.
-      sources: [pew-topline-2026, bd-bcg-2026]
+      sources: [pew-topline-2026, techeconomy-bcg-2026]
   regulation_line:
     text: >-
-      No AI-specific law: data protection law applies, an economy-wide bill with AI rules is before the
-      National Assembly, and the national AI strategy proposes a governance body and risk framework.
-    sources: [aa-madueke-2026, thisday-salisu-2026, oecd-nais]
+      No AI-specific law: data protection law and rules for finance and internet providers apply, an
+      economy-wide bill with AI rules is before the National Assembly, and the national AI strategy proposes a
+      governance body and risk framework.
+    sources: [aa-madueke-2026, dpa-report-2026, thisday-salisu-2026, oecd-nais]
 
 facets:
   regulatory_approach: sector_and_existing_law
@@ -53,9 +55,9 @@ facets:
     status: "no"
     note: >-
       We found no developer of frontier AI models based in Nigeria in our sources. N-ATLAS, an open-source
-      multilingual model for Nigerian languages launched by the government in 2025, is adapted from an
-      existing open model.
-    sources: [ncair-naic, itedge-gitex-2025]
+      multilingual model for Nigerian languages that the government launched in September 2025, is adapted from
+      an existing open model.
+    sources: [ncair-naic, fmcide-natlas-2025]
   national_polling: international_only
   commitments:
     - key: bletchley_declaration
@@ -80,10 +82,10 @@ attitudes:
     review: editor_approved
     gaps: >-
       We found no survey of attitudes to AI run by a Nigerian public body. The Pew figures are from the
-      published topline, which does not give Nigeria's fieldwork dates or sample size. The BCG and HP
-      figures are reported through Nigerian newspapers, without sample sizes or question wording; both
-      surveys were run by companies, and BCG's covers users of digital government services. Survey wording
-      differs, so figures from different polls should not be compared directly.
+      published topline, which does not give Nigeria's fieldwork dates or sample size. The BCG and HP figures
+      are reported through Nigerian newspapers, without sample sizes or question wording; both surveys were run
+      by companies, and BCG's was an online survey of regular internet users. Survey wording differs, so figures
+      from different polls should not be compared directly.
   headline_figures:
     - value: "21%"
       label: >-
@@ -96,8 +98,8 @@ attitudes:
       label: >-
         say AI's benefits outweigh its risks
       fieldwork: Not stated
-      sample: Respondents in Nigeria to Boston Consulting Group's Digital Government Citizen Survey of 44 countries, reported by BusinessDay
-      source: bd-bcg-2026
+      sample: Respondents in Nigeria to Boston Consulting Group's Digital Government Citizen Survey of 44 countries, reported by Techeconomy
+      source: techeconomy-bcg-2026
   statements:
     - text: >-
         In the Pew survey, 27% of Nigerians thought AI would lead to more jobs in Nigeria over the next 20
@@ -107,7 +109,7 @@ attitudes:
         In the BCG survey, 91% of Nigerian respondents said they used AI at least weekly, against a global
         average of 64%. Job losses were the most common concern about AI in government (46%), and public
         reporting on how AI performs was the most favoured safeguard (39%).
-      sources: [bd-bcg-2026]
+      sources: [techeconomy-bcg-2026]
     - text: >-
         In HP's 2026 Work Relationship Index, a survey of desk-based workers in 15 countries, more than 70%
         of workers in Nigeria said they were happy with the use of AI at work.
@@ -120,9 +122,11 @@ regulation:
     review: editor_approved
     gaps: >-
       We did not read the text of the National Digital Economy and E-Governance Bill; its AI provisions are
-      described from news reports, which differ in detail, and the latest dated report of its status is
-      from July 2026. We read the first part of the August 2024 draft of the national AI strategy; the final
-      strategy is described from the OECD's record and secondary sources.
+      described from news reports, which differ in detail, and the latest dated report of its status is from
+      July 2026. The data protection directive and the Central Bank's standards are described from summaries by
+      lawyers, KPMG and Digital Policy Alert, not from the documents themselves. We read the first part of the
+      August 2024 draft of the national AI strategy; the final strategy is described from the OECD's record and
+      secondary sources.
   items:
     - kind: bill
       title: National Digital Economy and E-Governance Bill
@@ -132,11 +136,10 @@ regulation:
         A wide-ranging bill on the digital economy that includes a framework for "the development,
         implementation, and responsible use of Artificial Intelligence systems", in the words of its Senate
         sponsor, Shuaib Afolabi Salisu. As reported in January 2026, it would apply stricter scrutiny to
-        higher-risk AI, for example in finance and automated decision-making; require annual impact
-        assessments and registration before deployment; let regulators suspend unsafe or non-compliant
-        systems; and set fines of up to ₦10 million or 2% of annual gross revenue. NITDA would be the
-        main regulator.
-      sources: [sun-second-2025, thisday-salisu-2026, bd-bill-2026, techhive-2025]
+        higher-risk AI, for example in finance and automated decision-making; require annual impact assessments
+        and registration before deployment; let regulators suspend unsafe systems; and set fines of up to ₦10
+        million or 2% of a provider's annual revenue in Nigeria. NITDA would be the main regulator.
+      sources: [sun-second-2025, thisday-salisu-2026, itweb-bill-2026, techinafrica-2026, bd-bill-2026, techhive-2025]
     - kind: bill
       title: Other AI bills
       date: 2025-05
@@ -156,6 +159,31 @@ regulation:
         intervention. The Nigeria Data Protection Commission (NDPC) enforces the Act, and in June 2026 said
         it would review it to address AI, big data and robotics explicitly.
       sources: [aa-madueke-2026, nairametrics-ndpa-2026]
+    - kind: law
+      title: NDPC General Application and Implementation Directive (GAID), 2025
+      date: 2025-09
+      status: In force since September 2025
+      text: >-
+        Sets out how the Data Protection Act is to be applied. It requires impact assessments for high-risk
+        processing, including profiling and automated decisions. Organisations that use AI with personal data
+        must build in safeguards, test tools in low-risk settings before deployment, check whether they
+        produce unequal or harmful outcomes, monitor them afterwards, and retool or stop using them where they
+        put people's data rights at risk.
+      sources: [dpa-report-2026, gelias-gaid-2025]
+    - kind: law
+      title: Rules on AI in finance, internet services and government
+      date: 2026-08-13
+      status: In force; the Central Bank's deadlines run to March 2028
+      text: >-
+        The Central Bank's standards for automated anti-money-laundering systems, issued on 10 March 2026, call
+        for human oversight, explainability and yearly independent validation of any AI models used in them;
+        banks have until September 2027 and other financial institutions until March 2028. The telecoms
+        regulator's Internet Code of Practice 2026, whose AI rules took effect on 13 August 2026, requires
+        internet access providers to notify it before they use AI to manage networks or deal with customers, to
+        tell the customers affected, and to be able to withdraw an AI tool if the regulator requires it. Since
+        February 2025 federal bodies have needed NITDA's approval to buy IT systems with AI worth ₦10 million or
+        more.
+      sources: [kpmg-cbn-aml-2026, techcabal-cbn-aml-2026, ncc-internet-code-2026, dpa-ncc-code-2026, dpa-report-2026]
     - kind: strategy
       title: National Artificial Intelligence Strategy
       date: 2025-09
@@ -209,11 +237,11 @@ culture:
         Regulators frame AI risks through data protection and cybersecurity. The data protection regulator
         stresses human oversight, and Central Bank officials have warned banks about the access given to AI
         agents.
-      sources: [nairametrics-ndpa-2026, bd-cbn-2026]
+      sources: [nairametrics-ndpa-2026, econotimes-cbn-2026]
     - text: >-
         Use of AI is high, and in the Pew survey slightly more Nigerians were excited than concerned about it.
         Skills and jobs are a common theme in public debate.
-      sources: [pew-topline-2026, bd-bcg-2026, techsoma-tijani-2025]
+      sources: [pew-topline-2026, techeconomy-bcg-2026, techsoma-tijani-2025]
   own_words:
     - quote: "Nigeria will not merely adopt artificial intelligence—we will help shape it"
       speaker: Bosun Tijani
@@ -276,18 +304,31 @@ news:
     evidence_depth: moderate
     review: editor_approved
   items:
+    - id: ndpc-audits
+      headline: Data protection official calls for mandatory impact assessments and audits of AI
+      date: 2026-12-11
+      kind: development
+      summary: >-
+        At the Build 2026 conference, Abubakar Mahmud of the NDPC said AI systems that use Nigerians' personal
+        data should face mandatory impact assessments, ethical reviews and technical audits. The NDPC's
+        statement on his remarks, published on 11 December, cites no new regulation or date.
+      why_it_matters: >-
+        Impact assessments are already required for high-risk uses of personal data; ethical reviews and audits
+        of training data would go further.
+      sources: [techafrica-ndpc-2026, dpa-report-2026]
+      topics: [data protection, audits]
     - id: cbn-ai-agents
       headline: Central Bank officials warn banks about the risks of AI agents
       date: 2026-11-18
       kind: development
       summary: >-
-        At a cybersecurity conference for the banking sector, Central Bank of Nigeria officials urged banks
-        not to give AI agents more access or autonomy than they can safely manage, and called for human
-        oversight and secure AI supply chains. No new rule was announced.
+        At the Information Security Society of Africa-Nigeria's annual conference in Lagos, Central Bank
+        officials urged banks not to give AI agents more access or autonomy than they can safely manage, and
+        called for human oversight and safeguards for AI supply chains.
       why_it_matters: >-
-        Banks are among the first Nigerian institutions to deploy AI systems that act on their own, and
-        the warnings set out what the regulator expects.
-      sources: [bd-cbn-2026]
+        Banks and fintech companies in Nigeria share payment systems, so a failure at one could spread to
+        others.
+      sources: [econotimes-cbn-2026, thisday-issan-2026, bd-cbn-2026]
       topics: [AI agents, finance, cybersecurity]
     - id: cybersecurity-conference
       headline: NITDA's cybersecurity conference calls for cooperation on AI-driven threats
@@ -335,6 +376,19 @@ news:
         It would be the first change to Nigeria's main law on personal data to address AI directly.
       sources: [nairametrics-ndpa-2026]
       topics: [data protection, regulation]
+    - id: cbn-aml-standards
+      headline: Central Bank sets standards for AI in anti-money-laundering systems
+      date: 2026-03-10
+      kind: foundational
+      summary: >-
+        New standards require banks and other financial institutions to use automated anti-money-laundering
+        systems. Any AI models in them need human oversight, explainability and independent validation at least
+        once a year.
+      why_it_matters: >-
+        It is the first time the Central Bank has written AI into its rules on money laundering, according to
+        TechCabal.
+      sources: [techcabal-cbn-aml-2026, kpmg-cbn-aml-2026]
+      topics: [finance, regulation]
     - id: imagery-statement
       headline: NDPC joins international statement on AI-generated images
       date: 2026-02-23
@@ -377,8 +431,9 @@ news:
       kind: development
       stream: ai
       summary: >-
-        The Ayre Think Tank's Commonwealth Youth AI Readiness Index, a desk-based study, ranked Nigeria 15th
-        of 56 countries, and found that about 90% of young Nigerians expect to use AI for education or work.
+        The Ayre Think Tank's Commonwealth Youth AI Readiness Index, based largely on household surveys, ranked
+        Nigeria 15th of 56 countries, and found that about 90% of young Nigerians expect to use AI for education
+        or work.
       why_it_matters: >-
         Young people are a large share of Nigeria's population, and their use of AI shapes where risks and
         benefits fall.
@@ -402,23 +457,23 @@ news:
       kind: foundational
       stream: ai
       summary: >-
-        Bosun Tijani announced a National AI Centre of Excellence at the University of Jos, as a hub for AI
-        research and skills.
+        Bosun Tijani announced plans for a National AI Centre of Excellence at the University of Jos, as a hub
+        for AI research and skills.
       why_it_matters: >-
         Research capacity in Nigeria is needed to test and adapt AI systems locally.
       sources: [itedge-jos-2026]
       topics: [research, skills]
     - id: n-atlas
       headline: Nigeria launches N-ATLAS, a model for Nigerian languages
-      date: 2025-10-19
+      date: 2025-09-20
       kind: foundational
       stream: ai
       summary: >-
-        Nigeria presented its national AI strategy and N-ATLAS, an open-source multilingual model covering
-        Yoruba, Hausa, Igbo and Nigerian English, at GITEX Nigeria 2025.
+        On the sidelines of the UN General Assembly in New York, the ministry launched N-ATLAS, an open-source
+        language model for Yoruba, Hausa, Igbo and Nigerian English, developed with the Nigerian startup Awarri.
       why_it_matters: >-
         Models trained on local languages are one way to reduce reliance on systems built elsewhere.
-      sources: [itedge-gitex-2025, ncair-naic]
+      sources: [fmcide-natlas-2025, thisday-natlas-2025, ncair-naic]
       topics: [models, languages]
 
 principles:
@@ -427,8 +482,8 @@ principles:
     evidence_depth: limited
     review: editor_approved
     gaps: >-
-      The principle descriptions are paraphrased from the strategy (pages 28 to 29). How consumer,
-      employment and financial regulation apply to AI is not covered.
+      The principle descriptions are paraphrased from the strategy (pages 28 to 29). How consumer and employment
+      law apply to AI is not covered.
   framework:
     name: the ten guiding principles of the National AI Strategy
     nav: Ten guiding principles
@@ -442,10 +497,10 @@ principles:
       sources: [ng-nais-2025, nitda-gitex-2025, oecd-nais]
   intro:
     - text: >-
-        Nigeria has no AI-specific law. Data protection law backs some principles where AI uses personal
-        data; the others rest on the national strategy, regulators' statements and a bill that has not yet
-        passed.
-      sources: [aa-madueke-2026, thisday-salisu-2026, oecd-nais]
+        Nigeria has no AI-specific law. Data protection law backs some principles where AI uses personal data,
+        and rules for finance and internet providers back others in part. The rest rely on the national
+        strategy, regulators' statements and a bill that has not yet passed.
+      sources: [aa-madueke-2026, dpa-report-2026, thisday-salisu-2026, oecd-nais]
     - text: >-
         The strategy also plans a fuller set of national AI principles, to be published under its
         governance pillar.
@@ -490,7 +545,7 @@ principles:
       how_it_works:
         - text: >-
             The government's N-ATLAS model covers Yoruba, Hausa, Igbo and Nigerian English, and a national
-            challenge funds tools built on it.
+            challenge offers computing credits and mentoring to teams building tools on it.
           sources: [ncair-naic]
       regulators: [NITDA]
 
@@ -581,18 +636,19 @@ principles:
           It should be open how AI systems work, what they are for and what their limits or biases are, and
           those responsible for them should be held to account.
         sources: [ng-nais-2025]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          We found no binding duty to disclose the use of AI in our sources. The digital economy bill would
-          set standards on transparency, and the NDPC expects transparency from developers of image tools.
-        sources: [bd-bill-2026, ndpc-joint-2026]
+          Internet access providers must tell the customers affected when they use AI, and financial
+          institutions must be able to explain the AI models in their anti-money-laundering systems. We found no
+          general duty to disclose the use of AI; the digital economy bill would let NITDA require transparency.
+        sources: [ncc-internet-code-2026, kpmg-cbn-aml-2026, techhive-2025]
       how_it_works:
         - text: >-
             The joint statement the NDPC signed asks developers of AI image tools to be transparent about
             what their systems can do.
           sources: [ndpc-joint-2026]
-      regulators: [Nigeria Data Protection Commission (NDPC)]
+      regulators: [Nigeria Data Protection Commission (NDPC), Nigerian Communications Commission, Central Bank of Nigeria]
       evidence:
         - text: >-
             A Nigerian lawyer argues that the right to human review of automated decisions means little if
@@ -629,22 +685,23 @@ principles:
           The risks of AI should be identified, assessed and reduced, and AI systems built to adapt and
           withstand problems.
         sources: [ng-nais-2025]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          We found no binding duty on the safety of AI systems in force. The digital economy bill would let
-          regulators suspend unsafe systems, and the strategy proposes a national AI risk management
-          framework.
-        sources: [bd-bill-2026, oecd-nais]
+          Organisations that use AI with personal data must test it in low-risk settings before deployment and
+          monitor it afterwards, and AI models in anti-money-laundering systems must be validated independently
+          every year. We found no general duty on the safety of AI systems; the digital economy bill would let
+          regulators suspend unsafe ones, and the strategy proposes a national AI risk management framework.
+        sources: [dpa-report-2026, gelias-gaid-2025, techcabal-cbn-aml-2026, bd-bill-2026, oecd-nais]
       how_it_works:
         - text: >-
             Central Bank officials have urged banks to limit the access and autonomy of AI agents and to
-            secure their AI supply chains.
-          sources: [bd-cbn-2026]
+            safeguard their AI supply chains.
+          sources: [econotimes-cbn-2026]
         - text: >-
             NITDA's 2026 cybersecurity conference focused on AI-driven threats and international cooperation.
           sources: [nitda-icsc-2026]
-      regulators: [NITDA, Central Bank of Nigeria]
+      regulators: [NITDA, Central Bank of Nigeria, Nigeria Data Protection Commission (NDPC)]
 
     - key: data
       name: Data Protection
@@ -657,9 +714,11 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          The Data Protection Act applies to AI that processes personal data. We found no AI-specific duty on
-          fairness or non-discrimination in force.
-        sources: [aa-madueke-2026, dpa-report-2026]
+          The Data Protection Act applies to AI that processes personal data, and the NDPC's directive tells
+          organisations to check whether an AI tool produces unequal or harmful outcomes. We found no duty on
+          fairness for AI that does not use personal data, apart from the Central Bank's checks for bias in
+          anti-money-laundering models.
+        sources: [aa-madueke-2026, dpa-report-2026, gelias-gaid-2025]
       how_it_works:
         - text: >-
             The NDPC says major data controllers must show how their AI models collect, process and protect
@@ -668,8 +727,9 @@ principles:
       regulators: [Nigeria Data Protection Commission (NDPC)]
       evidence:
         - text: >-
-            The NDPC's 2024 annual report, as quoted in African Arguments, described some data controllers as
-            "quite notorious in credit scoring" for disregarding the requirement for a human in decisions.
+            The NDPC's 2024 annual report, as quoted in African Arguments, said many data controllers seem to
+            disregard the requirement for a human in decisions, a practice it called "quite notorious in credit
+            scoring".
           sources: [aa-madueke-2026]
 
 areas_for_improvement:
@@ -692,9 +752,10 @@ areas_for_improvement:
       principles: [risk, accountability]
       in_place:
         text: >-
-          Data protection law applies to AI that uses personal data. The digital economy bill, which would
-          set rules for AI systems by risk, had not been passed when last reported.
-        sources: [aa-madueke-2026, thisday-salisu-2026]
+          Data protection law applies to AI that uses personal data, and regulators have set rules on AI for
+          financial institutions and internet providers. The digital economy bill, which would set rules for AI
+          systems by risk, had not been passed when last reported.
+        sources: [aa-madueke-2026, dpa-report-2026, thisday-salisu-2026]
       identified:
         text: >-
           A cybersecurity consultant has called for a National Artificial Intelligence Act, arguing that the
@@ -747,14 +808,15 @@ areas_for_improvement:
       principles: [risk]
       in_place:
         text: >-
-          Nigeria has no AI safety institute. The strategy proposes a national AI risk management framework,
-          and Central Bank officials have issued recommendations on AI agents in banking.
-        sources: [oecd-nais, dpa-report-2026, bd-cbn-2026]
+          Nigeria has no AI safety institute. The strategy proposes a national AI risk management framework, and
+          the Central Bank requires AI models in anti-money-laundering systems to be validated independently
+          every year.
+        sources: [oecd-nais, dpa-report-2026, techcabal-cbn-aml-2026]
       identified:
         text: >-
           Central Bank officials warned that AI may be "the greatest productivity tool ever given to
           cybercriminals", and urged security by design and human oversight.
-        sources: [bd-cbn-2026]
+        sources: [thisday-issan-2026, econotimes-cbn-2026]
       elsewhere:
         - text: >-
             An AI safety and standards centre of excellence, launched in October 2026, with a proposed AI
@@ -787,7 +849,7 @@ contacts:
         text: >-
           The government agency that implements the National AI Strategy and would regulate AI under the
           digital economy bill.
-        sources: [oecd-nais, bd-bill-2026]
+        sources: [oecd-nais, techhive-2025]
     - name: National Centre for Artificial Intelligence and Robotics (NCAIR)
       type: research_institute
       url: https://ncair.nitda.gov.ng/
@@ -796,7 +858,7 @@ contacts:
         text: >-
           A centre under NITDA that co-created the national AI strategy and runs the national AI
           innovation challenge on N-ATLAS.
-        sources: [legal500-pavestones-2024, ncair-naic]
+        sources: [dpa-report-2026, legal500-pavestones-2024, ncair-naic]
     - name: Paradigm Initiative
       type: civil_society
       url: https://paradigmhq.org/
@@ -968,15 +1030,6 @@ sources:
     origin: inside
     type: journalism
     language: en
-  - id: itedge-gitex-2025
-    title: Nigeria unveils ambitious AI strategy and indigenous LLM at GITEX 2025
-    publisher: ITEdgeNews
-    url: https://www.itedgenews.africa/nigeria-unveils-ambitious-ai-strategy-and-indigenous-llm-at-gitex-2025/
-    published: 2025-10-19
-    accessed: 2026-11-19
-    origin: inside
-    type: journalism
-    language: en
   - id: techcabal-olagunju-2025
     title: Why Nigeria's AI future depends on politics, not just policy
     publisher: TechCabal
@@ -1006,7 +1059,7 @@ sources:
     origin: inside
     type: journalism
     language: en
-    note: By Chike Onwuegbuchi. Reports the Ayre Think Tank's Commonwealth Youth AI Readiness Index, a desk-based study.
+    note: By Chike Onwuegbuchi. Reports the Ayre Think Tank's Commonwealth Youth AI Readiness Index, which relied largely on household survey indicators.
   - id: aisn-about
     title: About AI Safety Nigeria
     publisher: AI Safety Nigeria
@@ -1026,16 +1079,6 @@ sources:
     language: en
     note: Page last modified 29 July 2026.
   # Polls
-  - id: bd-bcg-2026
-    title: Nigeria records highest weekly AI usage globally – report
-    publisher: BusinessDay
-    url: https://businessday.ng/technology/article/nigeria-records-highest-weekly-ai-usage-globally-report/
-    published: 2026-09-08
-    accessed: 2026-11-19
-    origin: inside
-    type: poll
-    language: en
-    note: By Chinwe Michael. Reports Boston Consulting Group's Digital Government Citizen Survey; some figures in the article are garbled, and only clearly stated figures are used.
   - id: thisday-hp-2026
     title: "WRI Index 2026: 70% of Nigerian Workers Approve AI Adoption in Work Places"
     publisher: ThisDay
@@ -1184,3 +1227,123 @@ sources:
     origin: outside
     type: government
     language: en
+  - id: fmcide-natlas-2025
+    title: Nigeria Launches Landmark AI Model Powered by Awarri to Advance Languages and AI at Scale
+    publisher: Federal Ministry of Communications, Innovation and Digital Economy
+    url: https://fmcide.gov.ng/?p=3786
+    published: 2025-09-21
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+    note: Says the launch was announced the day before, on the sidelines of the UN General Assembly in New York.
+  - id: thisday-natlas-2025
+    title: FMCIDE and Awarri Launch N-ATLAS, Multilingual Open-Source AI Model at UNGA80
+    publisher: ThisDay
+    url: https://www.thisdaylive.com/2025/09/25/fmcide-and-awarri-launch-n-atlas-multilingual-open-source-ai-model-at-unga80/
+    published: 2025-09-25
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: en
+    note: Date taken from the page address.
+  - id: techeconomy-bcg-2026
+    title: "REPORT: Nigeria's Digital Government Adoption Now 50%, Weekly Usage Hits 91%"
+    publisher: Techeconomy
+    url: https://techeconomy.ng/report-nigerias-digital-government-adoption-now-50-weekly-usage-hits-91
+    published: 2026-09-09
+    accessed: 2026-12-24
+    origin: inside
+    type: poll
+    language: en
+    note: By Peter Oluka. Reports Boston Consulting Group's 2026 Digital Government Citizen Survey.
+  - id: gelias-gaid-2025
+    title: "GAID 2025 Unpacked (Series II): Data Protection Officers, Mandatory Consents and Emerging Technologies"
+    publisher: G Elias (via Mondaq)
+    url: https://www.mondaq.com/nigeria/privacy-protection/1700306/gaid-2025-unpacked-series-ii-data-protection-officers-mandatory-consents-and-emerging-technologies
+    published: 2025-11-05
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+    note: Law firm's summary, citing article 43 of the directive for the duties on emerging technologies, including AI.
+  - id: ncc-internet-code-2026
+    title: Internet Code of Practice 2026
+    publisher: Nigerian Communications Commission
+    url: https://ncc.gov.ng/sites/default/files/2026-02/Internet-Code-of-Practice-2026.pdf
+    published: 2026-02
+    accessed: 2026-12-24
+    origin: inside
+    type: regulator
+    language: en
+    note: The rules on AI are in section 5.4.
+  - id: dpa-ncc-code-2026
+    title: "Nigeria: Internet Code of Practice including rules regarding deployment of AI and emerging technologies, enters into force"
+    publisher: Digital Policy Alert
+    url: https://digitalpolicyalert.org/event/38183-internet-code-of-practice-including-rules-regarding-deployment-of-ai-and-emerging-technologies-enters-into-force
+    published: 2026-08-13
+    accessed: 2026-12-24
+    origin: outside
+    type: civil_society
+    language: en
+    note: The date shown is the date of entry into force.
+  - id: kpmg-cbn-aml-2026
+    title: CBN Automated AML Solutions Baseline Standards
+    publisher: KPMG in Nigeria
+    url: https://assets.kpmg.com/content/dam/kpmgsites/ng/pdf/2026/10/CBN%20Automated%20AML%20Solutions%20Baseline%20Standards.pdf
+    published: 2026-10
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+    note: Date taken from the page address. KPMG's summary of the Central Bank's standards, which we did not read.
+  - id: techcabal-cbn-aml-2026
+    title: Nigeria's CBN writes AI into its anti-money laundering rules in a historic first
+    publisher: TechCabal
+    url: https://techcabal.com/2026/03/12/cbn-wants-ai-to-fight-money-laundering/
+    published: 2026-03-12
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: en
+    note: Date taken from the page address.
+  - id: econotimes-cbn-2026
+    title: CBN Officials Urge Nigerian Banks to Limit AI-Agent Access
+    publisher: EconoTimes
+    url: https://econotimes.com/CBN-Officials-Urge-Nigerian-Banks-to-Limit-AI-Agent-Access-1779339
+    published: 2026-11-19
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+    note: By Elias Mercer. Reports remarks first published by BusinessDay, and says it did not check them against a transcript.
+  - id: thisday-issan-2026
+    title: CBN, Stakeholders Harp on Collaboration to Drive Responsible AI Adoption
+    publisher: ThisDay
+    url: https://www.thisdaylive.com/2026/11/27/cbn-stakeholders-harp-on-collaboration-to-drive-responsible-ai-adoption/
+    published: 2026-11-27
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: en
+    note: By Kayode Tokede. Date taken from the page address.
+  - id: techafrica-ndpc-2026
+    title: Nigeria's data regulator pushes mandatory AI audits
+    publisher: tech.africa
+    url: https://tech.africa/ndpc-ai-impact-assessments-audits/
+    published: 2026-12-21
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+    note: By Oluniyi D. Ajao. Reports a statement the NDPC published on 11 December 2026.
+  - id: itweb-bill-2026
+    title: Nigeria plans to introduce AI regulations
+    publisher: ITWeb Africa
+    url: https://itweb.africa/article/nigeria-plans-to-introduce-ai-regulations/DZQ587V8lQDqzXy2
+    published: 2026-01-14
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+    note: By Samuel Olomu.
