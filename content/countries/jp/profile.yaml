@@ -24,7 +24,7 @@ summary:
         set up an AI Strategic Headquarters and a national AI Basic Plan, and places duties on
         businesses "with no described penalty". In November 2026 a government working group proposed
         amending it to add reporting duties and penalties.
-      sources: [whitecase-ai-act-2026, cliffordchance-2026, jp-ai-act-2025, cao-wg-draft-2026]
+      sources: [whitecase-ai-act-2026, cliffordchance-2026, jp-ai-act-2025, cao-wg-draft-2026, dempa-wg-2026]
     - text: >-
         Detailed expectations are set in voluntary guidelines, including the AI Guidelines for Business,
         whose ten principles include safety, fairness, transparency and accountability. The Japan AI
@@ -32,10 +32,10 @@ summary:
         teaming.
       sources: [mic-meti-guidelines-2026, aisi-deck-2026]
     - text: >-
-        A 2026 revision of the AI Basic Plan responds to frontier AI models that can find and exploit
-        software vulnerabilities, with stronger cyber defences and a larger role for the safety
+        A second AI Basic Plan, decided by the Cabinet in July 2026, responds to frontier AI models that can
+        find and exploit unknown security flaws, with stronger cyber defences and a larger role for the safety
         institute in evaluating advanced models.
-      sources: [computerweekly-plan-2026, sbsstar-plan-2026]
+      sources: [kantei-cabinet-2026, computerweekly-plan-2026, sbsstar-plan-2026, cao-plan-2026]
     - text: >-
         In a Kioicho Strategy Institute survey in June 2026, 58% said some regulation of AI is needed but should
         not be strengthened too much, and 20% said it should be strengthened. It was an unweighted online
@@ -140,10 +140,10 @@ regulation:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The AI Act and the December 2025 guidelines are described from law firm briefings. The 2026 revision of
-      the AI Basic Plan is described from a provisional English translation dated 14 July 2026 and news reports;
-      we could not confirm the date of Cabinet approval. How the personal information law, copyright law and
-      sector rules apply to AI is not covered here.
+      The AI Act and the December 2025 guidelines are described from law firm briefings. The second AI Basic
+      Plan is described from a provisional English translation, whose second half we read only in extracts, and
+      from news reports on the June 2026 draft. How the personal information law, copyright law and sector rules
+      apply to AI is not covered here.
   items:
     - kind: law
       title: Act on Promotion of Research and Development and Utilization of Artificial Intelligence-Related Technologies (AI Act)
@@ -169,7 +169,7 @@ regulation:
     - kind: strategy
       title: Artificial Intelligence Basic Plan
       date: 2025-12-23
-      status: Decided by the Cabinet; to be updated, in principle, every year
+      status: Decided by the Cabinet on 23 December 2025; revised in July 2026
       text: >-
         Japan's first national plan under the AI Act. Its four basic policies are to "Adopt AI", "Create AI",
         "Enhance AI Trustworthiness" and "Collaborate with AI". It says the AI Safety Institute's staff will be
@@ -177,14 +177,15 @@ regulation:
         and secondary schools.
       sources: [cao-plan-2025]
     - kind: strategy
-      title: Revision of the AI Basic Plan
-      date: 2026-06-19
-      status: Draft published for comment in June 2026; English text dated 14 July 2026
+      title: Second Artificial Intelligence Basic Plan
+      date: 2026-07-14
+      status: Decided by the Cabinet on 14 July 2026, after a draft was published for comment in June
       text: >-
-        Responds to high-performance AI that can be used for cyber attacks. It strengthens cyber
-        defences, expands the AI Safety Institute's role in evaluating advanced models, and prioritises
-        technology to detect AI-generated disinformation.
-      sources: [computerweekly-plan-2026, sbsstar-plan-2026, cao-plan-2026]
+        Revises the first plan after about six months, in response to AI that can be used for cyber attacks. It
+        calls for alerts to operators of critical infrastructure and checks for vulnerabilities in critical
+        government systems, a larger role for the AI Safety Institute in evaluating advanced models, and support
+        for technology that can tell AI-generated content apart.
+      sources: [cao-plan-2026, kantei-cabinet-2026, computerweekly-plan-2026, sbsstar-plan-2026]
     - kind: guidance
       title: Guidelines for Ensuring the Appropriateness of Research and Development and Utilisation of AI-Related Technology
       date: 2025-12-19
@@ -284,9 +285,9 @@ culture:
       date: 2026-03-06
       source: spf-pessimism-2026
       voice: civil_society
-    - quote: "voluntary compliance offers weak protection against rare, high-impact events"
-      speaker: Shuo Wang and Hiromi M. Yokoyama
-      role: Researchers at Tsinghua University and the University of Tokyo, writing in Risk Sciences
+    - quote: "A governance model may succeed on its own terms while the underlying problem persists in a form its instruments cannot readily reach."
+      speaker: Hiromi M. Yokoyama
+      role: Kavli Institute for the Physics and Mathematics of the Universe, University of Tokyo, on a review written with Shuo Wang in Risk Sciences
       date: 2026-10-19
       source: keai-japan-2026
       voice: civil_society
@@ -360,27 +361,28 @@ news:
       topics: [deepfakes, children, policing]
     - id: plan-revision
       headline: Government revises the AI Basic Plan in response to frontier AI cyber risks
-      date: 2026-06-19
+      date: 2026-07-14
       kind: foundational
       summary: >-
-        Six months after the first plan, the government published a draft revision with stronger
-        defences against cyber attacks that "weaponise high-performance AI", a larger role for the AI
-        Safety Institute, and support for detecting AI-generated disinformation. Japanese media reported
-        that the government would also begin discussions on penalties for developers of high-risk AI.
+        Six months after the first plan, the government published a draft revision with stronger defences
+        against cyber attacks that "weaponise high-performance AI", a larger role for the AI Safety Institute,
+        and support for detecting AI-generated disinformation. The Cabinet decided the second plan on 14 July.
+        Japanese media reported that the government would also begin discussions on penalties for developers of
+        high-risk AI.
       why_it_matters: >-
         It marks a shift towards managing risks from the most capable AI models, within a law focused on
         promotion.
-      sources: [computerweekly-plan-2026, sbsstar-plan-2026]
+      sources: [computerweekly-plan-2026, sbsstar-plan-2026, kantei-cabinet-2026]
       topics: [strategy, frontier AI, cybersecurity]
     - id: ldp-penalties
       headline: Governing party subcommittee proposes penalties under the AI Act
-      date: 2026-04-23
+      date: 2026-04-24
       kind: foundational
       summary: >-
-        Draft proposals by a Liberal Democratic Party subcommittee, chaired by former digital minister
-        Masaaki Taira, asked the government to consider penalties for AI operators that do not comply
-        when it requests reports under the AI Act. They cited growing harm from copyright infringement
-        and deepfakes made with generative AI.
+        Draft proposals by a Liberal Democratic Party subcommittee, chaired by former digital minister Masaaki
+        Taira, recommend penalties for AI operators that do not comply when the government requests reports
+        under the AI Act. They cited growing harm from copyright infringement and deepfakes made with generative
+        AI.
       why_it_matters: >-
         It would add enforcement to a law that currently relies on voluntary cooperation.
       sources: [yomiuri-ldp-2026, jp-ai-act-2025]
@@ -586,10 +588,10 @@ principles:
         sources: [computerweekly-plan-2026, cliffordchance-2026]
       how_it_works:
         - text: >-
-            The 2026 revision of the AI Basic Plan strengthens defences against cyber attacks that
-            "weaponise high-performance AI", including alerts to critical infrastructure operators and
-            inspections of key government systems.
-          sources: [computerweekly-plan-2026]
+            The second AI Basic Plan, of July 2026, calls for alerts to operators of critical infrastructure and
+            checks for vulnerabilities in critical government systems, as attacks that misuse AI become more
+            likely.
+          sources: [cao-plan-2026, computerweekly-plan-2026]
       regulators: []
       evidence:
         - text: >-
@@ -690,7 +692,8 @@ principles:
       footing: guidance_only
       footing_note:
         text: >-
-          The AI Act promotes the research and use of AI through policy rather than duties.
+          Most of the AI Act sets a framework for policies that promote AI. The duties it places on businesses
+          carry no described penalty.
         sources: [whitecase-ai-act-2026]
       how_it_works:
         - text: >-
@@ -727,11 +730,10 @@ areas_for_improvement:
         sources: [jp-ai-act-2025, whitecase-ai-act-2026]
       identified:
         text: >-
-          In April 2026 a Liberal Democratic Party subcommittee asked the government to consider
-          penalties for operators that do not comply with requests for reports. In November 2026 a
-          government working group's draft report proposed duties to take safety measures and report
-          serious harms, powers to recommend and order corrections, and penalties for breaching
-          reporting duties or orders.
+          In April 2026 a Liberal Democratic Party subcommittee's draft proposals recommended penalties for
+          operators that do not comply with requests for reports. In November 2026 a government working group's
+          draft report proposed duties to take safety measures and report serious harms, powers to recommend and
+          order corrections, and penalties for breaching reporting duties or orders.
         sources: [yomiuri-ldp-2026, cao-wg-draft-2026]
       elsewhere:
         - text: >-
@@ -749,10 +751,9 @@ areas_for_improvement:
       principles: [human-centric, safety, transparency]
       in_place:
         text: >-
-          The December 2025 guidelines ask for measures such as watermarking against misuse, and the
-          revised AI Basic Plan supports technology to detect AI-generated disinformation, led for
-          deepfakes by the National Police Agency.
-        sources: [cliffordchance-2026, computerweekly-plan-2026, sbsstar-plan-2026]
+          The December 2025 guidelines ask for measures such as watermarking against misuse, and the second AI
+          Basic Plan supports technology that can tell AI-generated content apart.
+        sources: [cliffordchance-2026, cao-plan-2026]
       identified:
         text: >-
           The National Police Agency reported that sexual deepfakes of children more than doubled in the
@@ -776,10 +777,10 @@ areas_for_improvement:
         sources: [aisi-deck-2026, mlex-nict-2026]
       identified:
         text: >-
-          Researchers Shuo Wang and Hiromi M. Yokoyama write that "voluntary compliance offers weak
-          protection against rare, high-impact events". The government's 2026 plan revision expands the
-          safety institute's role in evaluating advanced models.
-        sources: [keai-japan-2026, computerweekly-plan-2026]
+          Researchers Shuo Wang and Hiromi M. Yokoyama have cautioned that voluntary compliance offers weak
+          protection against rare, high-impact events, their journal's publisher reports. The second AI Basic
+          Plan gives the safety institute a larger role in evaluating advanced models.
+        sources: [keai-japan-2026, computerweekly-plan-2026, cao-plan-2026]
       elsewhere:
         - text: >-
             An AI Tester Accreditation Programme, run by the AI Verify Foundation, which accredited its first
@@ -881,7 +882,7 @@ sources:
     origin: inside
     type: government
     language: en
-    note: Marked "As of July 14, 2026". Only part of the document could be read.
+    note: Marked "As of July 14, 2026". The second half was read in extracts only.
   - id: mic-meti-guidelines-2026
     title: "Outline of 'AI Guidelines for Business Ver1.2'"
     publisher: Ministry of Internal Affairs and Communications and Ministry of Economy, Trade and Industry
@@ -1019,7 +1020,7 @@ sources:
     title: Japan revises AI strategy amid frontier AI threats
     publisher: Computer Weekly
     url: https://www.computerweekly.com/news/366645374/Japan-revises-AI-strategy-amid-frontier-AI-threats
-    published: 2026-06
+    published: 2026-07-02
     accessed: 2026-11-19
     origin: outside
     type: journalism
@@ -1209,3 +1210,13 @@ sources:
     type: government
     language: en
     note: English translation of the Cabinet decision of 23 December 2025. The date is from the file's name.
+  - id: kantei-cabinet-2026
+    title: 令和8年7月14日（火）定例閣議案件
+    publisher: Prime Minister's Office of Japan
+    url: https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026071401.html
+    published: 2026-07-14
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: ja
+    note: "Title in English: Items at the regular Cabinet meeting of Tuesday 14 July 2026. It lists the AI Basic Plan as decided."
