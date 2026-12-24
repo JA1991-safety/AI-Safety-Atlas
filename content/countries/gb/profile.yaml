@@ -1268,7 +1268,7 @@ contacts:
         sources: [cltr-about, cltr-incidents-2024]
       links:
         - label: Work with us
-          url: https://www.longtermresilience.org/work-with-us/
+          url: https://www.longtermresilience.org/careers/
     - name: Centre for the Governance of AI (GovAI)
       type: research_institute
       url: https://www.governance.ai/

@@ -1003,9 +1003,9 @@ sources:
   - id: futurium-hleg
     title: Requirements of Trustworthy AI
     publisher: High-Level Expert Group on AI, European AI Alliance (European Commission)
-    url: https://ec.europa.eu/futurium/en/ai-alliance-consultation/guidelines/1
+    url: https://ec.europa.eu/futurium/en/ai-alliance-consultation/guidelines/1.html
     published: 2019-04-08
-    accessed: 2026-11-19
+    accessed: 2026-12-24
     origin: inside
     type: government
     language: en

@@ -24,7 +24,7 @@ summary:
         Brazil has no general AI law. The AI bill, PL 2338/2023, passed the Senate in December 2024 and is
         before the Chamber of Deputies. The Chamber approved urgency for it on 16 December 2026, and five days
         later put the vote off until early February 2027.
-      sources: [casrai-pl2338-2026, chambarelli-2026, mobiletime-urgency-2026, latintimes-delay-2026]
+      sources: [chambarelli-2026, mobiletime-urgency-2026, latintimes-delay-2026]
     - text: >-
         Without a general law, existing laws and sector regulators cover some uses of AI. The data protection
         authority, the ANPD, has run a pilot regulatory sandbox for AI, and the government has proposed making
@@ -44,7 +44,7 @@ summary:
     text: >-
       No general AI law: a bill passed by the Senate is before the Chamber of Deputies. Data protection law and
       sector rules apply in the meantime, and the data protection authority has piloted a regulatory sandbox.
-    sources: [casrai-pl2338-2026, tozzini-2026, anpd-sandbox-final-2026]
+    sources: [chambarelli-2026, tozzini-2026, anpd-sandbox-final-2026]
 
 facets:
   regulatory_approach: sector_and_existing_law
@@ -149,7 +149,7 @@ regulation:
         the same right. Fines reach R$50 million or 2% of revenue in Brazil per breach. Most of the law would
         take effect two years after publication, and the bans, the rules for general-purpose AI and the
         copyright rules after 180 days.
-      sources: [camara-pl2338-text, camara-pl2338-ficha, casrai-pl2338-2026, mobiletime-urgency-2026, latintimes-delay-2026]
+      sources: [camara-pl2338-text, camara-pl2338-ficha, mobiletime-urgency-2026, latintimes-delay-2026]
     - kind: bill
       title: Bill on a national system for AI development, regulation and governance (PL 6237/2025)
       date: 2025-12-08
@@ -327,9 +327,10 @@ culture:
       voice: industry
   outside_analysis:
     - text: >-
-        CASRAI, which publishes guidance on research administration, writes that "Brazil is routinely listed as
-        a jurisdiction with an AI law. It does not have one."
-      sources: [casrai-pl2338-2026]
+        PPC Land, a marketing news site, writes that for advertising technology companies that sell data as
+        anonymous, the data protection authority's sandbox "is an early signal of where the ANPD draws the
+        line".
+      sources: [ppcland-sandbox-2026]
     - text: >-
         Writing in Fortune, Mia Osmonbekov reported that industry figures see Brazil as a possible
         "release valve" for limits on building data centres in the United States, while officials are
@@ -474,7 +475,7 @@ news:
         special committee to examine it.
       why_it_matters: >-
         It is the closest Brazil has come to a general AI law.
-      sources: [casrai-pl2338-2026, chambarelli-2026]
+      sources: [chambarelli-2026]
       topics: [regulation, AI bill]
     - id: chip-licences
       headline: US rule requiring licences for some AI chip shipments to Brazil takes effect
@@ -563,7 +564,7 @@ principles:
         them. The proposed Brazilian AI Plan 2024-2028, "IA para o Bem de Todos", lists ten premises, such
         as ethics and responsibility in the use of AI, but does not define them as principles. The AI bill,
         PL 2338/2023, sets out its own principles, but it is not law.
-      sources: [oecd-principles, oecd-recommendation, teletime-ebia-2021, pbia-2024, casrai-pl2338-2026]
+      sources: [camara-pl2338-text, oecd-principles, oecd-recommendation, teletime-ebia-2021, pbia-2024]
   intro:
     - text: >-
         Brazil has no general AI law. Some principles are backed by data protection law and by rules in
@@ -688,7 +689,7 @@ principles:
           The Consumer Protection Code covers liability for products and services. Sector rules assign
           responsibility in some fields: in medicine, the physician keeps final authority over decisions
           supported by AI. The AI bill's rules on liability are not law.
-        sources: [chambarelli-2026, tozzini-2026, casrai-pl2338-2026]
+        sources: [chambarelli-2026, tozzini-2026]
       how_it_works:
         - text: >-
             The Federal Council of Medicine's resolution treats AI as a support tool for physicians.
@@ -714,7 +715,7 @@ areas_for_improvement:
         Brazil has data protection law, sector rules, a regulatory sandbox and work on AI testing. Lawyers,
         think tanks, public bodies and the government itself point to areas where these could be
         strengthened.
-      sources: [casrai-pl2338-2026, cebri-aiso-2025, agenciagov-forum-2026, dplnews-sia-2025]
+      sources: [cebri-aiso-2025, agenciagov-forum-2026, dplnews-sia-2025]
   items:
     - id: general-law
       title: A general legal framework for AI
@@ -724,13 +725,13 @@ areas_for_improvement:
         text: >-
           Data protection law and rules in some sectors apply to AI. The AI bill passed the Senate in
           December 2024 and is before the Chamber of Deputies.
-        sources: [tozzini-2026, chambarelli-2026, casrai-pl2338-2026]
+        sources: [tozzini-2026, chambarelli-2026]
       identified:
         text: >-
-          CASRAI notes that nothing in the bill is in force or "creates an obligation for anyone today".
-          João Brant, Secretary of Digital Policies, has said that digital sovereignty depends on clear
-          laws.
-        sources: [casrai-pl2338-2026, brasil247-2026]
+          The federal government sees approving a regulatory framework as important for legal certainty, for
+          protecting rights and for developing the technology in Brazil, Brasil 247 reports. João Brant,
+          Secretary of Digital Policies, has said that digital sovereignty depends on clear laws.
+        sources: [brasil247-2026]
       elsewhere:
         - text: >-
             A general AI law that sorts AI systems by risk, with duties for high-risk systems and for
@@ -779,10 +780,10 @@ areas_for_improvement:
         sources: [agenciagov-forum-2026]
       elsewhere:
         - text: >-
-            An AI Tester Accreditation Programme, run by the AI Verify Foundation, which accredited its first
-            five independent testing firms in October 2026.
+            An AI Tester Accreditation Programme, run by the AI Verify Foundation, which has accredited five
+            testing firms.
           used_in: [SG]
-          sources: [ag-imda-2026]
+          sources: [aivf-tap-2026]
 
     - id: incident-reporting
       title: Reporting of AI incidents
@@ -791,7 +792,7 @@ areas_for_improvement:
       in_place:
         text: >-
           We found no duty to report AI incidents in Brazilian law in our sources.
-        sources: [tozzini-2026, casrai-pl2338-2026]
+        sources: [tozzini-2026]
       identified:
         text: >-
           The government's bill on a national AI system would let the ANPD set binding general rules on
@@ -1237,16 +1238,6 @@ sources:
     language: pt
     note: By Andre Amadei. Reports a Pew Research Center survey; fieldwork dates and sample size are not given.
   # Outside Brazil
-  - id: casrai-pl2338-2026
-    title: "Brazil's AI Bill PL 2338: Approved, Not Law"
-    publisher: CASRAI
-    url: https://casrai.org/guides/brazil-ai-bill-pl-2338-status
-    published: 2026-09-25
-    accessed: 2026-11-19
-    origin: outside
-    type: civil_society
-    language: en
-    note: By the CASRAI Editorial Board. Reports the Chamber of Deputies record, whose latest entry was dated 2 September 2026.
   - id: dplnews-sia-2025
     title: "Brasil | Gobierno propone sistema nacional de IA y fortalecer papel de la autoridad de protección de datos"
     publisher: DPL News
@@ -1356,16 +1347,6 @@ sources:
     type: government
     language: en
     note: Page last updated 19 October 2026.
-  - id: ag-imda-2026
-    title: IMDA introduces new AI testing and cybersecurity initiatives
-    publisher: Allen & Gledhill
-    url: https://www.allenandgledhill.com/sg/publication/articles/34742/imda-introduces-new-ai-testing-and-cybersecurity-initiatives
-    published: 2026-10-28
-    accessed: 2026-11-19
-    origin: outside
-    type: industry
-    language: en
-    note: Law firm briefing on Singapore.
   - id: fpf-sb53-2025
     title: "California's SB 53: The First Frontier AI Law, Explained"
     publisher: Future of Privacy Forum
@@ -1471,3 +1452,13 @@ sources:
     type: government
     language: en
     note: Undated slides.
+  - id: aivf-tap-2026
+    title: AI Tester Accreditation Programme
+    publisher: AI Verify Foundation
+    url: https://aiverifyfoundation.sg/ai-assurance/tester-accreditation/
+    published: 2026-11-25
+    accessed: 2026-12-24
+    origin: outside
+    type: civil_society
+    language: en
+    note: The programme's own page. The date is when it was last changed.

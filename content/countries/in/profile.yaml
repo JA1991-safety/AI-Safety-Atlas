@@ -23,7 +23,7 @@ summary:
         Electronics and Information Technology in November 2025, are a voluntary framework. They say
         "a separate law to regulate AI is not needed given the current assessment of risks", and rely
         on existing laws on information technology and data protection.
-      sources: [guidelines-pdf-2025, tribune-guidelines-2025, casrai-guidelines-2026]
+      sources: [guidelines-pdf-2025, tribune-guidelines-2025]
     - text: >-
         Rules in force since 20 February 2026 require online platforms to label AI-generated content and to
         remove some unlawful content within three hours of a court order or reasoned government notice.
@@ -140,7 +140,7 @@ regulation:
         Technology and Policy Expert Committee, and an action plan that includes incident reporting
         systems and India-specific AI risk frameworks. They recommend amending the IT Act on how AI
         systems are classified and how liability is assigned.
-      sources: [guidelines-pdf-2025, tribune-guidelines-2025, casrai-guidelines-2026]
+      sources: [guidelines-pdf-2025, tribune-guidelines-2025]
     - kind: guidance
       title: Reserve Bank guidance on responsible adoption of AI in the financial sector
       date: 2026-12-10
@@ -508,7 +508,7 @@ principles:
         November 2025, set out seven principles, or sutras, adapted from a Reserve Bank of India committee
         report on AI in finance. The guidelines are a voluntary framework, not a law. In December 2026 the
         Reserve Bank issued its own voluntary guidance on AI in finance, built on much the same sutras.
-      sources: [guidelines-pdf-2025, tribune-guidelines-2025, casrai-guidelines-2026, rbi-raai-2026]
+      sources: [guidelines-pdf-2025, tribune-guidelines-2025, rbi-raai-2026]
   intro:
     - text: >-
         India has no AI-specific law. Some sutras are backed by existing laws, such as the rules on
@@ -717,10 +717,10 @@ areas_for_improvement:
         sources: [eaf-malhotra-2026, orf-aisi-2025]
       elsewhere:
         - text: >-
-            An AI Tester Accreditation Programme, run by the AI Verify Foundation, which accredited its first
-            five independent testing firms in October 2026.
+            An AI Tester Accreditation Programme, run by the AI Verify Foundation, which has accredited five
+            testing firms.
           used_in: [SG]
-          sources: [ag-imda-2026]
+          sources: [aivf-tap-2026]
 
     - id: incident-reporting
       title: Reporting of AI incidents
@@ -1074,16 +1074,6 @@ sources:
       48,340 people in 47 countries, 1,001 to 1,098 per country, online, November 2024 to
       mid-January 2025, with samples representative on gender, age and region. "Only 46 percent are
       willing to trust AI systems" across all countries (page 29).
-  - id: casrai-guidelines-2026
-    title: "India's AI Governance Guidelines Explained"
-    publisher: CASRAI
-    url: https://casrai.org/guides/india-ai-governance-guidelines
-    published: 2026-09-20
-    accessed: 2026-11-19
-    origin: outside
-    type: civil_society
-    language: en
-    note: Updated 13 November 2026.
   - id: eaf-malhotra-2026
     title: India must walk the talk on AI leadership
     publisher: East Asia Forum
@@ -1166,16 +1156,6 @@ sources:
     language: en
     note: Joint statement by leaders of 20 countries and the European Commission. India is not a signatory.
   # Approaches elsewhere
-  - id: ag-imda-2026
-    title: IMDA introduces new AI testing and cybersecurity initiatives
-    publisher: Allen & Gledhill
-    url: https://www.allenandgledhill.com/sg/publication/articles/34742/imda-introduces-new-ai-testing-and-cybersecurity-initiatives
-    published: 2026-10-28
-    accessed: 2026-11-19
-    origin: outside
-    type: industry
-    language: en
-    note: Law firm briefing on Singapore.
   - id: fpf-sb53-2025
     title: "California's SB 53: The First Frontier AI Law, Explained"
     publisher: Future of Privacy Forum
@@ -1279,3 +1259,13 @@ sources:
     type: journalism
     language: en
     note: A summary of a Hindustan Times report, based on the ANI news agency, that we could not open.
+  - id: aivf-tap-2026
+    title: AI Tester Accreditation Programme
+    publisher: AI Verify Foundation
+    url: https://aiverifyfoundation.sg/ai-assurance/tester-accreditation/
+    published: 2026-11-25
+    accessed: 2026-12-24
+    origin: outside
+    type: civil_society
+    language: en
+    note: The programme's own page. The date is when it was last changed.

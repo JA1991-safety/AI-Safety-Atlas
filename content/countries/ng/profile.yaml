@@ -330,17 +330,17 @@ news:
       sources: [econotimes-cbn-2026, thisday-issan-2026, bd-cbn-2026]
       topics: [AI agents, finance, cybersecurity]
     - id: cybersecurity-conference
-      headline: NITDA's cybersecurity conference calls for cooperation on AI-driven threats
-      date: 2026-11-12
+      headline: Conference in Abuja calls for cooperation on AI-driven cyber threats
+      date: 2026-10-27
       kind: development
       summary: >-
-        At the opening of the International Cybersecurity Conference in Abuja, organised by NITDA, officials
-        and the chairs of the Senate and House committees on ICT called for stronger international
-        cooperation against AI-driven cyber threats.
+        At the opening of the International Cybersecurity Conference in Abuja, the head of NITDA, lawmakers and
+        international partners called for stronger global cooperation against AI-driven cyber threats,
+        Techeconomy reports.
       why_it_matters: >-
         It shows AI risks being taken up in Nigeria's cybersecurity policy, alongside the pending digital
         economy bill.
-      sources: [nitda-icsc-2026]
+      sources: [techeconomy-icsc-2026]
       topics: [cybersecurity, international]
     - id: trust-by-design
       headline: Data protection regulator calls for safeguards across the AI lifecycle
@@ -489,11 +489,11 @@ principles:
     basis: own
     about:
       text: >-
-        Nigeria's National Artificial Intelligence Strategy, published in September 2025 by the Federal
-        Ministry of Communications, Innovation and Digital Economy for 2025 to 2029, sets out ten guiding
-        principles. NITDA sums them up as "responsibility, ethics, inclusivity, sustainability, and
-        collaboration." The strategy is policy, not law.
-      sources: [ng-nais-2025, nitda-gitex-2025, oecd-nais]
+        Nigeria's National Artificial Intelligence Strategy, published in September 2025 by the Federal Ministry
+        of Communications, Innovation and Digital Economy for 2025 to 2029, sets out ten guiding principles.
+        NITDA's director general has summed them up as five: "responsibility, ethics, inclusivity,
+        sustainability, and collaboration". The strategy is policy, not law.
+      sources: [ng-nais-2025, techeconomy-gitex-2025, oecd-nais]
   intro:
     - text: >-
         Nigeria has no AI-specific law. Data protection law backs some principles where AI uses personal data,
@@ -698,8 +698,10 @@ principles:
             safeguard their AI supply chains.
           sources: [econotimes-cbn-2026]
         - text: >-
-            NITDA's 2026 cybersecurity conference focused on AI-driven threats and international cooperation.
-          sources: [nitda-icsc-2026]
+            At a cybersecurity conference in Abuja in October 2026, NITDA's director general said criminals'
+            growing use of AI means organisations need advanced technology to anticipate, detect and counter
+            attacks.
+          sources: [techeconomy-icsc-2026]
       regulators: [NITDA, Central Bank of Nigeria, Nigeria Data Protection Commission (NDPC)]
 
     - key: data
@@ -890,26 +892,26 @@ sources:
     type: government
     language: en
     note: Marked "August, 2024 draft". Only about the first 17 pages could be read in full; the guiding principles section was not read.
-  - id: nitda-gitex-2025
-    title: "GITEX 2025: Nigeria Positions Itself As Africa's AI Powerhouse – NITDA DG"
-    publisher: NITDA
-    url: https://nitda.gov.ng/gitex-2025-nigeria-positions-itself-as-africas-ai-powerhouse-nitda-dg/9224/
-    published: 2025-12-01
-    accessed: 2026-11-19
+  - id: techeconomy-gitex-2025
+    title: "GITEX 2025: Inuwa Narrates How Nigeria is Shaping its Future as Africa's AI Powerhouse"
+    publisher: Techeconomy
+    url: https://techeconomy.ng/inuwa-narrates-how-nigeria-is-shaping-its-future-as-africas-ai-powerhouse
+    published: 2025-10-18
+    accessed: 2026-12-24
     origin: inside
-    type: government
+    type: journalism
     language: en
-    note: By Kinyiose Nwabuokei.
-  - id: nitda-icsc-2026
-    title: AI-Driven Cyber Threats Demand Global Action, Experts Warn at ICSC 2026
-    publisher: NITDA
-    url: https://nitda.gov.ng/ai-driven-cyber-threats-demand-global-action-experts-warn-at-icsc-2026/9920/
-    published: 2026-11-12
-    accessed: 2026-11-19
+    note: By Peter Oluka.
+  - id: techeconomy-icsc-2026
+    title: "ICSC 2026: AI-Driven Cyber Threats Demand Global Action, Kashifu, Others Warn"
+    publisher: Techeconomy
+    url: https://techeconomy.ng/icsc-2026-ai-driven-cyber-threats-demand-global-action-kashifu-others-warn
+    published: 2026-10-29
+    accessed: 2026-12-24
     origin: inside
-    type: government
+    type: journalism
     language: en
-    note: By Mansour Aliyu Hassan.
+    note: By Francis Onyemachi.
   - id: ncair-naic
     title: National AI Innovation Challenge (NAIC) 2026
     publisher: NCAIR, NITDA

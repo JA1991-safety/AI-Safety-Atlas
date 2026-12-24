@@ -25,11 +25,11 @@ summary:
         AI and emerging technologies went out for public comment in July 2026.
       sources: [techweez-bill-2026, techafrica-status-2026, itedge-policy-2026]
     - text: >-
-        Data protection law applies to AI that uses personal data. In July 2026 the data protection regulator
-        published draft guidance on AI, including impact assessments for higher-risk uses such as credit scoring
-        and recruitment screening. Since September 2026 the Central Bank has set binding rules on AI for lenders
-        that do not take deposits and for payment companies.
-      sources: [odpc-guidance-2026, ppc-odpc-2026, bowmans-lenders-2026, cdh-lenders-2026, cbk-psp-2026]
+        Data protection law applies to AI that uses personal data. In November 2026 the data protection
+        regulator issued guidance on AI, including impact assessments for higher-risk uses such as credit
+        scoring and recruitment screening. Since September 2026 the Central Bank has set binding rules on AI for
+        lenders that do not take deposits and for payment companies.
+      sources: [odpc-guidance-2026, ppc-odpc-note-2026, bowmans-lenders-2026, cdh-lenders-2026, cbk-psp-2026]
     - text: >-
         Kenya's AI strategy for 2025 to 2030 says existing legal frameworks are inadequate for AI. A
         Cabinet committee on AI was set up in June 2026, and in November 2026 Kenya signed the Paris Call
@@ -43,8 +43,8 @@ summary:
   regulation_line:
     text: >-
       No general AI law: data protection law, Central Bank rules for some lenders and payment companies, and
-      draft regulatory guidance apply. A Senate AI bill has stalled in committee, and a draft national AI policy
-      is under preparation.
+      guidance from the data protection regulator apply. A Senate AI bill has stalled in committee, and a draft
+      national AI policy is under preparation.
     sources: [odpc-guidance-2026, bowmans-lenders-2026, cbk-psp-2026, techweez-bill-2026, itedge-policy-2026]
 
 facets:
@@ -128,11 +128,11 @@ regulation:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      We read the national AI strategy in full, and the ODPC's guidance note to section 11; its sections on
-      generative AI and enforcement and its annexes were read in summary only. The AI bill's dates are from the
-      Senate's bill digest. The committee's recommendation is described from two news reports, one of which
-      quotes the committee's report; we did not read the report itself. We did not read the draft AI policy
-      itself. The rules for lenders are described from two law firm briefings.
+      We read the national AI strategy in full, and the ODPC's guidance note to page 47; its last sections,
+      including those on generative AI and enforcement, and its annexes are described from news reports. The AI
+      bill's dates are from the Senate's bill digest. The committee's recommendation is described from two news
+      reports, one of which quotes the committee's report; we did not read the report itself. We did not read
+      the draft AI policy itself. The rules for lenders are described from two law firm briefings.
   items:
     - kind: bill
       title: Artificial Intelligence Bill, 2026 (Senate)
@@ -186,17 +186,17 @@ regulation:
       sources: [dpa-cbk-ai-2026, techafrica-psp-2026]
     - kind: guidance
       title: ODPC Guidance Note on Artificial Intelligence
-      date: 2026-07
-      status: Published in July 2026 and reported as a draft; no start date given
+      date: 2026-11
+      status: Published in November 2026, after a consultation in August; guidance, not a new law
       text: >-
-        Says organisations deploying AI must disclose its use in their privacy notices, and should carry out
-        data protection impact assessments before deploying high-risk AI. An annex goes through twelve uses of
-        AI and marks eight as needing an assessment, including credit scoring, health diagnostics, recruitment
-        screening and content recommendation. High-risk systems also need meaningful human review of automated
-        decisions and regular algorithmic audit. Personal data scraped from public sources may not be used to
-        train AI without a lawful basis, and may not be sent to AI processors abroad without a lawful transfer
-        basis. The note describes itself as "a minimum standard".
-      sources: [odpc-guidance-2026, ppc-odpc-2026, bd-offshore-2026]
+        Says organisations should disclose their use of AI in privacy notices and assess its effect on data
+        protection before deploying high-risk AI. An annex goes through twelve uses of AI and marks eight as
+        needing an assessment, including credit scoring, health diagnostics, recruitment screening and content
+        recommendation. High-risk systems also need meaningful human review of automated decisions and regular
+        algorithmic audit. AI agents should have documented human approval before they transfer money or
+        disclose personal data. Sending a request to an AI model hosted outside Kenya counts as a transfer of
+        personal data. The note describes itself as "a minimum standard".
+      sources: [odpc-guidance-2026, ppc-odpc-note-2026]
     - kind: strategy
       title: Draft Kenya Artificial Intelligence and Other Emerging Technologies Policy, 2026
       date: 2026-07-21
@@ -345,6 +345,18 @@ news:
         the stalled Senate bill, and shows that no money is yet set aside for AI.
       sources: [capitalfm-budget-2026, techafrica-status-2026]
       topics: [regulation, AI bill, elections]
+    - id: odpc-guidance
+      headline: Data protection regulator issues guidance on AI
+      date: 2026-11-27
+      kind: development
+      summary: >-
+        The note sets out how data protection law applies to AI. It covers impact assessments before higher-risk
+        uses, telling people when AI is used, human approval for AI agents that move money, and requests sent to
+        AI models hosted abroad. A draft went out for comment in August.
+      why_it_matters: >-
+        It is the most detailed guidance on AI from a Kenyan regulator.
+      sources: [odpc-guidance-2026, techtrends-odpc-note-2026, ppc-odpc-note-2026]
+      topics: [data protection, guidance]
     - id: paris-call
       headline: Kenya signs the Paris Call for AI safety and security
       date: 2026-11-09
@@ -367,7 +379,7 @@ news:
         ending; the nomination was pending in the National Assembly when checked.
       why_it_matters: >-
         The Office of the Data Protection Commissioner is the main regulator for AI that uses personal data, and
-        has published draft guidance on AI.
+        issued guidance on AI in November 2026.
       sources: [techtrends-odpc-2026, odpc-guidance-2026]
       topics: [data protection, regulator]
     - id: bill-stalled
@@ -424,17 +436,6 @@ news:
         companies"; the talks preceded the September joint declaration.
       sources: [citizen-thigo-2026]
       topics: [international, frontier AI]
-    - id: odpc-guidance
-      headline: Data protection regulator publishes draft guidance on AI
-      date: 2026-07
-      kind: foundational
-      summary: >-
-        The draft sets out how data protection law applies to AI, including impact assessments for
-        higher-risk uses and disclosure of AI use in privacy notices.
-      why_it_matters: >-
-        It is the most detailed guidance on AI from a Kenyan regulator.
-      sources: [odpc-guidance-2026, ppc-odpc-2026]
-      topics: [data protection, guidance]
     - id: draft-policy
       headline: Government publishes a draft national policy on AI and emerging technologies
       date: 2026-07-21
@@ -536,9 +537,9 @@ principles:
     evidence_depth: limited
     review: editor_approved
     gaps: >-
-      The ODPC's guidance note is reported as a draft; its last sections were read in summary only. The draft
-      Statement of Principles was read from the copy KICTANet posted in January 2025, marked "Draft". How consumer and
-      employment law apply to AI is not covered.
+      The last sections and the annexes of the ODPC's guidance note are described from news reports. The draft
+      Statement of Principles was read from the copy KICTANet posted in January 2025, marked "Draft". How
+      consumer and employment law apply to AI is not covered.
   framework:
     name: the guiding principles of the National AI Strategy 2025-2030
     nav: Eight guiding principles
@@ -555,7 +556,7 @@ principles:
     - text: >-
         Kenya has no general AI law. Data protection law backs some principles where AI uses personal data, and
         Central Bank rules back some for lenders and payment companies. The others rest on the national
-        strategy, draft policy and draft guidance.
+        strategy, a draft policy and regulators' guidance.
       sources: [odpc-guidance-2026, bowmans-lenders-2026, cbk-psp-2026, itedge-policy-2026]
     - text: >-
         Below, each principle is shown with what it asks, how far Kenyan law backs it, the bodies and tools
@@ -623,23 +624,24 @@ principles:
       footing_note:
         text: >-
           Under the Data Protection Act, people have a right to meaningful human review of decisions made solely
-          by automated processing, and the ODPC's draft guidance says organisations deploying AI "shall ensure"
-          their privacy notices disclose its use. Lenders that do not take deposits must keep human oversight of
-          AI, explain automated decisions on loan applications and tell customers when they are dealing with AI.
-          Payment companies may not rely on AI alone to accept customers.
+          by automated processing, and the ODPC's guidance says privacy notices should disclose the use of AI.
+          Lenders that do not take deposits must keep human oversight of AI, explain automated decisions on loan
+          applications and tell customers when they are dealing with AI. Payment companies may not rely on AI
+          alone to accept customers.
         sources: [odpc-guidance-2026, bowmans-lenders-2026, cdh-lenders-2026, cbk-psp-2026]
       how_it_works:
         - text: >-
-            Privacy notices are to say that AI is used, what data goes in, and what the outputs are and
-            mean for the person.
+            Privacy notices should say that AI is used, what data goes in, what the outputs mean for the person,
+            and how to ask for a human review.
           sources: [odpc-guidance-2026]
         - text: >-
             The draft AI policy says future legislation will allocate liability, insurance and redress across
             developers, deployers, operators, vendors and users.
           sources: [itedge-policy-2026]
         - text: >-
-            The ODPC's draft guidance asks organisations running AI to monitor it in operation, audit it
-            periodically, keep an AI incident register and have an AI governance committee or equivalent.
+            The ODPC's guidance asks organisations to list the AI systems they use, make a named senior officer
+            accountable for each, monitor them in operation, audit them periodically and keep a register of AI
+            incidents.
           sources: [odpc-guidance-2026]
       regulators: [Office of the Data Protection Commissioner (ODPC), Central Bank of Kenya]
       evidence:
@@ -664,9 +666,9 @@ principles:
         sources: [odpc-guidance-2026, cbk-psp-2026, techweez-bill-2026, itedge-policy-2026]
       how_it_works:
         - text: >-
-            The ODPC's draft guidance asks for data protection impact assessments before high-risk AI is
-            deployed, for example in credit scoring and recruitment screening.
-          sources: [odpc-guidance-2026, ppc-odpc-2026]
+            The ODPC's guidance asks for data protection impact assessments before high-risk AI is deployed, for
+            example in credit scoring and recruitment screening.
+          sources: [odpc-guidance-2026, ppc-odpc-note-2026]
         - text: >-
             By signing the Paris Call for AI safety and security, Kenya joined commitments that include
             fail-safe mechanisms to shut down AI models.
@@ -772,10 +774,10 @@ areas_for_improvement:
       described from two news reports.
   intro:
     - text: >-
-        Kenya has data protection law, draft guidance on AI, a national strategy and a draft AI policy. The
-        government's own strategy, lawyers and researchers point to areas where these could be
-        strengthened.
-      sources: [ke-strategy-2025, bowmans-bill-2026, strathmore-bill-2026, techtrends-odpc-2026]
+        Kenya has data protection law, guidance on AI from the data protection regulator, a national strategy
+        and a draft AI policy. The government's own strategy, lawyers and researchers point to areas where these
+        could be strengthened.
+      sources: [odpc-guidance-2026, ke-strategy-2025, bowmans-bill-2026, strathmore-bill-2026, techtrends-odpc-2026]
   items:
     - id: legal-basis
       title: A legal framework for AI
@@ -821,10 +823,10 @@ areas_for_improvement:
       principles: [ethics, accountability]
       in_place:
         text: >-
-          The ODPC's draft guidance says personal data may not be sent to AI processors abroad without a
-          lawful transfer basis, and the draft AI policy would apply to foreign providers whose systems
-          affect Kenya.
-        sources: [odpc-guidance-2026, bd-offshore-2026, itedge-policy-2026]
+          The ODPC's guidance says personal data may not be sent to AI processors abroad without a lawful
+          transfer basis, and that providers based abroad should name a contact point in Kenya. The draft AI
+          policy would apply to foreign providers whose systems affect Kenya.
+        sources: [odpc-guidance-2026, itedge-policy-2026]
       identified:
         text: >-
           TechTrendsKE reports that enforcement against organisations abroad depends on foreign cooperation,
@@ -893,7 +895,7 @@ contacts:
       based: Nairobi
       about:
         text: >-
-          The data protection regulator. It has published draft guidance on AI.
+          The data protection regulator. It issued guidance on AI in November 2026.
         sources: [odpc-guidance-2026]
     - name: Ministry of Information, Communications and the Digital Economy
       type: government
@@ -948,13 +950,13 @@ sources:
   - id: odpc-guidance-2026
     title: Guidance Note on Artificial Intelligence
     publisher: Office of the Data Protection Commissioner
-    url: https://www.odpc.go.ke/wp-content/uploads/2026/07/AI-Guidance-Note.July-2026.pdf
-    published: 2026-07
-    accessed: 2026-11-19
+    url: https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf
+    published: 2026-11
+    accessed: 2026-12-24
     origin: inside
     type: regulator
     language: en
-    note: Read on 21 November 2026 to section 11 (p. 30); sections 12 and 13 and the annexes in summary only. The note does not call itself a draft and gives no start date; PPC Land reports it as a draft.
+    note: Read to page 47. The foreword is dated 11 November 2026. We found no start date in the part we read.
   # Kenyan media and organisations
   - id: techweez-bill-2026
     title: Senate Committee Rejects AI Bill, Sending It Back to the Drawing Board
@@ -1086,26 +1088,6 @@ sources:
     type: journalism
     language: en
     note: By George Kamau. The outgoing commissioner's views are reported in paraphrase.
-  - id: ppc-odpc-2026
-    title: Kenya forces impact assessments on recommendation engines and 7 other AI uses
-    publisher: PPC Land
-    url: https://ppc.land/kenya-forces-impact-assessments-on-recommendation-engines-and-7-other-ai-uses/
-    published: 2026-08-03
-    accessed: 2026-11-19
-    origin: outside
-    type: journalism
-    language: en
-    note: By Luís Rijo. Describes the guidance note as a draft with no commencement date.
-  - id: bd-offshore-2026
-    title: Regulator now plans tighter data shields on offshore AI platforms
-    publisher: Business Daily
-    url: https://www.businessdailyafrica.com/bd/corporate/technology/regulator-plans-tighter-data-shields-on-offshore-ai-platforms-5546966
-    published: 2026-08-04
-    accessed: 2026-11-19
-    origin: inside
-    type: journalism
-    language: en
-    note: By Patrick Alushula. Only the opening of the article could be read.
   - id: capitalfm-thigo-2026
     title: "Kenya: 'Jobs Will Be Lost' - Thigo Urges Kenyans to Adapt to AI Revolution"
     publisher: Capital FM (AllAfrica)
@@ -1486,3 +1468,23 @@ sources:
     type: civil_society
     language: en
     note: By Gathoni Ireri, for the ILINA Program.
+  - id: ppc-odpc-note-2026
+    title: Kenya's privacy regulator says AI agents need human approval before paying
+    publisher: PPC Land
+    url: https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/
+    published: 2026-11-27
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+    note: By Luís Rijo. Compares the November text with the draft that went out for comment in August.
+  - id: techtrends-odpc-note-2026
+    title: Kenya's data regulator issues AI guidance, treats offshore AI prompts as data transfers
+    publisher: TechTrendsKE
+    url: https://techtrendske.co.ke/2026/12/02/kenyas-data-regulator-issues-ai-guidance/
+    published: 2026-12-02
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: en
+    note: By Nixon Kanali. Gives 27 November 2026 as the date the guidance went on the regulator's website.

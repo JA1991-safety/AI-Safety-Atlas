@@ -1283,15 +1283,15 @@ sources:
     type: government
     language: en
   - id: cbuae-ai-2026
-    title: CBUAE Issues Guidance Note to Protect Consumers and Ensure Responsible Use of Artificial Intelligence in the Financial Sector
-    publisher: Central Bank of the UAE
-    url: https://www.centralbank.ae/media/mykn5fue/cbuae-issues-guidance-note-to-protect-consumers-and-ensure-responsible-use-of-artificial-intelligence-in-the-financial-sector-en.pdf
+    title: CBUAE issues guidance note to protect consumers and ensure responsible use of AI in financial sector
+    publisher: Gulf Today (WAM)
+    url: https://www.gulftoday.ae/business/2026/02/23/cbuae-issues-guidance-note-to-protect-consumers-and-ensure-responsible-use-of-ai-in-financial-sector
     published: 2026-02-23
     accessed: 2026-12-24
     origin: inside
-    type: regulator
+    type: journalism
     language: en
-    note: The announcement; we did not read the guidance note itself.
+    note: The state news agency's report of the Central Bank's announcement; we did not read the guidance note itself.
   - id: national-media-council-2025
     title: UAE warns against use of AI to depict public figures for online misinformation
     publisher: The National

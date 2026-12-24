@@ -804,10 +804,10 @@ areas_for_improvement:
         sources: [keai-japan-2026, computerweekly-plan-2026, cao-plan-2026]
       elsewhere:
         - text: >-
-            An AI Tester Accreditation Programme, run by the AI Verify Foundation, which accredited its first
-            five independent testing firms in October 2026.
+            An AI Tester Accreditation Programme, run by the AI Verify Foundation, which has accredited five
+            testing firms.
           used_in: [SG]
-          sources: [ag-imda-2026]
+          sources: [aivf-tap-2026]
         - text: >-
             Mandatory testing of frontier AI models before release, and independent evaluation.
           proposed_by: A Call for Control of Frontier AI Models (September 2026), signed by 20 countries and the European Commission
@@ -825,12 +825,12 @@ contacts:
     - name: AI Safety Tokyo
       type: network
       url: https://aisafety.tokyo/
-      based: Shibuya, Tokyo
+      based: Tokyo
       about:
         text: >-
-          A special interest group, founded in January 2023, that wants to get "academics, students and
-          professionals in Japan thinking about and working in AI safety". It holds a monthly seminar in English.
-        sources: [aist-about, aist-seminars-2026]
+          A community that helps "academics, students and professionals in Japan learn about and work in AI
+          safety". It holds a monthly seminar in English, and runs training, meetups and conferences.
+        sources: [aist-home, aist-seminars-2026]
       links:
         - label: Seminars
           url: https://aisafety.tokyo/benkyoukai
@@ -938,11 +938,11 @@ sources:
     note: Overview slides.
   # Polls and research
   - id: childfund-survey-2026
-    title: 生成AI（人工知能）と子どもの人権侵害についての国民意識調査
-    publisher: ChildFund Japan
-    url: https://www.childfund.or.jp/blog/wp-content/uploads/2026/03/Survey-results.pdf
-    published: 2026-03
-    accessed: 2026-12-06
+    title: 【調査結果】「性的ディープフェイク」、半数以上が認知。被害認知も増加。
+    publisher: ChildFund Japan (press release carried by ReseMom)
+    url: https://resemom.jp/release/prtimes/20260331/176651.html
+    published: 2026-03-31
+    accessed: 2026-12-24
     origin: inside
     type: poll
     language: ja
@@ -1213,16 +1213,6 @@ sources:
     type: industry
     language: en
     note: Law firm briefing.
-  - id: ag-imda-2026
-    title: IMDA introduces new AI testing and cybersecurity initiatives
-    publisher: Allen & Gledhill
-    url: https://www.allenandgledhill.com/sg/publication/articles/34742/imda-introduces-new-ai-testing-and-cybersecurity-initiatives
-    published: 2026-10-28
-    accessed: 2026-11-19
-    origin: outside
-    type: industry
-    language: en
-    note: Law firm briefing on Singapore.
   - id: pib-new-delhi-2026
     title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
     publisher: Press Information Bureau, Government of India
@@ -1236,8 +1226,8 @@ sources:
   - id: cao-plan-2025
     title: Artificial Intelligence Basic Plan (provisional translation)
     publisher: Cabinet Office, Government of Japan
-    url: https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_eng_20260116.pdf
-    published: 2026-01-16
+    url: https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_eng_20260312.pdf
+    published: 2026-03-12
     accessed: 2026-12-24
     origin: inside
     type: government
@@ -1282,10 +1272,10 @@ sources:
     type: industry
     language: en
     note: Law firm briefing.
-  - id: aist-about
-    title: About
+  - id: aist-home
+    title: AI Safety Tokyo
     publisher: AI Safety Tokyo
-    url: https://aisafety.tokyo/about
+    url: https://aisafety.tokyo/
     accessed: 2026-12-24
     origin: inside
     type: civil_society
@@ -1299,3 +1289,13 @@ sources:
     type: civil_society
     language: en
     note: The group's list of seminars, the latest on 16 December 2026.
+  - id: aivf-tap-2026
+    title: AI Tester Accreditation Programme
+    publisher: AI Verify Foundation
+    url: https://aiverifyfoundation.sg/ai-assurance/tester-accreditation/
+    published: 2026-11-25
+    accessed: 2026-12-24
+    origin: outside
+    type: civil_society
+    language: en
+    note: The programme's own page. The date is when it was last changed.
