@@ -187,8 +187,8 @@ culture:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      No local reviewer yet. All sources are in English; debate in Hausa, Yoruba, Igbo and other languages
-      is not covered. Coverage of AI in national politics was left out, as it needs a second reviewer.
+      No local reviewer yet. All sources are in English; debate in Hausa, Yoruba, Igbo and other languages is
+      not covered. Coverage of AI in national politics is not included.
   summary:
     - text: >-
         Government voices present AI as a matter of national participation and sovereignty. The minister for
@@ -465,7 +465,7 @@ principles:
         - text: >-
             The strategy plans a dedicated AI Ethics Expert Group.
           sources: [oecd-nais, dpa-report-2026]
-      regulators: [Federal Ministry of Communications, Innovation and Digital Economy, NITDA]
+      regulators: ["Federal Ministry of Communications, Innovation and Digital Economy", NITDA]
 
     - key: inclusion
       name: Inclusivity and Shared Prosperity
@@ -505,7 +505,7 @@ principles:
             The government plans a National AI Centre of Excellence at the University of Jos for research
             and skills.
           sources: [itedge-jos-2026]
-      regulators: [Federal Ministry of Communications, Innovation and Digital Economy]
+      regulators: ["Federal Ministry of Communications, Innovation and Digital Economy"]
 
     - key: sustainability
       name: Sustainability
@@ -524,7 +524,7 @@ principles:
         - text: >-
             One of the strategy's five pillars is the adoption of AI across key sectors of the economy.
           sources: [oecd-nais]
-      regulators: [Federal Ministry of Communications, Innovation and Digital Economy]
+      regulators: ["Federal Ministry of Communications, Innovation and Digital Economy"]
 
     - key: collaboration
       name: Collaboration
@@ -564,7 +564,7 @@ principles:
             Nigeria signed the Bletchley Declaration in 2023 and the Paris statement on inclusive and
             sustainable AI in 2025.
           sources: [gov-bletchley-2023, elysee-paris-2025]
-      regulators: [Federal Ministry of Communications, Innovation and Digital Economy]
+      regulators: ["Federal Ministry of Communications, Innovation and Digital Economy"]
 
     - key: accountability
       name: Transparency and Accountability

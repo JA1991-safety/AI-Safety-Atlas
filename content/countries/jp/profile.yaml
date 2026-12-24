@@ -136,10 +136,10 @@ regulation:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The AI Act and the December 2025 guidelines are described from law firm briefings. The 2026
-      revision of the AI Basic Plan is described from a provisional English translation dated 14 July
-      2026 and news reports; we could not confirm the date of Cabinet approval. How the personal
-      information law, copyright law and sector rules apply to AI is not covered in this draft.
+      The AI Act and the December 2025 guidelines are described from law firm briefings. The 2026 revision of
+      the AI Basic Plan is described from a provisional English translation dated 14 July 2026 and news reports;
+      we could not confirm the date of Cabinet approval. How the personal information law, copyright law and
+      sector rules apply to AI is not covered here.
   items:
     - kind: law
       title: Act on Promotion of Research and Development and Utilization of Artificial Intelligence-Related Technologies (AI Act)
@@ -455,9 +455,9 @@ principles:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The principles are quoted from the government's provisional English translation of the outline
-      of the guidelines. How the personal information law, competition law and anti-discrimination law
-      apply to AI is not covered in this draft.
+      The principles are quoted from the government's provisional English translation of the outline of the
+      guidelines. How the personal information law, competition law and anti-discrimination law apply to AI is
+      not covered here.
   framework:
     name: the ten common guiding principles of the AI Guidelines for Business
     nav: Ten principles
@@ -535,7 +535,7 @@ principles:
       footing_note:
         text: >-
           We found no rule in our sources that sets fairness duties specific to AI. How general
-          anti-discrimination law applies is not covered in this draft.
+          anti-discrimination law applies is not covered here.
         sources: [mic-meti-guidelines-2026]
       how_it_works:
         - text: >-

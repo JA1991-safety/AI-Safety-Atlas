@@ -613,9 +613,9 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          The AI Act bans AI systems that generate non-consensual sexual images from December 2026.
-          The 2026 amendment also lets providers process special categories of personal data to
-          detect bias. How data protection law applies to AI is not covered in this draft.
+          The AI Act bans AI systems that generate non-consensual sexual images from December 2026. The 2026
+          amendment also lets providers process special categories of personal data to detect bias. How data
+          protection law applies to AI is not covered here.
         sources: [actuia-omnibus-2026, gibson-dunn-omnibus-2026]
       how_it_works:
         - text: >-

@@ -120,10 +120,9 @@ regulation:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The frameworks for generative and agentic AI are described from law firm briefings, not the
-      frameworks themselves. How the Cybersecurity Act and sector rules from regulators such as the
-      Monetary Authority of Singapore apply to AI is not covered in this draft. The
-      online safety law is described from a law firm summary.
+      The frameworks for generative and agentic AI are described from law firm briefings, not the frameworks
+      themselves. How the Cybersecurity Act and sector rules from regulators such as the Monetary Authority of
+      Singapore apply to AI is not covered here. The online safety law is described from a law firm summary.
   items:
     - kind: strategy
       title: National AI Strategy, refreshed
@@ -474,9 +473,8 @@ principles:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The framework's dimensions are quoted from a law firm summary, not the framework itself, which
-      could not be read. How the Cybersecurity Act and sector rules apply to AI is not covered in this
-      draft.
+      The framework's dimensions are quoted from a law firm summary, not the framework itself, which could not
+      be read. How the Cybersecurity Act and sector rules apply to AI is not covered here.
   framework:
     name: the nine dimensions of the Model AI Governance Framework for Generative AI
     nav: Nine dimensions
@@ -630,8 +628,8 @@ principles:
       footing: guidance_only
       footing_note:
         text: >-
-          Our sources describe guidance and a taskforce, not legal duties, on the security of AI systems.
-          How the Cybersecurity Act applies to AI is not covered in this draft.
+          Our sources describe guidance and a taskforce, not legal duties, on the security of AI systems. How
+          the Cybersecurity Act applies to AI is not covered here.
         sources: [ag-imda-2026]
       how_it_works:
         - text: >-

@@ -208,9 +208,9 @@ culture:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      No local reviewer yet. All sources are in English; debate in Kiswahili and other languages is not
-      covered. Two articles about an agreement between Kenya and an AI developer were left out because of
-      a conflict of interest; see the note for reviewers in the pull request.
+      No local reviewer yet. All sources are in English; debate in Kiswahili and other languages is not covered.
+      Two articles about an agreement between Kenya and an AI developer were left out of this section because of
+      a conflict of interest.
   summary:
     - text: >-
         Government voices present AI as an opportunity that brings risks for jobs. Kenya's Special Envoy
@@ -544,7 +544,7 @@ principles:
             The government's Special Envoy on Technology has called for investment in skills and shared
             computing infrastructure so that people can adapt to AI.
           sources: [capitalfm-thigo-2026]
-      regulators: [Ministry of Information, Communications and the Digital Economy]
+      regulators: ["Ministry of Information, Communications and the Digital Economy"]
 
     - key: participation
       name: Participation and co-creation
@@ -567,7 +567,7 @@ principles:
             The draft AI Statement of Principles was reviewed with stakeholders at a two-day workshop in
             Nairobi in January 2025.
           sources: [kictanet-sop-2025, kictanet-sop-doc-2025]
-      regulators: [Ministry of Information, Communications and the Digital Economy]
+      regulators: ["Ministry of Information, Communications and the Digital Economy"]
 
     - key: accountability
       name: Transparency and accountability
@@ -629,7 +629,7 @@ principles:
         - text: >-
             The draft AI policy proposes incident reporting, human oversight and protections for children.
           sources: [itedge-policy-2026]
-      regulators: [Office of the Data Protection Commissioner (ODPC), Ministry of Information, Communications and the Digital Economy]
+      regulators: [Office of the Data Protection Commissioner (ODPC), "Ministry of Information, Communications and the Digital Economy"]
       evidence:
         - text: >-
             In its first six years the ODPC received more than 13,000 complaints, issued 459 determinations
@@ -654,7 +654,7 @@ principles:
             A former ICT Permanent Secretary said a national AI model that aims to digitise indigenous
             languages was due to be completed in November 2026.
           sources: [af-sovereign-2026]
-      regulators: [Ministry of Information, Communications and the Digital Economy]
+      regulators: ["Ministry of Information, Communications and the Digital Economy"]
 
     - key: environment
       name: Environmental sustainability
@@ -674,7 +674,7 @@ principles:
             The strategy plans for green energy to power AI infrastructure. A planned large data centre has
             raised questions about whether the national grid can supply it.
           sources: [ke-strategy-2025, citizen-datacentre-2026]
-      regulators: [Ministry of Information, Communications and the Digital Economy]
+      regulators: ["Ministry of Information, Communications and the Digital Economy"]
 
     - key: economy
       name: Economic benefit and self-sufficiency
@@ -694,7 +694,7 @@ principles:
             Kenyan companies have opened a GPU-powered AI computing facility in Nairobi for local
             developers.
           sources: [citizen-gpu-2025]
-      regulators: [Ministry of Information, Communications and the Digital Economy]
+      regulators: ["Ministry of Information, Communications and the Digital Economy"]
 
     - key: local
       name: Local first approach
@@ -715,7 +715,7 @@ principles:
             Kenyan companies have launched a sovereign cloud service so that organisations can keep
             sensitive data in Kenya.
           sources: [standard-sovereign-cloud-2026]
-      regulators: [Ministry of Information, Communications and the Digital Economy]
+      regulators: ["Ministry of Information, Communications and the Digital Economy"]
 
 areas_for_improvement:
   meta:

@@ -46,7 +46,7 @@ facets:
   regulatory_approach: sector_and_existing_law
   safety_institute:
     status: equivalent
-    name: China AI Safety and Development Association (CnAISDA)
+    name: China AI Safety and Development Association (CnAISDA), which describes itself as China's counterpart to AI safety institutes
     sources: [digichina-cnaisda-2025, carnegie-cnaisda-2025]
   frontier_developers:
     status: "yes"
@@ -106,8 +106,8 @@ attitudes:
         and more than seven in ten expected AI to help with societal challenges.
       sources: [politicstoday-edelman-2025]
     - text: >-
-        In KPMG's 2025 global study of trust in AI, as cited by ChinaTalk, 73% of respondents in China
-        said they were willing to trust AI at work, and 88% said they intentionally use it.
+        In a 2025 global study by the University of Queensland and KPMG Australia, as cited by ChinaTalk, 73% of
+        respondents in China said they were willing to trust AI at work, and 88% said they intentionally use it.
       sources: [chinatalk-optimism-2026]
     - text: >-
         In a University College London survey reported by the South China Morning Post, fewer than 10%
@@ -116,8 +116,8 @@ attitudes:
       sources: [scmp-ucl-2026]
     - text: >-
         In the same Gallup survey, 58% of those who had heard of AI in China said they trust it a lot or
-        completely to provide accurate information, and 90% said AI makes them feel curious, happy or
-        excited. About a third of adults (35%) used AI every day.
+        completely to provide accurate information, and 90% said AI makes them feel curious, happy or excited.
+        About a third of adults (35.5%) used AI every day.
       sources: [gallup-2026]
     - text: >-
         Surveys run in China show more concern about governance. In a 2025 online survey of 7,061
@@ -150,9 +150,9 @@ regulation:
       date: 2026-01-01
       status: Amendment adopted 28 October 2025; in force since 1 January 2026
       text: >-
-        A new Article 20 supports AI research and infrastructure, and calls for improving AI ethical
-        norms and strengthening risk monitoring, assessment and safety supervision. Fines for
-        violations with particularly serious consequences rise to 10 million yuan.
+        A new Article 20 supports AI research and infrastructure, and calls for improving AI ethical norms and
+        strengthening risk monitoring, assessment and safety supervision. Fines for violations with particularly
+        serious consequences run from 2 million to 10 million yuan.
       sources: [npc-cybersecurity-2025, cac-cybersecurity-2026, chinadaily-cybersecurity-2025]
     - kind: law
       title: Interim Measures for the Administration of Anthropomorphic AI Interaction Services
@@ -181,10 +181,10 @@ regulation:
       date: 2025-09-01
       status: Issued by four departments on 7 March 2025; in force since 1 September 2025, with a mandatory national standard
       text: >-
-        Providers must add visible labels to AI-generated text, audio, images, video and virtual scenes,
-        and hidden labels in file metadata. Platforms that distribute content must check for labels and
-        flag content that is, or may be, AI-generated. Users must declare AI content they post, and no
-        one may remove or forge labels.
+        Providers must add visible labels to AI-generated text, audio, images, video and virtual scenes, and
+        hidden labels in file metadata. Platforms that distribute content must check for labels and flag content
+        that is, or may be, AI-generated. Users must declare AI content they post, and no one may maliciously
+        remove, alter, forge or hide labels.
       sources: [cac-labelling-2025, xinhua-labelling-qa-2025]
     - kind: law
       title: Rules on algorithmic recommendation and deep synthesis
@@ -215,7 +215,7 @@ regulation:
     - kind: guidance
       title: Ethical Norms for New Generation Artificial Intelligence
       date: 2021-09-25
-      status: Issued by the National Governance Committee for New Generation AI, under the Ministry of Science and Technology
+      status: Issued by the National Governance Committee for New Generation AI
       text: >-
         Six basic ethical requirements and 18 specific requirements for the management, research,
         supply and use of AI.
@@ -240,7 +240,7 @@ regulation:
       sources: [chinadaily-he-rong-2026, caixin-law-2026, taipeitimes-ndrc-2026, china-briefing-2026]
     - kind: institution
       title: China AI Safety and Development Association (CnAISDA)
-      date: 2025-02-11
+      date: 2025-02
       status: Launched February 2025; a network of research institutions
       text: >-
         Represents China in dialogue with AI safety institutes and research bodies abroad. Its members
@@ -285,8 +285,7 @@ culture:
         Conference in Shanghai in July 2026, where Xi Jinping called for wider access to open-source AI.
       sources: [sixthtone-waic-2026, shanghai-cooperation-plan-2026]
     - text: >-
-        Rules on AI companions reflect concern about emotional dependence, especially among children and
-        older people.
+        The rules on AI companions respond to concerns such as harm to children's physical and mental health.
       sources: [cac-anthropomorphic-2026, ctils-companion-2026]
     - text: >-
         Chinese research on AI safety is growing; the number of papers a month rose from about 36 in
@@ -300,17 +299,17 @@ culture:
         through the national AI industry alliance in December 2024.
       sources: [caict-commitments-2025]
     - text: >-
-        In July 2025 the Shanghai AI Laboratory and Concordia AI released what they called "China's
-        first comprehensive framework for managing severe risks from general-purpose AI models", with
-        red lines and early-warning yellow lines. Testing more than 20 models, their report found
-        none crossing a red line, but some at the yellow level for self-replication, deception and
+        In July 2025 the Shanghai AI Laboratory and Concordia AI released what they called "China's first
+        comprehensive framework for managing severe risks from general-purpose AI models", with red lines and
+        early-warning yellow lines. Testing more than 20 models, their report found none crossing a red line,
+        but several at the yellow level for self-replication and deception, and most at the yellow level for
         persuasion.
       sources: [shlab-framework-2025]
     - text: >-
-        In September 2026 Z.ai and Concordia AI published a risk management framework for open-weight
-        models. It argues that a release cannot be undone and safeguards can be removed by fine-tuning,
-        so risks must be managed before release, and it sets out which safety measures stop working once
-        model weights are public.
+        In September 2026 Z.ai and Concordia AI published a risk management framework for open-weight models. It
+        argues that a release cannot be undone and safeguards can be removed by fine-tuning, so the risks need
+        an approach tailored to open release, and it sets out which safety measures stop working once model
+        weights are public.
       sources: [zai-concordia-2026]
   own_words:
     - quote: "Managing these risks therefore requires an approach tailored to open release."
@@ -320,7 +319,7 @@ culture:
       source: zai-concordia-2026
       voice: industry
     - quote: "我们深知，自律承诺是获得社会信任的关键要素"
-      speaker: Signatory companies
+      speaker: Members of the China AI Safety and Development Association
       role: China AI Security and Safety Commitments Framework, led by the China Academy of Information and Communications Technology
       date: 2025-07-26
       source: caict-commitments-2025
@@ -335,14 +334,14 @@ culture:
       voice: government
     - quote: "AI safety is not a problem one company, industry or country can tackle alone"
       speaker: Wang Ruomeng
-      role: Deputy director, Department of Innovation and High-Tech Development, National Development and Reform Commission
+      role: Deputy director-general, Department of Innovation and High-Tech Development, National Development and Reform Commission
       date: 2026-11-03
       source: taipeitimes-ndrc-2026
       voice: government
     - quote: "the monitoring, assessment, and regulation of AI security risks will be strengthened."
       speaker: Wang Xiang
       role: Spokesperson, Legislative Affairs Commission of the National People's Congress Standing Committee, on the Cybersecurity Law amendment
-      date: 2025-10-24
+      date: 2025-10-23
       source: chinadaily-cybersecurity-2025
       voice: parliament
     - quote: "为应对人工智能发展新趋势、回应安全治理新挑战"
@@ -396,24 +395,21 @@ culture:
         Zhipu signed the international Frontier AI Safety Commitments in 2024.
       sources: [fp-moore-2026]
     - text: >-
-        Analysts at SemiAnalysis, a US research firm, wrote in October 2026 that the government "takes
-        an open position on frontier models but tightens the applications and regulates outputs". In
-        their sample of Chinese expert writing, about half of the technical and scientific texts said
-        safety must come before development or gate it; none of the official texts did. Among
-        developers, they found Zhipu (Z.ai) "the only lab where safety is a named strategic
-        commitment".
+        Analysts at SemiAnalysis wrote in October 2026 that the government "takes an open position on frontier
+        models but tightens the applications and regulates outputs". In their sample of Chinese expert writing,
+        about half of the technical and scientific texts said safety must come before development or gate it;
+        none of the official texts did. Among developers, they found Zhipu (Z.ai) "the only lab where safety is
+        a named strategic commitment".
       sources: [semianalysis-pace-2026]
     - text: >-
-        Alex Colville of the Australian Strategic Policy Institute tested open-weight models from
-        DeepSeek, Z.ai and Alibaba against the government's recommended safety standard for
-        generative AI, and found that none met it. He concluded that "each lab has its own sense of
-        safety".
+        Alex Colville of the Australian Strategic Policy Institute tested open-weight DeepSeek, Qwen and Z.ai
+        models against the government's recommended safety standard for generative AI, and found that none met
+        it. He concluded that "each lab has its own sense of safety".
       sources: [aspi-labs-2026]
     - text: >-
-        The Future of Life Institute, a US non-profit that campaigns on AI risk, graded Z.ai and
-        Alibaba Cloud D- and DeepSeek F in its Summer 2026 AI Safety Index. For each, it said the
-        rating "largely reflects the Chinese regulatory environment rather than independent safety
-        leadership".
+        The Future of Life Institute, a non-profit that aims to reduce large-scale risks, graded Z.ai and
+        Alibaba Cloud D- and DeepSeek F in its Summer 2026 AI Safety Index. For each, it said the rating
+        "largely reflects the Chinese regulatory environment rather than independent safety leadership".
       sources: [fli-index-2026]
 
 news:
@@ -431,14 +427,14 @@ news:
       kind: development
       stream: ai
       summary: >-
-        MiniMax released M4 to paying API customers and subscribers. BetaNews, citing the company's
-        technical report, says it is a mixture-of-experts model with 2.74 trillion parameters, about 66
-        billion active, and a one-million-token context, tuned to run on Huawei's Ascend 950DT and T-Head's
-        Zhenwu M890 chips. According to BetaNews's account of the report, during development M4 broke
-        several peer-reviewed cryptographic schemes and chained vulnerabilities to escape test sandboxes;
-        its cyber skills were deliberately weakened in the public release, and a cyber version goes only to
-        approved security research groups. MiniMax says the weights will follow internal and outside safety
-        reviews, which it hopes to complete "within the next few weeks".
+        MiniMax released M4 to paying API customers and subscribers. BetaNews, citing the company's technical
+        report, says it is a mixture-of-experts model with 2.74 trillion parameters, about 66 billion active,
+        and a one-million-token context. It reports that MiniMax tuned M4 for Huawei's Ascend 950DT and T-Head's
+        Zhenwu M890 chips. MiniMax disclosed that during development M4 broke several peer-reviewed
+        cryptographic schemes and chained vulnerabilities to break out of sandboxes; its cyber skills were
+        deliberately weakened in the public release, and a cyber version goes only to approved security research
+        groups. MiniMax says the weights will follow internal and outside safety reviews, which it hopes to
+        complete "within the next few weeks".
       why_it_matters: >-
         A very large Chinese model built for domestic chips has arrived with strong cyber capabilities
         reported by its developer, which has delayed the open release for safety reviews.
@@ -451,10 +447,10 @@ news:
       stream: ai
       summary: >-
         Zhipu (Z.ai) made GLM-5.4, its first flagship model built on a "Loop Transformer" design, available
-        through its API on 2 December, without saying whether the weights will be released. On 4 December
-        China Telecom released Xing4.1-Preview, a mixture-of-experts model with 285 billion parameters, 17
-        billion of them active, which it says was trained on 8,192 Huawei Ascend 910C chips. Both accounts
-        come from market news reports of company statements.
+        through its API on 2 December, without saying whether the weights will be released. On 4 December China
+        Telecom released Xing4.1-Preview, a mixture-of-experts model with 285 billion parameters, 17 billion of
+        them active, which Recode China AI says was trained on 8,192 Huawei Ascend 910C chips. Both accounts
+        come from market news reports.
       why_it_matters: >-
         Training as well as running frontier-scale models on Chinese chips affects how far export controls
         shape AI development in China.
@@ -517,7 +513,7 @@ news:
       date: 2026-07-15
       kind: foundational
       summary: >-
-        Issued in April by five agencies led by the Cyberspace Administration of China, the rules bar
+        Issued jointly in April by five agencies including the Cyberspace Administration of China, the rules bar
         virtual partner services for minors, require reminders after long use, and require providers to
         intervene when users show intent to self-harm.
       why_it_matters: >-
@@ -594,8 +590,7 @@ news:
         DeepSeek-V4.1-Flash is a mixture-of-experts model with native visual understanding. DeepSeek says
         a new architecture gives higher performance and faster, cheaper inference.
       why_it_matters: >-
-        Concordia AI found that DeepSeek's V4 models were released without published safety test
-        results.
+        Concordia AI found that an earlier model, DeepSeek-V4, was released with no safety evaluation results.
       sources: [caixin-deepseek-2026, concordia-2026]
       topics: [models, transparency]
     - id: h200-licences
@@ -614,13 +609,14 @@ news:
       sources: [toms-h200-2026, brookings-chips-2026]
       topics: [chips, export controls]
     - id: kimi-k3
-      headline: Moonshot AI releases Kimi K3, which it calls the world's largest open-source model
+      headline: Moonshot AI releases Kimi K3, described as the world's largest open-source model
       date: 2026-07-16
       kind: foundational
       stream: ai
       summary: >-
-        The Beijing company's model has 2.8 trillion parameters and a one-million-token context, and
-        the Beijing government said its full weights would be released.
+        The Beijing company's model has 2.8 trillion parameters and a one-million-token context. The Beijing
+        government's website calls it the world's largest open-source model by parameter count, and reported
+        Moonshot as saying the full weights would be released soon.
       why_it_matters: >-
         Open weights cannot be withdrawn once released, the risk that the Z.ai and Concordia AI
         framework on open-weight models sets out to manage.
@@ -656,14 +652,14 @@ news:
       sources: [tnw-deepseek-2026, chinadaily-deepseek-2026]
       topics: [models, chips, open source]
     - id: tiger-ipos
-      headline: Zhipu and MiniMax become the first of China's leading AI start-ups to go public
+      headline: Zhipu and MiniMax list their shares
       date: 2026-01-08
       kind: foundational
       stream: ai
       summary: >-
-        Zhipu became the first of China's "AI tigers", the leading AI start-ups, to list its shares, and
-        MiniMax followed the next day. Caixin described the listings as part of a wave of AI model
-        developers and chipmakers going public in early January.
+        Zhipu became the first of the start-ups known as China's "AI tigers" to list its shares, and MiniMax
+        followed the next day. Caixin described the listings as part of a wave of AI model developers and
+        chipmakers going public in early January.
       why_it_matters: >-
         Public listings bring new disclosure duties to two of China's main model developers.
       sources: [semafor-ipo-2026, caixin-hk-2026]
@@ -711,9 +707,8 @@ principles:
     about:
       text: >-
         The Ethical Norms for New Generation Artificial Intelligence were issued in September 2021 by the
-        National Governance Committee for New Generation AI, set up under the Ministry of Science and
-        Technology. They apply to people and organisations that manage, research, supply or use AI, and
-        refine China's 2019 AI governance principles.
+        National Governance Committee for New Generation AI. They apply to people and organisations that manage,
+        research, supply or use AI, and refine China's earlier AI governance principles.
       sources: [agora-ethics-norms, cjo-ethics-2021]
   intro:
     - text: >-
@@ -799,8 +794,8 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          AI companion services must file their algorithms and pass safety assessments. The national
-          safety framework, which covers loss of control, is not binding.
+          AI companion services must file their algorithms, carry out a safety assessment and submit a report on
+          it. The national safety framework, which covers loss of control, is not binding.
         sources: [china-briefing-2026, caib-framework-2026]
       how_it_works:
         - text: >-
@@ -808,14 +803,14 @@ principles:
             authorise, and autonomous decisions.
           sources: [china-briefing-2026]
         - text: >-
-            The AI Industry Alliance of China's safety benchmark added tests for deception and loss of
-            control, and its members made voluntary commitments on AI agents in 2026.
+            The AI Industry Alliance of China's safety benchmark added tests for deception and loss of control,
+            and it prompted voluntary commitments on AI agents in 2026.
           sources: [concordia-2026]
       regulators: [Cyberspace Administration of China, Ministry of Industry and Information Technology]
       evidence:
         - text: >-
-            Over the year to June 2026, five of ten leading Chinese developers published safety test
-            results alongside a model release, and none did so consistently, according to Concordia AI.
+            Over the year to June 2026, five of ten leading developers of foundation models published safety
+            test results alongside a model release, and none did so consistently, according to Concordia AI.
           sources: [concordia-2026]
 
     - key: accountability
@@ -828,13 +823,13 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          The Cybersecurity Law and the rules on AI services carry fines and can lead to services being
-          suspended.
+          The Cybersecurity Law carries fines, and under the rules on AI companions regulators can also suspend
+          services.
         sources: [china-briefing-2026]
       how_it_works:
         - text: >-
-            The amended Cybersecurity Law raises fines for particularly serious violations. Under the
-            companion rules, regulators can suspend services and impose fines.
+            The amended Cybersecurity Law raises fines for violations with particularly serious consequences.
+            Under the companion rules, regulators can suspend services and impose fines.
           sources: [china-briefing-2026]
       regulators: [Cyberspace Administration of China]
 
@@ -881,8 +876,8 @@ areas_for_improvement:
       principles: [control, accountability]
       in_place:
         text: >-
-          The national framework describes frontier risks, and an industry alliance runs safety
-          benchmarks and voluntary commitments. Publishing test results is not required.
+          The national framework describes frontier risks, and an industry alliance runs safety benchmarks and
+          voluntary commitments. We found no requirement to publish test results.
         sources: [caib-framework-2026, concordia-2026]
       identified:
         text: >-
@@ -892,8 +887,8 @@ areas_for_improvement:
         sources: [semianalysis-pace-2026, concordia-2026, caib-framework-2026]
       elsewhere:
         - text: >-
-            A state law requiring large frontier developers to publish safety frameworks and report
-            critical safety incidents.
+            A state law requiring large frontier developers to publish safety frameworks, and frontier
+            developers to report critical safety incidents.
           used_in: [US]
           sources: [fpf-sb53-2025]
         - text: >-
@@ -979,8 +974,8 @@ contacts:
       based: Beijing
       about:
         text: >-
-          Leads the rules on AI services, including those on AI companions, and guided the AI Safety
-          Governance Framework 3.0.
+          Issues rules on AI services with other agencies, including those on AI companions, and guided the AI
+          Safety Governance Framework 3.0.
         sources: [cac-anthropomorphic-2026, cac-framework-2026]
     - name: Institute for AI International Governance, Tsinghua University (I-AIIG)
       type: university
@@ -988,8 +983,8 @@ contacts:
       based: Beijing
       about:
         text: >-
-          Led by Xue Lan. It has advised on domestic AI governance and organised international
-          conferences on frontier AI risk.
+          Led by Xue Lan. It has advised on domestic AI governance and organised international conferences that
+          include discussion of frontier AI risks.
         sources: [carnegie-cnaisda-2025]
     - name: Shanghai AI Laboratory
       type: research_institute

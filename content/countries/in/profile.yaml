@@ -472,9 +472,9 @@ principles:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The sutras are quoted from a copy of the guidelines hosted by a law firm's website; we could not
-      confirm the address of the ministry's own copy. How general anti-discrimination and consumer law
-      apply to AI is not covered in this draft.
+      The sutras are quoted from a copy of the guidelines hosted by a law firm's website; we could not confirm
+      the address of the ministry's own copy. How general anti-discrimination and consumer law apply to AI is
+      not covered here.
   framework:
     name: the seven sutras of the India AI Governance Guidelines
     nav: Seven sutras

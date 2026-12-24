@@ -525,9 +525,9 @@ principles:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      Quotations from the principles are our translation of the Korean text published by the
-      government; the official English version was not read. How general anti-discrimination law
-      applies to AI is not covered in this draft.
+      Quotations from the principles are our translation of the Korean text published by the government; the
+      official English version was not read. How general anti-discrimination law applies to AI is not covered
+      here.
   framework:
     name: the seven national AI ethics principles
     nav: Seven principles
