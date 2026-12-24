@@ -16,6 +16,6 @@ Found a mistake? [Open an issue](https://github.com/JA1991-safety/AI-Safety-Atla
 
 The pages are plain HTML. Edit the file, merge the change into `main`, and GitHub Pages updates the live copy within a few minutes.
 
-- **Common Ground is the exception.** `common-ground/` is a built copy, replaced each time the atlas is rebuilt. Its source and country profiles are in the open pull requests from [#1](https://github.com/JA1991-safety/AI-Safety-Atlas/pull/1) to [#15](https://github.com/JA1991-safety/AI-Safety-Atlas/pull/15).
+- **Common Ground is the exception.** `common-ground/` is a built copy, replaced each time the atlas is rebuilt. Its source and country profiles are in open pull requests: the drafts from [#1](https://github.com/JA1991-safety/AI-Safety-Atlas/pull/1) to [#15](https://github.com/JA1991-safety/AI-Safety-Atlas/pull/15), and the corrected version in [#21](https://github.com/JA1991-safety/AI-Safety-Atlas/pull/21).
 - **`previews/`** holds the picture shown when each link is shared. The products page and jamesarmitage.uk use the same pictures, so keep the file names.
 - **`index.html`** at the top level only sends visitors on to `products.html`.
