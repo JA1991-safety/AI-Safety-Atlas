@@ -760,7 +760,7 @@ areas_for_improvement:
             An AI safety and standards centre of excellence, launched in October 2026, with a proposed AI
             research and testing laboratory.
           used_in: [Eswatini]
-          sources: [standard-eswatini-2026]
+          sources: [capitalfm-eswatini-2026]
 
 contacts:
   meta:
@@ -1155,16 +1155,16 @@ sources:
     type: government
     language: en
     note: Page last updated 19 October 2026.
-  - id: standard-eswatini-2026
-    title: Africa seeks control of AI safety as Eswatini launches standards centre
-    publisher: The Standard (Kenya)
-    url: https://www.standardmedia.co.ke/sci-tech/article/2001561221/africa-seeks-control-of-ai-safety-as-eswatini-launches-standards-centre
-    published: 2026-10-30
+  - id: capitalfm-eswatini-2026
+    title: Eswatini, AICE Africa to establish AI safety centre to boost African standards capacity
+    publisher: Capital FM (Kenya)
+    url: https://capitalfm.africa/eswatini-aice-africa-to-establish-ai-safety-centre-to-boost-african-standards-capacity/
+    published: 2026-10-29
     accessed: 2026-12-24
     origin: outside
     type: journalism
     language: en
-    note: By Juliet Omelo.
+    note: By Phidel Kizito. Says the centre was launched in Mbabane on 27 October; the testing laboratory is proposed.
   - id: pib-new-delhi-2026
     title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
     publisher: Press Information Bureau, Government of India

@@ -20,11 +20,10 @@ reviewers: []
 summary:
   overview:
     - text: >-
-        Kenya has no AI-specific law. A Senate bill proposing an AI regulator and penalties has stalled:
-        in October 2026 the Senate's ICT committee advised against proceeding with it, as reported by
-        Techweez. A draft national policy on
+        Kenya has no AI-specific law. A Senate bill proposing an AI regulator and penalties has stalled: in
+        October 2026 the Senate's ICT committee recommended not proceeding with it. A draft national policy on
         AI and emerging technologies went out for public comment in July 2026.
-      sources: [techweez-bill-2026, itedge-policy-2026]
+      sources: [techweez-bill-2026, techafrica-status-2026, itedge-policy-2026]
     - text: >-
         Data protection law applies to AI that uses personal data. In July 2026 the data protection
         regulator published draft guidance on AI, including impact assessments for higher-risk uses such
@@ -127,23 +126,24 @@ regulation:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      We read the national AI strategy in full, and the ODPC's guidance note to section 11; its sections
-      on generative AI and enforcement and its annexes were read in summary only. The AI bill's dates are
-      from the Senate's bill digest. The committee's October decision is reported by one source, and we
-      did not find the committee's report. We did not read the draft AI policy itself.
+      We read the national AI strategy in full, and the ODPC's guidance note to section 11; its sections on
+      generative AI and enforcement and its annexes were read in summary only. The AI bill's dates are from the
+      Senate's bill digest. The committee's recommendation is described from two news reports, one of which
+      quotes the committee's report; we did not read the report itself. We did not read the draft AI policy
+      itself.
   items:
     - kind: bill
       title: Artificial Intelligence Bill, 2026 (Senate)
       date: 2026-02-19
-      status: Sponsored by Senator Karen Nyamu; published on 19 February 2026 and read a first time on 2 April 2026. Stalled since the Senate's ICT committee advised against proceeding in October 2026, as reported by Techweez
+      status: Sponsored by Senator Karen Nyamu; published on 19 February 2026 and read a first time on 2 April 2026. Stalled since the Senate's ICT committee recommended not proceeding, in a report tabled on 7 October 2026
       text: >-
-        Would have created an Office of the AI Commissioner to register and audit AI systems, handle
-        complaints and enforce the law, alongside an AI Authority for standards and sandboxes and an
-        advisory committee. AI systems would be sorted into four risk levels, from unacceptable (banned)
-        to minimal. Providers of high-risk systems would carry out risk and human rights impact
-        assessments, and the Commissioner would keep a public register of them. Penalties would include
-        fines of up to Ksh 5 million and prison terms of up to two years.
-      sources: [ke-bill-digest-2026, citizen-bill-2026, bowmans-bill-2026, techweez-bill-2026]
+        Would create an Office of the AI Commissioner to audit AI systems, set standards, run regulatory
+        sandboxes, handle complaints and enforce the law, with an advisory committee alongside it. AI systems
+        would be sorted into four risk levels, from unacceptable (banned) to minimal. Providers of high-risk
+        systems would carry out risk and human rights impact assessments, and the Commissioner would keep a
+        public register of high-risk systems. Penalties would include fines of up to Ksh 5 million and prison
+        terms of up to two years.
+      sources: [ke-bill-digest-2026, citizen-bill-2026, bowmans-bill-2026, techweez-bill-2026, techafrica-status-2026]
     - kind: law
       title: Data Protection Act, 2019
       date: "2019"
@@ -158,24 +158,24 @@ regulation:
       date: 2026-07
       status: Published in July 2026 and reported as a draft; no start date given
       text: >-
-        Says organisations deploying AI must disclose its use in their privacy notices, and should carry
-        out data protection impact assessments before deploying high-risk AI. An annex lists eight uses
-        that need an assessment, including credit scoring, health diagnostics, recruitment screening and
-        content recommendation. High-risk systems also need meaningful human review of automated
-        decisions and regular algorithmic audit. Personal data scraped from public sources may not be
-        used to train AI without a lawful basis, and may not be sent to AI processors abroad without a
-        lawful transfer basis. The note describes itself as "a minimum standard".
+        Says organisations deploying AI must disclose its use in their privacy notices, and should carry out
+        data protection impact assessments before deploying high-risk AI. An annex goes through twelve uses of
+        AI and marks eight as needing an assessment, including credit scoring, health diagnostics, recruitment
+        screening and content recommendation. High-risk systems also need meaningful human review of automated
+        decisions and regular algorithmic audit. Personal data scraped from public sources may not be used to
+        train AI without a lawful basis, and may not be sent to AI processors abroad without a lawful transfer
+        basis. The note describes itself as "a minimum standard".
       sources: [odpc-guidance-2026, ppc-odpc-2026, bd-offshore-2026]
     - kind: strategy
-      title: Draft Kenya Artificial Intelligence and Emerging Technologies Policy, 2026
-      date: 2026-07
-      status: Draft; public comments closed on 4 August 2026
+      title: Draft Kenya Artificial Intelligence and Other Emerging Technologies Policy, 2026
+      date: 2026-07-21
+      status: Draft; open for public comment from 21 July to 4 August 2026
       text: >-
         Proposes a risk-based approach with incident reporting, human oversight and protections for
         children; shared liability across developers, deployers and users; rules for providers abroad
         whose systems affect Kenya; and a roadmap for new legislation. Lawyers at Bowmans note that it
         "does not itself create legally binding obligations".
-      sources: [itedge-policy-2026]
+      sources: [itedge-policy-2026, dpa-policy-2026]
     - kind: strategy
       title: Kenya Artificial Intelligence Strategy 2025-2030
       date: 2025-03
@@ -204,8 +204,10 @@ regulation:
         2025, and is a founding member of the Public Interest AI Platform launched in Paris. It was not among
         the participants in the Seoul Declaration in May 2024, but the next day joined a wider ministerial
         statement on AI safety, innovation and inclusivity. It is on India's list of endorsers of the New Delhi
-        Declaration of February 2026. On 9 November 2026 it signed the Paris Call for AI safety and security.
-      sources: [gov-bletchley-2023, elysee-paris-2025, gov-seoul-2024, gov-seoul-ministerial-2024, pib-new-delhi-2026, elysee-paris-call-2026]
+        Declaration of February 2026. It is a member of the International Network of AI Safety Institutes, set
+        up in November 2024 and renamed in 2025. On 9 November 2026 it signed the Paris Call for AI safety and
+        security.
+      sources: [gov-bletchley-2023, elysee-paris-2025, gov-seoul-2024, gov-seoul-ministerial-2024, pib-new-delhi-2026, gov-network-2025, elysee-paris-call-2026]
 
 culture:
   meta:
@@ -232,7 +234,7 @@ culture:
         Computing power and energy are part of the debate. Plans for a large data centre have raised
         questions about whether the national grid can supply it, and Kenyan companies describe their
         cloud and AI services in terms of sovereignty.
-      sources: [citizen-datacentre-2026, standard-sovereign-cloud-2026, citizen-gpu-2025]
+      sources: [citizen-datacentre-2026, citizen-servernah-2026, citizen-gpu-2025]
     - text: >-
         Concern about who can be held to account features in the debate on public sector AI. The head of
         the ICT Authority has said that government accountability "cannot be delegated to a vendor or an
@@ -251,7 +253,8 @@ culture:
       voice: government
     - quote: "AI is growing at a faster pace and the threats are also growing at an equal pace."
       speaker: Emmanuel Kata
-      role: ICT Security Directorate, at the launch of the International AI Safety Report in Kenya
+      role: ICT Security Directorate, at a meeting on AI at Daystar University
+      date: 2026-09
       source: standard-safety-report-2026
       voice: government
     - quote: "When I returned to the country, we were told one data centre requires 1,000 MW and yet we have 2,300 MW."
@@ -267,7 +270,8 @@ culture:
       voice: parliament
     - quote: "The gaps identified are real but bridgeable,"
       speaker: Joseph O. Onyango
-      role: Strathmore University Business School, on the Artificial Intelligence Bill, 2026
+      role: Strathmore University Business School, in a study of the Artificial Intelligence Bill, 2026
+      date: 2026-07
       source: strathmore-bill-2026
       voice: safety_research
     - quote: "the Bill reflects international norms while raising concerns around regulatory scope, certainty and proportionality."
@@ -276,11 +280,11 @@ culture:
       date: 2026-04-23
       source: bowmans-bill-2026
       voice: industry
-    - quote: "For Africa, sovereignty should not mean isolation. It should mean managed interdependence."
-      speaker: Michael Michie
-      role: Co-founder and chief executive, EverseTech
-      date: 2026-06-16
-      source: standard-sovereign-cloud-2026
+    - quote: "Digital Sovereignty is not just about processing & keeping data in Africa; It’s about keeping talent, skills, jobs, opportunities and revenue in the continent"
+      speaker: Daniel Njuguna
+      role: Co-founder and chief executive, Atlancis Technologies
+      date: 2026-03-11
+      source: citizen-servernah-2026
       voice: industry
   outside_analysis:
     - text: >-
@@ -300,12 +304,12 @@ news:
       kind: development
       summary: >-
         Capital FM reported that Principal Secretary John Tanui told the National Assembly committee on
-        communication, information and innovation that the 2026/2027 national budget has no specific
-        allocation for AI. The ministry plans to submit the draft AI and emerging technologies policy to
-        Cabinet by December 2026 and expects work on an AI bill, with the Attorney-General's office, to
-        begin in January 2027. Committee members raised concerns about deepfakes ahead of the 2027 general
-        election. Separately, Tech.Africa reported that the Senate's AI Bill was listed for second reading
-        on 26 November, against its committee's advice, but was not on the 1 December order paper.
+        communication, information and innovation that the 2026/2027 national budget has no specific allocation
+        for AI. The ministry plans to submit the draft AI and emerging technologies policy to Cabinet by
+        December 2026 and expects work on an AI bill, with the Attorney-General's office, to begin in January
+        2027. Committee members raised concerns about deepfakes ahead of the 2027 general election. Separately,
+        Tech.Africa reported that the Senate's AI Bill, which its committee had recommended not proceeding with,
+        was listed for second reading on 26 November but was not on the 1 December order paper.
       why_it_matters: >-
         It sets out the government's own timetable for an AI policy and a government AI bill, separate from
         the stalled Senate bill, and shows that no money is yet set aside for AI.
@@ -332,8 +336,8 @@ news:
         President William Ruto nominated Lydia Sitienei Chelagat to succeed Immaculate Kassait, whose term is
         ending; the nomination was pending in the National Assembly when checked.
       why_it_matters: >-
-        The Office of the Data Protection Commissioner is the main regulator for AI that uses personal
-        data, and is finalising guidance on AI.
+        The Office of the Data Protection Commissioner is the main regulator for AI that uses personal data, and
+        has published draft guidance on AI.
       sources: [techtrends-odpc-2026, odpc-guidance-2026]
       topics: [data protection, regulator]
     - id: bill-stalled
@@ -341,14 +345,14 @@ news:
       date: 2026-10-16
       kind: development
       summary: >-
-        Techweez reported that the Senate's Standing Committee on Information, Communication and
-        Technology advised against proceeding with the bill, finding its penalties too harsh and its rules
-        too heavy for a young sector, and that the bill has stalled. The report gives no date for the
-        committee's decision.
+        Techweez reported that the Senate's Standing Committee on Information, Communication and Technology
+        advised against proceeding with the bill, finding its penalties too harsh and its rules too heavy for a
+        young sector, and that the bill has stalled. The committee's report was tabled on 7 October 2026,
+        according to Tech.Africa.
       why_it_matters: >-
         Kenya remains without an AI-specific law; Techweez writes that the decision "was a decision on its
         approach, not on whether AI regulation is needed."
-      sources: [techweez-bill-2026]
+      sources: [techweez-bill-2026, techafrica-status-2026]
       topics: [regulation, AI bill]
     - id: pew-survey
       headline: Survey finds more Kenyans concerned than excited about AI
@@ -366,11 +370,11 @@ news:
       date: 2026-09-22
       kind: development
       summary: >-
-        Foreign Affairs Principal Secretary Korir Sing'Oei and Anthropic signed a joint declaration in New
-        York, on the margins of the UN General Assembly. Kenyan media report that it sets a framework for
-        cooperation on AI skills, research, public-sector uses, and AI safety and evaluation, with
-        education and health as priorities. Capital FM reports that it does not set out specific projects,
-        and that any use of data in future programmes will be governed by Kenyan law.
+        Foreign Affairs Principal Secretary Korir Sing'Oei and Anthropic signed a joint declaration in New York,
+        on the margins of the UN General Assembly. Kenyan media report that it sets a framework for cooperation
+        on AI skills, research, public-sector uses, and AI safety and evaluation, with education and health as
+        priorities. Capital FM reports that it does not set out specific projects to start immediately, and that
+        any use of data in future programmes will be governed by Kenyan law.
       why_it_matters: >-
         It is an agreement between the government and an AI developer that includes AI safety and
         evaluation. Citizen Digital calls it "historic"; Capital FM describes it as an umbrella framework
@@ -403,14 +407,14 @@ news:
       topics: [data protection, guidance]
     - id: draft-policy
       headline: Government publishes a draft national policy on AI and emerging technologies
-      date: 2026-07
+      date: 2026-07-21
       kind: foundational
       summary: >-
         The draft proposes a risk-based approach, incident reporting and a roadmap for legislation, and
         was open for public comment until 4 August 2026.
       why_it_matters: >-
         It sets out how the government intends to regulate AI after the Senate bill.
-      sources: [itedge-policy-2026]
+      sources: [itedge-policy-2026, dpa-policy-2026]
       topics: [policy, regulation]
     - id: cabinet-committee
       headline: Cabinet sets up a standing committee on AI
@@ -431,7 +435,7 @@ news:
         February 2026 and read a first time in the Senate on 2 April. It proposed a regulator, risk classes
         and penalties for non-compliance.
       why_it_matters: >-
-        It was Kenya's first attempt at an AI-specific law.
+        It would give Kenya its first AI-specific law.
       sources: [ke-bill-digest-2026, dpa-bill-2026, citizen-bill-2026, bowmans-bill-2026]
       topics: [regulation, AI bill]
     - id: strategy
@@ -460,15 +464,16 @@ news:
       topics: [models, languages]
     - id: sovereign-cloud
       headline: Kenyan firms launch a locally hosted cloud and AI platform
-      date: 2026-06-16
+      date: 2026-03-11
       kind: foundational
       stream: ai
       summary: >-
-        Atlancis Technologies, EverseTech and iXAfrica launched Servernah Cloud, hosted in Nairobi, for
-        regulated and critical workloads.
+        Atlancis Technologies, EverseTech and iXAfrica launched Servernah Cloud, a cloud and AI platform for
+        regulated and critical workloads, at iXAfrica's data centre in Nairobi.
       why_it_matters: >-
-        It lets organisations keep sensitive data in Kenya, which the draft AI policy also emphasises.
-      sources: [standard-sovereign-cloud-2026, itedge-policy-2026]
+        It lets organisations run AI without sending sensitive work abroad. The draft AI policy has a pillar on
+        sovereignty and data localisation.
+      sources: [citizen-servernah-2026, itweb-servernah-2026, itedge-policy-2026]
       topics: [compute, data]
     - id: olkaria
       headline: Questions over power supply for a $1 billion data centre
@@ -483,15 +488,15 @@ news:
       sources: [citizen-datacentre-2026]
       topics: [data centres, energy]
     - id: gpu-factory
-      headline: GPU computing for AI launched in Nairobi
+      headline: GPU computing facility for AI launched in Kenya
       date: 2025-11-13
       kind: foundational
       stream: ai
       summary: >-
-        Atlancis Technologies launched an AI computing service using NVIDIA GPUs at iXAfrica's data centre
-        campus in Nairobi.
+        Atlancis Technologies, with EverseTech and iXAfrica, launched an AI computing facility using NVIDIA GPUs
+        at iXAfrica's NBOX1 data centre campus.
       why_it_matters: >-
-        Local computing power lets Kenyan developers train and run AI models in the country.
+        It lets companies, startups, researchers and public institutions train and run AI models in the country.
       sources: [citizen-gpu-2025]
       topics: [compute]
 
@@ -696,8 +701,8 @@ principles:
         sources: [ke-strategy-2025]
       how_it_works:
         - text: >-
-            Kenyan companies have opened a GPU-powered AI computing facility in Nairobi for local
-            developers.
+            Kenyan companies have opened a GPU-powered AI computing facility for businesses, startups,
+            researchers and public institutions.
           sources: [citizen-gpu-2025]
       regulators: ["Ministry of Information, Communications and the Digital Economy"]
 
@@ -717,9 +722,9 @@ principles:
         sources: [ke-strategy-2025, itedge-policy-2026]
       how_it_works:
         - text: >-
-            Kenyan companies have launched a sovereign cloud service so that organisations can keep
-            sensitive data in Kenya.
-          sources: [standard-sovereign-cloud-2026]
+            Kenyan companies have launched a locally hosted cloud service so that organisations can run
+            sensitive work without sending it abroad.
+          sources: [citizen-servernah-2026, itweb-servernah-2026]
       regulators: ["Ministry of Information, Communications and the Digital Economy"]
 
 areas_for_improvement:
@@ -728,8 +733,8 @@ areas_for_improvement:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      Each area is one that a named source has identified. The committee's October decision on the AI
-      bill is reported by one source.
+      Each area is one that a named source has identified. The committee's recommendation on the AI bill is
+      described from two news reports.
   intro:
     - text: >-
         Kenya has data protection law, draft guidance on AI, a national strategy and a draft AI policy. The
@@ -748,9 +753,9 @@ areas_for_improvement:
         sources: [odpc-guidance-2026, itedge-policy-2026, techweez-bill-2026]
       identified:
         text: >-
-          The national AI strategy says existing legal frameworks are inadequate for the challenges AI
-          poses. Techweez writes that the data protection law does not cover AI safety or algorithmic
-          accountability.
+          The national AI strategy says existing legal frameworks are inadequate for the challenges AI poses.
+          Techweez writes that the Data Protection Act offers "some cover" on automated decisions but was not
+          designed for wider questions such as AI safety and algorithmic accountability.
         sources: [ke-strategy-2025, techweez-bill-2026]
       elsewhere:
         - text: >-
@@ -799,9 +804,10 @@ areas_for_improvement:
       principles: [ethics]
       in_place:
         text: >-
-          Kenya has no AI safety institute. CIPIT's summary of the national strategy says it would develop
-          local ethical and safety standards and possibly a national AI risk and safety institute.
-        sources: [cipit-strategy-2025]
+          Kenya has no AI safety institute, but it is a member of the international network for testing advanced
+          AI set up in November 2024. CIPIT's summary of the national strategy says it would develop local
+          ethical and safety standards and possibly a national AI risk and safety institute.
+        sources: [cipit-strategy-2025, gov-network-2025]
       identified:
         text: >-
           The OECD's AI policy observatory notes that the strategy calls for "AI risk and safety
@@ -812,7 +818,7 @@ areas_for_improvement:
             An AI safety and standards centre of excellence, launched in October 2026, with a proposed AI
             research and testing laboratory.
           used_in: [Eswatini]
-          sources: [standard-eswatini-2026]
+          sources: [capitalfm-eswatini-2026]
 
     - id: incident-reporting
       title: Reporting of AI incidents
@@ -911,7 +917,7 @@ sources:
     origin: inside
     type: journalism
     language: en
-    note: By Kevin Ngugi. The only source we found for the committee's October decision. The headline says the committee rejected the bill; the article says the bill has stalled at committee level. The page title reads "Kenya's First AI Bill Stalls Over Fears of Overregulation".
+    note: By Kevin Ngugi. The headline says the committee rejected the bill; the article says the bill has stalled at committee level. The page title reads "Kenya's First AI Bill Stalls Over Fears of Overregulation".
   - id: ke-bill-digest-2026
     title: "Bill Digest: The Artificial Intelligence Bill, 2026 (Senate Bills No. 4 of 2026)"
     publisher: Parliament of Kenya, the Senate
@@ -986,11 +992,12 @@ sources:
     title: Strathmore study highlights ways to strengthen Kenya's proposed AI law
     publisher: Strathmore University
     url: https://strathmore.edu/news-articles/strathmore-study-highlights-ways-to-strengthen-kenyas-proposed-ai-law/
-    accessed: 2026-11-19
+    published: 2026-07-13
+    accessed: 2026-12-24
     origin: inside
     type: academic
     language: en
-    note: By Otuma Ongalo, on a study by Joseph O. Onyango. Title taken from the page address; no date shown.
+    note: By Otuma Ongalo, on a study by Joseph O. Onyango. The date is from the page's own data.
   - id: itedge-policy-2026
     title: Kenya's AI governance framework continues to take shape – Draft Artificial Intelligence and Emerging Technologies Policy, 2026
     publisher: ITEdgeNews
@@ -1074,11 +1081,12 @@ sources:
     title: Kenya moves towards AI policy as new report shows growing capabilities and risks
     publisher: The Standard
     url: https://www.standardmedia.co.ke/business/article/2001557449/kenya-moves-towards-ai-policy-as-new-report-shows-growing-capabilities-and-risks
-    accessed: 2026-11-19
+    published: 2026-09-10
+    accessed: 2026-12-24
     origin: inside
     type: journalism
     language: en
-    note: By Newton Kimaiyo. No date shown on the page as read.
+    note: By Newton Kimaiyo.
   - id: citizen-datacentre-2026
     title: Kenya's $1B Microsoft data centre project in limbo over power concerns
     publisher: Citizen Digital
@@ -1089,16 +1097,6 @@ sources:
     type: journalism
     language: en
     note: By Brian Kimani.
-  - id: standard-sovereign-cloud-2026
-    title: Tech firms launch country first sovereign cloud to protect sensitive data
-    publisher: The Standard
-    url: https://www.standardmedia.co.ke/sports/sci-tech/2001550487/tech-firms-launch-country-first-sovereign-cloud-to-protect-sensitive-data
-    published: 2026-06-16
-    accessed: 2026-11-19
-    origin: inside
-    type: journalism
-    language: en
-    note: By David Njaaga.
   - id: citizen-gpu-2025
     title: Kenya unveils region's first GPU-Powered AI infrastructure
     publisher: Citizen Digital
@@ -1119,16 +1117,6 @@ sources:
     language: en
     via: Kenya News Agency
     note: The article has no direct quotes; we found no report of the model's release when we checked.
-  - id: standard-eswatini-2026
-    title: Africa seeks control of AI safety as Eswatini launches standards centre
-    publisher: The Standard
-    url: https://www.standardmedia.co.ke/sci-tech/article/2001561221/africa-seeks-control-of-ai-safety-as-eswatini-launches-standards-centre
-    published: 2026-10-30
-    accessed: 2026-12-24
-    origin: inside
-    type: journalism
-    language: en
-    note: By Juliet Omelo.
   # Polls
   - id: mck-2026
     title: "MCK poll: Kenya media trust rises as misinformation and AI identification gap grow"
@@ -1335,3 +1323,51 @@ sources:
     origin: outside
     type: government
     language: en
+  - id: citizen-servernah-2026
+    title: Servernah Cloud and AI platform launched to support African tech innovations
+    publisher: Citizen Digital
+    url: https://citizen.digital/article/servernah-cloud-and-ai-platform-launched-to-support-african-tech-innovations-n378820
+    published: 2026-03-11
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: en
+    note: By Peace Maziga.
+  - id: itweb-servernah-2026
+    title: iXAfrica hosts Kenya's first sovereign-hosted AI cloud
+    publisher: ITWeb Africa
+    url: https://itweb.africa/article/ixafrica-hosts-kenyas-first-sovereign-hosted-ai-cloud/rxP3jMBE3V47A2ye
+    published: 2026-03-12
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+  - id: capitalfm-eswatini-2026
+    title: Eswatini, AICE Africa to establish AI safety centre to boost African standards capacity
+    publisher: Capital FM
+    url: https://capitalfm.africa/eswatini-aice-africa-to-establish-ai-safety-centre-to-boost-african-standards-capacity/
+    published: 2026-10-29
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: en
+    note: By Phidel Kizito. Says the centre was launched in Mbabane on 27 October; the testing laboratory is proposed.
+  - id: dpa-policy-2026
+    title: Ministry of Information, Communications and the Digital Economy opened consultation on draft Kenya Artificial Intelligence and other Emerging Technologies Policy, 2026
+    publisher: Digital Policy Alert
+    url: https://digitalpolicyalert.org/event/41998-ministry-of-information-communications-and-the-digital-economy-opened-consultation-on-draft-kenya-artificial-intelligence-and-other-emerging-technologies-policy-2026
+    published: 2026-07-21
+    accessed: 2026-12-24
+    origin: outside
+    type: civil_society
+    language: en
+  - id: gov-network-2025
+    title: Efforts to share best practices on AI measurement and evaluations driven forward through the International Network for Advanced AI Measurement, Evaluation and Science
+    publisher: Department for Science, Innovation and Technology and AI Security Institute (UK)
+    url: https://www.gov.uk/government/news/efforts-to-share-best-practices-on-ai-measurement-and-evaluations-driven-forward-through-the-international-network-for-advanced-ai-measurement-evalua
+    published: 2025-12-09
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists Kenya among the network's ten members.
