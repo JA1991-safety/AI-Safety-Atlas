@@ -3,8 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Pick the AI risks you care about and find the organisations fighting them, and where they're hiring.">
-<title>I Give a F*** About</title>
+<meta name="description" content="Pick the AI risks you care about, and find the organisations fighting them and where to look for their jobs.">
+<meta name="author" content="James Armitage">
+<title>I Give a F*** About | Find who's fighting the AI risks you care about</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Safety Atlas">
+<meta property="og:title" content="I Give a F*** About">
+<meta property="og:description" content="Pick the AI risks that keep you up at night, and find the people already fighting them.">
+<meta property="og:url" content="https://ja1991-safety.github.io/AI-Safety-Atlas/i-give-a-f-about/">
+<meta property="og:image" content="https://ja1991-safety.github.io/AI-Safety-Atlas/previews/card-i-give-a-f-about.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A black and yellow placard that reads: I give a f*** about">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
 /* Layout: protest placard. One column for picking (big headline + tap cards), then per-risk sections with a
@@ -37,7 +48,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .wrap{max-width:1060px;margin:0 auto}
-.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
 
 /* ---------- Top bar ---------- */
 .topbar{display:flex;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;align-items:center;padding-top:24px}
@@ -61,6 +72,8 @@ button{cursor:pointer}
 @keyframes mark{from{background-size:0% 100%}to{background-size:100% 100%}}
 .hint{font-size:17px;color:var(--muted);max-width:60ch}
 .hint b{color:var(--ink);font-weight:600}
+.by{font-size:14px;color:var(--muted);margin-top:-14px}
+.by a{color:inherit}
 
 .groups{display:flex;flex-direction:column;gap:26px}
 .group{display:flex;flex-direction:column;gap:10px}
@@ -68,17 +81,22 @@ button{cursor:pointer}
 .topic{position:relative;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:4px;
   padding:14px 14px 12px;display:flex;flex-direction:column;gap:6px;min-height:96px;transition:transform .15s,border-color .15s,background .15s}
 .topic .punch{font-family:var(--display);font-weight:700;font-size:23px;line-height:1.02;text-transform:uppercase;letter-spacing:.01em;padding-right:16px}
-.topic .formal{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:auto}
+.topic .formal{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:auto}
 .topic:hover{transform:translateY(-2px) rotate(-.4deg);border-color:var(--ink)}
 .topic.on{background:var(--hl);border-color:var(--hl-ink);color:var(--hl-ink);transform:rotate(-1deg)}
 .topic.on .formal{color:var(--hl-ink)}
 .topic.on::after{content:"✓";position:absolute;top:8px;right:10px;font-weight:700}
-.topic.full:not(.on){opacity:.4}
+.topic.full:not(.on){background:none;border-style:dashed}
+.topic.full:not(.on) .punch{color:var(--muted)}
+.topic.waiting:not(.on){border-color:var(--ink)}
+.topic.waiting:not(.on) .punch{color:var(--ink)}
 
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:20;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px));
   padding-top:14px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
-  background:linear-gradient(to top,var(--paper) 60%,transparent);display:flex;justify-content:center;pointer-events:none}
-.dock:has(.go:disabled){background:none}
+  background:linear-gradient(to top,var(--paper) 60%,transparent);display:flex;flex-direction:column;align-items:center;gap:10px;pointer-events:none}
+.dock:has(.go:is(:disabled,[hidden])){background:none}
+.limit{background:var(--ink);color:var(--paper);border-radius:4px;padding:10px 14px;font-size:15px;font-weight:600;line-height:1.35;max-width:46ch;text-align:center}
+.limit:empty{padding:0}
 /* keep the end of the page reachable above the fixed button */
 body{padding-bottom:96px}
 .go{pointer-events:auto;border:2px solid var(--ink);background:var(--accent);color:var(--accent-ink);font-family:var(--display);font-weight:900;
@@ -92,6 +110,7 @@ body{padding-bottom:96px}
 .res-head h2,.sec-h{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(34px,6vw,64px);line-height:.95}
 .filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:6px 13px;font-size:14px;font-weight:500}
+.chip i{font-style:normal;font-family:var(--mono);font-size:12px;opacity:.75;margin-left:2px}
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 
 .risk{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:start}
@@ -104,11 +123,14 @@ body{padding-bottom:96px}
 .scene .rise{transform:translateY(calc((1 - var(--p)) * 60px));transition:transform .5s}
 .scene .meter{position:absolute;left:10px;right:10px;bottom:10px;height:6px;border-radius:3px;background:rgba(255,255,255,.18)}
 .scene .meter i{display:block;height:100%;width:calc(var(--p)*100%);background:#FFE14D;border-radius:3px;transition:width .4s}
-.scene .stamp{position:absolute;top:10px;left:10px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+.scene .stamp{position:absolute;top:10px;left:10px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;
   color:#fff;background:rgba(0,0,0,.5);padding:4px 8px;border-radius:2px}
-.story{display:flex;flex-direction:column;gap:4px}
-.story .phase{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.story.won .phase{color:var(--ink);background:var(--hl);color:var(--hl-ink);align-self:flex-start;padding:1px 6px}
+.story{display:grid}
+/* both sides share one cell, so the page doesn't jump when the story turns */
+.story>div{grid-area:1/1;display:flex;flex-direction:column;gap:4px;transition:opacity .3s,visibility .3s}
+.story:not(.won) .hope-side,.story.won .dread-side{opacity:0;visibility:hidden}
+.story .phase{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.hope-side .phase{background:var(--hl);color:var(--hl-ink);align-self:flex-start;padding:1px 6px}
 .storyline{font-size:17px;line-height:1.45}
 .storyline em{font-style:normal;font-weight:600}
 .status{font-family:var(--mono);font-size:12px;color:var(--muted)}
@@ -116,16 +138,15 @@ body{padding-bottom:96px}
 .risk-copy{display:flex;flex-direction:column;gap:16px;min-width:0}
 .risk-copy h3{font-family:var(--display);font-weight:900;font-size:clamp(30px,4.6vw,46px);text-transform:uppercase;line-height:.95}
 .risk-copy .formal{font-family:var(--mono);font-size:12px;color:var(--muted)}
-.narrow-only{display:none}
-.orgs{display:flex;flex-direction:column;gap:14px;padding-bottom:28vh}
-.org{background:var(--card);border:1.5px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;gap:10px;transition:opacity .3s}
-.org.dim{opacity:.35}
+.orgs,.list{display:flex;flex-direction:column;gap:14px}
+.orgs{padding-bottom:28vh}
+.org{background:var(--card);border:1.5px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;gap:10px}
 .org-top{display:flex;justify-content:space-between;gap:4px 12px;align-items:baseline;flex-wrap:wrap}
 .org h4{margin:0;font-size:19px;font-weight:700;line-height:1.2}
-.org .where{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.org .where{font-family:var(--mono);font-size:12px;color:var(--muted)}
 .org p{font-size:15.5px;max-width:58ch}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
-.tag{font-family:var(--mono);font-size:11px;padding:3px 7px;border-radius:2px;background:var(--soft);color:var(--ink)}
+.tag{font-family:var(--mono);font-size:12px;padding:3px 7px;border-radius:2px;background:var(--soft);color:var(--ink)}
 .org-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .jobs{font-weight:700;text-decoration:none;border-bottom:2px solid var(--linkline);padding-bottom:1px;color:var(--link)}
 .save{border:1.5px solid var(--line);background:none;border-radius:999px;padding:4px 12px;font-size:13.5px;font-weight:600}
@@ -139,7 +160,7 @@ body{padding-bottom:96px}
 .sharecard mark{background:var(--accent-ink);color:var(--accent);padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .sharecard .who{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:22px;letter-spacing:.02em}
 .sharecard ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15px}
-.sharecard .foot{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.sharecard .foot{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
 .side{display:flex;flex-direction:column;gap:14px;min-width:0}
 .side h2{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(30px,4.6vw,48px);line-height:.95}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
@@ -149,7 +170,7 @@ body{padding-bottom:96px}
 .note{font-size:13.5px;color:var(--muted);max-width:60ch}
 .mylist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .mylist li{display:flex;justify-content:space-between;gap:10px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:8px;flex-wrap:wrap}
-.mylist .for{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.mylist .for{font-family:var(--mono);font-size:12px;color:var(--muted)}
 .empty{border:1.5px dashed var(--line);border-radius:4px;padding:16px;color:var(--muted)}
 form.suggest{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .field{display:flex;flex-direction:column;gap:4px;min-width:0}
@@ -158,18 +179,27 @@ form.suggest{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .field input,.field select,.field textarea{border:1.5px solid var(--line);background:var(--card);border-radius:4px;padding:9px 10px;min-width:0;width:100%}
 .field textarea{min-height:84px;resize:vertical}
 .sent{grid-column:1/-1;font-size:14.5px;background:var(--soft);border-radius:4px;padding:12px}
+.next-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.next-links a{display:flex;flex-direction:column;gap:6px;padding:16px;background:var(--card);border:1.5px solid var(--line);border-radius:4px;color:var(--ink);text-decoration:none}
+.next-links a:hover{border-color:var(--ink)}
+.next-links b{font-family:var(--display);font-weight:700;font-size:24px;line-height:1.05;text-transform:uppercase;letter-spacing:.01em;text-decoration:underline;text-decoration-color:var(--linkline);text-decoration-thickness:3px;text-underline-offset:4px}
+.next-links span{font-size:15px}
+.page-foot{max-width:1060px;margin:56px auto 0;padding:16px 0 calc(8px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;flex-direction:column;gap:6px}
+.page-foot nav{display:flex;flex-wrap:wrap;gap:0 18px}.page-foot nav a{padding-block:6px}.page-foot a{color:inherit}
 
 @media (max-width:760px){
   .risk{grid-template-columns:1fr;gap:16px}
-  .stage{top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);padding-block:8px}
-  .scene{aspect-ratio:16/9}
-  .stage{gap:6px}
-  .storyline{font-size:14px;line-height:1.4}
-  .status{font-size:11px}
-  .band{grid-template-columns:1fr}
-  .orgs{padding-bottom:18vh}
-  form.suggest{grid-template-columns:1fr}
+  /* the pinned picture sits beside its story, so it covers about a fifth of the screen and not half */
+  .stage{top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);padding-block:8px;flex-direction:row;align-items:center;gap:12px}
+  .scene{flex:0 0 42%}
+  .scene .stamp,.status{display:none}
+  .scene .meter{left:7px;right:7px;bottom:7px;height:5px}
+  .story .phase{letter-spacing:.02em;line-height:1.3}
+  .storyline{font-size:14px;line-height:1.35}
+  .band,form.suggest{grid-template-columns:minmax(0,1fr)}
+  .orgs{padding-bottom:24px}
 }
+@media (max-width:460px){.next-links{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -188,7 +218,8 @@ form.suggest{display:grid;grid-template-columns:1fr 1fr;gap:12px}
       <span>I give a f<span class="star">***</span> about</span>
       <span class="slots" id="slots" aria-live="polite"></span>
     </h1>
-    <p class="hint">Pick up to <b>three</b> things that keep you up at night. We'll show you who's already fighting them, and where they're hiring.</p>
+    <p class="hint">Pick up to <b>three</b> things that keep you up at night. We'll show you who's already fighting them, and where to look for their jobs.</p>
+    <p class="by">By <a href="https://jamesarmitage.uk">James Armitage</a>, working alongside Claude</p>
     <div class="groups" id="groups"></div>
   </section>
 
@@ -217,29 +248,47 @@ form.suggest{display:grid;grid-template-columns:1fr 1fr;gap:12px}
         <div class="field"><label for="s-url">Website</label><input id="s-url" name="website" type="url" required placeholder="https://"></div>
         <div class="field full"><label for="s-risk">Which risk do they work on?</label><select id="s-risk" name="risk"></select></div>
         <div class="field full"><label for="s-why">What do they do about it?</label><textarea id="s-why" name="why" placeholder="One or two lines is plenty"></textarea></div>
-        <div class="field full"><label for="s-email">Your email, if you'd like a reply (optional)</label><input id="s-email" name="email" type="email"></div>
+        <div class="field full"><label for="s-email">Your email, if you'd like a reply (optional)</label><input id="s-email" name="email" type="email" aria-describedby="s-privacy"></div>
+        <p class="note field full" id="s-privacy">Suggestions reach our inbox through FormSubmit, a service that turns forms into emails. If you give your email address, we'll only use it to reply to you.</p>
         <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <div class="btns"><button class="btn primary" type="submit" id="s-send">Send suggestion</button></div>
-        <p class="sent" id="sent" hidden></p>
+        <p class="sent" id="sent" role="status" hidden></p>
       </form>
+    </section>
+
+    <section class="band" aria-labelledby="next-h">
+      <div class="side">
+        <h2 id="next-h">Where to go next</h2>
+        <p>Not sure what worries you most? Start with one of these.</p>
+      </div>
+      <div class="next-links">
+        <a href="../gradual-disempowerment-simulator/reasonable-path.html"><b>The Reasonable Path</b><span>Make 16 everyday decisions about AI, and see the world you end up in.</span></a>
+        <a href="../gd-timeline/quiet-handover.html"><b>The Quiet Handover</b><span>How control could slip from people to AI, step by step, with the evidence behind each step.</span></a>
+      </div>
     </section>
   </div>
 </div>
 
-<div class="dock"><button class="go" id="go" disabled>Show me who's fighting it →</button></div>
+<div class="dock"><p class="limit" id="limit" role="status"></p><button class="go" id="go" disabled>Show me who's fighting it →</button></div>
 
 
-<footer style="max-width:1060px;margin:56px auto 0;padding:16px 0 calc(8px + env(safe-area-inset-bottom,0px));border-top:1px solid currentColor;opacity:.75;font-size:14px;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between"><span>Part of the <b>AI Safety Atlas</b></span><a href="../products.html" style="color:inherit">See all products →</a></footer>
+<footer class="page-foot">
+  <p>Made by <a href="https://jamesarmitage.uk">James Armitage</a>, working alongside Claude, Anthropic's AI model. Part of the <a href="../products.html">AI Safety Atlas</a>.</p>
+  <nav aria-label="AI Safety Atlas"><a href="../gradual-disempowerment-simulator/reasonable-path.html">The Reasonable Path</a><a href="../gd-timeline/quiet-handover.html">The Quiet Handover</a><a href="../operations-explainer/ai-safety-operating-system.html">AI safety needs an operating system</a><a href="../common-ground/">Common Ground</a></nav>
+</footer>
 <script src="data.js"></script>
 <script src="scenes.js"></script>
 <script>
 /* Suggestions are emailed to igiveafabout@gmail.com through FormSubmit (formsubmit.co), which needs no account.
    The first submission sends a one-off activation email to that inbox; click the link in it to switch the form on.
-   null = send nothing (shows a thank-you only). */
-const SUGGEST_ENDPOINT = "https://formsubmit.co/ajax/igiveafabout@gmail.com";
+   Until then the page says the suggestion didn't send, and offers to email it instead. */
+const INBOX = "igiveafabout@gmail.com";
+const SUGGEST_ENDPOINT = "https://formsubmit.co/ajax/" + INBOX;
 
 const LOOKUP={}; GROUPS.forEach(g=>g.items.forEach(([id,punch,formal])=>LOOKUP[id]={punch,formal}));
 const picks=[]; let filter="all";
+let waiting=null; /* a fourth risk someone tapped, until they choose which pick it replaces */
+const GLIDE=matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth";
 const $=s=>document.querySelector(s);
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let saved=store.get("igaf-list",[]); /* [{key,risk,n,u}] */
@@ -252,18 +301,21 @@ function renderSlots(){
   picks.forEach((id,i)=>{
     if(i>0){const j=document.createElement("span");j.className="slot joiner";j.textContent=i===picks.length-1?"and":"·";el.appendChild(j)}
     const b=document.createElement("button");b.className="slot filled";b.textContent=LOOKUP[id].punch.toLowerCase().replace(/\bai(s?)\b/g,"AI$1");
-    b.title="Remove";b.setAttribute("aria-label",`Remove ${LOOKUP[id].punch}`);b.onclick=()=>toggle(id);el.appendChild(b);
+    b.title=waiting?"Swap":"Remove";b.setAttribute("aria-label",`${b.title} ${LOOKUP[id].punch}`);b.onclick=()=>toggle(id);el.appendChild(b);
   });
   if(picks.length && picks.length<3){el.insertAdjacentHTML("beforeend",`<span class="slot joiner">+</span><span class="slot blank">&nbsp;</span>`)}
   $("#go").disabled=!picks.length;
-  document.querySelectorAll(".topic").forEach(c=>{const on=picks.includes(c.dataset.id);c.classList.toggle("on",on);c.setAttribute("aria-pressed",on);c.classList.toggle("full",picks.length>=3)});
+  document.querySelectorAll(".topic").forEach(c=>{const on=picks.includes(c.dataset.id);c.classList.toggle("on",on);c.setAttribute("aria-pressed",on);c.classList.toggle("full",picks.length>=3);c.classList.toggle("waiting",c.dataset.id===waiting)});
+  $("#limit").textContent=waiting?`Three is the limit. Tap one of your picks to swap it for “${LOOKUP[waiting].punch}”.`:"";
 }
 function toggle(id){
   const i=picks.indexOf(id);
-  if(i>-1)picks.splice(i,1); else if(picks.length<3)picks.push(id);
+  if(i>-1){if(waiting)picks[i]=waiting;else picks.splice(i,1);waiting=null}
+  else if(picks.length<3)picks.push(id);
+  else waiting=waiting===id?null:id;
   renderSlots();
   if(document.activeElement===document.body)document.querySelector(`.topic[data-id="${id}"]`).focus({preventScroll:true});
-  if(!$("#results").hidden){ if(picks.length) renderResults(false); else {$("#results").hidden=true;$(".dock").hidden=false} }
+  if(!$("#results").hidden){ if(picks.length) renderResults(false); else {$("#results").hidden=true;$("#go").hidden=false} }
 }
 $("#groups").innerHTML=GROUPS.map(g=>`<div class="group"><span class="eyebrow">${g.name}</span><div class="cards">${
   g.items.map(([id,punch,formal])=>`<button class="topic" data-id="${id}" aria-pressed="false"><span class="punch">${punch}</span><span class="formal">${formal}</span></button>`).join("")
@@ -272,38 +324,43 @@ document.querySelectorAll(".topic").forEach(b=>b.onclick=()=>toggle(b.dataset.id
 
 /* ---------- Results ---------- */
 function orgCard(id,o,k){const key=id+":"+k,on=saved.some(s=>s.key===key);return `
-  <article class="org" data-tags="${o.t.join(' ')}">
+  <article class="org">
     <div class="org-top"><h4>${o.n}</h4><span class="where">${o.w}</span></div>
     <p>${o.d}</p>
     <div class="tags">${o.t.map(t=>`<span class="tag">${TAGNAMES[t]}</span>`).join("")}</div>
     <div class="org-foot"><a class="jobs" href="${o.u}" target="_blank" rel="noopener">${o.l} ↗</a>
       <button class="save" data-key="${key}" aria-pressed="${on}">${on?'On my list':'+ My list'}</button></div>
   </article>`}
-function story(R,id,where){return `<div class="story ${where}" data-story="${id}"><span class="phase">If nobody fixes this</span><p class="storyline">${R.dread}</p></div>`}
+function story(R){return `<div class="story">
+  <div class="dread-side"><span class="phase">If nobody fixes this</span><p class="storyline">${R.dread}</p></div>
+  <div class="hope-side"><span class="phase">The future they're fighting for</span><p class="storyline">${R.hope}</p></div></div>`}
+/* how many different organisations across the chosen risks (one can appear under several) */
+const howMany=test=>new Set(picks.flatMap(id=>RISKS[id].orgs.filter(test).map(o=>o.n))).size;
 function renderResults(scroll=true){
-  const r=$("#results"); r.hidden=false; $(".dock").hidden=true;
-  const tagsUsed=new Set();picks.forEach(id=>RISKS[id].orgs.forEach(o=>o.t.forEach(t=>tagsUsed.add(t))));
+  const r=$("#results"); r.hidden=false; $("#go").hidden=true;
+  const chips=[["all","Anything",howMany(()=>true)],...Object.entries(TAGNAMES).map(([k,v])=>[k,v,howMany(o=>o.t.includes(k))])].filter(c=>c[2]);
+  if(!chips.some(([k])=>k===filter))filter="all";
   r.innerHTML=`<div class="results">
     <div class="res-head">
-      <span class="eyebrow">${picks.reduce((n,id)=>n+RISKS[id].orgs.length,0)} organisations fighting what you care about</span>
+      <span class="eyebrow">${chips[0][2]} organisations fighting what you care about</span>
       <h2>Here's who's already on it</h2>
       <div class="filters" role="group" aria-label="Filter by the kind of work you do">
         <span class="eyebrow">I'm best at</span>
-        <button class="chip" data-f="all" aria-pressed="${filter==='all'}">Anything</button>
-        ${Object.entries(TAGNAMES).filter(([k])=>tagsUsed.has(k)).map(([k,v])=>`<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${v}</button>`).join("")}
+        ${chips.map(([k,v,n])=>`<button class="chip" data-f="${k}" aria-pressed="${filter===k}">${v} <i>${n}</i></button>`).join("")}
       </div>
+      <p class="aside" id="fit" role="status"></p>
     </div>
     ${picks.map(id=>{const R=RISKS[id],L=LOOKUP[id];return `
     <section class="risk" data-risk="${id}" aria-label="${L.punch}">
       <div class="stage">
         <div class="scene" style="--p:0">${SCENES[id]()}<span class="stamp">${R.stamp}</span><span class="meter"><i></i></span></div>
-        ${story(R,id,"wide-only")}
+        ${story(R)}
         <p class="status">Scroll on to meet the people stopping it.</p>
       </div>
       <div class="risk-copy">
         <span class="formal">${L.formal}</span>
         <h3>${L.punch}</h3>
-        <div class="orgs">${R.orgs.map((o,k)=>orgCard(id,o,k)).join("")}
+        <div class="orgs"><div class="list"></div>
           ${R.deeper?`<p class="aside">Want to go deeper first? <a href="${R.deeper[1]}" target="_blank" rel="noopener">${R.deeper[0]} ↗</a></p>`:""}
           <p class="aside">Know an organisation we missed? <a href="#suggest" data-suggest="${id}">Suggest one</a></p>
         </div>
@@ -321,18 +378,27 @@ function renderResults(scroll=true){
           <a class="btn" href="https://jobs.80000hours.org/" target="_blank" rel="noopener">AI safety jobs across the board ↗</a>
         </div>
         <p class="copied" id="copied" aria-live="polite"></p>
-        <p class="note">Organisation descriptions are short summaries, so check each organisation's own site before you apply.</p>
+        <p class="note">Organisation descriptions are short summaries, so check each organisation's own site before you apply. Links last checked on ${LINKS_CHECKED}. Some had no jobs listed that day.</p>
       </div>
     </section>
   </div>`;
   r.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{filter=c.dataset.f;r.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===c));applyFilter()});
-  r.querySelectorAll(".save").forEach(b=>b.onclick=()=>toggleSave(b));
   r.querySelectorAll("[data-suggest]").forEach(a=>a.onclick=()=>{$("#s-risk").value=a.dataset.suggest});
-  $("#copy").onclick=copyCard; $("#again").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
-  applyFilter(); renderCard(); onScroll();
-  if(scroll){const h=r.querySelector("h2");h.tabIndex=-1;h.focus({preventScroll:true});r.scrollIntoView({behavior:"smooth"})}
+  $("#copy").onclick=copyCard; $("#again").onclick=()=>{$("#h").tabIndex=-1;$("#h").focus({preventScroll:true});window.scrollTo({top:0,behavior:GLIDE})};
+  applyFilter(); renderCard();
+  if(scroll){const h=r.querySelector("h2");h.tabIndex=-1;h.focus({preventScroll:true});r.scrollIntoView({behavior:GLIDE})}
 }
-function applyFilter(){document.querySelectorAll(".org").forEach(o=>o.classList.toggle("dim",filter!=="all"&&!o.dataset.tags.split(" ").includes(filter)))}
+/* Show the organisations that hire for the chosen kind of work, those that mainly do it first. */
+function applyFilter(){
+  const fits=o=>filter==="all"||o.t.includes(filter), main=o=>o.t[0]===filter;
+  picks.forEach(id=>{
+    const all=RISKS[id].orgs.map((o,k)=>({o,k})), fit=all.filter(x=>fits(x.o)).sort((a,b)=>main(b.o)-main(a.o)), list=$(`.risk[data-risk="${id}"] .list`);
+    list.innerHTML=(fit.length?"":`<p class="aside">None of these hire for “${TAGNAMES[filter]}”. Here are all of them anyway.</p>`)+(fit.length?fit:all).map(x=>orgCard(id,x.o,x.k)).join("");
+    list.querySelectorAll(".save").forEach(b=>b.onclick=()=>toggleSave(b));
+  });
+  $("#fit").textContent=filter==="all"?"":`${howMany(fits)} of ${howMany(()=>true)} hire for this.${howMany(main)?" The ones that do it most come first.":""}`;
+  onScroll();
+}
 function orgsFor(id){const mine=saved.filter(s=>s.risk===id);return mine.length?mine:RISKS[id].orgs}
 function joinNames(a){return a.length>1?a.slice(0,-1).join(", ")+" and "+a.at(-1):a[0]}
 function renderCard(){
@@ -369,24 +435,25 @@ function renderList(){
     document.querySelectorAll(`.save[data-key="${b.dataset.remove}"]`).forEach(x=>{x.setAttribute("aria-pressed",false);x.textContent='+ My list'});renderList();renderCard()});
 }
 $("#copylist").onclick=()=>copyText(saved.length?"My AI safety shortlist:\n"+saved.map(s=>"• "+s.n+" ("+LOOKUP[s.risk].punch.toLowerCase().replace(/\bai(s?)\b/g,"AI$1")+"): "+s.u).join("\n"):"",$("#listcopied"));
-$("#listpill").onclick=()=>$("#mylist-sec").scrollIntoView({behavior:"smooth"});
+$("#listpill").onclick=()=>$("#mylist-sec").scrollIntoView({behavior:GLIDE});
 renderList();
 
 /* ---------- Suggest an organisation ---------- */
 $("#s-risk").innerHTML=GROUPS.map(g=>`<optgroup label="${g.name}">${g.items.map(([id,p])=>`<option value="${id}">${p}</option>`).join("")}</optgroup>`).join("")+`<option value="other">Something else</option>`;
 $("#suggestform").addEventListener("submit",async e=>{
-  e.preventDefault(); const out=$("#sent"); out.hidden=false;
-  const data=Object.fromEntries(new FormData(e.target));
+  e.preventDefault(); const out=$("#sent"),data=Object.fromEntries(new FormData(e.target));
   if(data._honey)return; /* bots fill the hidden field */
   const riskName=data.risk==="other"?"Something else":LOOKUP[data.risk].punch;
   const payload={_subject:`New organisation suggestion: ${data.organisation}`,_template:"table",_captcha:"false",
     Organisation:data.organisation,Website:data.website,Risk:riskName,"What they do":data.why||"(not given)","Suggested by":data.email||"(no email given)"};
   if(data.email)payload._replyto=data.email;
-  if(!SUGGEST_ENDPOINT){out.textContent=`Thanks! This is a mockup, so nothing was sent. On the live site, "${data.organisation}" would go straight to our inbox to check and add.`;return}
-  const btn=$("#s-send");btn.disabled=true;out.textContent="Sending…";
+  const btn=$("#s-send");btn.disabled=true;out.hidden=false;out.textContent="Sending…";
   try{const r=await fetch(SUGGEST_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(payload)});
     const a=await r.json().catch(()=>({})); if(!r.ok||String(a.success)==="false")throw 0; out.textContent=`Thanks! We'll take a look at ${data.organisation}.`; e.target.reset()}
-  catch(err){out.textContent="That didn't send. Check your connection and try again."}
+  catch(err){
+    const a=document.createElement("a");a.textContent="email it to us instead";
+    a.href=`mailto:${INBOX}?subject=${encodeURIComponent(payload._subject)}&body=${encodeURIComponent(["Organisation","Website","Risk","What they do"].map(k=>k+": "+payload[k]).join("\n"))}`;
+    out.replaceChildren("That didn't send. Try again in a moment, or ",a,".")}
   btn.disabled=false;
 });
 
@@ -394,17 +461,11 @@ $("#suggestform").addEventListener("submit",async e=>{
 function onScroll(){
   const vh=window.innerHeight;
   document.querySelectorAll(".risk").forEach(sec=>{
-    const id=sec.dataset.risk,R=RISKS[id];
     const orgs=[...sec.querySelectorAll(".org")]; if(!orgs.length)return;
     let seen=0; orgs.forEach(o=>{if(o.getBoundingClientRect().top<vh*.62)seen++});
     const done=seen===orgs.length;
     sec.querySelector(".scene").style.setProperty("--p",(seen/orgs.length).toFixed(3));
-    sec.querySelectorAll(".story").forEach(s=>{
-      if(s.classList.contains("won")===done)return;
-      s.classList.toggle("won",done);
-      s.querySelector(".phase").textContent=done?"The future they're fighting for":"If nobody fixes this";
-      s.querySelector(".storyline").innerHTML=done?R.hope:R.dread;
-    });
+    sec.querySelector(".story").classList.toggle("won",done);
     sec.querySelector(".status").textContent = seen===0?"Scroll on to meet the people stopping it."
       : !done ? `${seen} of ${orgs.length} organisations in. It's lifting.`
       : `That's who's on it. You could be too.`;

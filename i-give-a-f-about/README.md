@@ -5,14 +5,14 @@ A page for people moving into AI safety. Visitors pick up to three risks they ca
 ## Files
 
 - `index.html`: the page itself.
-- `data.js`: the risks and organisations. Edit this file to add, remove or update an organisation. The comment at the top explains each field.
+- `data.js`: the risks and organisations. Edit this file to add, remove or update an organisation. The comment at the top explains each field. After checking the links, change `LINKS_CHECKED`, which is the date shown on the page.
 - `scenes.js`: the illustration for each risk.
 
-## Before launch
+## Looking after it
 
-- **Suggestion form.** Suggestions are emailed to igiveafabout@gmail.com through [FormSubmit](https://formsubmit.co), which needs no account. The first time someone submits the form on the live site, FormSubmit sends an activation email to that inbox. Click the link in it, and every later suggestion arrives as an email. The suggester's email, if they give one, is set as the reply-to address. To change the address, edit `SUGGEST_ENDPOINT` near the top of the script in `index.html`.
-- **Optional, to cut spam:** after activation, FormSubmit's email gives you a random string that can stand in for the address in `SUGGEST_ENDPOINT`. Using it keeps the Gmail address out of the page source.
-- **Fact-check.** The organisation descriptions and the role tags are short summaries. Check them against each organisation's own site.
+- **Suggestion form.** Suggestions are emailed to igiveafabout@gmail.com through [FormSubmit](https://formsubmit.co), which needs no account. The first time someone submits the form on the live site, FormSubmit sends an activation email to that inbox. Click the link in it, and every later suggestion arrives as an email. Until then, the page says that the suggestion didn't send and offers to email it instead. The suggester's email, if they give one, is set as the reply-to address. To change the address, edit `INBOX` near the top of the script in `index.html`.
+- **Optional, to cut spam:** after activation, FormSubmit's email gives you a random string that can stand in for the address in `SUGGEST_ENDPOINT`. The Gmail address still appears in the page source, because visitors are offered it when the form can't send.
+- **Fact-check.** The organisation descriptions and the role tags are short summaries. Claude opened 55 of the 56 organisations' pages on 23 December 2026 and corrected the details that didn't match. It didn't check the kinds of work listed for each one. Jobs pages change often, so check them again every few months.
 
 ## Publishing with GitHub Pages
 
