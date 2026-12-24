@@ -316,9 +316,9 @@ news:
       date: 2026-11-09
       kind: development
       summary: >-
-        Kenya was among 18 governments that signed the call, alongside AI companies. Under it, developers
-        commit among other things to "implement fail-safe mechanisms to shut down model operations within
-        their control".
+        Kenya is among the 20 governments on the Élysée's list of signatories, alongside 11 AI companies. Under
+        it, developers commit among other things to "implement fail-safe mechanisms to shut down model
+        operations within their control".
       why_it_matters: >-
         It is Kenya's most recent international commitment on AI safety, and includes commitments by AI
         developers as well as governments.
@@ -1272,11 +1272,11 @@ sources:
     publisher: Élysée (Presidency of the French Republic)
     url: https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security
     published: 2026-11-09
-    accessed: 2026-11-19
+    accessed: 2026-12-24
     origin: outside
     type: government
     language: en
-    note: Signed on 9 November 2026 by 18 governments, including Kenya, and by AI companies.
+    note: Signed on 9 November 2026. When checked on 24 December its list had 20 governments, including Kenya, and 11 companies.
   # Approaches elsewhere
   - id: ec-ai-act-page
     title: AI Act

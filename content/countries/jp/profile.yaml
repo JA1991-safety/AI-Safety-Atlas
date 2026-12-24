@@ -321,9 +321,9 @@ news:
       date: 2026-11-09
       kind: development
       summary: >-
-        Sakana AI was one of ten AI companies to sign, alongside 18 governments. The Government of Japan
-        is not among the signatories. Signatories committed to "establishing a common framework for the
-        evaluation and risk management of frontier models".
+        Sakana AI is one of 11 AI companies on the Élysée's list of signatories, alongside 20 governments. The
+        Government of Japan is not among the signatories. Signatories committed to "establishing a common
+        framework for the evaluation and risk management of frontier models".
       why_it_matters: >-
         It is a commitment on frontier AI safety by a Japanese company that is now training its own
         large language model.
@@ -1115,8 +1115,8 @@ sources:
     title: Paris Call for AI Safety and Security
     publisher: Élysée (Presidency of the French Republic)
     url: https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security
-    published: 2026-11-10
-    accessed: 2026-11-19
+    published: 2026-11-09
+    accessed: 2026-12-24
     origin: outside
     type: government
     language: en

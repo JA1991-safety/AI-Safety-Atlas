@@ -322,9 +322,9 @@ news:
       date: 2026-11-09
       kind: development
       summary: >-
-        Canada was among 18 governments to sign, alongside ten AI companies including Cohere. The
-        signatories committed to "establishing a common framework for the evaluation and risk
-        management of frontier models".
+        Canada is among the 20 governments on the Élysée's list of signatories, alongside 11 AI companies
+        including Cohere. The signatories committed to "establishing a common framework for the evaluation and
+        risk management of frontier models".
       why_it_matters: >-
         It adds a commitment on frontier AI safety to Canada's international agreements, which
         already include the Council of Europe AI convention.
@@ -1280,8 +1280,8 @@ sources:
     title: Paris Call for AI Safety and Security
     publisher: Élysée (Presidency of the French Republic)
     url: https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security
-    published: 2026-11-10
-    accessed: 2026-11-19
+    published: 2026-11-09
+    accessed: 2026-12-24
     origin: outside
     type: government
     language: en

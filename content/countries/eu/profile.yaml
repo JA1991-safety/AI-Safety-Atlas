@@ -212,10 +212,10 @@ culture:
       from AI researchers are under-represented, and most sources are in English.
   summary:
     - text: >-
-        Competitiveness and technological sovereignty are central to EU debate on AI. The Irish
-        Council presidency's October 2026 summit took the theme "Harnessing AI to Revolutionise
-        Europe's Competitiveness", and 82% of Europeans in a 2026 Eurobarometer survey wanted to
-        reduce dependence on digital technology from outside the EU.
+        Competitiveness and technological sovereignty are central to EU debate on AI. The Irish Council
+        presidency's October 2026 summit took the theme "Harnessing AI to Revolutionise Europe's
+        Competitiveness", and in a 2026 Eurobarometer survey 82% of Europeans said the EU should reduce its
+        dependence on digital technologies from outside it.
       sources: [irish-presidency-guide, aoc-eurobarometer-2026]
     - text: >-
         Industry has pushed to simplify the rules. In July 2025 the heads of 46 European companies,
@@ -278,9 +278,9 @@ culture:
       date: 2026-03-26
       source: beuc-omnibus-2026
       voice: civil_society
-    - quote: "The European Parliament should reject the AI Omnibus deal."
+    - quote: "the European Parliament should reject the AI Omnibus deal."
       speaker: EDRi, Access Now, ECNL and Amnesty International
-      role: Digital and human rights organisations, in a joint statement
+      role: Digital and human rights organisations, in a joint article
       date: 2026-06-11
       source: edri-omnibus-2026
       voice: civil_society
@@ -353,14 +353,14 @@ news:
       sources: [ec-nudification-2026, lovguiden-nudification-2026]
       topics: [prohibited practices, deepfakes, enforcement]
     - id: paris-call
-      headline: Thirteen EU member states sign the Paris Call for AI Safety and Security
+      headline: Fourteen EU member states sign the Paris Call for AI Safety and Security
       date: 2026-11-09
       kind: development
       summary: >-
-        Governments including France, Germany, Ireland, the Netherlands and Spain, along with ten AI
-        companies and civil society groups, committed to "establishing a common framework for the
-        evaluation and risk management of frontier models". The EU itself is not among the listed
-        signatories, and Google and Meta did not sign.
+        Governments including France, Germany, Ireland, the Netherlands and Spain, along with 11 AI companies
+        and civil society groups, committed to "establishing a common framework for the evaluation and risk
+        management of frontier models". The EU itself is not among the listed signatories, and Google and Meta
+        did not sign.
       why_it_matters: >-
         It sets out commitments on frontier AI safety that a group of member states made together,
         alongside the EU-wide rules of the AI Act.
@@ -560,7 +560,7 @@ principles:
             High-risk uses include CV-sorting software for recruitment, credit scoring and the
             scoring of exams. Providers will have to build in human oversight from 2 December 2027,
             or 2 August 2028 for AI in products such as machinery.
-          sources: [ec-ai-act-page, actuia-omnibus-2026, edri-omnibus-2026]
+          sources: [ec-ai-act-page, gibson-dunn-omnibus-2026]
       regulators: [European AI Office, National market surveillance authorities]
       evidence:
         - text: >-
@@ -619,8 +619,8 @@ principles:
         sources: [actuia-omnibus-2026, gibson-dunn-omnibus-2026]
       how_it_works:
         - text: >-
-            More than 110 MEPs asked the Commission to enforce the new ban on non-consensual intimate
-            images.
+            More than 110 MEPs asked the Commission and member states to enforce the new ban on non-consensual
+            intimate images.
           sources: [cdt-europe-bulletin-2026]
       regulators: [European AI Office, National market surveillance authorities]
 
@@ -707,16 +707,17 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          The AI Act sets fines of up to €35 million or 7% of worldwide turnover for the most serious
-          breaches. There are no AI-specific civil liability rules since the Commission withdrew its
-          proposed AI Liability Directive.
+          The AI Act sets fines of up to €35 million or 7% of worldwide turnover for the most serious breaches.
+          It has no general civil liability rules, and the Commission withdrew its proposed AI Liability
+          Directive in 2025.
         sources: [actuia-omnibus-2026, euronews-aild-2025, tpp-ep-debate-2026]
       how_it_works:
         - text: >-
-            Member states must transpose the revised Product Liability Directive by December 2026.
-            The Commission consulted until 9 November 2026 on how its AI Act enforcement proceedings
-            will work.
-          sources: [cdt-europe-bulletin-2026]
+            Member states had until 9 December 2026 to transpose the revised Product Liability Directive. The
+            Commission then listed six as having done so: Croatia, Germany, Hungary, Italy, Lithuania and
+            Slovakia. It consulted until 9 November on how it will run enforcement proceedings over
+            general-purpose AI under the AI Act.
+          sources: [faegre-pld-2026, cdt-europe-bulletin-2026]
       regulators: [European AI Office, National market surveillance authorities]
 
 areas_for_improvement:
@@ -815,9 +816,9 @@ areas_for_improvement:
       principles: [accountability]
       in_place:
         text: >-
-          The revised Product Liability Directive is due to be transposed by member states by
-          December 2026.
-        sources: [cdt-europe-bulletin-2026]
+          The deadline for member states to transpose the revised Product Liability Directive passed on 9
+          December 2026. The Commission then listed six as having done so.
+        sources: [faegre-pld-2026, cdt-europe-bulletin-2026]
       identified:
         text: >-
           The European Trade Union Confederation "strongly condemns" the withdrawal of the AI
@@ -848,9 +849,9 @@ areas_for_improvement:
         sources: [ec-speech-2148, tnw-paris-call-2026]
       elsewhere:
         - text: >-
-            Fail-safe mechanisms to shut down model operations, including during training and
-            internal use.
-          proposed_by: Paris Call for AI Safety and Security (18 governments, November 2026)
+            A commitment by developers to fail-safe mechanisms to shut down model operations, including during
+            training and internal use.
+          proposed_by: Paris Call for AI Safety and Security (20 governments, November 2026)
           sources: [elysee-paris-call-2026]
         - text: >-
             A duty for covered developers to keep the ability to restrict or shut down their systems.
@@ -1089,8 +1090,8 @@ sources:
     title: Paris Call for AI Safety and Security
     publisher: Élysée (Presidency of the French Republic)
     url: https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security
-    published: 2026-11-10
-    accessed: 2026-11-19
+    published: 2026-11-09
+    accessed: 2026-12-24
     origin: inside
     type: government
     language: en
@@ -1541,3 +1542,13 @@ sources:
     type: journalism
     language: en
     note: By Kyt Dotson.
+  - id: faegre-pld-2026
+    title: "Transposing the EU New Product Liability Directive: A Member State Progress Report (December 2026 Update)"
+    publisher: Faegre Drinker
+    url: https://www.faegredrinker.com/en/insights/publications/2026/12/transposing-the-eu-new-product-liability-directive-a-member-state-progress-report-december-2026-update
+    published: 2026-12
+    accessed: 2026-12-24
+    origin: outside
+    type: industry
+    language: en
+    note: Gives the Commission's list of six member states, and its own count of eight, which adds Latvia and the Netherlands.
