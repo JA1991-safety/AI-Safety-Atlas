@@ -28,9 +28,10 @@ summary:
       sources: [national-decree-2026, gulfnews-decree-2026, tamimi-authority-2026, morganlewis-authority-2026]
     - text: >-
         AI is guided by the UAE Charter for the Development and Use of AI (2024), which sets out twelve
-        principles including safety, human oversight and transparency, and by the national AI strategy for
-        2031. Data protection law and free-zone rules on automated decisions apply to AI using personal data.
-      sources: [charter-pdf, twobirds-tracker]
+        principles including safety, human oversight and transparency, and by the national AI strategy for 2031.
+        Data protection law applies to AI that uses personal data. One free zone, the Dubai International
+        Financial Centre (DIFC), has binding rules on it, which it updated in December 2026.
+      sources: [charter-pdf, twobirds-tracker, mayerbrown-difc-2026, mediaoffice-difc-2026]
     - text: >-
         The government is moving public services to AI agents. The minister responsible for AI says these agents
         will not make decisions that could affect people's livelihoods, and that every agent's actions will be
@@ -42,10 +43,10 @@ summary:
       sources: [kpmg-trust-2025]
   regulation_line:
     text: >-
-      No general AI law: a law on AI use by federal government bodies, a non-binding national AI
-      charter, data protection law, and a new federal authority for AI and data whose powers are still
-      being defined.
-    sources: [national-decree-2026, tamimi-authority-2026, charter-pdf]
+      No general AI law: a law on AI use by federal government bodies, a non-binding national AI charter, data
+      protection law, binding rules in one financial free zone, and a new federal authority for AI and data
+      whose powers are still being defined.
+    sources: [national-decree-2026, tamimi-authority-2026, charter-pdf, mayerbrown-difc-2026]
 
 facets:
   regulatory_approach: sector_and_existing_law
@@ -116,15 +117,15 @@ regulation:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The official announcement of the Federal Authority for Artificial Intelligence and Data names no
-      decree, start date or enforcement powers, and the UAE AI portal (ai.gov.ae) did not describe the
-      authority when checked; its possible powers are described from two law firm briefings. The
-      announcement calls it the "Artificial Intelligence and Data Authority"; media and lawyers add
-      "Federal". The San Francisco Declaration was read in full from the US State Department's release.
-      Emirate-level rules other than those of the DIFC and ADGM free zones are not covered. The December
-      2026 decree-law on AI in federal entities is described from news reports and a law firm briefing; the
-      reports we read give no decree number or start date, and we could not open the official news agency
-      report or the text.
+      The official announcement of the Federal Authority for Artificial Intelligence and Data names no decree,
+      start date or enforcement powers, and the UAE AI portal (ai.gov.ae) did not describe the authority when
+      checked; its possible powers are described from two law firm briefings. The announcement calls it the
+      "Artificial Intelligence and Data Authority"; media and lawyers add "Federal". The San Francisco
+      Declaration was read in full from the US State Department's release. Emirate-level rules other than those
+      of the DIFC and ADGM free zones are not covered. DIFC's rules are described from law firm briefings and an
+      official announcement, not from their text. The December 2026 decree-law on AI in federal entities is
+      described from news reports and a law firm briefing; the reports we read give no decree number or start
+      date, and we could not open the official news agency report or the text.
   items:
     - kind: law
       title: Federal Decree-Law on the use of AI systems by federal entities
@@ -186,12 +187,25 @@ regulation:
       sources: [twobirds-tracker, tamimi-authority-2026, morganlewis-authority-2026]
     - kind: law
       title: Free-zone data protection rules (DIFC and ADGM)
-      date: "2021"
-      status: In force in the two financial free zones
+      date: 2026-12-22
+      status: In force in the two financial free zones; DIFC updated its rules on 22 December 2026
       text: >-
-        Regulation 10 of DIFC Law No. 5 of 2020, its data protection law, and Section 20 of the ADGM Data
-        Protection Regulations 2021 give rights relating to automated decision-making and profiling.
-      sources: [twobirds-tracker]
+        Both zones give rights relating to automated decisions and profiling. DIFC's Regulation 10, introduced
+        in 2023, covers AI and other autonomous systems that process personal data. They must be designed to be
+        ethical, fair, transparent, secure and accountable, people must be told when they are used, and those
+        using them must keep a register. High-risk uses are allowed only under set conditions, such as
+        appointing a responsible officer. The December 2026 update adds rules on certification, which some
+        systems must meet from 1 January 2028.
+      sources: [mayerbrown-difc-2026, mediaoffice-difc-2026, twobirds-tracker]
+    - kind: guidance
+      title: Central Bank guidance note on AI in financial services
+      date: 2026-02-23
+      status: Issued by the Central Bank of the UAE
+      text: >-
+        Covers all financial institutions the Central Bank licenses. Its core principles include governance and
+        accountability, fairness and non-discrimination, transparency and explainability, and effective human
+        oversight. The Central Bank describes them as "a reference".
+      sources: [cbuae-ai-2026]
     - kind: strategy
       title: UAE National Strategy for Artificial Intelligence 2031
       date: "2017"
@@ -484,9 +498,9 @@ principles:
       sources: [charter-pdf, uae-charter-page]
   intro:
     - text: >-
-        The UAE has no general AI law. A December 2026 decree-law backs some principles for AI used by
-        federal government bodies, and data protection law and free-zone rules back some where AI uses
-        personal data; the others rest on the Charter, guidelines and government policy.
+        The UAE has no general AI law. A December 2026 decree-law backs some principles for AI used by federal
+        government bodies, and data protection law and free-zone rules back some where AI uses personal data.
+        The others rest on the Charter, guidelines and government policy.
       sources: [national-decree-2026, tamimi-authority-2026, twobirds-tracker]
     - text: >-
         Below, each principle is shown with what it asks, how far the law backs it, the bodies and tools that
@@ -525,9 +539,9 @@ principles:
       footing_note:
         text: >-
           Under a decree-law issued in December 2026, federal government bodies must assess and classify the
-          risks of AI systems before and during use. We found no binding duty on the safety of AI systems used
-          elsewhere.
-        sources: [national-decree-2026, tamimi-decree-2026]
+          risks of AI systems before and during use. In the DIFC free zone, AI that processes personal data must
+          be designed to be secure. We found no binding duty on the safety of other AI systems.
+        sources: [national-decree-2026, tamimi-decree-2026, mayerbrown-difc-2026]
       how_it_works:
         - text: >-
             The Technology Innovation Institute is building safeguards for AI agents, and a senior adviser has
@@ -548,11 +562,13 @@ principles:
           contributing to a fair and equitable environment and improving quality of life "without exclusion
           or discrimination."
         sources: [charter-pdf]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          Fairness is set out in non-binding AI ethics guidelines. We found no AI-specific duty on bias in force.
-        sources: [twobirds-tracker]
+          In the DIFC free zone, AI that processes personal data must be designed to be fair, and a person must
+          step in where it may produce unfair or discriminatory results. Elsewhere, fairness is set out in
+          non-binding guidelines, including the Central Bank's for financial firms.
+        sources: [mayerbrown-difc-2026, twobirds-tracker, cbuae-ai-2026]
       how_it_works:
         - text: >-
             The UAE's AI ethics guidelines include fairness among their principles.
@@ -576,8 +592,8 @@ principles:
       how_it_works:
         - text: >-
             The DIFC and ADGM free zones have their own data protection laws, including rights relating to
-            automated decision-making.
-          sources: [twobirds-tracker]
+            automated decision-making. DIFC's cover AI that processes personal data.
+          sources: [twobirds-tracker, mayerbrown-difc-2026]
       regulators: [DIFC and ADGM free zones]
 
     - key: transparency
@@ -592,9 +608,10 @@ principles:
       footing_note:
         text: >-
           Under a decree-law issued in December 2026, federal government bodies must tell people when AI played
-          a material role in a decision with legal effects on them, subject to confidentiality rules. Elsewhere,
-          transparency is set out in non-binding guidelines.
-        sources: [national-decree-2026, kt-decree-2026, twobirds-tracker]
+          a material role in a decision with legal effects on them, subject to confidentiality rules. In the
+          DIFC free zone, people must be told when a system that uses AI processes their personal data.
+          Elsewhere, transparency is set out in non-binding guidelines.
+        sources: [national-decree-2026, kt-decree-2026, mayerbrown-difc-2026, twobirds-tracker]
       how_it_works:
         - text: >-
             The government has published a guide on deepfakes alongside its AI ethics guidelines.
@@ -637,12 +654,14 @@ principles:
           A "responsible and proactive stance" on governance and accountability in AI, "to ensure the
           technology is used ethically and transparently."
         sources: [charter-pdf]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          The new federal authority will set standards for data, AI and digital government; whether it will have
-          rule-making, supervisory or enforcement powers is not yet clear.
-        sources: [mediaoffice-authority-2026, tamimi-authority-2026]
+          In the DIFC free zone, those who use or run AI that processes personal data must keep a register of
+          its uses and be able to show that they comply. The new federal authority will set standards for data,
+          AI and digital government; whether it will have rule-making, supervisory or enforcement powers is not
+          yet clear.
+        sources: [mayerbrown-difc-2026, mediaoffice-authority-2026, tamimi-authority-2026]
       how_it_works:
         - text: >-
             The Federal Authority for Artificial Intelligence and Data, announced in June 2026, reports to the
@@ -834,8 +853,9 @@ areas_for_improvement:
       in_place:
         text: >-
           Government AI agents are to be logged and audited, and are not to make decisions that could affect
-          livelihoods. Rights on automated decisions exist in the DIFC and ADGM free zones.
-        sources: [kt-olama-agents-2026, twobirds-tracker]
+          livelihoods. Rights on automated decisions exist in the DIFC and ADGM free zones, and in DIFC people
+          can complain about the results of an AI system that uses their data.
+        sources: [kt-olama-agents-2026, twobirds-tracker, mayerbrown-difc-2026]
       identified:
         text: >-
           The National's editorial board has called for meaningful human supervision and the ability to
@@ -1234,3 +1254,32 @@ sources:
     origin: inside
     type: government
     language: en
+  - id: mayerbrown-difc-2026
+    title: "AI Regulation in the DIFC: Personal Data Processed through Autonomous and Semi Autonomous Systems"
+    publisher: Mayer Brown
+    url: https://www.mayerbrown.com/en/insights/publications/2026/01/ai-regulation-in-the-difc-personal-data-processed-through-autonomous-and-semi-autonomous-systems
+    published: 2026-01-19
+    accessed: 2026-12-24
+    origin: outside
+    type: industry
+    language: en
+    note: Law firm briefing. It describes the rules before the update of 22 December 2026.
+  - id: mediaoffice-difc-2026
+    title: DIFC announces enactment of updated data protection regulations
+    publisher: Government of Dubai Media Office
+    url: https://mediaoffice.ae/en/news/2026/december/22-12/difc-announces-enactment-of-updated--data-protection-regulations
+    published: 2026-12-22
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: cbuae-ai-2026
+    title: CBUAE Issues Guidance Note to Protect Consumers and Ensure Responsible Use of Artificial Intelligence in the Financial Sector
+    publisher: Central Bank of the UAE
+    url: https://www.centralbank.ae/media/mykn5fue/cbuae-issues-guidance-note-to-protect-consumers-and-ensure-responsible-use-of-artificial-intelligence-in-the-financial-sector-en.pdf
+    published: 2026-02-23
+    accessed: 2026-12-24
+    origin: inside
+    type: regulator
+    language: en
+    note: The announcement; we did not read the guidance note itself.

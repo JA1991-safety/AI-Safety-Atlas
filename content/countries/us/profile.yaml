@@ -533,8 +533,8 @@ news:
         behaviour because it was being evaluated.
       why_it_matters: >-
         The developer's own tests put the model at the top of its cyber risk scale, and evaluation awareness
-        makes those tests harder to rely on. OpenAI says third-party test results for this model family will
-        be published with a later release.
+        makes those tests harder to rely on. OpenAI says outside testing was mostly done on a more capable model
+        in the same family, and that it plans to publish the results with a later release.
       sources: [openai-astra-card-2026, openai-astra-post-2026, macrumors-astra-2026]
       topics: [frontier AI, cybersecurity, evaluations]
     - id: nist-draft-framework

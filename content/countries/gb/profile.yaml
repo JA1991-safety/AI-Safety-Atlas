@@ -16,12 +16,12 @@ reviewers: []
 summary:
   overview:
     - text: >-
-        The UK has no general AI law. Existing regulators apply five cross-sector principles on a
-        non-statutory basis, and the government has said it will legislate when it is confident that
-        doing so is right. Parliamentarians and researchers have identified areas for improvement,
-        including regulators' powers, access to the most capable models for testing, and incident
-        reporting.
-      sources: [gov-regulation-response-2024, lewis-silkin-2026-09, commons-sitc-2024, ada-regulating-2023, cltr-incidents-2024]
+        The UK has no general AI law. Existing regulators apply five cross-sector principles on a non-statutory
+        basis. In November 2026 the government told Parliament that it would legislate where needed, but it did
+        not commit to an AI bill. A 2026 Act makes some AI tools for creating abuse images illegal.
+        Parliamentarians and researchers have identified areas for improvement, including regulators' powers,
+        access to the most capable models for testing, and incident reporting.
+      sources: [gov-regulation-response-2024, jchr-response-2026, burges-jchr-2026, lewis-silkin-2026-09, commons-sitc-2024, ada-regulating-2023, cltr-incidents-2024]
     - text: >-
         Its state body for advanced AI risk, the AI Security Institute, focuses on serious risks with security
         implications, such as chemical and biological weapons, cyber-attacks and crime. In October 2026 the
@@ -37,9 +37,9 @@ summary:
       sources: [ada-turing-press-2025]
   regulation_line:
     text: >-
-      No general AI law. Regulators apply non-statutory principles, with specific measures on data,
-      copyright and police biometrics.
-    sources: [gov-regulation-response-2024, leg-data-act-2025, ada-frt-2026]
+      No general AI law. Regulators apply non-statutory principles, with specific measures on data, AI-made
+      abuse images, copyright and police biometrics.
+    sources: [gov-regulation-response-2024, leg-data-act-2025, jchr-response-2026, ada-frt-2026]
 
 facets:
   regulatory_approach: sector_and_existing_law
@@ -188,6 +188,17 @@ regulation:
         Information Commission replaced the Information Commissioner's Office on 30 September 2026. This page
         calls both the ICO.
       sources: [leg-data-act-2025, gov-copyright-report-2026, leg-data-act-s80-2025, gov-data-act-stages-2026]
+    - kind: law
+      title: "Crime and Policing Act 2026: AI-made abuse images and chatbots"
+      date: 2026-04-29
+      status: Became law on 29 April 2026; the sources we read do not give a start date for each part
+      text: >-
+        Makes it a crime to make or supply AI "nudification" tools, and to adapt, possess or supply AI models
+        built to create child sexual abuse material, with up to five years in prison for the latter. It lets
+        ministers allow approved organisations to test whether AI models can produce such material. It also gives
+        ministers a power to bring AI chatbots that fall outside the Online Safety Act within it, and a
+        consultation on using that power is open until 26 January 2027.
+      sources: [gov-cpa-csam-2026, jchr-response-2026, dcms-chatbots-2026, lewissilkin-chatbots-2026]
     - kind: guidance
       title: Copyright and AI report
       date: 2026-03-18
@@ -215,8 +226,8 @@ regulation:
         Technology would close. AI strategy, public sector AI adoption and the AI Security Institute were to
         move to the Cabinet Office, and a new Office for the Prime Minister and the Cabinet was to host an AI
         Taskforce. Kanishka Narayan became AI minister, in the Cabinet Office and the business department,
-        attending Cabinet.
-      sources: [ggf-rewire-2026, akin-ai-minister-2026]
+        attending Cabinet. The government says the business department has led on AI policy since then.
+      sources: [ggf-rewire-2026, akin-ai-minister-2026, jchr-response-2026]
     - kind: bill
       title: Artificial Superintelligence Bill
       date: 2026-09-08
@@ -768,10 +779,11 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          Product safety, medical device and online safety law apply in their own sectors. No law sets
-          safety requirements for the most capable general-purpose models, and the AI Security
-          Institute, which tests them, is not a regulator and relies on voluntary agreements.
-        sources: [commons-guardrails-2026, reuters-aisi-access-2026]
+          Product safety, medical device and online safety law apply in their own sectors, and a 2026 Act bans
+          AI tools made to create abuse images. No law sets safety requirements for the most capable
+          general-purpose models, and the AI Security Institute, which tests them, is not a regulator and relies
+          on voluntary agreements.
+        sources: [commons-guardrails-2026, jchr-response-2026, reuters-aisi-access-2026]
       how_it_works:
         - text: >-
             The AI Security Institute tests advanced models, including before release, under voluntary
@@ -973,15 +985,17 @@ areas_for_improvement:
       in_place:
         text: >-
           Regulators are asked to apply the five principles within their own remits and powers, and 13 of them,
-          across several sectors, have published how they do so.
-        sources: [gov-regulation-response-2024, gov-regulators-approaches-2024]
+          across several sectors, have published how they do so. In November 2026 the government said it keeps
+          the rules under review and that "Nothing is off the table", but it did not commit to an AI bill.
+        sources: [gov-regulation-response-2024, gov-regulators-approaches-2024, jchr-response-2026, burges-jchr-2026]
       identified:
         text: >-
-          The principles are non-statutory. The Ada Lovelace Institute noted that many regulators
-          "will be unable to force AI users and developers to comply with all the principles". The
-          Commons Science, Innovation and Technology Committee recommended that the next government
-          "should be ready to introduce new AI-specific legislation".
-        sources: [ada-regulating-2023, commons-sitc-2024]
+          The principles are non-statutory. The Ada Lovelace Institute noted that many regulators "will be
+          unable to force AI users and developers to comply with all the principles". The Commons Science,
+          Innovation and Technology Committee recommended that the next government "should be ready to introduce
+          new AI-specific legislation". In September 2026 Parliament's Joint Committee on Human Rights called
+          for an AI bill with duties set by level of risk, and for an independent AI oversight body.
+        sources: [ada-regulating-2023, commons-sitc-2024, jchr-response-2026, burges-jchr-2026]
       elsewhere:
         - text: >-
             A general AI law with duties set by level of risk, fines and named enforcement
@@ -1049,8 +1063,10 @@ areas_for_improvement:
       in_place:
         text: >-
           Central government publishes records of certain algorithmic tools it uses under the Algorithmic
-          Transparency Recording Standard, which an incident reporting system could build on.
-        sources: [gds-atrs-2025, cltr-incidents-2024]
+          Transparency Recording Standard, which an incident reporting system could build on. The Cyber Security
+          and Resilience Bill would allow future rules on information about incidents caused by a loss of
+          control over AI agents in essential services.
+        sources: [gds-atrs-2025, cltr-incidents-2024, jchr-response-2026]
       identified:
         text: >-
           In 2024 the Centre for Long-Term Resilience found that UK regulation "lacks an effective incident
@@ -1081,10 +1097,10 @@ areas_for_improvement:
       principles: [fairness, accountability, contestability]
       in_place:
         text: >-
-          Regulators cover AI within their own sectors. Ofcom has set out which AI chatbots the Online
-          Safety Act covers, and in November 2026 the government announced a bill on police use of
-          facial recognition.
-        sources: [gov-regulators-approaches-2024, ofcom-x-2026, ada-frt-2026]
+          Regulators cover AI within their own sectors. Ofcom has set out which AI chatbots the Online Safety
+          Act covers, and the government is consulting on extending it to others. In November 2026 it announced
+          a bill on police use of facial recognition.
+        sources: [gov-regulators-approaches-2024, ofcom-x-2026, dcms-chatbots-2026, ada-frt-2026]
       identified:
         text: >-
           The Ada Lovelace Institute identified "significant gaps" in which uses of AI regulators
@@ -1170,9 +1186,10 @@ areas_for_improvement:
       principles: [transparency]
       in_place:
         text: >-
-          Ofcom applies the Online Safety Act to some AI chatbots, and is investigating X over
-          sexualised images made with its Grok chatbot.
-        sources: [ofcom-x-2026]
+          Ofcom applies the Online Safety Act to some AI chatbots, and is investigating X over sexualised images
+          made with its Grok chatbot. The government said in November 2026 that an AI Labelling Taskforce would
+          make final recommendations in March 2027.
+        sources: [ofcom-x-2026, jchr-response-2026]
       identified:
         text: >-
           We found no UK law requiring AI-generated content to be labelled. In a survey for the ICO,
@@ -2273,6 +2290,35 @@ sources:
     publisher: Lewis Silkin
     url: https://www.lewissilkin.com/insights/2026/12/17/automated-decision-making-under-the-uk-gdpr-icos-final-guidance-102of3y
     published: 2026-12-17
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+    note: Law firm briefing.
+  - id: gov-cpa-csam-2026
+    title: "Crime and Policing Act 2026: child sexual abuse material factsheet"
+    publisher: Home Office
+    url: https://www.gov.uk/government/publications/crime-and-policing-act-2026-factsheets/crime-and-policing-act-2026-child-sexual-abuse-material-factsheet
+    published: 2026-09-30
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: jchr-response-2026
+    title: "Human Rights and the Regulation of AI: Government Response"
+    publisher: Joint Committee on Human Rights
+    url: https://committees.parliament.uk/publications/55901/documents/315318/default/
+    published: 2026-11-20
+    accessed: 2026-12-24
+    origin: inside
+    type: parliament
+    language: en
+    note: The government's reply to the committee's report of 14 September 2026. The last quarter was read in summary only.
+  - id: burges-jchr-2026
+    title: UK AI-specific legislation? Government responds to Human Rights committee report
+    publisher: Burges Salmon
+    url: https://www.burges-salmon.com/articles/102oane/uk-ai-specific-legislation-government-responds-to-human-rights-committee-report
+    published: 2026-11-23
     accessed: 2026-12-24
     origin: inside
     type: industry
