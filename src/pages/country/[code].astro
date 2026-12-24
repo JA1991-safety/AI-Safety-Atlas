@@ -803,10 +803,11 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
   .mixbar span {
     display: flex;
     align-items: center;
+    /* a short part grows to fit its label instead of cutting it off */
+    min-width: max-content;
     padding-inline: 6px;
     color: var(--paper);
     white-space: nowrap;
-    overflow: hidden;
   }
   .mix-inside {
     background: var(--tag-inside);
