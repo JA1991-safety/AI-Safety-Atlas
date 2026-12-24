@@ -1,8 +1,11 @@
 # The Quiet Handover
 
-An interactive timeline of a gradual disempowerment scenario.
+An interactive timeline of how control could slip from people to AI, step by step, and what might stop it. Made by James Armitage, working alongside Claude.
 
-## Files
+`quiet-handover.html` is the whole page.
 
-- `quiet-handover.html`: the interactive timeline.
-- `decision-points.html`: working draft (15 November 2026) of candidate decision points for the timeline, grouped by the scenario's six phases.
+## How the scores work
+
+Six measures, such as economic agency and political voice, start between 64 and 75. Each step on the timeline adds or takes away points (`effects`, in `MILESTONES`), and a measure that ends below 40 has broken its guardrail. The points are judgements that make the story visible. They aren't measurements.
+
+Each step is labelled "Has happened", "Scenario" or "Proposal", and links to its source. If you change a step's points, check that the text still matches how many guardrails have broken by then.
