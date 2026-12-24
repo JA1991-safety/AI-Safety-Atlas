@@ -171,11 +171,11 @@ regulation:
       date: 2023-08-15
       status: Issued by seven departments on 10 July 2023; in force since 15 August 2023
       text: >-
-        Cover generative AI services offered to the public in mainland China, not research that is not
-        offered to the public. The state "balances development and security". Content must uphold
-        "core socialist values", training data must be lawfully sourced, and images and video must be
-        labelled. Services with "public opinion attributes or social mobilisation capacity" need a
-        security assessment and must file their algorithms.
+        Cover generative AI services offered to the public in mainland China, not research that is not offered
+        to the public. The state "balances development and security". Content must uphold "core socialist
+        values", providers must act to prevent discrimination, training data must be lawfully sourced, and
+        images and video must be labelled. Services with "public opinion attributes or social mobilisation
+        capacity" need a security assessment and must file their algorithms.
       sources: [cac-genai-2023]
     - kind: law
       title: Measures for Labelling AI-Generated Synthetic Content
@@ -214,6 +214,18 @@ regulation:
         embodied AI, describes frontier risks such as deception and shutdown resistance, and proposes
         regulatory sandboxes. It informs the development of national standards.
       sources: [cac-framework-2026, caib-framework-2026]
+    - kind: law
+      title: Measures for AI Science and Technology Ethics Review and Services (trial)
+      date: 2026-04
+      status: Issued by ten departments in April 2026, on trial
+      text: >-
+        Cover AI research and development in China that may pose ethical risks, for example to human dignity,
+        public order, life or health. Institutions must set up registered ethics committees. Reviews look at
+        human well-being, fairness, controllability, transparency, accountability and privacy. Three kinds of AI
+        need an expert review: systems joining people and machines that strongly affect behaviour, state of mind
+        or health; models that can shape public opinion; and highly autonomous decision systems where safety or
+        health is at risk.
+      sources: [yicai-ethics-2026, xinhua-ethics-2026, concordia-2026]
     - kind: guidance
       title: Ethical Norms for New Generation Artificial Intelligence
       date: 2021-09-25
@@ -746,17 +758,20 @@ principles:
         text: >-
           "Adhere to shared benefits and inclusivity".
         sources: [agora-ethics-norms]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          We found no AI-specific duty on fairness in our sources.
-        sources: [agora-ethics-norms]
+          The 2023 measures require providers of generative AI services to take effective measures to prevent
+          discrimination, including by ethnicity, belief, sex, age, occupation or health, in how they design
+          algorithms, choose training data and provide services. The 2022 rules on algorithms bar unreasonable
+          differences in prices and other terms based on consumers' preferences or habits.
+        sources: [cac-genai-2023, cac-algorithms-2021]
       how_it_works:
         - text: >-
             The 2026 action plan on international AI ethics governance calls for research on reducing
             bias, and for protecting women, children, older people and people with disabilities.
           sources: [ctils-ethics-plan-2026]
-      regulators: []
+      regulators: [Cyberspace Administration of China]
       evidence:
         - text: >-
             Bias is among the risks most often tested by Chinese AI safety benchmarks, according to
@@ -773,9 +788,11 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          The rules on AI companion services set binding duties on users' data. The 15th Five-Year Plan
-          names privacy breaches and data abuse among AI risks.
-        sources: [china-briefing-2026, concordia-fyp-2026]
+          The 2023 measures require providers of generative AI services to have consent, or another basis in
+          law, for personal information used in training, and to protect what users enter. The rules on AI
+          companion services add further duties on users' data. The 15th Five-Year Plan names privacy breaches
+          and data abuse among AI risks.
+        sources: [cac-genai-2023, china-briefing-2026, concordia-fyp-2026]
       how_it_works:
         - text: >-
             Providers of AI companion services must encrypt interaction data, may not share it with third
@@ -794,8 +811,9 @@ principles:
       footing_note:
         text: >-
           AI companion services must file their algorithms, carry out a safety assessment and submit a report on
-          it. The national safety framework, which covers loss of control, is not binding.
-        sources: [china-briefing-2026, caib-framework-2026]
+          it, and generative AI services that can shape public opinion need a security assessment and must file
+          their algorithms. The national safety framework, which covers loss of control, is not binding.
+        sources: [china-briefing-2026, cac-genai-2023, caib-framework-2026]
       how_it_works:
         - text: >-
             The 2026 guidance on AI agents separates decisions reserved for users, decisions users
@@ -839,20 +857,21 @@ principles:
         text: >-
           "Actively learn and popularize knowledge related to AI ethics".
         sources: [agora-ethics-norms]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          The amended Cybersecurity Law calls for improving AI ethical norms, but we found no legal duty
-          on ethics education.
-        sources: [cac-cybersecurity-2026]
+          Rules issued in April 2026 require institutions to set up registered committees to review the ethics
+          of AI research. The amended Cybersecurity Law calls for improving AI ethical norms. Our sources
+          describe ethics education as encouraged, not required.
+        sources: [concordia-2026, xinhua-ethics-2026, cac-cybersecurity-2026]
       how_it_works:
         - text: >-
-            A pilot of AI ethics reviews runs in ten provinces from June to November 2026.
+            A pilot of AI ethics reviews in ten provinces was due to run from June to November 2026.
           sources: [concordia-2026]
         - text: >-
             The 2026 action plan on international AI ethics governance includes ethics education.
           sources: [ctils-ethics-plan-2026]
-      regulators: [Ministry of Science and Technology]
+      regulators: [Ministry of Industry and Information Technology, Ministry of Science and Technology]
 
 areas_for_improvement:
   meta:
@@ -1726,3 +1745,23 @@ sources:
     type: journalism
     language: en
     note: By Ana Maria Constantin.
+  - id: yicai-ethics-2026
+    title: China Unveils First Trial AI Ethics Guidelines
+    publisher: Yicai Global
+    url: https://www.yicaiglobal.com/news/china-issues-first-trial-rules-on-ai-ethics-review-and-service
+    published: 2026-04-09
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: en
+    note: By Zhu Yanran.
+  - id: xinhua-ethics-2026
+    title: 人工智能科技伦理审查新规发布
+    publisher: Xinhua (from Economic Information Daily)
+    url: https://www.news.cn/tech/20260408/4316d306e85a429b9507cbaa88bf088f/c.html
+    published: 2026-04-08
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: zh
+    note: New rules on ethics review of AI science and technology. By Guo Qian. Translated by us.
