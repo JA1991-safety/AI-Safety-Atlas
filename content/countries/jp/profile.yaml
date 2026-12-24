@@ -128,9 +128,10 @@ attitudes:
         high-performance AI models of its own.
       sources: [ksi-poll-2026]
     - text: >-
-        A Sasakawa Peace Foundation analysis of international surveys found opinion of AI in Japan more
-        pessimistic than in most other countries, and linked this to economic worries and low trust in
-        authorities.
+        A Sasakawa Peace Foundation analysis of international surveys found opinion of AI in Japan much more
+        pessimistic than elsewhere in Asia and similar to several Western countries. It suggested three possible
+        reasons: a bleak economic outlook, low trust in authorities, and low use of AI alongside worries about
+        using it.
       sources: [spf-pessimism-2026]
 
 regulation:
@@ -170,10 +171,11 @@ regulation:
       date: 2025-12-23
       status: Decided by the Cabinet; to be updated, in principle, every year
       text: >-
-        Japan's first national plan under the AI Act. It sets four directions: adopting AI, building AI
-        capabilities, making AI trustworthy, and building an AI-powered society. It includes more staff
-        for the AI Safety Institute and AI education in schools.
-      sources: [babl-plan-2025, cao-plan-2026]
+        Japan's first national plan under the AI Act. Its four basic policies are to "Adopt AI", "Create AI",
+        "Enhance AI Trustworthiness" and "Collaborate with AI". It says the AI Safety Institute's staff will be
+        expanded "to approximately twice the current level", and that education about AI should start in primary
+        and secondary schools.
+      sources: [cao-plan-2025]
     - kind: strategy
       title: Revision of the AI Basic Plan
       date: 2026-06-19
@@ -401,13 +403,13 @@ news:
       date: 2025-12-23
       kind: foundational
       summary: >-
-        The first plan under the AI Act sets four directions for AI policy, including making AI
-        trustworthy, and includes more staff for the AI Safety Institute. Guidelines on the appropriate
+        The first plan under the AI Act sets four basic policies, one of which is to make AI more trustworthy,
+        and says the AI Safety Institute's staff will be roughly doubled. Guidelines on the appropriate
         development and use of AI had been issued under the Act four days earlier.
       why_it_matters: >-
         It sets the government's priorities under the AI Act, which works through plans and guidance
         rather than penalties.
-      sources: [babl-plan-2025, cliffordchance-2026]
+      sources: [cao-plan-2025, cliffordchance-2026]
       topics: [strategy, AI Act]
     - id: sakana-ipo
       headline: Sakana AI reported to be weighing a 2027 share listing
@@ -646,11 +648,12 @@ principles:
       footing_note:
         text: >-
           This principle is pursued through education policy and guidance rather than rules.
-        sources: [babl-plan-2025]
+        sources: [cao-plan-2025]
       how_it_works:
         - text: >-
-            The first AI Basic Plan includes AI education in elementary and junior high schools.
-          sources: [babl-plan-2025]
+            The first AI Basic Plan says knowledge about AI should be built up from primary and secondary school
+            onwards.
+          sources: [cao-plan-2025]
         - text: >-
             The AI Safety Institute has published a guidebook for chief AI officers.
           sources: [aisi-deck-2026]
@@ -1032,16 +1035,6 @@ sources:
     type: journalism
     language: en
     note: Machine-translated article by Gwak Sang-eun, citing Yomiuri Shimbun reports.
-  - id: babl-plan-2025
-    title: Japan Adopts First National AI Plan to Boost Development and Public Trust
-    publisher: BABL AI
-    url: https://babl.ai/japan-adopts-first-national-ai-plan-to-boost-development-and-public-trust/
-    published: 2025-12-23
-    accessed: 2026-11-19
-    origin: outside
-    type: journalism
-    language: en
-    note: Citing The Japan Times.
   - id: mlex-nict-2026
     title: "Japan's NICT, companies to develop AI safety-testing system"
     publisher: MLex
@@ -1206,3 +1199,13 @@ sources:
     type: government
     language: en
     note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: cao-plan-2025
+    title: Artificial Intelligence Basic Plan (provisional translation)
+    publisher: Cabinet Office, Government of Japan
+    url: https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_eng_20260116.pdf
+    published: 2026-01-16
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+    note: English translation of the Cabinet decision of 23 December 2025. The date is from the file's name.
