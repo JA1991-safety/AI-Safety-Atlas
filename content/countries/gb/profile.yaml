@@ -191,14 +191,14 @@ regulation:
     - kind: law
       title: "Crime and Policing Act 2026: AI-made abuse images and chatbots"
       date: 2026-04-29
-      status: Became law on 29 April 2026; the sources we read do not give a start date for each part
+      status: Became law on 29 April 2026; the nudification offences started on 29 June 2026, and the abuse-image model offences had not started by 21 December 2026
       text: >-
         Makes it a crime to make or supply AI "nudification" tools, and to adapt, possess or supply AI models
         built to create child sexual abuse material, with up to five years in prison for the latter. It lets
         ministers allow approved organisations to test whether AI models can produce such material. It also gives
         ministers a power to bring AI chatbots that fall outside the Online Safety Act within it, and a
         consultation on using that power is open until 26 January 2027.
-      sources: [gov-cpa-csam-2026, jchr-response-2026, dcms-chatbots-2026, lewissilkin-chatbots-2026]
+      sources: [gov-cpa-csam-2026, ho-cpa-circular-2026, leg-cpa-s72-2026, jchr-response-2026, dcms-chatbots-2026, lewissilkin-chatbots-2026]
     - kind: guidance
       title: Copyright and AI report
       date: 2026-03-18
@@ -342,9 +342,10 @@ culture:
       sources: [nma-make-it-fair, gov-copyright-report-2026]
     - text: >-
         Work and sovereignty recur. Trade unions call for legal protections for workers affected by AI
-        decisions, the government funds research on AI and jobs, and both government and the tech
-        trade body talk about sovereign capability.
-      sources: [tuc-ai-bill, gov-ai-package-2026, techuk-home]
+        decisions, and the government funds research on AI and jobs. The government says it wants the UK not to
+        depend on AI developed elsewhere, and the trade body techUK published its own framework on sovereignty
+        in technology in September 2026.
+      sources: [tuc-ai-bill, gov-ai-package-2026, techuk-sovereignty-2026]
     - text: >-
         The industry trade body techUK and the Startup Coalition criticised the closure of the
         science and technology department as "the wrong change at the wrong time".
@@ -1524,15 +1525,16 @@ sources:
     type: industry
     language: en
     note: Undated campaign page.
-  - id: techuk-home
-    title: techUK
+  - id: techuk-sovereignty-2026
+    title: "Report: Confident Sovereignty - techUK’s framework for sovereignty to support growth, security and resilience"
     publisher: techUK
-    url: https://www.techuk.org/
-    accessed: 2026-11-18
+    url: https://www.techuk.org/insights/reports/techuk-report-confident-sovereignty-techuk-s-framework-for-sovereignty-to-support-growth-security-and-resilience
+    published: 2026-09-08
+    accessed: 2026-12-24
     origin: inside
     type: industry
     language: en
-    note: Homepage, including the "Confident Sovereignty" framework.
+    note: Only the introduction is open to everyone; the rest needs a free account.
   - id: politicshome-sobel-2026
     title: Britain should lead a global ban on superintelligent AI
     publisher: PoliticsHome (The House)
@@ -2325,3 +2327,22 @@ sources:
     type: industry
     language: en
     note: Law firm briefing.
+  - id: ho-cpa-circular-2026
+    title: "Circular 004/2026: Crime and Policing Act 2026"
+    publisher: Home Office
+    url: https://www.gov.uk/government/publications/circular-0042026-crime-and-policing-act-2026/circular-0042026-crime-and-policing-act-2026-accessible
+    published: 2026-06-29
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: leg-cpa-s72-2026
+    title: "Crime and Policing Act 2026, section 72: Child sexual abuse image-generators: England and Wales"
+    publisher: legislation.gov.uk (The National Archives)
+    url: https://www.legislation.gov.uk/ukpga/2026/20/section/72
+    published: 2026-04-29
+    accessed: 2026-12-24
+    origin: inside
+    type: legislation
+    language: en
+    note: The copy read, dated 21 December 2026, marks the section as prospective, meaning not yet in force.

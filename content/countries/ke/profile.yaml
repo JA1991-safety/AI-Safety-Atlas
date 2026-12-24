@@ -27,9 +27,9 @@ summary:
     - text: >-
         Data protection law applies to AI that uses personal data. In July 2026 the data protection regulator
         published draft guidance on AI, including impact assessments for higher-risk uses such as credit scoring
-        and recruitment screening. In late 2026 the Central Bank set binding rules on AI for lenders that do not
-        take deposits and for payment companies.
-      sources: [odpc-guidance-2026, ppc-odpc-2026, bowmans-lenders-2026, cbk-psp-2026]
+        and recruitment screening. Since September 2026 the Central Bank has set binding rules on AI for lenders
+        that do not take deposits and for payment companies.
+      sources: [odpc-guidance-2026, ppc-odpc-2026, bowmans-lenders-2026, cdh-lenders-2026, cbk-psp-2026]
     - text: >-
         Kenya's AI strategy for 2025 to 2030 says existing legal frameworks are inadequate for AI. A
         Cabinet committee on AI was set up in June 2026, and in November 2026 Kenya signed the Paris Call
@@ -132,7 +132,7 @@ regulation:
       generative AI and enforcement and its annexes were read in summary only. The AI bill's dates are from the
       Senate's bill digest. The committee's recommendation is described from two news reports, one of which
       quotes the committee's report; we did not read the report itself. We did not read the draft AI policy
-      itself. The rules for lenders are described from a law firm briefing.
+      itself. The rules for lenders are described from two law firm briefings.
   items:
     - kind: bill
       title: Artificial Intelligence Bill, 2026 (Senate)
@@ -157,13 +157,14 @@ regulation:
       sources: [odpc-guidance-2026]
     - kind: law
       title: Central Bank of Kenya (Non-Deposit Taking Credit Providers) Regulations, 2026
-      date: 2026-10-07
-      status: Published by the Central Bank; existing lenders must apply for a licence or registration by 29 March 2027
+      date: 2026-09-29
+      status: In force, gazetted on 29 September 2026; lenders newly covered must apply for a licence or registration by 29 March 2027
       text: >-
-        Cover lenders that do not take deposits, including digital lenders. Those that use AI in lending must keep
-        human oversight and address how AI-driven decisions can be explained and the risk of bias. All must
-        report significant fraud or cyber incidents within 24 hours.
-      sources: [bowmans-lenders-2026]
+        Cover lenders that do not take deposits, including digital lenders. Those that use AI in lending must
+        explain automated decisions on loan applications, tell customers when they are dealing with AI, keep
+        human oversight and address the risk of bias. All must report significant fraud or cyber incidents
+        within 24 hours.
+      sources: [bowmans-lenders-2026, cdh-lenders-2026]
     - kind: law
       title: Central Bank directive on signing up customers and merchants
       date: 2026-12
@@ -625,9 +626,9 @@ principles:
           Under the Data Protection Act, people have a right to meaningful human review of decisions made solely
           by automated processing, and the ODPC's draft guidance says organisations deploying AI "shall ensure"
           their privacy notices disclose its use. Lenders that do not take deposits must keep human oversight of
-          AI and address how its decisions can be explained, and payment companies may not rely on AI alone to
-          accept customers.
-        sources: [odpc-guidance-2026, bowmans-lenders-2026, cbk-psp-2026]
+          AI, explain automated decisions on loan applications and tell customers when they are dealing with AI.
+          Payment companies may not rely on AI alone to accept customers.
+        sources: [odpc-guidance-2026, bowmans-lenders-2026, cdh-lenders-2026, cbk-psp-2026]
       how_it_works:
         - text: >-
             Privacy notices are to say that AI is used, what data goes in, and what the outputs are and
@@ -1447,3 +1448,13 @@ sources:
     type: civil_society
     language: en
     note: Entry in a database of digital policy changes.
+  - id: cdh-lenders-2026
+    title: New rules for non-deposit taking credit providers
+    publisher: Cliffe Dekker Hofmeyr
+    url: https://www.cliffedekkerhofmeyr.com/news/publications/2026/Kenya/Corporate-Commercial/corporate-and-commercial-alert-28-october-New-rules-for-non-deposit-taking-credit-providers
+    published: 2026-10-28
+    accessed: 2026-12-24
+    origin: outside
+    type: industry
+    language: en
+    note: Law firm briefing.
