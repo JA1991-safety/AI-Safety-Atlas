@@ -175,6 +175,15 @@ regulation:
         final authority with the physician, and does not let AI give patients a diagnosis without a person's
         involvement.
       sources: [tozzini-2026, cfm-ai-2026]
+    - kind: law
+      title: Data protection and consumer law, as they apply to AI
+      date: "2018"
+      status: In force
+      text: >-
+        The general data protection law of 2018 (LGPD) sets the legal bases for using personal data to train
+        and run AI, and gives people a right to have automated decisions reviewed (Article 20). The Consumer
+        Protection Code of 1990 covers transparency, liability for products and services, and abusive practices.
+      sources: [chambarelli-2026]
     - kind: institution
       title: ANPD regulatory sandbox for AI
       date: 2026-03-18
@@ -542,7 +551,8 @@ principles:
     gaps: >-
       The OECD AI Principles are used because Brazil has no set of AI principles of its own in force; we
       searched again on 19 November 2026. Sector rules are described from a law firm briefing; we did not read
-      the resolutions themselves. How general consumer and anti-discrimination law apply to AI is not covered.
+      the resolutions themselves. How anti-discrimination law applies to AI is not covered, and data protection
+      and consumer law are described only briefly.
   framework:
     name: the OECD AI Principles
     nav: OECD AI Principles
@@ -624,9 +634,10 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          Transparency and explainability are among the mandatory principles for AI in telecoms. Outside
-          that sector we found no general duty in our sources.
-        sources: [tozzini-2026]
+          The data protection law gives people a right to have automated decisions reviewed, and the Consumer
+          Protection Code covers transparency. Transparency and explainability are also among the mandatory
+          principles for AI in telecoms.
+        sources: [chambarelli-2026, tozzini-2026]
       how_it_works:
         - text: >-
             Algorithmic transparency and explainability were the focus of the ANPD's pilot sandbox, whose
@@ -675,9 +686,10 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          Sector rules assign responsibility in some fields: in medicine, the physician keeps final
-          authority over decisions supported by AI. The AI bill's rules on liability are not law.
-        sources: [tozzini-2026, casrai-pl2338-2026]
+          The Consumer Protection Code covers liability for products and services. Sector rules assign
+          responsibility in some fields: in medicine, the physician keeps final authority over decisions
+          supported by AI. The AI bill's rules on liability are not law.
+        sources: [chambarelli-2026, tozzini-2026, casrai-pl2338-2026]
       how_it_works:
         - text: >-
             The Federal Council of Medicine's resolution treats AI as a support tool for physicians.
