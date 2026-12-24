@@ -14,9 +14,9 @@ We aim for two reviewers per country, ideally with different backgrounds (for ex
 
 ## Quick contributions
 
-- **Suggest a correction:** use the "Suggest a correction" link on any section, or [open a correction](../../issues/new?template=correction.yml).
+- **Suggest a correction:** use the "Suggest a correction" link at the end of a country page, or [open a correction](../../issues/new?template=correction.yml).
 - **Suggest a source:** [open a source suggestion](../../issues/new?template=suggest-source.yml). Sources from inside a country, in its own languages, are especially welcome.
-- **Not on GitHub?** A simple web form will be added before public launch.
+- **Not on GitHub?** Write to James Armitage, the editor, through [jamesarmitage.uk](https://jamesarmitage.uk).
 
 ## Declaring interests
 
@@ -33,7 +33,7 @@ Contributors are credited by default. You can choose to contribute under a pseud
 If you're comfortable with GitHub:
 
 1. Read the [editorial charter](editorial/charter.md) and the [guardrails](editorial/guardrails.md).
-2. Edit `content/countries/<code>/profile.yaml`. Every statement needs at least one source id, and every source needs a URL, publisher, date, origin, type and language.
+2. Edit `content/countries/<code>/profile.yaml`. Until the pilot drafts are merged into `main`, it is on the branch of the latest open Common Ground pull request. Every statement needs at least one source id, and every source needs a URL, publisher, date, origin, type and language.
 3. Run `npm run validate` and fix any errors. Read the warnings: flagged words aren't banned, but each one should be a deliberate choice.
 4. Open a pull request and fill in the checklist. Nothing is merged without the editor's review.
 
