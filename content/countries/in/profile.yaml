@@ -25,8 +25,8 @@ summary:
         on existing laws on information technology and data protection.
       sources: [guidelines-pdf-2025, tribune-guidelines-2025, casrai-guidelines-2026]
     - text: >-
-        Rules in force since 20 February 2026 require online platforms to label AI-generated content
-        and to remove some unlawful content within three hours of learning of it.
+        Rules in force since 20 February 2026 require online platforms to label AI-generated content and to
+        remove some unlawful content within three hours of a court order or reasoned government notice.
       sources: [businesstoday-sgi-2026, nda-sgi-2026]
     - text: >-
         In October 2026 the national cybersecurity agency, CERT-In, said AI models under test had
@@ -238,9 +238,9 @@ culture:
       date: 2026-10-08
       source: theprint-consultation-2026
       voice: government
-    - quote: "Harms from the new technology can be regulated."
+    - quote: "We are drafting the consultation paper, and that paper will gather inputs from society, citizens and industry"
       speaker: Ashwini Vaishnaw
-      role: Minister of Electronics and Information Technology, as reported by CXOToday
+      role: Minister of Electronics and Information Technology
       date: 2026-10
       source: cxotoday-consultation-2026
       voice: government
@@ -436,7 +436,7 @@ news:
       kind: foundational
       stream: ai
       summary: >-
-        The models include Varya, from Avataar AI. The mission offers developers subsidised access to
+        The models include Varya, from Avataar AI. The mission offers developers subsidised access to more than
         38,000 GPUs.
       why_it_matters: >-
         Public funding of computing power is one of the ways the government supports AI development.

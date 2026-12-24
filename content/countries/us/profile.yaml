@@ -539,8 +539,8 @@ news:
         violation and disgorgement of profits. OpenAI said it has published reports, notified those
         affected and strengthened safeguards.
       why_it_matters: >-
-        It is a state using general consumer law to hold a frontier developer to account over safety
-        testing, while federal oversight of testing is voluntary.
+        It is a state using laws on unfair competition and public nuisance to hold a frontier developer to
+        account over safety testing, while federal oversight of testing is voluntary.
       sources: [bloomberglaw-ca-openai-2026, kpbs-ca-openai-2026]
       topics: [enforcement, testing, frontier AI, states]
     - id: congress-frontier-bills
@@ -728,16 +728,14 @@ news:
       kind: development
       stream: ai
       summary: >-
-        Nvidia gave no reason for his departure. It followed reports about his private life and
-        about his contacts with a businesswoman whom US officials believe worked for Chinese
-        intelligence; nothing has been proven or charged. The board opened an independent
-        investigation and said it had no reason to believe national security was compromised.
-        Chief financial officer Colette Kress became interim chief executive.
+        Huang resigned after news reports raised national security concerns about his contacts with an executive
+        at a company that buys Nvidia's chips. The board had opened an independent investigation, and said it
+        had no reason to believe national security was compromised. Chief financial officer Colette Kress became
+        interim chief executive.
       why_it_matters: >-
-        Sales of Nvidia's AI chips to China are subject to US export controls, and the case has led
-        members of Congress to look at its national security implications. Huang agreed to testify
-        before Congress.
-      sources: [aljazeera-nvidia-2026, techcrunch-nvidia-2026]
+        Sales of Nvidia's AI chips to China are subject to US export controls, and members of Congress are
+        looking into the national security questions.
+      sources: [nvidia-ceo-2026, aljazeera-nvidia-2026]
       topics: [companies, chips, export controls, China]
     - id: anthropic-ipo
       headline: Anthropic prices its shares for a stock market listing
@@ -819,10 +817,10 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          California requires developers of the largest models to publish frameworks for managing
-          catastrophic risk and to report critical safety incidents, and New York will from 2027.
-          Federal testing of frontier models is voluntary, and a June 2026 order rules out mandatory
-          licensing or pre-release approval.
+          California requires large frontier developers to publish frameworks for managing catastrophic risk,
+          and all frontier developers to report critical safety incidents. New York will from 2027. Federal
+          testing of frontier models is voluntary, and a June 2026 order rules out mandatory licensing or
+          pre-release approval.
         sources: [fpf-sb53-2025, cooley-raise-2026, wh-eo-14409-2026]
       how_it_works:
         - text: >-
@@ -1988,14 +1986,14 @@ sources:
     type: journalism
     language: en
     via: Reuters
-  - id: techcrunch-nvidia-2026
-    title: "The unfolding Jensen Huang scandal: a timeline"
-    publisher: TechCrunch
-    url: https://techcrunch.com/2026/11/13/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/
-    published: 2026-11-13
-    accessed: 2026-11-19
+  - id: nvidia-ceo-2026
+    title: NVIDIA Announces CEO Transition
+    publisher: NVIDIA
+    url: https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition
+    published: 2026-11-12
+    accessed: 2026-12-24
     origin: inside
-    type: journalism
+    type: industry
     language: en
   - id: techcrunch-anthropic-ipo-2026
     title: Anthropic reportedly prices IPO at $83 a share, above projected range
