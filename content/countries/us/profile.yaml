@@ -1021,7 +1021,7 @@ areas_for_improvement:
             A general AI law with duties set by level of risk, fines and named enforcement
             authorities.
           used_in: [EU, KR]
-          sources: [sidley-omnibus-2026, cooley-korea-2026]
+          sources: [ec-ai-act-page, actuia-omnibus-2026, cooley-korea-2026]
         - text: >-
             Existing regulators applying shared cross-sector principles, with a government commitment to
             legislate once it is confident that doing so is right.
@@ -1866,16 +1866,24 @@ sources:
     origin: outside
     type: journalism
     language: en
-  - id: sidley-omnibus-2026
-    title: EU Lawmakers Reach Provisional Agreement to Delay Key EU AI Act Obligations
-    publisher: Sidley Austin (Data Matters)
-    url: https://datamatters.sidley.com/2026/06/22/eu-lawmakers-reach-provisional-agreement-to-delay-key-eu-ai-act-obligations/
-    published: 2026-06-22
-    accessed: 2026-11-18
+  - id: ec-ai-act-page
+    title: AI Act
+    publisher: European Commission
+    url: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+    accessed: 2026-12-24
     origin: outside
-    type: industry
+    type: government
     language: en
-    note: Law firm briefing.
+    note: Page last updated 19 October 2026.
+  - id: actuia-omnibus-2026
+    title: "AI Act: obligations in force and delays under Omnibus Regulation 2026/1744"
+    publisher: ActuIA
+    url: https://www.actuia.com/en/news/ai-act-obligations-in-force-and-delays-under-omnibus-2026-1744/
+    published: 2026-10-06
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
   - id: euronews-gpai-2025
     title: "Meta rebuffs EU's AI Code of Practice"
     publisher: Euronews

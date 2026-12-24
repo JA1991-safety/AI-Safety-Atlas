@@ -143,10 +143,9 @@ regulation:
     evidence_depth: rich
     review: editor_approved
     gaps: >-
-      The outcome of the Artificial Superintelligence Bill's second reading, scheduled for 13
-      November 2026, is not yet confirmed from a parliamentary source. How individual regulators
-      apply the principles is summarised in the five principles section, but we have not yet read
-      each regulator's own strategy in full.
+      The Artificial Superintelligence Bill had not had its second reading when this page was last checked
+      against Parliament's website, on 24 December 2026. How individual regulators apply the principles is
+      summarised in the five principles section, but we have not yet read each regulator's own strategy in full.
   items:
     - kind: strategy
       title: Principles-based approach through existing regulators
@@ -203,9 +202,9 @@ regulation:
       date: 2026-05
       status: Legislative programme announced
       text: >-
-        The government's programme contained no dedicated AI bill. AI appears in a proposed
-        Regulating for Growth Bill, which would let businesses test products, including AI, in
-        regulatory sandboxes.
+        The government's programme contained no dedicated AI bill. AI appears in a proposed Regulating for
+        Growth Bill, which sets out plans for a regulatory sandbox where businesses can test products in
+        real-world conditions.
       sources: [scl-kings-speech-2026]
     - kind: machinery
       title: AI moves to the centre of government
@@ -220,12 +219,13 @@ regulation:
     - kind: bill
       title: Artificial Superintelligence Bill
       date: 2026-09-08
-      status: "Private Member's Bill; second reading was scheduled for 13 November 2026, outcome not yet confirmed"
+      status: "Private Member's Bill; second reading scheduled for 5 February 2027"
       text: >-
-        Introduced by Labour MP Alex Sobel, the bill would prohibit developing artificial
-        superintelligence in the UK. A government spokesperson said the government did not consider
-        the measures proposed "to be the right approach".
-      sources: [tnw-sobel-letter-2026, lewis-silkin-2026-09]
+        Introduced by Labour MP Alex Sobel, the bill would prohibit developing artificial superintelligence in
+        the UK. A government spokesperson said the government did not consider the measures proposed "to be the
+        right approach". Second reading was first set for 13 November 2026. Sobel has since presented a second
+        bill, on international coordination.
+      sources: [parl-asi-bill-2026, parl-asi-bill-2-2026, tnw-sobel-letter-2026, lewis-silkin-2026-09]
     - kind: strategy
       title: AI security and growth package
       date: 2026-10-24
@@ -599,8 +599,8 @@ news:
       date: 2026-05
       kind: foundational
       summary: >-
-        The 2026 legislative programme did not include a dedicated AI bill. AI features in a
-        Regulating for Growth Bill focused on regulatory sandboxes.
+        The 2026 legislative programme did not include a dedicated AI bill. AI features in a Regulating for
+        Growth Bill, which sets out plans for a regulatory sandbox.
       why_it_matters: >-
         Binding rules for developers of the most capable models, discussed since 2024, are not
         currently scheduled.
@@ -770,14 +770,14 @@ principles:
         sources: [commons-sitc-2024, reuters-aisi-access-2026]
       how_it_works:
         - text: >-
-            The AI Security Institute tests advanced models before and after release, with access
-            granted by developers under voluntary agreements.
-          sources: [reuters-aisi-access-2026, aisi-trends-2025]
+            The AI Security Institute tests advanced models, including before release, under voluntary
+            agreements with developers.
+          sources: [reuters-aisi-access-2026]
         - text: >-
-            Ofcom applies the Online Safety Act to AI chatbots that let users share content, search
-            the web, or can generate pornographic content. Chatbots that do none of these fall outside
-            the Act, and the Secretary of State has said the government will look at how chatbots
-            should be regulated.
+            The Online Safety Act covers AI chatbots that let users share content with each other, search
+            several websites, or can generate pornographic content, though not everything they generate.
+            Chatbots that do none of these fall outside the Act, and the Secretary of State has said the
+            government will look at how chatbots should be regulated.
           sources: [ofcom-x-2026]
         - text: >-
             The MHRA regulates AI medical devices and runs the AI Airlock, a regulatory sandbox for
@@ -813,16 +813,16 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          Data protection law requires information about solely automated decisions with significant
-          effects, and central government must record its algorithmic tools. We found no UK law that
-          requires AI-generated content to be labelled. China, South Korea and the EU have such rules.
-        sources: [ico-adm-safeguards-2026, gds-atrs-2025, loeb-china-labelling-2025, cooley-korea-2026, sidley-omnibus-2026]
+          Data protection law requires information about solely automated decisions with significant effects,
+          and central government must publish records of certain algorithmic tools it uses. We found no UK law
+          that requires AI-generated content to be labelled. China, South Korea and the EU have such rules.
+        sources: [ico-adm-safeguards-2026, gds-atrs-2025, loeb-china-labelling-2025, cooley-korea-2026, ec-ai-act-page]
       how_it_works:
         - text: >-
-            Central government departments must publish a record under the Algorithmic Transparency
-            Recording Standard for tools that significantly influence decisions with public effect or
-            that interact directly with the public. This became mandatory in 2024 and is being
-            extended to arm's-length bodies.
+            Central government departments must publish a record under the Algorithmic Transparency Recording
+            Standard for tools that significantly influence decisions with public effect or that interact
+            directly with the public. This became mandatory for central government in 2024, and in May 2025 the
+            government said it aimed to extend it across more of the public sector.
           sources: [gds-atrs-2025]
         - text: >-
             Since the Data (Use and Access) Act 2025, organisations that make solely automated
@@ -884,10 +884,10 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          Data protection and sector rules, such as those for financial firms, assign responsibility
-          to the organisations that use AI. No law assigns responsibility to developers of the most
-          capable general-purpose models, for which the government said in 2024 that "further
-          targeted binding requirements" may be needed.
+          Data protection and sector rules, such as those for financial firms, apply to the organisations that
+          use AI. We found no law that assigns responsibility to developers of the most capable general-purpose
+          models, for which the government said in 2024 that "further targeted binding requirements" may be
+          needed.
         sources: [gov-regulation-response-2024, boe-fca-2024]
       how_it_works:
         - text: >-
@@ -926,9 +926,9 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          Data protection law gives rights to challenge solely automated decisions with significant
-          effects. There is no AI-specific route to redress, such as an ombudsman, for other
-          decisions or for areas without a regulator.
+          Data protection law gives rights to challenge solely automated decisions with significant effects. We
+          found no AI-specific route to redress, such as an ombudsman, for other decisions. The Ada Lovelace
+          Institute has said that redress can be costly and unrealistic for many of the people affected.
         sources: [ico-adm-safeguards-2026, ada-regulating-2023]
       how_it_works:
         - text: >-
@@ -968,8 +968,8 @@ areas_for_improvement:
       principles: [safety, transparency, fairness, accountability, contestability]
       in_place:
         text: >-
-          Each regulator applies the five principles within its own remit and powers, and regulators
-          across sectors have published how they do so.
+          Regulators are asked to apply the five principles within their own remits and powers, and 13 of them,
+          across several sectors, have published how they do so.
         sources: [gov-regulation-response-2024, gov-regulators-approaches-2024]
       identified:
         text: >-
@@ -983,15 +983,15 @@ areas_for_improvement:
             A general AI law with duties set by level of risk, fines and named enforcement
             authorities.
           used_in: [EU, KR]
-          sources: [sidley-omnibus-2026, cooley-korea-2026]
+          sources: [ec-ai-act-page, actuia-omnibus-2026, cooley-korea-2026]
         - text: >-
             A framework law without penalties that creates a central AI strategy body chaired by the
             head of government, alongside existing law and guidelines.
           used_in: [JP]
           sources: [fpf-japan-2025]
         - text: >-
-            A statutory duty to have regard to the principles, and a common set of powers for
-            regulators.
+            A statutory duty to have regard to the principles. The institute also asked the government to
+            explore a common set of powers for regulators.
           proposed_by: Ada Lovelace Institute
           sources: [ada-regulating-2023]
         - text: >-
@@ -1018,9 +1018,9 @@ areas_for_improvement:
         sources: [commons-sitc-2024, reuters-aisi-access-2026, eweek-testing-2026]
       elsewhere:
         - text: >-
-            Binding duties for developers of the largest models to publish a safety framework and
-            transparency reports, with whistleblower protection and fines of up to $1 million per
-            violation.
+            Binding duties on developers of frontier models to publish transparency reports and report critical
+            safety incidents, and on the largest of them to publish a safety framework, with whistleblower
+            protection and fines of up to $1 million per violation.
           used_in: [California]
           sources: [fpf-sb53-2025]
         - text: >-
@@ -1044,14 +1044,15 @@ areas_for_improvement:
       principles: [safety, accountability]
       in_place:
         text: >-
-          Central government publishes records of the algorithmic tools it uses under the Algorithmic
+          Central government publishes records of certain algorithmic tools it uses under the Algorithmic
           Transparency Recording Standard, which an incident reporting system could build on.
         sources: [gds-atrs-2025, cltr-incidents-2024]
       identified:
         text: >-
-          The Centre for Long-Term Resilience found that UK regulation "lacks an effective incident
-          reporting framework", so government has no central picture of AI incidents. It cited over
-          10,000 safety incidents in deployed AI systems recorded by news outlets since 2014.
+          In 2024 the Centre for Long-Term Resilience found that UK regulation "lacks an effective incident
+          reporting framework", and that the department then responsible for AI had no central, up-to-date
+          picture of such incidents. It cited over 10,000 safety incidents in deployed AI systems recorded by
+          news outlets since 2014.
         sources: [cltr-incidents-2024]
       elsewhere:
         - text: >-
@@ -1060,8 +1061,8 @@ areas_for_improvement:
           used_in: [California]
           sources: [fpf-sb53-2025]
         - text: >-
-            A system for government to report incidents in its own use of AI, building on the
-            Algorithmic Transparency Recording Standard, plus a pilot incident database.
+            A system for government to report incidents in its own use of AI, which could build on the
+            Algorithmic Transparency Recording Standard, and possibly a pilot incident database.
           proposed_by: Centre for Long-Term Resilience
           sources: [cltr-incidents-2024]
         - text: >-
@@ -1090,8 +1091,8 @@ areas_for_improvement:
         sources: [ada-regulating-2023, ofcom-x-2026, commons-sitc-2024]
       elsewhere:
         - text: >-
-            Guidance on how the principles apply where there is no specific regulator, and an AI
-            ombudsman.
+            Guidance on how the principles apply where there is no specific regulator. The institute also asked
+            the government to explore an AI ombudsman.
           proposed_by: Ada Lovelace Institute
           sources: [ada-regulating-2023]
         - text: >-
@@ -1123,7 +1124,7 @@ areas_for_improvement:
           sources: [tfgi-singapore-2026]
         - text: >-
             One authority to coordinate sector regulators on AI, proposed for Brazil's data protection
-            authority, which already runs an AI sandbox.
+            authority, which has piloted an AI sandbox.
           proposed_by: "Brazilian bill (December 2025)"
           sources: [tozzini-brazil-2026]
         - text: >-
@@ -1184,11 +1185,11 @@ areas_for_improvement:
           used_in: [KR]
           sources: [cooley-korea-2026]
         - text: >-
-            Transparency duties for AI systems, applying from December 2026 for systems already on
-            the market, with a new ban on AI that generates child sexual abuse material or
-            non-consensual intimate images.
+            Duties to mark AI-generated content and label deepfakes, under a general AI law. Since December 2026
+            the law has also banned AI systems that generate child sexual abuse material or non-consensual
+            intimate images.
           used_in: [EU]
-          sources: [sidley-omnibus-2026]
+          sources: [ec-ai-act-page, actuia-omnibus-2026]
 
 contacts:
   meta:
@@ -1886,16 +1887,24 @@ sources:
     type: industry
     language: en
     note: Brazilian law firm briefing.
-  - id: sidley-omnibus-2026
-    title: EU Lawmakers Reach Provisional Agreement to Delay Key EU AI Act Obligations
-    publisher: Sidley Austin (Data Matters)
-    url: https://datamatters.sidley.com/2026/06/22/eu-lawmakers-reach-provisional-agreement-to-delay-key-eu-ai-act-obligations/
-    published: 2026-06-22
-    accessed: 2026-11-18
+  - id: ec-ai-act-page
+    title: AI Act
+    publisher: European Commission
+    url: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+    accessed: 2026-12-24
     origin: outside
-    type: industry
+    type: government
     language: en
-    note: Law firm briefing.
+    note: Page last updated 19 October 2026.
+  - id: actuia-omnibus-2026
+    title: "AI Act: obligations in force and delays under Omnibus Regulation 2026/1744"
+    publisher: ActuIA
+    url: https://www.actuia.com/en/news/ai-act-obligations-in-force-and-delays-under-omnibus-2026-1744/
+    published: 2026-10-06
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
   - id: euronews-gpai-2025
     title: Meta rebuffs EU's AI Code of Practice
     publisher: Euronews
@@ -2202,4 +2211,21 @@ sources:
     accessed: 2026-12-24
     origin: inside
     type: government
+    language: en
+  - id: parl-asi-bill-2026
+    title: Artificial Superintelligence Bill
+    publisher: UK Parliament
+    url: https://bills.parliament.uk/bills/4288/news
+    accessed: 2026-12-24
+    origin: inside
+    type: parliament
+    language: en
+    note: Gives the date of the next stage. Private Members' Bill under the Ten Minute Rule.
+  - id: parl-asi-bill-2-2026
+    title: Artificial Superintelligence (International Coordination) Bill
+    publisher: UK Parliament
+    url: https://bills.parliament.uk/bills/4347
+    accessed: 2026-12-24
+    origin: inside
+    type: parliament
     language: en

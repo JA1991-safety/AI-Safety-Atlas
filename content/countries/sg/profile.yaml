@@ -80,11 +80,11 @@ attitudes:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      Few polls ask about AI risks or regulation. The Milieu Insight figures are reported through Tech
-      Edition, not Milieu's own release, and the article does not state the year of fieldwork; it was
-      published in September 2025. The RSIS figures for agreement add its "somewhat" and "strongly"
-      answers. The page we read for the Stanford AI Index figure does not name the underlying survey
-      or its fieldwork. No poll we found asks about frontier AI.
+      Few polls ask about AI risks or regulation. The Milieu Insight figures are reported through Tech Edition,
+      not Milieu's own release, and the article does not state the year of fieldwork; it was published in
+      September 2025. The RSIS figures for agreement add its "somewhat" and "strongly" answers. The Stanford AI
+      Index figure comes from a 2025 Ipsos survey, and we have not read Ipsos's own release. No poll we found
+      asks about frontier AI.
   headline_figures:
     - value: "61%"
       label: >-
@@ -114,8 +114,8 @@ attitudes:
         support.
       sources: [techedt-milieu-2025]
     - text: >-
-        In survey data compiled for the Stanford AI Index 2026, Singapore had the highest trust in
-        government regulation of AI, at 91%.
+        In a 2025 Ipsos survey reported in the Stanford AI Index 2026, 81% of people in Singapore trusted their
+        government to regulate AI responsibly, the highest of the countries surveyed. The average was 54%.
       sources: [hai-index-2026]
 
 regulation:
@@ -175,13 +175,12 @@ regulation:
       sources: [ag-imda-2026]
     - kind: institution
       title: Singapore AI Safety Institute
-      date: 2022-10
-      status: Operating; hosted by the Digital Trust Centre, funded from October 2022
+      date: 2024-05-22
+      status: Operating; hosted by the Digital Trust Centre
       text: >-
-        The Digital Trust Centre at Nanyang Technological University has been designated as the
-        institute, working with IMDA. It works on technical testing, studies of AI's impact on
-        society, and international partnerships.
-      sources: [sgaisi-about]
+        IMDA designated the Digital Trust Centre at Nanyang Technological University as the institute in May
+        2024. It works on technical testing, studies of AI's impact on society, and international partnerships.
+      sources: [ntu-dtc-aisi-2024, sgaisi-about]
     - kind: institution
       title: Frontier AI Resilience and Security Taskforce (FAIRS)
       date: 2026-10-14
@@ -1035,9 +1034,9 @@ sources:
     language: en
     note: Reports a Milieu Insight survey. The headline says "daily", but the article's figure is for use for personal purposes.
   - id: hai-index-2026
-    title: "Public Opinion | The 2026 AI Index Report"
+    title: "The 2026 AI Index Report, chapter 9: Public opinion"
     publisher: Stanford Institute for Human-Centered Artificial Intelligence
-    url: https://hai.stanford.edu/ai-index/2026-ai-index-report/public-opinion
+    url: https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_9_public_opinion.pdf
     published: 2026
     accessed: 2026-11-19
     origin: outside
@@ -1267,3 +1266,12 @@ sources:
     type: government
     language: en
     note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: ntu-dtc-aisi-2024
+    title: Digital Trust Center designated as Singapore's AI Safety Institute
+    publisher: Digital Trust Centre, Nanyang Technological University
+    url: https://www.ntu.edu.sg/dtc/news-events/news/detail/digital-trust-center-designated-as-singapore's-ai-safety-institute
+    published: 2024-05-22
+    accessed: 2026-12-24
+    origin: inside
+    type: academic
+    language: en
