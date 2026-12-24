@@ -143,10 +143,9 @@ regulation:
     review: editor_approved
     gaps: >-
       Whether agencies have completed every task in the December 2025 order, such as the Commerce Department's
-      list of state laws, is not yet confirmed. The text of the White House accord itself has not been read; it
-      is described here from law firm and press summaries. States have passed many more AI laws than are listed
-      here, which are those on frontier models and the most-discussed laws on chatbots, disclosure, jobs and
-      automated decisions.
+      list of state laws, is not yet confirmed. States have passed many more AI laws than are listed here, which
+      are those on frontier models and the most-discussed laws on chatbots, disclosure, jobs and automated
+      decisions.
   items:
     - kind: strategy
       title: America's AI Action Plan
@@ -220,10 +219,12 @@ regulation:
       status: Voluntary commitments
       text: >-
         The President and leaders of six AI companies signed the "White House Accord on Super Intelligence",
-        subtitled "Joint Commitment on Frontier Responsibilities". It sets out four layers of oversight for
-        companies training and deploying frontier models, and says that "over time, it may make sense to codify
-        these steps into laws or regulations".
-      sources: [aandp-si-2026, defenseone-accord-2026]
+        subtitled "Joint Commitment on Frontier Responsibilities". It says each company training and deploying
+        frontier models should have internal controls, a team that checks them, an independent external auditor
+        or evaluator, and an independent committee of the board. It adds that "over time, it may make sense to
+        codify these steps into laws or regulations". The companies are Google, Anthropic, Meta, OpenAI, xAI and
+        Nvidia.
+      sources: [accord-text-2026, aandp-si-2026, defenseone-accord-2026]
     - kind: machinery
       title: AI renamed "super intelligence" in federal usage
       date: 2026-09-29
@@ -674,7 +675,7 @@ news:
         agencies to say "super intelligence" instead of "artificial intelligence".
       why_it_matters: >-
         It is the main federal commitment on frontier model safety, and it is voluntary.
-      sources: [aandp-si-2026, defenseone-accord-2026, wiley-si-2026]
+      sources: [accord-text-2026, aandp-si-2026, defenseone-accord-2026, wiley-si-2026]
       topics: [frontier AI, voluntary commitments]
     - id: sanders-casar-bill
       headline: Senator Sanders proposes a ban on artificial superintelligence
@@ -745,7 +746,7 @@ news:
         Colorado replaced its 2024 AI Act, which had not yet taken effect, with a narrower law on
         notice and consumer rights for automated decisions.
       why_it_matters: >-
-        Colorado's 2024 law was the broadest state law on discrimination by AI systems.
+        Colorado's 2024 law was the first comprehensive AI law passed by a US state.
       sources: [skadden-colorado-2026, dwt-colorado-2026]
       topics: [states, automated decisions, legislation]
     - id: caisi-agreements
@@ -1035,8 +1036,8 @@ principles:
       regulators: [FTC]
       evidence:
         - text: >-
-            When enforcement of the TAKE IT DOWN Act began in May 2026, the FTC wrote to more than a
-            dozen firms, including Meta, TikTok, X and Snapchat.
+            Before it began enforcing the TAKE IT DOWN Act in May 2026, the FTC wrote to more than a dozen
+            firms, including Meta, TikTok, X and Snapchat.
           sources: [channels-take-it-down-2026]
 
     - key: fair
@@ -1051,12 +1052,12 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          General laws on discrimination, fraud and consumer protection apply to conduct involving AI, and
-          Illinois has barred discriminatory use of AI in decisions about jobs since January 2026. Since July
-          2026 a federal rule says that equal credit law does not allow lawsuits based on unequal effects alone;
-          the rule is being challenged in court. Colorado's duty of care against algorithmic discrimination was
-          repealed before it took effect.
-        sources: [nextgov-coalition-2026, nelsonmullins-employment-2026, foley-fintech-2026, skadden-colorado-2026]
+          General laws on discrimination and consumer protection apply to decisions and products that use AI,
+          and Illinois has barred discriminatory use of AI in decisions about jobs since January 2026. Since
+          July 2026 a federal rule says that equal credit law does not allow lawsuits based on unequal effects
+          alone; the rule is being challenged in court. Colorado's duty of care against algorithmic
+          discrimination was repealed before it took effect.
+        sources: [dla-ftc-chatbots-2025, foley-fintech-2026, nelsonmullins-employment-2026, skadden-colorado-2026]
       how_it_works:
         - text: >-
             The federal government also uses bias in a different sense: under the AI Action Plan,
@@ -2309,4 +2310,13 @@ sources:
     accessed: 2026-12-24
     origin: inside
     type: journalism
+    language: en
+  - id: accord-text-2026
+    title: White House Accord on Super Intelligence
+    publisher: The American Presidency Project, University of California, Santa Barbara
+    url: https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence
+    published: 2026-09-29
+    accessed: 2026-12-24
+    origin: inside
+    type: government
     language: en
