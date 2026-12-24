@@ -422,12 +422,14 @@ news:
         The Department for Work and Pensions detected suspicious activity on 26 November and took its public
         online services offline, including Universal Credit and State Pension accounts; benefit and pension
         payments continued. On 30 November the Prime Minister told the Liaison Committee: "We are confirming
-        that it was an AI-enabled attack." The Work and Pensions Secretary told the Commons: "We believe
-        that this was a deliberate and malicious attack enabled by AI tools." The government has not said
-        who was responsible or how AI was used, and says it found no evidence that customer data was taken.
-        It ordered a review of all departments' cyber defences, a review of the attack by the government's
-        chief information security officer, and an expert review of the department's digital services. Most
-        online services were back by 7 December, according to a timeline kept by a security firm.
+        that it was an AI-enabled attack." The Work and Pensions Secretary told the Commons: "We believe that
+        this was a deliberate and malicious attack enabled by AI tools." The government has named no attacker
+        and published no technical evidence. The department says it found no evidence that customer data was
+        taken, but that the attacker did access "some of our system's back-end digital credentials". It ordered
+        a review of all departments' cyber defences, a review of the attack by the government's chief
+        information security officer, and an expert review of the department's digital services. Universal
+        Credit was back online on 2 December and most other services by 7 December, according to department
+        statements collected by a security firm.
       why_it_matters: >-
         Ministers have publicly attributed a disruptive attack on a major public service to AI tools,
         without yet publishing evidence of how they were used. The attack has led to reviews of cyber
@@ -439,13 +441,13 @@ news:
       date: 2026-12-08
       kind: development
       summary: >-
-        The Department for Culture, Media and Sport's consultation proposes the first use of a power added
-        to the Online Safety Act in 2026 to cover AI chatbots that currently fall outside it, such as those
-        that do not search the internet or let users share content. Services that generate text, speech,
-        images, video, audio or code would be covered, including those that take actions. Providers would
-        have to assess and reduce the risk of users generating or encountering illegal content, but "would
-        not be expected to prevent every single harmful output". The consultation closes on 26 January 2027,
-        and regulations are planned for next year.
+        The Department for Digital, Culture, Media and Sport's consultation proposes the first use of a power
+        added to the Online Safety Act in 2026 to cover AI chatbots that currently fall outside it, such as
+        those that do not search the internet or let users share content. Services that generate text, speech,
+        images, video, audio or code would be covered, including those that take actions. Providers would have
+        to assess and reduce the risk of users generating or encountering illegal content, but "would not be
+        expected to prevent every single harmful output". The consultation closes on 26 January 2027, and
+        regulations are planned for next year.
       why_it_matters: >-
         It would put duties on chatbot providers through existing online safety law rather than an AI-specific
         law. The foreword says: "This is a consultation on how we will close these gaps, not if."
@@ -2118,7 +2120,7 @@ sources:
     note: Read in part; the recommendations for a bill and a separate statutory regulator are recommendations 8, 21 and 28.
   - id: dcms-chatbots-2026
     title: "AI Chatbots: Closing gaps and updating the Online Safety Act's Illegal Content Duties (CP 1706)"
-    publisher: Department for Culture, Media and Sport
+    publisher: Department for Digital, Culture, Media and Sport
     url: https://assets.publishing.service.gov.uk/media/6b16e8984a06f5749bebde33/E03725333_CP_1706_AI_Chatbots_Accessible.pdf
     published: 2026-12-08
     accessed: 2026-12-13
