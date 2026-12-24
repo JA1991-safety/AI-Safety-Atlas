@@ -215,10 +215,10 @@ regulation:
       date: 2026-02
       status: See filters
       text: >-
-        South Korea signed the 2023 Bletchley Declaration, signed the Seoul Declaration at the AI Seoul
-        Summit in May 2024, joined the Paris AI Action Summit statement in February 2025, and endorsed
-        the New Delhi Declaration in February 2026. Its safety institute is part of the International
-        Network of AI Safety Institutes.
+        South Korea joined the 2023 Bletchley Declaration and, at the AI Seoul Summit in May 2024, the Seoul
+        Declaration. It joined the Paris AI Action Summit statement in February 2025 and endorsed the New Delhi
+        Declaration in February 2026. Its safety institute is part of the International Network of AI Safety
+        Institutes.
       sources: [gov-bletchley-2023, gov-seoul-2024, elysee-paris-2025, pib-new-delhi-2026, aisi-collab-page]
 
 culture:
@@ -786,7 +786,8 @@ areas_for_improvement:
         sources: [zdnet-aisi-staff-2026, digitaltoday-aisi-models-2026]
       elsewhere:
         - text: >-
-            Accreditation of independent firms that test AI systems.
+            An AI Tester Accreditation Programme, run by the AI Verify Foundation, which accredited its first
+            five independent testing firms in October 2026.
           used_in: [SG]
           sources: [ag-imda-2026]
 
@@ -808,8 +809,8 @@ areas_for_improvement:
         sources: [digitaltoday-aisi-models-2026, mlex-openai-workshop-2026]
       elsewhere:
         - text: >-
-            A state law requiring large frontier developers to publish safety frameworks and report
-            critical safety incidents.
+            A state law requiring large frontier developers to publish safety frameworks, and frontier
+            developers to report critical safety incidents.
           used_in: [US]
           sources: [fpf-sb53-2025]
         - text: >-

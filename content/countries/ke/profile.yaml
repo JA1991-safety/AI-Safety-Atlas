@@ -809,8 +809,8 @@ areas_for_improvement:
         sources: [oecd-kenya-strategy]
       elsewhere:
         - text: >-
-            An AI safety and standards centre of excellence with a proposed AI research and testing lab,
-            launched in October 2026.
+            An AI safety and standards centre of excellence, launched in October 2026, with a proposed AI
+            research and testing laboratory.
           used_in: [Eswatini]
           sources: [standard-eswatini-2026]
 
@@ -830,8 +830,8 @@ areas_for_improvement:
         sources: [itedge-policy-2026]
       elsewhere:
         - text: >-
-            A state law requiring large frontier developers to publish safety frameworks and report
-            critical safety incidents.
+            A state law requiring large frontier developers to publish safety frameworks, and frontier
+            developers to report critical safety incidents.
           used_in: [US]
           sources: [fpf-sb53-2025]
 
@@ -1122,9 +1122,9 @@ sources:
   - id: standard-eswatini-2026
     title: Africa seeks control of AI safety as Eswatini launches standards centre
     publisher: The Standard
-    url: https://www.standardmedia.co.ke/sports/sci-tech/2001561221/africa-seeks-control-of-ai-safety-as-eswatini-launches-standards-centre
+    url: https://www.standardmedia.co.ke/sci-tech/article/2001561221/africa-seeks-control-of-ai-safety-as-eswatini-launches-standards-centre
     published: 2026-10-30
-    accessed: 2026-11-19
+    accessed: 2026-12-24
     origin: inside
     type: journalism
     language: en

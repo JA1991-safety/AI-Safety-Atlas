@@ -768,7 +768,8 @@ areas_for_improvement:
         sources: [agenciagov-forum-2026]
       elsewhere:
         - text: >-
-            Accreditation of independent firms that test AI systems.
+            An AI Tester Accreditation Programme, run by the AI Verify Foundation, which accredited its first
+            five independent testing firms in October 2026.
           used_in: [SG]
           sources: [ag-imda-2026]
 

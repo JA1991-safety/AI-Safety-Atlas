@@ -694,7 +694,8 @@ areas_for_improvement:
         sources: [eaf-malhotra-2026, orf-aisi-2025]
       elsewhere:
         - text: >-
-            Accreditation of independent firms that test AI systems.
+            An AI Tester Accreditation Programme, run by the AI Verify Foundation, which accredited its first
+            five independent testing firms in October 2026.
           used_in: [SG]
           sources: [ag-imda-2026]
 
@@ -714,8 +715,8 @@ areas_for_improvement:
         sources: [eaf-malhotra-2026, cxotoday-consultation-2026]
       elsewhere:
         - text: >-
-            A state law requiring large frontier developers to publish safety frameworks and report
-            critical safety incidents.
+            A state law requiring large frontier developers to publish safety frameworks, and frontier
+            developers to report critical safety incidents.
           used_in: [US]
           sources: [fpf-sb53-2025]
 

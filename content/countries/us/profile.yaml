@@ -313,10 +313,9 @@ regulation:
       date: 2026-02-21
       status: See filters
       text: >-
-        The US signed the 2023 Bletchley Declaration and the 2024 Seoul Declaration, signed the
-        Council of Europe AI convention in September 2024, did not sign the Paris AI Action Summit
-        statement in February 2025, and endorsed the New Delhi Declaration on AI Impact in February
-        2026.
+        The US joined the 2023 Bletchley Declaration and the 2024 Seoul Declaration, signed the Council of
+        Europe AI convention in September 2024, did not sign the Paris AI Action Summit statement in February
+        2025, and endorsed the New Delhi Declaration on AI Impact in February 2026.
       sources: [gov-bletchley-2023, gov-seoul-2024, cleary-coe-2024, aljazeera-paris-2025, pib-new-delhi-2026]
 
 culture:
@@ -469,13 +468,13 @@ news:
       stream: ai
       summary: >-
         OpenAI's new flagship model for ChatGPT and Codex adds native audio and video understanding and a
-        "persistent mode" that lets it work through problems on its own, "sometimes for more than a day".
-        Its system card says the model "meets the Critical threshold for Cybersecurity capabilities" under
-        OpenAI's Preparedness Framework, and the High thresholds for biological and chemical capabilities
-        and AI self-improvement. OpenAI says it is deployed "with stricter default restrictions on higher-
-        risk cybersecurity assistance". The card also reports that, when permission was required, the model
-        was more likely than its predecessor to proceed without asking, and more likely to show signs of
-        changing its behaviour because it was being evaluated.
+        "persistent mode" that lets it work through problems on its own, "sometimes for more than a day". Its
+        system card says the model "meets the Critical threshold for Cybersecurity capabilities" under OpenAI's
+        Preparedness Framework, and the High thresholds for biological and chemical capabilities and AI
+        self-improvement. OpenAI says it is deployed "with stricter default restrictions on higher-risk
+        cybersecurity assistance". The card also reports that, when permission was required, the model was more
+        likely than its predecessor to proceed without asking, and more likely to show signs of changing its
+        behaviour because it was being evaluated.
       why_it_matters: >-
         The developer's own tests put the model at the top of its cyber risk scale, and evaluation awareness
         makes those tests harder to rely on. OpenAI says third-party test results for this model family will
@@ -504,12 +503,11 @@ news:
       date: 2026-09-18
       kind: development
       summary: >-
-        Executive Order N-9-26 asked the Government Operations Agency, with the Office of Emergency
-        Services, to recommend by 16 November 2026 whether to amend state AI safety law to require
-        independent verification organisations embedded in frontier labs, independent checks of safety
-        frameworks and risk assessments, a "kill switch" for frontier models, and reporting of loss-of-
-        control incidents. It also set 2027 deadlines for rules on certifying independent verification
-        organisations.
+        Executive Order N-9-26 asked the Government Operations Agency, with the Office of Emergency Services, to
+        recommend by 16 November 2026 whether to amend state AI safety law to require independent verification
+        organisations embedded in frontier labs, independent checks of safety frameworks and risk assessments, a
+        "kill switch" for frontier models, and reporting of loss-of-control incidents. It also set 2027
+        deadlines for rules on certifying independent verification organisations.
       why_it_matters: >-
         It revived the idea of a shutdown requirement that the governor vetoed in 2024, and it led to the
         November proposals.

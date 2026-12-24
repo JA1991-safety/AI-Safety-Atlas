@@ -18,10 +18,9 @@ reviewers: []
 summary:
   overview:
     - text: >-
-        The AI Act, in force since August 2024, is a general AI law that sets duties by level of
-        risk. Its rules for general-purpose AI models have been enforced by the Commission's AI
-        Office since August 2026, while a 2026 amendment moved most duties for high-risk uses to
-        December 2027 and August 2028.
+        The AI Act, in force since August 2024, is a general AI law that sets duties by level of risk. Its rules
+        for general-purpose AI models have been enforced by the Commission's AI Office since August 2026, while
+        a 2026 amendment moved the duties for high-risk uses to December 2027 and August 2028.
       sources: [ec-ai-act-page, actuia-omnibus-2026, helpnet-enforcement-2026]
     - text: >-
         The AI Office has sent its first requests for information to providers of the most advanced
@@ -38,8 +37,8 @@ summary:
       sources: [htn-eurobarometer-2026, aoc-eurobarometer-2026]
   regulation_line:
     text: >-
-      A general AI law, the AI Act, with duties set by level of risk. Rules for general-purpose
-      models enforced since August 2026; most high-risk duties apply from December 2027.
+      A general AI law, the AI Act, with duties set by level of risk. Rules for general-purpose models enforced
+      since August 2026; duties for high-risk uses apply from December 2027.
     sources: [ec-ai-act-page, actuia-omnibus-2026]
 
 facets:
@@ -144,10 +143,10 @@ regulation:
       date: 2024-08-01
       status: In force; applicable since 2 August 2026, with exceptions
       text: >-
-        Sets duties by four levels of risk: unacceptable, high, transparency and minimal. It
-        "prohibits nine practices", including social scoring and emotion recognition in workplaces
-        and education. The bans and AI literacy duties applied from February 2025, and the rules for
-        general-purpose AI models from August 2025.
+        Sets duties by four levels of risk: unacceptable, high, transparency and minimal. It "prohibits nine
+        practices", including social scoring and emotion recognition in workplaces and education. Eight of the
+        bans and the AI literacy duties have applied since February 2025, the rules for general-purpose AI
+        models since August 2025, and the ninth ban since December 2026.
       sources: [ec-ai-act-page]
     - kind: law
       title: Amendment to the AI Act (digital omnibus on AI)
@@ -330,9 +329,9 @@ news:
         limited to vetted partners. SiliconANGLE reports the model was trained on 3,800 Nvidia GPUs in
         European data centres.
       why_it_matters: >-
-        Once open weights are downloaded, the developer can no longer enforce its safeguards, so cyber
-        misuse controls matter more at this scale. Mistral signed the EU's code of practice for general-
-        purpose AI models.
+        Once open weights are downloaded, the developer can no longer enforce its safeguards, so cyber misuse
+        controls matter more at this scale. Mistral signed the EU's code of practice for general-purpose AI
+        models.
       sources: [mistral-large4-2026, siliconangle-large4-2026]
       topics: [frontier AI, open weights, cybersecurity]
     - id: nudification-ban-applies
@@ -552,9 +551,9 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          The AI Act requires "appropriate human oversight measures" for high-risk systems, but most
-          of those duties apply only from December 2027. Some practices have been banned since
-          February 2025.
+          The AI Act requires "appropriate human oversight measures" for high-risk systems, but those duties
+          apply only from December 2027, or August 2028 for AI in products. Some practices have been banned
+          since February 2025.
         sources: [ec-ai-act-page, actuia-omnibus-2026]
       how_it_works:
         - text: >-
@@ -615,8 +614,8 @@ principles:
       footing_note:
         text: >-
           The AI Act bans AI systems that generate non-consensual sexual images from December 2026. The 2026
-          amendment also lets providers process special categories of personal data to detect bias. How data
-          protection law applies to AI is not covered here.
+          amendment also widens who may process special categories of personal data to detect bias, beyond
+          providers of high-risk systems. How data protection law applies to AI is not covered here.
         sources: [actuia-omnibus-2026, gibson-dunn-omnibus-2026]
       how_it_works:
         - text: >-
@@ -789,8 +788,9 @@ areas_for_improvement:
       principles: [human-oversight, fairness, transparency]
       in_place:
         text: >-
-          The 2026 amendment kept the transparency duties on their original date of August 2026 and
-          added bans on AI-generated non-consensual intimate images and child sexual abuse material.
+          The 2026 amendment largely kept the transparency duties on their original date of August 2026, with
+          until December 2026 for generative AI systems already on the market to mark their output. It added
+          bans on AI-generated non-consensual intimate images and child sexual abuse material.
         sources: [gibson-dunn-omnibus-2026, actuia-omnibus-2026]
       identified:
         text: >-

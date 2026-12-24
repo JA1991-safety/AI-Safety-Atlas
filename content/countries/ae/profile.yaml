@@ -822,8 +822,8 @@ areas_for_improvement:
         sources: [kt-albannai-2026]
       elsewhere:
         - text: >-
-            An AI safety and standards centre of excellence with a proposed AI research and testing lab,
-            launched in October 2026.
+            An AI safety and standards centre of excellence, launched in October 2026, with a proposed AI
+            research and testing laboratory.
           used_in: [Eswatini]
           sources: [standard-eswatini-2026]
 
@@ -867,8 +867,9 @@ contacts:
       based: Dubai
       about:
         text: >-
-          The Dubai government body leading digital and AI initiatives across Dubai's government.
-        sources: [dubai-mediaoffice-2026]
+          The Dubai government's authority for IT, data, digital transformation and information security, set up
+          by law in 2021.
+        sources: [digital-dubai-law-2021]
     - name: Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)
       type: university
       url: https://mbzuai.ac.ae/
@@ -941,14 +942,13 @@ sources:
     language: en
   - id: mbzuai-ifm-2025
     title: MBZUAI Launches Institute of Foundation Models and Establishes Silicon Valley AI Lab
-    publisher: Mohamed bin Zayed University of Artificial Intelligence
-    url: https://mbzuai.ac.ae/news/mbzuai-launches-institute-of-foundation-models-and-establishes-silicon-valley-ai-lab/
+    publisher: PR Newswire (MBZUAI press release)
+    url: https://www.prnewswire.com/ae/news-releases/mbzuai-launches-institute-of-foundation-models-and-establishes-silicon-valley-ai-lab-302464311.html
     published: 2025-05-23
-    accessed: 2026-11-19
+    accessed: 2026-12-24
     origin: inside
-    type: academic
+    type: industry
     language: en
-  # UAE media and organisations
   - id: tamimi-authority-2026
     title: "UAE Establishes New Federal Authority for AI and Data: A Significant Step in the Evolution of Digital Regulation"
     publisher: Al Tamimi & Company
@@ -1120,9 +1120,9 @@ sources:
   - id: standard-eswatini-2026
     title: Africa seeks control of AI safety as Eswatini launches standards centre
     publisher: The Standard (Kenya)
-    url: https://www.standardmedia.co.ke/sports/sci-tech/2001561221/africa-seeks-control-of-ai-safety-as-eswatini-launches-standards-centre
+    url: https://www.standardmedia.co.ke/sci-tech/article/2001561221/africa-seeks-control-of-ai-safety-as-eswatini-launches-standards-centre
     published: 2026-10-30
-    accessed: 2026-11-19
+    accessed: 2026-12-24
     origin: outside
     type: journalism
     language: en
@@ -1225,3 +1225,12 @@ sources:
     type: government
     language: en
     note: Archived page. Its list of 60 signatories includes the United Arab Emirates, which France's current list does not.
+  - id: digital-dubai-law-2021
+    title: Mohammed bin Rashid issues law establishing Dubai Digital Authority
+    publisher: Government of Dubai Media Office
+    url: https://mediaoffice.ae/en/news/2021/june/22-06/mohammed-bin-rashid-issues
+    published: 2021-06-22
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en

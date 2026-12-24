@@ -254,11 +254,11 @@ regulation:
       date: 2026-07-17
       status: See filters
       text: >-
-        China signed the 2023 Bletchley Declaration and the Paris AI Action Summit statement in February
-        2025, and endorsed the New Delhi Declaration in February 2026. It was not among the signatories
-        of the Seoul Declaration in May 2024. In July 2026 it issued action plans on international AI
-        cooperation and on international AI ethics governance, and launched a 29-country AI cooperation
-        body at the World AI Conference.
+        China joined the 2023 Bletchley Declaration, signed the Paris AI Action Summit statement in February
+        2025, and endorsed the New Delhi Declaration in February 2026. It is not on the list of countries that
+        joined the Seoul Declaration in May 2024. In July 2026 it issued action plans on international AI
+        cooperation and on international AI ethics governance, and launched a 29-country AI cooperation body at
+        the World AI Conference.
       sources: [gov-bletchley-2023, elysee-paris-2025, pib-new-delhi-2026, gov-seoul-2024, ctils-ethics-plan-2026, shanghai-cooperation-plan-2026, sixthtone-waic-2026]
 
 culture:
@@ -600,10 +600,10 @@ news:
       kind: foundational
       stream: ai
       summary: >-
-        After the United States allowed H200 sales to some Chinese firms, Beijing approved purchases
-        case by case. ByteDance and Tencent each received about 10,000 units by August, a small share
-        of what they had been approved to buy. Mark MacCarthy of the Brookings Institution wrote in June
-        that Chinese labs were working around the restrictions on domestic hardware.
+        After the United States allowed H200 sales to some Chinese firms, Beijing approved purchases case by
+        case. ByteDance and Tencent each received about 10,000 units by August, a small share of what they had
+        been approved to buy. Mark MacCarthy of the Brookings Institution wrote in June that Chinese labs were
+        innovating to get round US chip restrictions.
       why_it_matters: >-
         Access to computing power shapes how close Chinese labs can get to the frontier, and Beijing
         is steering them towards Chinese chips.
@@ -915,7 +915,8 @@ areas_for_improvement:
         sources: [carnegie-cnaisda-2025, digichina-cnaisda-2025]
       elsewhere:
         - text: >-
-            Accreditation of independent firms that test AI systems.
+            An AI Tester Accreditation Programme, run by the AI Verify Foundation, which accredited its first
+            five independent testing firms in October 2026.
           used_in: [SG]
           sources: [ag-imda-2026]
 

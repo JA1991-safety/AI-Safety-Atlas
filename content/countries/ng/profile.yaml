@@ -29,8 +29,8 @@ summary:
         to address AI.
       sources: [aa-madueke-2026, nairametrics-ndpa-2026]
     - text: >-
-        The National AI Strategy, published in September 2025, proposes an independent AI governance body,
-        a national AI risk management framework and an AI ethics expert group. Nigeria signed the Bletchley
+        The National AI Strategy, published in September 2025, proposes an independent AI governance body, a
+        national AI risk management framework and an AI ethics expert group. Nigeria joined the Bletchley
         Declaration in 2023 and the Paris AI Action Summit statement in 2025.
       sources: [oecd-nais, gov-bletchley-2023, elysee-paris-2025]
     - text: >-
@@ -567,7 +567,7 @@ principles:
         sources: [ng-nais-2025]
       how_it_works:
         - text: >-
-            Nigeria signed the Bletchley Declaration in 2023 and the Paris statement on inclusive and
+            Nigeria joined the Bletchley Declaration in 2023 and the Paris statement on inclusive and
             sustainable AI in 2025.
           sources: [gov-bletchley-2023, elysee-paris-2025]
       regulators: ["Federal Ministry of Communications, Innovation and Digital Economy"]
@@ -756,8 +756,8 @@ areas_for_improvement:
         sources: [bd-cbn-2026]
       elsewhere:
         - text: >-
-            An AI safety and standards centre of excellence with a proposed AI research and testing lab,
-            launched in October 2026.
+            An AI safety and standards centre of excellence, launched in October 2026, with a proposed AI
+            research and testing laboratory.
           used_in: [Eswatini]
           sources: [standard-eswatini-2026]
 
@@ -1157,9 +1157,9 @@ sources:
   - id: standard-eswatini-2026
     title: Africa seeks control of AI safety as Eswatini launches standards centre
     publisher: The Standard (Kenya)
-    url: https://www.standardmedia.co.ke/sports/sci-tech/2001561221/africa-seeks-control-of-ai-safety-as-eswatini-launches-standards-centre
+    url: https://www.standardmedia.co.ke/sci-tech/article/2001561221/africa-seeks-control-of-ai-safety-as-eswatini-launches-standards-centre
     published: 2026-10-30
-    accessed: 2026-11-19
+    accessed: 2026-12-24
     origin: outside
     type: journalism
     language: en
