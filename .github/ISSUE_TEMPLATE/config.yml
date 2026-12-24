@@ -1,4 +1,4 @@
-blank_issues_enabled: false
+blank_issues_enabled: true
 contact_links:
   - name: About and method
     url: https://ja1991-safety.github.io/AI-Safety-Atlas/common-ground/about.html
