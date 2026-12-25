@@ -1,4 +1,4 @@
-# AI Safety Atlas
+# Stepping into AI Safety by James Armitage
 
 Five interactive pieces on AI safety, made by [James Armitage](https://jamesarmitage.uk) working alongside Claude, Anthropic's AI model. **[See them all](https://ja1991-safety.github.io/AI-Safety-Atlas/products.html)**
 
