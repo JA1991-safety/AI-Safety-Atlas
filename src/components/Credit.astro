@@ -1,13 +1,13 @@
 ---
-// Who made Common Ground, and the other AI Safety Atlas products. Used in both footers.
+// Who made Common Ground, and the other four products. Used in both footers.
 import { SITE } from '../lib/site.mjs';
 const { base } = Astro.props as { base: string };
-const atlas = `${base}../`; // the built site sits in common-ground/, one folder below the Atlas
+const atlas = `${base}../`; // the built site sits in common-ground/, one folder below the products page
 ---
 Made by <a href={SITE.author_url}>{SITE.editor}</a>, working alongside Claude, Anthropic's AI model.
 <a href={`${base}about.html`}>How it's made</a> · <a href={SITE.repo}>Sources and history on GitHub</a>
 <br />
-Part of the <a href={`${atlas}products.html`}>AI Safety Atlas</a>, with
+Part of <a href={`${atlas}products.html`}>Stepping into AI Safety</a>, with
 <a href={`${atlas}gradual-disempowerment-simulator/reasonable-path.html`}>The Reasonable Path</a>, <a href={`${atlas}gd-timeline/quiet-handover.html`}>The Quiet Handover</a>,
 <a href={`${atlas}i-give-a-f-about/`}>I Give a F*** About</a> and
 <a href={`${atlas}operations-explainer/ai-safety-operating-system.html`}>AI safety needs an operating system</a>.
