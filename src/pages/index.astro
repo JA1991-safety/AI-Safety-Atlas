@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import AreaCard from '../components/AreaCard.astro';
 import Credit from '../components/Credit.astro';
-import { loadAll } from '../lib/load.mjs';
+import { loadAll, stillNeeded } from '../lib/load.mjs';
 import { LABELS, SITE, fmtDate } from '../lib/site.mjs';
 
 const { areas, profiles } = loadAll();
@@ -116,6 +116,7 @@ const payload = JSON.stringify({ areas: clientAreas, lenses, search }).replace(/
 const pilotCount = areas.filter((a) => a.pilot).length;
 const drafted = areas.filter((a) => profiles[a.code]).length;
 const approved = areas.filter((a) => profiles[a.code]?.editor_approved).length;
+const local = areas.filter((a) => profiles[a.code] && !stillNeeded(profiles[a.code]).localReviewer).length;
 ---
 <Base
   title="Common Ground"
@@ -153,7 +154,7 @@ const approved = areas.filter((a) => profiles[a.code]?.editor_approved).length;
 
     <aside id="panel" class="panel" aria-live="polite">
       <section id="intro" class="intro">
-        <p class="label">Pilot · {drafted} of {pilotCount} areas profiled · {approved} approved by the editor</p>
+        <p class="label">Pilot · {drafted} of {pilotCount} areas profiled · {approved} approved by the editor · {local || 'none'} reviewed locally so far</p>
         <h1>AI safety, country by country</h1>
         <p class="byline">By <a href={SITE.author_url}>{SITE.editor}</a>, working alongside Claude</p>
         <p class="lede">

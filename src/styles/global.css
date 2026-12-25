@@ -295,6 +295,17 @@ body::before {
   padding-left: var(--gutter);
   padding-right: var(--gutter-r);
 }
+.preview-ribbon a,
+.still-needed a {
+  color: inherit;
+}
+.still-needed {
+  max-width: var(--measure);
+  background: var(--draft-bg);
+  color: var(--draft-ink);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+}
 
 /* status pills */
 .pill {

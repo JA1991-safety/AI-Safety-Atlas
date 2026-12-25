@@ -4,7 +4,7 @@ import Cite from '../../components/Cite.astro';
 import Principles from '../../components/Principles.astro';
 import AreasForImprovement from '../../components/AreasForImprovement.astro';
 import Contacts from '../../components/Contacts.astro';
-import { loadAll, CULTURE_MIN_INSIDE_SHARE, DEVELOPMENT_WINDOW_DAYS, NEW_BADGE_DAYS } from '../../lib/load.mjs';
+import { loadAll, stillNeeded, CULTURE_MIN_INSIDE_SHARE, DEVELOPMENT_WINDOW_DAYS, NEW_BADGE_DAYS } from '../../lib/load.mjs';
 import { LABELS, fmtDate, correctionUrl, inText, LANGUAGE_NAMES, SITE } from '../../lib/site.mjs';
 
 export function getStaticPaths() {
@@ -20,6 +20,12 @@ const base = '../';
 const idx = p.derived.sourceIndex;
 const byId = Object.fromEntries(p.sources.map((s: any) => [s.id, s]));
 const mix = p.derived.cultureMix;
+const needed = stillNeeded(p);
+const needs = [
+  needed.localReviewer && `a reviewer from ${inText(area.name)}`,
+  needed.secondReviewerOn.length > 0 &&
+    `a second reviewer for what this page says about ${new Intl.ListFormat('en-GB').format(needed.secondReviewerOn)}`,
+].filter(Boolean);
 // News is one section, or two (AI safety news and AI news) when a profile has enough of both.
 const NEWS_INTRO: Record<string, string> = {
   safety:
@@ -113,6 +119,11 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
         <span class="mono">Updated {fmtDate(p.updated ?? lastChecked)}</span>
         <span class="mono">{p.sources.length} sources</span>
       </div>
+      {needs.length > 0 && (
+        <p class="still-needed">
+          <strong>Still needed:</strong> {needs.join(', and ')}. <a href={`${base}about.html#contribute`}>How to help</a>
+        </p>
+      )}
     </header>
 
     <div class="profile-top">
@@ -252,7 +263,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
           <h2 id="h-culture">Culture and industry</h2>
           <p class="section-meta mono">
             Checked {fmtDate(meta.culture.meta.checked)} · {LABELS.evidence_depth[meta.culture.meta.evidence_depth]} ·
-            {LABELS.review[meta.culture.meta.review]}
+            {LABELS.review[meta.culture.meta.review]}{needed.localReviewer && ', not yet by a local reviewer'}
           </p>
           <p class="section-summary" hidden>{summaries.culture}</p>
         </header>
