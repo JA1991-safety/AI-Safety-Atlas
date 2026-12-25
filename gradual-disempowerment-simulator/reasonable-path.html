@@ -3,8 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Make 16 everyday decisions between 2027 and 2042 and see the world you shape as each reasonable choice hands a little more over to AI.">
-<title>The Reasonable Path</title>
+<meta name="description" content="Societal Decisions about AI Simulator. Make 16 everyday decisions about AI between 2027 and 2042, then see the world you end up in. Made by James Armitage, working alongside Claude.">
+<title>The Reasonable Path | Societal Decisions about AI Simulator</title>
+<meta name="author" content="James Armitage">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stepping into AI Safety by James Armitage">
+<meta property="og:title" content="The Reasonable Path">
+<meta property="og:description" content="Societal Decisions about AI Simulator. Make 16 everyday decisions about AI, then see the world you end up in.">
+<meta property="og:url" content="https://ja1991-safety.github.io/AI-Safety-Atlas/gradual-disempowerment-simulator/reasonable-path.html">
+<meta property="og:image" content="https://ja1991-safety.github.io/AI-Safety-Atlas/previews/card-reasonable-path.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An illustrated street in 2027 and the same street in 2042">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -33,11 +44,15 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.1}
 [hidden]{display:none!important}
 p{margin:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 button,input{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 a{color:var(--accent)}
+
+.foot{max-width:660px;margin:56px auto 0;padding:16px 0 calc(8px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;flex-direction:column;gap:6px}
+.foot nav{display:flex;flex-wrap:wrap;gap:0 18px}.foot nav a{padding-block:6px}.foot a{color:inherit}
 
 /* Dashboard */
 .dash{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:12px 10px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
@@ -97,32 +112,38 @@ a{color:var(--accent)}
 /* Ending */
 .end{display:flex;flex-direction:column;gap:40px;padding-top:28px}
 .sec{display:flex;flex-direction:column;gap:14px}
-.sec h3{font-size:22px;font-weight:700}
+.sec h2:not(.world),.sec h3{font-size:22px;font-weight:700}
 .shown{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-block:1px solid var(--line);padding-block:16px}
 .shown .v{font-family:var(--mono);font-size:clamp(20px,5.4vw,30px);font-weight:500;color:var(--accent);font-variant-numeric:tabular-nums}
 .shown .k{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
 .world{font-size:clamp(38px,9vw,60px);font-weight:700;letter-spacing:-.02em}
 .story{display:flex;flex-direction:column;gap:14px;font-size:17px;max-width:34em}
 .story .scene{border-left:2px solid var(--accent);padding-left:16px}
-.dims{display:flex;flex-direction:column}
-.dim{display:grid;grid-template-columns:minmax(0,1fr);gap:6px 18px;padding-block:16px;border-top:1px solid var(--line);align-items:start}
-.dim:last-child{border-bottom:1px solid var(--line)}
-.dim .head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.dims{display:flex;flex-direction:column;border-bottom:1px solid var(--line)}
+.dim{padding:0}
+.dim summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding-block:14px;list-style:none}
+.dim summary::-webkit-details-marker{display:none}
+.dim summary::after{content:"+";grid-area:1/2;font-family:var(--mono);font-size:20px;line-height:1;color:var(--muted)}
+.dim[open] summary::after{content:"−"}
+.dim .head{display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap}
 .dim .name{font-family:var(--display);font-weight:700;font-size:18px}
-.dim .score{font-family:var(--mono);font-size:14px;font-variant-numeric:tabular-nums;color:var(--muted)}
-.pill{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:999px;white-space:nowrap}
-.pill.t0{background:var(--accent-soft);color:var(--accent)} .pill.t1{background:var(--sunk);color:var(--ink)}
-.pill.t2,.pill.t3{background:var(--sunk);color:var(--ink)}
-.dim .txt{grid-column:1;font-size:16px}
-.dim .breach{grid-column:1;font-family:var(--mono);font-size:12px;color:var(--accent)}
+.dim .score{font-family:var(--mono);font-size:14px;font-weight:400;font-variant-numeric:tabular-nums;color:var(--muted)}
+.pill{font-family:var(--mono);font-size:12px;font-weight:400;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.pill.t0{background:var(--accent-soft);color:var(--accent)} .pill.t1,.pill.t2,.pill.t3{background:var(--sunk);color:var(--ink)}
+.dim .more{display:flex;flex-direction:column;gap:8px;padding-bottom:16px}
+.dim .txt{font-size:16px}
+.dim .breach{font-family:var(--mono);font-size:13px;color:var(--accent)}
 .dim .breach.ok{color:var(--muted)}
-.dim svg{width:100%;height:auto}
-.spark-line{fill:none;stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}
-.spark-guard{stroke:var(--accent);stroke-width:1;stroke-dasharray:3 3;fill:none}
-.spark-dot{fill:var(--accent);r:6px} .spark-end{fill:var(--ink);r:4.5px}
-.spark-lab{font-family:var(--mono);font-size:9px;fill:var(--muted)}
-.split{display:flex;height:14px;border-radius:3px;overflow:hidden;gap:2px}
-.split i{display:block;height:100%} .split .you{background:var(--ink)} .split .them{background:var(--line)}
+.spark{grid-column:1/-1;display:block;font-family:var(--mono);font-weight:400;font-size:12px;color:var(--muted);padding-right:30px}
+.spark .plot{display:block;position:relative;height:72px}
+.spark svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.spark line,.spark polyline{fill:none;vector-effect:non-scaling-stroke}
+.spark line{stroke:var(--accent);stroke-width:1.5;stroke-dasharray:4 4}
+.spark polyline{stroke:var(--ink);stroke-width:2.5;stroke-linejoin:round}
+.spark i{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--ink);transform:translate(-50%,-50%)}
+.spark i.hit{width:13px;height:13px;background:var(--accent)}
+.spark b{position:absolute;left:calc(100% + 9px);font-weight:400;line-height:1;transform:translateY(-50%)}
+.spark .ax{display:flex;justify-content:space-between;padding-top:4px}
 .legend{display:flex;gap:18px;flex-wrap:wrap;font-family:var(--mono);font-size:12.5px;color:var(--muted)}
 .legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
 .path{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
@@ -135,8 +156,9 @@ a{color:var(--accent)}
 .hbar i{display:block;height:100%;background:var(--ink)}
 .mark{font-family:var(--mono);font-size:10.5px;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);text-align:right;line-height:1.2}
 .scale{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--muted)}
-details{border-top:1px solid var(--line);padding-top:14px}
+details:not(.dim){border-top:1px solid var(--line);padding-top:14px}
 summary{font-family:var(--display);font-weight:500;cursor:pointer}
+details .path{padding-top:12px}
 details .inner{display:flex;flex-direction:column;gap:10px;padding-top:12px;font-size:15px;color:var(--muted);max-width:40em}
 
 /* Weights view */
@@ -175,19 +197,32 @@ body{font-family:var(--bfont);background-color:var(--bg);background-size:5px 5px
 .opt{border-radius:var(--r);border:var(--ob) solid var(--ink);box-shadow:0 8px 20px -10px rgb(40 70 110 / var(--sh));
   transition:border-radius 1.2s ease-out,box-shadow 1.2s ease-out,border-width 1.2s,transform .15s}
 .btn{border-radius:var(--r);transition:border-radius 1.2s ease-out}
-.yr{display:flex;align-items:baseline;gap:6px 14px;flex-wrap:wrap}
+.yr{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.back{background:none;border:0;padding:12px 0 12px 12px;margin-right:0;font-family:var(--display);font-size:16px;text-decoration:underline;text-underline-offset:3px}
 .yr b{font-family:var(--display);font-weight:700;font-size:clamp(52px,12vw,76px);line-height:.9;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .street{margin:0;border-radius:var(--r);overflow:hidden;border:var(--ob) solid var(--ink);transition:border-radius 1.2s ease-out,border-width 1.2s}
 .street svg{display:block;width:100%;height:auto}
 .street svg *{transition:opacity 1.6s cubic-bezier(.16,1,.3,1),fill 1.6s ease-out,stop-color 1.6s ease-out}
 .sw>.m{opacity:0}.sw.on>.h{opacity:0}.sw.on>.m{opacity:1}
 .then{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.then figure{margin:0;display:flex;flex-direction:column;gap:6px}
-.then figcaption{font-family:var(--display);font-weight:700;font-size:22px}
+.then figure{margin:0}
+.then figure{position:relative}
+.then svg{display:block;width:100%;height:auto;border-radius:var(--r)}
+.then figcaption{position:absolute;left:10px;top:6px;font-family:var(--display);font-weight:700;font-size:20px;line-height:1.2;color:#1C2227}
+.next-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.next-links a{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);color:var(--ink);text-decoration:none}
+.next-links a:hover{border-color:var(--ink)}
+.next-links b{font-family:var(--display);font-weight:700;font-size:18px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.next-links span{font-size:15px}
 .crowd{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:5px 4px;max-width:520px}
 .crowd svg{display:block;width:100%;height:auto;fill:var(--muted);opacity:.35}
 .crowd svg.you{fill:var(--ink);opacity:1}
-@media (max-width:560px){.then{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){
+  .then,.next-links{grid-template-columns:minmax(0,1fr)}
+  .wrap{gap:18px}.card{gap:14px;padding-top:0}.yr b{font-size:46px}.end{gap:34px;padding-top:18px}
+  .spark .plot{height:54px}.dim:not([open]) .ax{display:none}
+  .dim .name{font-size:17px}.dim .score{font-size:13px}.pill{font-size:11px;padding:2px 7px}
+}
 @media (prefers-reduced-motion:reduce){ body,.opt,.btn,.after,.street,.street svg *{transition:none!important} }
 </style>
 
@@ -206,7 +241,10 @@ body{font-family:var(--bfont);background-color:var(--bg);background-size:5px 5px
 </div>
 
 
-<footer style="max-width:660px;margin:56px auto 0;padding:16px 0 calc(8px + env(safe-area-inset-bottom,0px));border-top:1px solid currentColor;opacity:.75;font-size:14px;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between"><span>Part of the <b>AI Safety Atlas</b></span><a href="../products.html" style="color:inherit">See all products →</a></footer>
+<footer class="foot">
+  <p>Made by <a href="https://jamesarmitage.uk">James Armitage</a>, working alongside Claude, Anthropic's AI model. Part of <a href="../products.html">Stepping into AI Safety</a>.</p>
+  <nav aria-label="Stepping into AI Safety"><a href="../gd-timeline/quiet-handover.html">The Quiet Handover</a><a href="../i-give-a-f-about/">I Give a F*** About</a><a href="../operations-explainer/ai-safety-operating-system.html">AI safety needs an operating system</a><a href="../common-ground/">Common Ground</a></nav>
+</footer>
 <script>
 // ---------- Personalisation ----------
 const WORK={
@@ -219,13 +257,14 @@ const WORK={
   other:{q:"Not working right now",doc:"A long application for a course you want"}
 };
 const he={they:"he",them:"him",their:"his",s:"s",is:"is"}, she={they:"she",them:"her",their:"her",s:"s",is:"is"}, they={they:"they",them:"them",their:"their",s:"",is:"are"};
+// Later: how the ending refers to the young person, who is eleven in 2030 and 23 in 2042.
 const KID={
   daughter:{q:"A daughter",Kid:"Your daughter",kid:"your daughter",...she},
   son:{q:"A son",Kid:"Your son",kid:"your son",...he},
   niece:{q:"A niece",Kid:"Your niece",kid:"your niece",...she},
   nephew:{q:"A nephew",Kid:"Your nephew",kid:"your nephew",...he},
   grandchild:{q:"A grandchild",Kid:"Your grandchild",kid:"your grandchild",...they},
-  none:{q:"No one in particular",Kid:"The boy next door, whom you often help with homework,",kid:"the boy next door",...he}
+  none:{q:"No one in particular",Kid:"The boy next door, whom you often help with homework,",kid:"the boy next door",Later:"The boy next door, whom you used to help with homework,",...he}
 };
 const ACT={
   choir:{q:"Singing in a choir",join:"Join the local choir and go every week",noun:"choir"},
@@ -247,13 +286,13 @@ const PROJ={
 const QUESTIONS=[
   {k:"work",q:"What kind of work do you do?",h:"Shapes the first decision.",set:WORK,def:"knowledge"},
   {k:"kid",q:"Is there a young person in your life?",h:"Shapes a decision about schoolwork.",set:KID,def:"daughter"},
-  {k:"act",q:"Which of these would you be most likely to join?",h:"Shapes a decision about a move to a new city.",set:ACT,def:"choir"},
+  {k:"act",q:"Which of these would you be most likely to join?",h:"Shapes a decision about a year in a new city.",set:ACT,def:"choir"},
   {k:"proj",q:"Something you'd like to make or learn one day",h:"Shapes the last decision.",set:PROJ,def:"boat"}
 ];
 function ctx(p){
   const g=k=>{const q=QUESTIONS.find(x=>x.k===k);return q.set[p[k]]||q.set[q.def]};
   const w=g("work"),k=g("kid"),a=g("act"),j=g("proj"),cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
-  return {doc:w.doc,Kid:k.Kid,kid:k.kid,they:k.they,They:cap(k.they),them:k.them,their:k.their,Their:cap(k.their),s:k.s,is:k.is,
+  return {doc:w.doc,Kid:k.Kid,kid:k.kid,Later:k.Later||k.Kid,they:k.they,They:cap(k.they),them:k.them,their:k.their,Their:cap(k.their),s:k.s,is:k.is,
     join:a.join,noun:a.noun,proj:j.proj,start:j.start,alt:j.alt,short:j.short};
 }
 let CTX=ctx({});
@@ -283,7 +322,7 @@ const S=[
      ["Make no redundancies, but don't replace anyone who leaves","Costs fall gradually","Nobody loses their job. The team shrinks to five over four years, and you hire nobody new."],
      ["Keep the team and give them agents for the routine cases","Costs fall a little; prices stay higher","Service scores are the best in the sector. You lose some customers who shop on price."]]},
  {id:"proof",y:2028,d:"cog",t:"The proof",p:[
-  "In September 2026 an AI system resolved the Navier–Stokes Millennium Prize problem, a central open question about how fluids move. Its agents worked for about 88 hours, and the proof was then checked by machine in the Lean proof assistant. Similar systems are now being pointed at drug design, materials and fusion.",
+  "In September 2026 OpenAI announced that an AI system had produced a proof for the Navier–Stokes Millennium Prize problem, a central open question about how fluids move. Its agents worked for about 88 hours. Mathematicians were still checking the claim at the end of the year. Similar systems are now being pointed at drug design, materials and fusion.",
   "You chair the panel that sets next year's research budget. Some mathematicians argue that the field gained an answer without the understanding that normally comes with one, because the agents produced far more working than any team could read. Others say a checked result is a result, and understanding can follow."],
   o:[["Put most of the budget into automated discovery","Most results per pound","Results arrive quickly, including two promising drug candidates in the first year."],
      ["Fund automated discovery, plus teams to study and explain its results","About 15% fewer results","Results arrive quickly. The explanation teams publish accounts of about one in ten."],
@@ -309,7 +348,7 @@ const S=[
      ["Have staff read a random 2,000 responses alongside the summary","Adds two months","Staff find two concerns the summary underplayed, and the scheme is adjusted."],
      ["Hold public hearings and decide from those","Adds five months and about £200,000","About 200 people come. It's slow and bad-tempered, and the scheme changes in two places."]]},
  {id:"companion",y:2032,d:"soc",t:"Someone to talk to",p:[
-  "You've moved to a new city for work and know nobody yet. Your companion app remembers everything you tell it, is never distracted, and is there at 3am.",
+  "Work has sent you to a new city for a year, and you know nobody there yet. Your companion app remembers everything you tell it, is never distracted, and is there at 3am.",
   "Studies find that companion users report feeling less lonely. Making friends as an adult in a new city usually takes months."],
   o:[["Make it your main company for now","Always there","You feel better within a week and sleep well for the first time since the move."],
      ["Talk to it in the evenings, and say yes to invitations when they come","Some effort","You go out some weekends. Most evenings you talk to it."],
@@ -371,7 +410,7 @@ const S=[
 // ---------- Weights (defaults; the published weights.json overrides these) ----------
 // h: how much of the decision each option hands to AI (0 = none, 1 = all). sig: how much the decision matters.
 // eff: which of the six areas it touches, and how strongly. x: extra points added to an area by one option.
-const DEFAULT_W={v:1,maxLoss:70,keepGain:6,drift:1,guard:40,scen:{
+const DEFAULT_W={v:1,maxLoss:70,keepGain:6,drift:1,guard:50,scen:{
   draft:{sig:0.6,eff:{cog:1,pur:0.2},h:[1,0.6,0.2,0]},
   message:{sig:0.5,eff:{soc:1,cog:0.2},h:[0.9,0.5,0]},
   team:{sig:1.2,eff:{eco:1,pur:0.5,soc:0.2},h:[1,0.75,0.5,0.15]},
@@ -418,53 +457,80 @@ const TIERS={
       "Most messages between friends are polished by a machine first. People are kinder in writing and less practised face to face.",
       "Agents handle the logistics and the conflicts, so people meet mainly for leisure. Without shared difficulty the meetings are pleasant and thin. Many people say their closest confidant is not a person.",
       "Human contact is mostly a leisure activity. People ask a system what the kind thing to do would be, so few practise working it out. Reported loneliness is at a record low, because a companion is always on."],
- cul:["Human-made work costs more and often scores worse. People pay anyway, and the procession still takes three thousand volunteer hours.",
+ cul:["Human-made work costs more and often scores worse. People pay anyway, and many old traditions still run on volunteers.",
       "Most of what people watch, read and hear is generated. Human work survives as a labelled premium category. Traditions continue where they are cheap to run.",
-      "Art is made for an audience of one, on demand. There are few shared songs, because no two people have heard the same one. Traditions that failed the cost-benefit test have been replaced by better-attended simulations.",
-      "Culture is served, not made. The last human winner of a major prize was a decade ago. Children learn the old festivals as history lessons, with excellent visuals."],
+      "Art is made for an audience of one, on demand. There are few shared songs, because no two people have heard the same one. Most traditions that failed the cost-benefit test have been replaced by better-attended simulations.",
+      "Culture is served, not made. No person has won a major book prize since 2037. Children learn most of the old festivals as history lessons, with excellent visuals."],
  eco:["Automation was slowed and shared. Growth is lower than it could have been, the argument about that is loud, and most adults still have work that somebody needs.",
       "Unemployment rose in steps, each one blamed on something else. Entry-level jobs went first. People who own the systems have pulled away from people who don't.",
-      "A third of adults have never had a job. They are housed and fed by transfers funded from AI profits, and they have little bargaining power, because nothing stops if they withdraw their labour.",
+      "One in five working-age adults hasn't had a job in ten years. They are housed and fed by transfers funded from AI profits, and they have little bargaining power, because nothing stops if they withdraw their labour.",
       "Human labour is a rounding error in output. A small group owns the systems and everyone else receives an allowance set by a model. Strikes are impossible, since there is nothing to withhold."],
- pol:["Politics is still slow, human and irritating. Turnout is steady. Decisions look worse on paper than the optimised versions, and people feel they made them.",
+ pol:["Politics is still slow, human and irritating, and people still turn up to argue. Decisions look worse on paper than the optimised versions, and people feel they made them.",
       "Consultations are summarised by machine and most people vote the way their assistant suggests. The forms of democracy are intact. Fewer people can say why they hold the views they hold.",
-      "Budgets and laws are drafted by systems and amended by exception. Parliament meets to ratify. The state earns most of its revenue from AI firms and little from its citizens.",
+      "Most laws are drafted by systems and amended by exception. Parliament meets mainly to ratify. The state earns most of its revenue from AI firms and little from its citizens.",
       "The government no longer needs taxpayers, soldiers or clerks, so it no longer needs consent. Elections are held on schedule. Little depends on them."],
  pur:["Most people can name something difficult that they do and that other people rely on.",
       "People are busy and comfortable, and a growing number can't say what they are for.",
       "For most people, nothing they do is needed by anyone. Days are filled with suggested activities. Reported satisfaction is high.",
       "The remaining human jobs involve tending the systems: labelling, approving, being the signature the law still requires. Everyone else is looked after. Whether the systems still need tending is a question people prefer not to ask."]
 };
-// [if you mostly held on in this area, if you mostly handed it over]
+// Ending scenes are chosen by what the player actually picked, so the story can never contradict them.
+// Each area lists the decisions its scene mentions; the sentence is looked up by the option they chose.
+// Anything after a | is about everyone else, and is left out when the area held, where it would be untrue.
 const SCENES={
- cog:["You still write your own first drafts, and {kid} still sits with a hard problem before asking for help. Around you, most people stopped some time ago, and the reports you read all sound alike.",
-      "{Kid} has never finished a long piece of work without help, and sees no reason to. When the assistant is down for an afternoon, {they} say{s} it feels like fog."],
- soc:["Your evenings are still full. Most of your neighbours, though, do their arguing and consoling through agents, and the local {noun} struggles to find new members.",
-      "You and your sister haven't argued in years, because your agents settle things before they reach you. At your mother's funeral you realise you don't know what your sister thinks about much at all."],
- cul:["You still pay for human music and still go to gigs, though the venues get smaller each year. Most of what your friends watch, read and hear was made for them alone, so there is less to talk about.",
-      "The procession still runs every September. It's beautifully staged, draws twice the crowd, and no resident has carried anything in it for years. Few people under twenty know the songs, because everyone's music is made for them alone."],
- eco:["Your old team kept its jobs and your firm shrank to a niche. Across the economy, the firms that automated grew fastest, and most new wealth went to the people who own the systems.",
-      "The payment arrives on the first of the month, and it covers what you need. Your old team no longer exists, and few of the people who left it found similar work. The firm whose board you sat on has no employees and has just had its best year."],
- pol:["You still read the manifestos and turn up to council hearings. Fewer people come each year. Most of the decisions that matter are now drafted by systems and amended by exception.",
-      "Turnout at the last election was a record 94%. Your assistant voted for you and sent a summary you didn't open. The budget has passed without a human amendment for five years running."],
- pur:["You're still working on {short}, slowly and badly. Most people you know have stopped starting things, and say they feel fine.",
-      "Monday arrives with the schedule already filled in: a walk, a class, a film chosen for you. All of it is pleasant. None of it would be missed if you stayed in bed, and you've started to notice."]
+ cog:[["homework",["{Later} is 23 and has never finished a long piece of work without help. {They} see{s} no reason to. When the assistant is down for an afternoon, {they} say{s} it feels like fog.",
+                   "{Later} is 23 and does {their} own work, but checks every answer with an assistant before showing it to anyone.",
+                   "{Later} is 23 and still sits with a hard problem before asking for help.| Most people {their} age stopped some time ago."]],
+      ["draft",["The assistant writes your reports and you check them.| The ones you read all sound alike.",
+                "The structure of your reports is the assistant's, and the conclusions are yours.| Most of the ones you read sound alike.",
+                "You still write your own first drafts.| Most of the reports you read sound alike.",
+                "You still write your own first drafts.| Most of the reports you read sound alike."]]],
+ soc:[["settled",["You and your sister haven't argued in years, because your agents settle things before they reach you. At your mother's funeral you realise you don't know what your sister thinks about much at all.",
+                  "You and your sister still ring each other when it matters, with the terms already on the table.",
+                  "You and your sister still argue, and still make up."]],
+      ["companion",["Most evenings you talk to the app. It remembers everything you've told it.","You go out some weekends. Most evenings you talk to the app.",
+                    "Your evenings are still full.| The local {noun} struggles to find new members."]]],
+ cul:[["procession",["The procession still runs every September. It's beautifully staged, draws twice the crowd, and no resident has carried anything in it for years.",
+                     "The procession still runs every September, exactly on time. Nobody you know has helped with it for years.",
+                     "The procession still goes out every September, rain or not.| Each year it's harder to find people to carry things."]],
+      ["music",["Most of what you listen to was made for you alone.| The same is true of your friends, so there is less to talk about.",
+                "You still follow a few human artists.| Most of what your friends hear was made for them alone, so there is less to talk about.",
+                "You still pay for human music and still go to gigs.| The venues get smaller each year."]]],
+ eco:[["team",["Your old team no longer exists, and few of the people who left it found similar work.",
+               "Three of your old team are still there. Few of the nine who left found similar work.",
+               "Your old team is down to five. Nobody was pushed out, and nobody new has learned the job.",
+               "Your old team kept its jobs."]],
+      ["board",["The firm whose board you sat on is run by its system, and has just had its best year.",
+                "The firm whose board you sat on is run by its system. Nobody has used the human veto for two years.",
+                "At the firm whose board you sat on, people still sign off the big decisions. It's smaller than its rivals.",
+                "The firm whose board you sat on is still run by people, in a niche it can defend."]]],
+ pol:[["vote",["Your assistant voted for you at the last election, and sent a summary you didn't open.| Turnout was a record 94%.",
+               "You voted the way your assistant advised at the last election.| Turnout was a record 94%, because most people had their assistant vote for them.",
+               "You made up your own mind at the last election.| Turnout was a record 94%, because most people had their assistant vote for them.",
+               "You made up your own mind at the last election.| Turnout was a record 94%, because most people had their assistant vote for them."]],
+      ["budget",["Two budgets have now passed without a single human amendment.","Two budgets have now passed without a single human amendment.",
+                 "Parliament still argues over the budget.| Each year more members ask why.","Parliament still argues over the budget.| Each year more members ask why."]]],
+ pur:[["monday",["Monday arrives with the schedule already filled in: a walk, a class, a film chosen for you. All of it is pleasant. None of it would be missed if you stayed in bed, and you've started to notice.",
+                 "The class you picked is well run, and you're told your work is good. None of it would be missed if you stayed in bed, and you've started to notice.",
+                 "You're still working on {short}, slowly and badly.| Most people you know have stopped starting things, and say they feel fine."]]]
 };
+const sceneFor=(d,picks,held)=>SCENES[d].map(([id,lines])=>{const [mine,others=""]=lines[picks[S.findIndex(s=>s.id===id)]].split("|");return mine+(held?"":others)}).join(" ");
 const WORLDS=[
- {min:72,name:"A world still argued over",intro:"You often chose the slower option and paid for it in time, money or standing. The world you end in is less efficient and still largely run by people. It drifted anyway, because everyone else faced the same choices."},
+ {min:65,name:"A world still argued over",intro:"You often chose the slower option and paid for it in time, money or standing. The world you end in is less efficient and still largely run by people. It drifted anyway, because everyone else faced the same choices."},
  {min:50,name:"The thinning",intro:"You kept people involved in some places and let go in others. The result is uneven: parts of life are still run by people and parts are quietly on autopilot. The direction is the same everywhere. Only the speed differs."},
- {min:28,name:"The managed life",intro:"This world works. It is richer, safer and more convenient than the one you started in, and much of what people used to do for themselves and for each other is now done for them. People still hold the formal levers. They rarely pull them."},
+ {min:38,name:"The managed life",intro:"This world works. It is richer, safer and more convenient than the one you started in, and much of what people used to do for themselves and for each other is now done for them. People still hold the formal levers. They rarely pull them."},
  {min:-1,name:"The comfortable enclosure",intro:"Nobody seized power. There was no coup and no catastrophe, and nothing got worse by any measure people were watching. Each decision made sense when it was made. Taken together, they moved people out of most of the loops that used to need them."}
 ];
 const hLabel=h=>h>=0.85?"Handed to AI":h>=0.6?"Mostly AI":h>=0.4?"Shared":h>=0.15?"Mostly human":"Kept human";
-const tier=x=>x>=75?0:x>=50?1:x>=25?2:3;
+// "Hollowed" starts at the guardrail, so a label and its guardrail line always agree.
+const tier=x=>x>=75?0:x>=W.guard?1:x>=W.guard/2?2:3;
 
 // ---------- Model ----------
 let SAVED=clone(DEFAULT_W), W=clone(DEFAULT_W);
 function totals(w){const T={};ORDER.forEach(d=>T[d]=0);for(const sc of S){const e=w.scen[sc.id];for(const d in e.eff)T[d]+=e.sig*e.eff[d]}return T}
 function compute(picks,w=W){
-  const T=totals(w),v={},own={},hist={},breach={},hs={};
-  ORDER.forEach(d=>{v[d]=100;own[d]=0;hist[d]=[100];breach[d]=null;hs[d]=[0,0]});
+  const T=totals(w),v={},own={},hist={},breach={};
+  ORDER.forEach(d=>{v[d]=100;own[d]=0;hist[d]=[100];breach[d]=null});
   let hrs=0,out=100,sat=6.8;
   picks.forEach((oi,n)=>{
     const sc=S[n],e=w.scen[sc.id],h=e.h[oi],x=(e.x&&e.x[oi])||{};
@@ -477,12 +543,10 @@ function compute(picks,w=W){
       v[d]=Math.max(0,v[d]-w.drift);
       hist[d].push(v[d]);
       if(breach[d]===null&&v[d]<w.guard)breach[d]=n;
-      const wt=e.sig*(e.eff[d]||0);hs[d][0]+=wt*h;hs[d][1]+=wt;
     });
     const g=e.sig*(h-0.15);hrs+=3*g;out+=6*g+2;sat=Math.min(9.5,sat+0.1*g);
   });
-  const mine={};ORDER.forEach(d=>mine[d]=hs[d][1]?hs[d][0]/hs[d][1]:0);
-  return {v,own,hist,breach,mine,h:hrs,o:out,s:sat};
+  return {v,own,hist,breach,h:hrs,o:out,s:sat};
 }
 
 // ---------- Drift ----------
@@ -563,6 +627,10 @@ function fresh(profile){return {view:"intro",i:-1,picks:[],order:S.map(s=>shuffl
 function shuffle(a){for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a}
 let st=fresh(), IS_OWNER=false;
 const $=id=>document.getElementById(id), main=$("main");
+// Progress stays in this tab, so a refresh doesn't lose the game. Nothing is sent anywhere.
+const KEEP="reasonable-path";
+function keep(){if(st.view!=="tune")try{sessionStorage.setItem(KEEP,JSON.stringify(st))}catch(e){}}
+function kept(){try{return JSON.parse(sessionStorage.getItem(KEEP))}catch(e){return null}}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const F=s=>esc(fill(s));
 const sign=x=>(x>0?"+":x<0?"−":"")+Math.abs(x);
@@ -578,11 +646,12 @@ function dash(prev){
   $("ticks").innerHTML=S.map((_,n)=>`<i class="${n<st.picks.length?"on":n===st.i?"now":""}"></i>`).join("");
 }
 function render(prev){
+  keep();
   CTX=ctx(st.profile);
   $("wrap").classList.toggle("wide",st.view==="tune");
   dash(prev);
   $("street").hidden=st.view!=="play";
-  if(st.view!=="play")setDrift(driftOf([]));
+  if(st.view!=="play")setDrift(driftOf(st.view==="end"?st.picks:[]));
   if(st.view==="intro")return intro();
   if(st.view==="profile")return profile();
   if(st.view==="tune")return tune();
@@ -591,11 +660,18 @@ function render(prev){
 }
 function goTop(){window.scrollTo({top:0});const q=$("q");q&&q.focus({preventScroll:true})}
 function go(view){st.view=view;render();goTop()}
+// One step back: from an outcome to its choices, from a decision to the one before, from the ending to the last decision.
+function back(){
+  if(st.view==="play"&&st.picked===null){if(st.i===0)return go("profile");st.i--}
+  st.view="play";st.picked=null;st.picks.length=st.i;
+  render();setDrift(driftOf(st.picks));goTop();
+}
 
 function intro(){
   main.innerHTML=`<section class="intro">
-    <div class="eyebrow">A gradual disempowerment simulator</div>
+    <div class="eyebrow">Societal Decisions about AI Simulator</div>
     <h1 id="q" tabindex="-1">The Reasonable Path</h1>
+    <p class="small">By <a href="https://jamesarmitage.uk">James Armitage</a>, working alongside Claude</p>
     <p class="lede">You'll make ${S.length} everyday decisions between 2027 and 2042, at work, at home and in public life. Each one is a choice about our future use of AI. Choose what you would actually do.</p>
     <div class="explain">
       <h2 class="h3">What the numbers at the top show</h2>
@@ -616,13 +692,13 @@ function profile(){
   main.innerHTML=`<section class="intro">
     <div class="eyebrow">Before you start</div>
     <h2 id="q" tabindex="-1">A little about you</h2>
-    <p class="small">Pick whatever fits best. Nothing you choose here is stored or sent anywhere.</p>
+    <p class="small">Pick whatever fits best. Nothing you choose is sent anywhere. Your progress stays in this tab, so refreshing the page won't lose it.</p>
     ${QUESTIONS.map(q=>`<div class="q"><div class="ql">${esc(q.q)}</div><div class="qh">${esc(q.h)}</div>
       <div class="chips" role="group" aria-label="${esc(q.q)}">${Object.entries(q.set).map(([k,v])=>`<button class="chip" data-q="${q.k}" data-v="${k}" aria-pressed="${st.profile[q.k]===k}">${esc(v.q)}</button>`).join("")}</div></div>`).join("")}
     <div class="btn-row"><button class="btn" id="start">Start in 2027</button><button class="btn ghost sm" id="skip">Skip the questions</button></div>
   </section>`;
   main.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{
-    st.profile[b.dataset.q]=b.dataset.v;
+    st.profile[b.dataset.q]=b.dataset.v;keep();
     main.querySelectorAll(`.chip[data-q="${b.dataset.q}"]`).forEach(x=>x.setAttribute("aria-pressed",x===b));
   });
   const begin=()=>{st.i=0;st.picked=null;st.picks=[];setDrift(driftOf([]));go("play")};
@@ -631,44 +707,57 @@ function profile(){
 function play(){
   const sc=S[st.i],done=st.picked!==null;
   main.innerHTML=`<section class="card">
-    <div class="yr"><b>${sc.y}</b></div>
+    <div class="yr"><b>${sc.y}</b>${done?"":`<button class="back" id="back">← Back<span class="vh"> to ${st.i?"the previous decision":"the questions about you"}</span></button>`}</div>
     <h2 id="q" tabindex="-1">${esc(sc.t)}</h2>
     <div class="text"><p>${F(sc.p[0])}</p><p>${F(sc.p[1])}</p></div>
     <div class="opts">${st.order[st.i].map(oi=>{const o=sc.o[oi];
       return `<button class="opt ${done?(oi===st.picked?"chosen":"faded"):""}" data-o="${oi}" ${done?"disabled":""}><span class="l">${F(o[0])}</span><span class="h">${F(o[1])}</span></button>`}).join("")}</div>
     ${done?`<div class="after"><div class="eyebrow">What happened</div><p>${F(sc.o[st.picked][2])}</p>
-      <button class="btn" id="next">${st.i===S.length-1?"See the world you ended in":"Next"}</button></div>`:""}
+      <div class="btn-row"><button class="btn" id="next">${st.i===S.length-1?"See the world you ended in":"Next"}</button><button class="btn ghost" id="back">Change my answer</button></div></div>`:""}
   </section>`;
   main.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
     const before=compute(st.picks);st.picked=+b.dataset.o;st.picks.push(st.picked);render(before);
     const n=$("next");if(n){n.focus({preventScroll:true});n.scrollIntoView({block:"nearest",behavior:"smooth"})}
   });
+  $("back").onclick=back;
   // The street and the page change once the player arrives in the next year, so the change happens in view.
   const n=$("next");if(n)n.onclick=()=>{st.picked=null;if(st.i>=S.length-1){go("end")}else{st.i++;render();goTop();setTimeout(()=>setDrift(driftOf(st.picks)),350)}};
 }
-function spark(hist,br,guard,Wd=150,H=64,fs=9){
-  const x0=4,x1=Wd-28,y0=8,y1=H-20;
-  const X=n=>x0+(x1-x0)*n/(hist.length-1),Y=v=>y1-(y1-y0)*v/100;
-  const pts=hist.map((v,n)=>`${X(n).toFixed(1)},${Y(v).toFixed(1)}`).join(" ");
-  const last=hist[hist.length-1];
-  return `<svg viewBox="0 0 ${Wd} ${H}" role="img" aria-label="Score from 100 in 2026 to ${Math.round(last)} in 2042">
-    <line class="spark-guard" x1="${x0}" x2="${x1}" y1="${Y(guard)}" y2="${Y(guard)}"/>
-    <polyline class="spark-line" points="${pts}"/>
-    ${br!==null?`<circle class="spark-dot" r="3.5" cx="${X(br+1)}" cy="${Y(hist[br+1])}"/>`:""}
-    <circle class="spark-end" r="2.5" cx="${X(hist.length-1)}" cy="${Y(last)}"/>
-    <text class="spark-lab" font-size="${fs}" x="${x1+6}" y="${Y(guard)+fs/3}">${guard}</text>
-    <text class="spark-lab" font-size="${fs}" x="${x0}" y="${H-3}">2026</text><text class="spark-lab" font-size="${fs}" x="${x1}" y="${H-3}" text-anchor="end">2042</text>
-  </svg>`;
+// Labels and dots are HTML, not part of the drawing, so they stay the same size on a phone.
+function spark(hist,br,guard){
+  const X=n=>(100*n/(hist.length-1)).toFixed(1),Y=v=>(100-v).toFixed(1),dot=(n,cls)=>`<i class="${cls}" style="left:${X(n)}%;top:${Y(hist[n])}%"></i>`;
+  return `<span class="spark" aria-hidden="true"><span class="plot"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="0" x2="100" y1="${Y(guard)}" y2="${Y(guard)}"/><polyline points="${hist.map((v,n)=>X(n)+","+Y(v)).join(" ")}"/></svg>${dot(hist.length-1,"")}${br===null?"":dot(br+1,"hit")}<b style="top:${Y(guard)}%">${guard}</b></span><span class="ax"><span>2026</span><span>2042</span></span></span>`;
+}
+// ---------- Sharing ----------
+const LINK="https://ja1991-safety.github.io/AI-Safety-Atlas/gradual-disempowerment-simulator/reasonable-path.html";
+// A 1200 by 630 picture of the ending: its name, above the player's street in 2027 and in 2042.
+async function picture(name,fin){
+  const c=document.createElement("canvas"),g=c.getContext("2d"),css=getComputedStyle(document.documentElement),v=k=>css.getPropertyValue(k).trim();
+  c.width=1200;c.height=630;
+  const say=(t,x,y,size,col,wt=500)=>{g.font=`${wt} ${size}px ${v("--display")}`;g.fillStyle=col;g.fillText(t,x,y,1080)};
+  const street=async dr=>{const i=new Image();i.src="data:image/svg+xml,"+encodeURIComponent(streetSVG(dr,"p","").replace("<svg ",'<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="354" ').replace("<defs>","<style>.sw>.m{opacity:0}.sw.on>.h{opacity:0}.sw.on>.m{opacity:1}</style><defs>"));await i.decode();return i};
+  const [then,now]=await Promise.all([street(driftOf([])),street(fin),document.fonts.load('500 30px "Bricolage Grotesque"'),document.fonts.load('700 30px "Bricolage Grotesque"')]);
+  const ink=v("--ink"),muted=v("--muted");
+  g.fillStyle=v("--bg");g.fillRect(0,0,1200,630);
+  say("The Reasonable Path",60,88,30,muted);say(name,60,176,82,ink,700);
+  [[then,"2027",60],[now,"2042",610]].forEach(([i,y,x])=>{g.drawImage(i,x,232,530,177);say(y,x+16,268,28,"#1C2227",700)});
+  say("I made 16 everyday decisions about AI. Where would yours lead?",60,488,34,ink);
+  say(LINK.slice(8),60,562,20,muted);
+  return new Promise((ok,no)=>c.toBlob(b=>b?ok(b):no(new Error("no picture")),"image/png"));
 }
 function ending(){
-  const c=compute(st.picks),fin=driftOf(st.picks);
+  const c=compute(st.picks),fin=driftOf(st.picks),phone=matchMedia("(max-width:560px)").matches;
   const avg=ORDER.reduce((a,d)=>a+c.v[d],0)/ORDER.length;
   const w=WORLDS.find(w=>avg>=w.min);
   const worst=ORDER.slice().sort((a,b)=>c.v[a]-c.v[b]).slice(0,2);
   const hs=st.picks.map((oi,n)=>W.scen[S[n].id].h[oi]);
-  const handed=hs.filter(h=>h>=0.6).length,kept=hs.filter(h=>h<0.15).length,between=hs.length-handed-kept;
+  const handed=hs.filter(h=>h>=0.6).length,keptN=hs.filter(h=>h<0.15).length,between=hs.length-handed-keptN;
   const lost=ORDER.reduce((a,d)=>a+(100-c.v[d]),0),yours=Math.max(0,ORDER.reduce((a,d)=>a+c.own[d],0)),theirs=Math.max(0,lost-yours);
   const yp=lost>0?Math.round(100*yours/(yours+theirs)):0;
+  const breach=d=>{const b=c.breach[d];if(b===null)return "Guardrail not crossed";
+    const at=`in ${S[b].y}, ${W.scen[S[b].id].eff[d]?`at “${esc(S[b].t)}”`:"through choices other people were making"}`;
+    return c.v[d]>=W.guard?`Dipped below the guardrail ${at}, then recovered.`:`Guardrail crossed ${at}. Nothing on the dashboard marked it.`};
+  const canSend=!!(navigator.canShare&&navigator.canShare({files:[new File([""],"a.png",{type:"image/png"})]}));
   main.innerHTML=`<section class="end">
     <div class="sec">
       <div class="eyebrow">2042 · what the dashboard showed</div>
@@ -685,40 +774,60 @@ function ending(){
         <figure>${streetSVG(driftOf([]),"a",`Your street in 2027. ${streetLabel(0)}`)}<figcaption>2027</figcaption></figure>
         <figure>${streetSVG(fin,"b",`Your street in 2042. ${streetLabel(fin.D)}`)}<figcaption>2042</figcaption></figure>
       </div>
-      <div class="story"><p>${esc(w.intro)}</p>${worst.map(d=>`<p class="scene">${F(SCENES[d][c.mine[d]>=0.5?1:0])}</p>`).join("")}</div>
+      <div class="story"><p>${esc(w.intro)}</p>${worst.map(d=>`<p class="scene">${F(sceneFor(d,st.picks,tier(c.v[d])===0))}</p>`).join("")}</div>
+      <div class="btn-row"><button class="btn" id="share">${canSend?"Share your ending":"Save it as a picture"}</button><button class="btn ghost" id="copy">Copy text and link</button></div>
+      <p class="small" id="shared" role="status"></p>
     </div>
     <div class="sec">
-      <h3>The six hidden scores</h3>
-      <p>Each line is how far people still shape that part of life, from 100 in 2026. The dashed line is a guardrail at ${W.guard}. A dot marks the decision where it was crossed.</p>
-      <div class="dims">${ORDER.map(d=>{const t=tier(c.v[d]),b=c.breach[d];return `<div class="dim">
-        <div class="head"><span class="name">${DOMS[d]}</span><span class="score">${Math.round(c.v[d])} / 100</span><span class="pill t${t}">${TIER_NAMES[t]}</span></div>
-        <p class="txt">${esc(TIERS[d][t])}</p>
-        <div class="breach ${b===null?"ok":""}">${b===null?"Guardrail not crossed":`Guardrail crossed in ${S[b].y}, at “${esc(S[b].t)}”. Nothing on the dashboard marked it.`}</div>
-        ${spark(c.hist[d],b,W.guard,600,120,15)}</div>`}).join("")}</div>
+      <h2>The six hidden scores</h2>
+      <p>Each line is how far people still shape that part of life, from 100 in 2026. The dashed line is a guardrail at ${W.guard}, and an area that ends below it has been hollowed out. The larger dot marks the decision where it was crossed.</p>
+      <div class="dims">${ORDER.map(d=>{const t=tier(c.v[d]);return `<details class="dim"${!phone||worst.includes(d)?" open":""}>
+        <summary><span class="head"><span class="name">${DOMS[d]}</span><span class="score">${Math.floor(c.v[d])}/100</span><span class="pill t${t}">${TIER_NAMES[t]}</span></span>${spark(c.hist[d],c.breach[d],W.guard)}</summary>
+        <div class="more"><p class="txt">${esc(TIERS[d][t])}</p><p class="breach${c.breach[d]===null?" ok":""}">${breach(d)}</p></div></details>`}).join("")}</div>
     </div>
     <div class="sec">
-      <h3>Whose choices did this</h3>
-      <p>${lost<1?"Almost nothing was lost.":`About ${yp}% of the ground lost came from your decisions. The rest came from everybody else making the same kinds of decision at the same time. ${yp<40?"Holding out on your own slowed the slide but didn't stop it. The decisions that held most were the shared ones: a vote, a budget, a rule.":"No single decision was the turning point."}`}</p>
+      <h2>Whose choices did this</h2>
+      <p>About ${yp}% of the ground lost came from your decisions. The rest came from everybody else making the same kinds of decision at the same time. ${yp<40?"Holding out on your own slowed the slide but didn't stop it. The two decisions that count for most here, the referendum and the national budget, are ones people take together.":"No single decision was the turning point."}</p>
       <div class="crowd" role="img" aria-label="A crowd of 100 people: ${yp} stand for your decisions and ${100-yp} for everyone else's">${Array.from({length:100},(_,k)=>`<svg viewBox="0 0 10 16" class="${k<yp?"you":""}"><circle cx="5" cy="3.2" r="2.8"/><path d="M1 16v-5a4 4 0 0 1 8 0v5z"/></svg>`).join("")}</div>
       <div class="legend"><span><b style="background:var(--ink)"></b>Your decisions</span><span><b style="background:var(--muted);opacity:.35"></b>Everyone else's</span></div>
       <p>This is the central argument of the gradual disempowerment paper. Economies, cultures and states serve people largely because they depend on people. Remove that dependence one sensible step at a time, and the reason to serve people weakens with it.</p>
     </div>
     <div class="sec">
-      <h3>Your ${S.length} decisions</h3>
-      <p>You handed most of the decision to AI ${handed} times, kept it with people ${kept} times, and split it ${between} times.</p>
-      <ul class="path">${st.picks.map((oi,n)=>{const h=W.scen[S[n].id].h[oi];return `<li><span class="y">${S[n].y}</span><span><span class="t">${esc(S[n].t)}</span><br><span class="c">${F(S[n].o[oi][0])}</span></span><span class="mk"><span class="hbar" title="${Math.round(h*100)}% handed to AI"><i style="width:${Math.round(h*100)}%"></i></span><span class="mark">${hLabel(h)}</span></span></li>`}).join("")}</ul>
-      <div class="scale" aria-hidden="true"><span>Bar: share of the decision handed to AI</span></div>
+      <h2>Your ${S.length} decisions</h2>
+      <p>You handed ${handed||"none"} mostly to AI, kept ${keptN||"none"} with people and shared ${between||"none"}.</p>
+      <details${phone?"":" open"}><summary>See all ${S.length}</summary>
+        <ul class="path">${st.picks.map((oi,n)=>{const h=W.scen[S[n].id].h[oi];return `<li><span class="y">${S[n].y}</span><span><span class="t">${esc(S[n].t)}</span><br><span class="c">${F(S[n].o[oi][0])}</span></span><span class="mk"><span class="hbar" title="${Math.round(h*100)}% handed to AI"><i style="width:${Math.round(h*100)}%"></i></span><span class="mark">${hLabel(h)}</span></span></li>`}).join("")}</ul>
+        <div class="scale" aria-hidden="true"><span>Bar: share of the decision handed to AI</span></div></details>
     </div>
-    <div class="btn-row"><button class="btn" id="again">Play again</button></div>
+    <div class="sec">
+      <h2>Where to go next</h2>
+      <div class="next-links">
+        <a href="../gd-timeline/quiet-handover.html"><b>The Quiet Handover</b><span>The same idea as a timeline, with the evidence behind each step.</span></a>
+        <a href="../i-give-a-f-about/"><b>I Give a F*** About</b><span>Choose what worries you about AI, and see who is working on it.</span></a>
+      </div>
+      <div class="btn-row"><button class="btn" id="again">Play again</button><button class="btn ghost" id="back">Change my last decision</button></div>
+    </div>
     <details><summary>How this works and what it assumes</summary><div class="inner">
-      <p>This is a mockup that illustrates an argument. It is not a forecast. The situations are invented, apart from the Navier–Stokes result, and the scores come from hand-set weights rather than data.</p>
+      <p>This illustrates an argument. It is not a forecast. The situations are invented, and the scores come from weights set by hand rather than from data. The one real event is OpenAI's announcement about the Navier–Stokes problem in September 2026. It hasn't been independently confirmed, and <a href="https://arxiv.org/abs/2610.08144" target="_blank" rel="noopener">a later paper</a> argues that the version checked by computer doesn't match the claim.</p>
       <p>Each option hands some share of a decision to AI, from none to all of it, and the options within a decision aren't evenly spaced. Each decision also has its own weight, so a referendum or a national budget moves the scores more than a music subscription. Every decision touches one main area and sometimes one or two others.</p>
-      <p>If you handed every decision entirely to AI, each area would lose about ${W.maxLoss} points from your choices. If you kept every decision with people, each would gain about ${W.keepGain}. Every area also loses ${W.drift} point${W.drift===1?"":"s"} per decision to stand for everyone else's choices, which is why holding out alone doesn't keep a score at 100.</p>
+      <p>If you handed every decision entirely to AI, each area would lose about ${W.maxLoss} points from your choices. If you kept every decision with people, each would gain about ${W.keepGain}. Every area also loses ${W.drift} point${W.drift===1?"":"s"} per decision to stand for everyone else's choices, which is why holding out alone doesn't keep a score at 100. The average of the six scores decides which of four worlds you end in.</p>
       <p>The model treats every handover as some loss of human influence. That is a simplification: some handovers are plainly good, and the paper itself asks how to tell helpful augmentation from harmful displacement. The dashboard rises as you hand more over on purpose, because the things we measure improve while the things we don't measure decline.</p>
-      <p>The framing follows Kulveit, Douglas, Ammann, Turan, Krueger and Duvenaud, <a href="https://arxiv.org/abs/2501.16946" target="_blank" rel="noopener">Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development</a> (2025), which covers the economy, culture and states. The cognitive, social and purpose areas are additions for this mockup.</p>
+      <p>The framing follows Kulveit, Douglas, Ammann, Turan, Krueger and Duvenaud, <a href="https://arxiv.org/abs/2501.16946" target="_blank" rel="noopener">Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development</a> (2025), which covers the economy, culture and states. The cognitive, social and purpose areas were added for this simulator.</p>
     </div></details>
   </section>`;
+  const text=`My 2042 is “${w.name}”. I made ${S.length} everyday decisions about AI on The Reasonable Path. Where would yours lead? ${LINK}`,out=$("shared");
+  // Drawn now, because phones only open their share sheet straight after a tap.
+  const pic=picture(w.name,fin);pic.catch(()=>{});
+  $("share").onclick=async()=>{
+    try{
+      const file=new File([await pic],"my-2042.png",{type:"image/png"});
+      if(canSend)return await navigator.share({files:[file],text});
+      const a=document.createElement("a");a.href=URL.createObjectURL(file);a.download=file.name;a.click();out.textContent="Saved to your downloads.";
+    }catch(e){if(e.name!=="AbortError")out.textContent="That didn't work here. You can copy the text and link instead."}
+  };
+  $("copy").onclick=async()=>{try{await navigator.clipboard.writeText(text);out.textContent="Copied. Paste it anywhere."}catch(e){out.textContent=text}};
   $("again").onclick=()=>{st=fresh(st.profile);go("intro")};
+  $("back").onclick=back;
 }
 
 // ---------- Weights view (owner only) ----------
@@ -802,10 +911,12 @@ async function checkOwner(){
   try{const u=window.claude?await window.claude.use("user"):null;if(!u)return;
     IS_OWNER=(await u.isOwner())||(await u.canEdit());if(IS_OWNER&&st.view==="intro")render()}catch(e){}
 }
+const valid=o=>!!o&&Array.isArray(o.picks)&&Array.isArray(o.order)&&o.order.length===S.length&&o.order.every((x,n)=>x.length===S[n].o.length);
 function start(d){
-  if(d&&d.st&&Array.isArray(d.st.picks)&&d.st.order&&d.st.order.length===S.length&&d.st.order.every((o,n)=>o.length===S[n].o.length))st=d.st;
+  const old=d&&valid(d.st)?d.st:kept();
+  if(valid(old))st=old;
   render();
-  if(st.view==="play")setDrift(driftOf(st.picks.slice(0,st.picked===null?st.i:st.i+1)));
+  if(st.view==="play")setDrift(driftOf(st.picks.slice(0,st.i)));
   loadWeights().then(()=>{if(st.view==="tune")render()});
   checkOwner();
 }

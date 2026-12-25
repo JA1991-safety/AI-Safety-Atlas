@@ -4,7 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Operations context for AI safety founders: what operations covers, how it changes by organisation, and what to hire for.">
-<title>AI safety needs an operating system</title>
+<meta name="author" content="James Armitage and Dani Raymond">
+<title>AI safety needs an operating system | Operations context for AI safety founders</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stepping into AI Safety by James Armitage">
+<meta property="og:title" content="AI safety needs an operating system">
+<meta property="og:description" content="Operations context for AI safety founders: what operations covers, how it changes by organisation, and what to hire for.">
+<meta property="og:url" content="https://ja1991-safety.github.io/AI-Safety-Atlas/operations-explainer/ai-safety-operating-system.html">
+<meta property="og:image" content="https://ja1991-safety.github.io/AI-Safety-Atlas/previews/card-operating-system.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A ring of 31 areas of operations, joined by lines">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -29,7 +40,7 @@
   --a:#86AEEA; --b:#54C6C0; --c:#E2B152; --d:#EC8AB6; --yes:#5FCB94; --no:#F08A8A; color-scheme:dark;
 }
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
 .wrap{max-width:1280px;margin:0 auto;padding-block:28px 64px;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.12}
@@ -37,12 +48,15 @@ h1{font-size:clamp(1.9rem,4.4vw,3.1rem);font-weight:800;letter-spacing:-.02em;ma
 h2{font-size:1.45rem;font-weight:700}
 h3{font-size:1.05rem;font-weight:700}
 p{margin:0}
-.label{font-family:var(--mono);font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.label{font-family:var(--mono);font-size:.75rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 a{color:var(--a)}
 
 .top{display:flex;flex-direction:column;gap:14px}
+.by{color:var(--muted);font-size:.94rem}
+.by a{color:inherit}
+.stacked,.phone{display:none}
 nav.tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid var(--line);margin-top:22px}
 nav.tabs a{padding:10px 14px;text-decoration:none;color:var(--muted);font-weight:500;border-bottom:3px solid transparent;margin-bottom:-1px}
 nav.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--ink)}
@@ -56,6 +70,10 @@ nav.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--ink)}
 .claims strong{font-family:var(--display);font-size:1.05rem}
 .claims span{color:var(--muted);font-size:.95rem}
 
+.sect.first{border-top:0;padding-top:0}
+.back{display:none}
+.summary[hidden]{display:none}
+@media (max-width:1080px){.back{display:inline-flex;align-self:flex-start;background:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.92rem}}
 .filter{display:flex;flex-direction:column;gap:10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.92rem}
@@ -109,8 +127,6 @@ nav.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--ink)}
 .problems{display:flex;flex-direction:column;gap:6px}
 .problem{text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:10px 12px;font-size:.92rem;line-height:1.35}
 .problem[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:10px;resize:vertical}
-.btn{background:var(--ink);color:var(--bg);border:0;border-radius:4px;padding:9px 16px;font-weight:600;align-self:flex-start}
 .note{font-size:.86rem;color:var(--muted)}
 .results{display:flex;flex-direction:column;gap:18px;min-width:0}
 .verdict{border:1px solid var(--line);border-radius:6px;padding:16px 18px;background:var(--surface);display:flex;flex-direction:column;gap:6px}
@@ -131,7 +147,7 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
 .secthead{display:flex;flex-direction:column;gap:8px;max-width:70ch}
 .bridgebox{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:16px}
 .bridge{display:flex;align-items:stretch;height:150px;border-bottom:10px solid color-mix(in srgb,var(--a) 35%,var(--surface))}
-.bank{flex:none;width:84px;background:var(--ink);color:var(--bg);display:flex;align-items:flex-start;justify-content:center;padding-top:44px;margin-top:40px;font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;border-radius:4px 0 0 0}
+.bank{flex:none;width:84px;background:var(--ink);color:var(--bg);display:flex;align-items:flex-start;justify-content:center;padding-top:44px;margin-top:40px;font-family:var(--mono);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;border-radius:4px 0 0 0}
 .bank.end{border-radius:0 4px 0 0}
 .bank.fail{background:var(--no)}
 .span{flex:1;min-width:0;position:relative;background:none;border:0;padding:0}
@@ -164,13 +180,13 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
 .cycle li:not(:last-child)::after{content:"→";position:absolute;right:-13px;top:14px;font-weight:700;z-index:1}
 .netwrap{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:24px;align-items:start}
 .netscroll{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:6px}
-.netscroll svg{display:block;width:100%;min-width:640px;height:auto}
+.netscroll svg{display:block;width:100%;min-width:650px;height:auto}
 .lk{fill:none;stroke:var(--line);stroke-width:1}
 .lk.hot{stroke:var(--ink);stroke-width:2}
 .spoke{stroke:var(--ink);stroke-width:1.2;stroke-dasharray:3 4}
 .node{cursor:pointer}
 .node circle{fill:var(--band);stroke:var(--surface);stroke-width:2}
-.node text{fill:var(--muted);font-family:var(--body);font-size:13.5px}
+.node text{fill:var(--muted);font-family:var(--body);font-size:16px}
 .node.lit text{fill:var(--ink);font-weight:600}
 .node.lit circle{r:9px}
 .node.sel circle{stroke:var(--ink);stroke-width:3}
@@ -182,22 +198,25 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
 .lanesteps div{display:flex;gap:10px;align-items:flex-start}
 .lanesteps b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--surface);display:grid;place-items:center;font-family:var(--mono);font-size:.8rem}
 .lanesteps p{font-size:.92rem}
-.lanescroll{overflow-x:auto}
-.lanescroll svg{display:block;width:100%;min-width:760px;height:auto}
+/* the names stay put while the steps scroll under them */
+.lanescroll{display:flex;overflow-x:auto}
+.lanescroll svg{display:block;flex:none}
+.lanenames{position:sticky;left:0;z-index:1;flex:none;width:200px;padding-top:64px;background:var(--surface);font-size:.88rem;font-weight:500;line-height:1.2}
+.lanenames span{display:flex;align-items:center;height:44px;padding-inline:12px 6px}
+.lanenames span:nth-child(odd){background:var(--bg)}
 .ln-lane{fill:var(--bg)}
-.ln-name{fill:var(--ink);font-family:var(--body);font-size:13px;font-weight:500}
 .ln-stage{fill:var(--ink);font-family:var(--display);font-size:14px;font-weight:700}
-.ln-num{fill:var(--muted);font-family:var(--mono);font-size:11px;letter-spacing:.06em}
+.ln-num{fill:var(--muted);font-family:var(--mono);font-size:12px;letter-spacing:.06em}
 .ln-col{stroke:var(--line);stroke-dasharray:2 4}
 .ln-track{stroke:var(--line);stroke-width:2}
 .ln-node{fill:var(--band);stroke:var(--surface);stroke-width:2}
 .ln-link{fill:none;stroke:var(--ink);stroke-width:1.6}
 .ln-badge{fill:var(--surface);stroke:var(--ink);stroke-width:1.4}
-.ln-badget{fill:var(--ink);font-family:var(--mono);font-size:11px;font-weight:500;text-anchor:middle}
+.ln-badget{fill:var(--ink);font-family:var(--mono);font-size:12px;font-weight:500;text-anchor:middle}
 .ln-arrow{fill:var(--ink)}
 .handoffs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;list-style:none;margin:0;padding:0}
 .handoffs li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;font-size:.9rem;align-items:start}
-.handoffs li i{font-style:normal;width:22px;height:22px;border:1.4px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-family:var(--mono);font-size:.72rem}
+.handoffs li i{font-style:normal;width:22px;height:22px;border:1.4px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-family:var(--mono);font-size:.75rem}
 .handoffs li b{display:block;font-weight:600}
 .handoffs li span{color:var(--muted)}
 .netpanel{position:sticky;top:16px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:14px;min-width:0}
@@ -205,31 +224,19 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
 .netpanel li{display:flex;flex-direction:column;gap:2px;padding-top:10px;border-top:1px solid var(--line)}
 .netpanel li b{font-weight:600}
 .netpanel li span{color:var(--muted)}
-.tracks{display:grid;grid-template-columns:150px repeat(2,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:6px;background:var(--surface);overflow:hidden}
-.tracks>div{padding:14px;border-top:1px solid var(--line);font-size:.94rem;min-width:0}
-.tracks>.th{border-top:0;font-family:var(--display);font-weight:700}
-.tracks>.th.later{color:var(--no)} .tracks>.th.early{color:var(--yes)}
-.tracks>.stage{font-family:var(--mono);font-size:.74rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
-.next{display:flex;flex-wrap:wrap;gap:10px}
-.next a{background:var(--ink);color:var(--bg);text-decoration:none;border-radius:4px;padding:10px 16px;font-weight:600}
 @media (max-width:1080px){.netwrap{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:820px){
   .cycle,.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cycle li::after{content:none!important}
-  .tracks{grid-template-columns:minmax(0,1fr)}
-  .tracks>.th.first{display:none}
-  .tracks>.stage{background:var(--bg)}
-  .tracks>.later::before{content:"Operations added later";display:block;font-weight:700;color:var(--no);font-size:.84rem}
-  .tracks>.early::before{content:"Operations from the outset";display:block;font-weight:700;color:var(--yes);font-size:.84rem}
-  .tracks>.th{display:none}
 }
 @media (max-width:560px){
   .pillars{grid-template-columns:minmax(0,1fr)}
-  .bank{width:52px;font-size:.6rem}
+  .bank{width:62px;letter-spacing:0}
   .span .slabel em{display:none}
   .ends{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:1080px){
+  .stacked{display:block}
   .mapwrap{grid-template-columns:minmax(0,1fr)}
   .detail{position:static}
   .guide{grid-template-columns:minmax(0,1fr)}
@@ -238,20 +245,31 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
   .intro{grid-template-columns:minmax(0,1fr);gap:20px}
   .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
   .rgrid{grid-template-columns:minmax(0,1fr)}
-  .axis .label{white-space:normal;max-width:12ch}
+  .axis{display:none} /* the bands stack here, so nothing runs left to right */
+}
+@media (max-width:700px){
+  .phone{display:block}
+  .lanebox{padding:14px}
+  .lanesteps{grid-template-columns:minmax(0,1fr);gap:12px}
+  .lanenames{width:106px;font-size:.8rem;border-right:1px solid var(--line)}
+  .lanenames span{padding-inline:8px 4px}
+  .ln-stage{font-size:13px}
 }
 @media (max-width:480px){
   .cols{grid-template-columns:minmax(0,1fr)}
   .col header{min-height:0}
 }
+.foot{max-width:1280px;margin:0 auto;padding:16px max(16px,env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));color:var(--muted);font-size:14px;display:flex;flex-direction:column;gap:6px}
+.foot::before{content:"";border-top:1px solid var(--line);margin-bottom:10px}
+.foot nav{display:flex;flex-wrap:wrap;gap:0 18px}.foot nav a{padding-block:6px}.foot a{color:inherit}
 @media (prefers-reduced-motion:no-preference){.tile,.chip,.problem{transition:background-color .15s,border-color .15s,opacity .15s}}
 </style>
 
 <div class="wrap" role="main">
   <div class="top">
-    <span class="label">Mockup, version 2 · Operations context for AI safety founders</span>
+    <span class="label">Operations context for AI safety founders</span>
     <h1>AI safety needs an operating system.</h1>
-    <p class="label">By James Armitage and Dani Raymond</p>
+    <p class="by">By <a href="https://jamesarmitage.uk">James Armitage</a> and Dani Raymond, working alongside Claude</p>
   </div>
   <nav class="tabs" aria-label="Sections">
     <a href="#map" data-tab="map">The field map</a>
@@ -262,39 +280,10 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
 
   <section class="view" id="view-map">
     <p class="big">An organisation is only as impactful as the change it creates in the real world.</p>
-    <div class="intro">
-      <div class="prose">
-        <p>AI safety recruiters often talk about giving operations people <em>context</em> on AI safety. This page does the reverse. It gives people in AI safety context on operations: what the profession covers, where its edges are, and how its meaning shifts from one kind of organisation to another.</p>
-        <p>Knowing what an organisation should do is different from having the capability to do it consistently, at scale and under pressure. Operations is the discipline that builds that capability, and it is what turns research, policy ideas and good intentions into results.</p>
-        <p>Operations is not one job. In a five-person research group it can mean everything that is not the research. In a large company or a government department it usually means the opposite end of the spectrum: the people who deliver the service to customers, while finance, HR and IT are separate professions. Both uses are correct. They describe different parts of the same field.</p>
-        <p>What connects them is a way of working. Operations people care about whether the thing happens in the real world, at the quality and cost intended, and whether the organisation is set up so that it keeps happening. They build the conditions for success and they see delivery through. That is why a good operations hire multiplies the output of everyone around them.</p>
-      </div>
-      <ul class="claims">
-        <li><strong>It is a broad field.</strong><span>The map below has 31 areas across four bands. No single person is expert in all of them, and most roles cover a slice.</span></li>
-        <li><strong>It is not only back office.</strong><span>Much of the map is direct delivery and change: running programmes, serving customers, leading transformation, investigating fraud.</span></li>
-        <li><strong>It oversees specialists without replacing them.</strong><span>An operations lead will often run finance but will not file the tax return. Each tile shows where that line usually sits.</span></li>
-      </ul>
-    </div>
-
-    <div class="sect">
+    <div class="sect first">
       <div class="secthead">
-        <span class="label">What operations is</span>
-        <h2>The discipline of designing, building, running and improving how an organisation works</h2>
-        <p>Operations people ask the same four questions of any commitment an organisation makes. The loop never finishes, because the organisation and its risks keep changing.</p>
-      </div>
-      <ol class="cycle">
-        <li><strong>Design</strong><span>Decide how the work should flow, who decides what, and what good looks like.</span></li>
-        <li><strong>Build</strong><span>Put the people, systems, contracts and budgets in place to make that design real.</span></li>
-        <li><strong>Execute</strong><span>Run it every day, at the quality intended, including on the bad days.</span></li>
-        <li><strong>Improve</strong><span>Measure what happened, learn from it, and change the design.</span></li>
-      </ol>
-    </div>
-
-    <div class="sect">
-      <div class="secthead">
-        <span class="label">The functions operations connects</span>
         <h2>Specific disciplines, working as one system</h2>
-        <p>Operations is the connective tissue that lets an organisation work as one system rather than a set of separate teams. It is still made of specific functions, each with its own skills and its own limits. Select any area to see what operations typically does and does not do there. The In practice tab shows how the areas depend on each other in real AI safety work.</p>
+        <p>Select any area to see what operations typically does, and does not do, there.</p>
       </div>
     <div class="filter">
       <span class="label" id="orglabel">Show what "operations" usually covers in</span>
@@ -312,6 +301,34 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
       </div>
       <aside class="detail" id="detail" aria-live="polite"></aside>
     </div>
+    </div>
+
+    <div class="intro">
+      <div class="prose">
+        <p>AI safety recruiters often talk about giving operations people <em>context</em> on AI safety. This page does the reverse. It gives people in AI safety context on operations: what the profession covers, where its edges are, and how its meaning shifts from one kind of organisation to another.</p>
+        <p>Knowing what an organisation should do is different from having the capability to do it consistently, at scale and under pressure. Operations is the discipline that builds that capability, and it is what turns research, policy ideas and good intentions into results.</p>
+        <p>Operations is not one job. In a five-person research group it can mean everything that is not the research. In a large company or a government department it usually means the opposite end of the spectrum: the people who deliver the service to customers, while finance, HR and IT are separate professions. Both uses are correct. They describe different parts of the same field.</p>
+        <p>What connects them is a way of working. Operations people care about whether the thing happens in the real world, at the quality and cost intended, and whether the organisation is set up so that it keeps happening. They build the conditions for success and they see delivery through. That is why a good operations hire multiplies the output of everyone around them.</p>
+      </div>
+      <ul class="claims">
+        <li><strong>It is a broad field.</strong><span>The map above has 31 areas across four bands. No single person is expert in all of them, and most roles cover a slice.</span></li>
+        <li><strong>It is not only back office.</strong><span>Much of the map is direct delivery and change: running programmes, serving customers, leading transformation, investigating fraud.</span></li>
+        <li><strong>It oversees specialists without replacing them.</strong><span>An operations lead will often run finance but will not file the tax return. Each tile shows where that line usually sits.</span></li>
+      </ul>
+    </div>
+
+    <div class="sect">
+      <div class="secthead">
+        <span class="label">What operations is</span>
+        <h2>The discipline of designing, building, running and improving how an organisation works</h2>
+        <p>Operations people ask the same four questions of any commitment an organisation makes. The loop never finishes, because the organisation and its risks keep changing.</p>
+      </div>
+      <ol class="cycle">
+        <li><strong>Design</strong><span>Decide how the work should flow, who decides what, and what good looks like.</span></li>
+        <li><strong>Build</strong><span>Put the people, systems, contracts and budgets in place to make that design real.</span></li>
+        <li><strong>Execute</strong><span>Run it every day, at the quality intended, including on the bad days.</span></li>
+        <li><strong>Improve</strong><span>Measure what happened, learn from it, and change the design.</span></li>
+      </ol>
     </div>
 
     <div class="sect">
@@ -337,12 +354,12 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
   <section class="view" id="view-practice" hidden>
     <div class="secthead">
       <h2>Operations in practice</h2>
-      <p>Knowing what an organisation should do is different from having the capability to do it consistently, at scale and under pressure. These examples show what that capability consists of for common AI safety work, and what happens when part of it is missing.</p>
+      <p>What does it take for a policy, an evaluation or a finding to change what happens? These examples take common AI safety work and show the operational capabilities each one rests on, and what happens when one is missing.</p>
     </div>
     <div class="sect">
       <div class="secthead">
         <span class="label">From intention to real-world change</span>
-        <h2>An organisation is only as impactful as the change it creates in the real world</h2>
+        <h2>What carries a good intention to a result</h2>
         <p>Each example below starts as something an AI safety organisation intends and has to cross to a real-world result. The spans of the bridge are operational capabilities. Choose an example, then take a span away to see what happens to the result.</p>
       </div>
       <div class="chips" id="casechips" role="group" aria-label="Safety commitment"></div>
@@ -361,7 +378,7 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
       </div>
       <div class="chips" id="netchips" role="group" aria-label="Show the elements behind an example"></div>
       <div class="lanebox" id="lanebox"></div>
-      <div class="secthead"><h3>Where this sits in the whole system</h3><p>The ring shows all 31 areas. The highlighted areas and dark lines are the ones in the process map above. Select any area on the ring to see everything it connects to.</p></div>
+      <div class="secthead"><h3>Where this sits in the whole system</h3><p>The ring shows all 31 areas. The highlighted areas and thicker lines are the ones in the process map above. Select any area on the ring to see everything it connects to.</p><p class="note phone">Scroll the ring sideways to see all of it.</p></div>
       <div class="netwrap">
         <div class="netscroll" id="net"></div>
         <aside class="netpanel" id="netpanel" aria-live="polite"></aside>
@@ -372,18 +389,13 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
   <section class="view" id="view-hiring" hidden>
     <div class="prose" style="max-width:68ch;display:flex;flex-direction:column;gap:10px">
       <h2>Start from the problem, not the job title</h2>
-      <p>"We need an ops person" can describe a dozen different hires. Pick the problems that sound like yours, or describe the situation in your own words. The guide shows what kind of operations professional solves each one, what to test for, and which backgrounds tend to be a good sign.</p>
+      <p>"We need an ops person" can describe a dozen different hires. Pick the problems that sound like yours. The guide shows what kind of operations professional solves each one, what to test for, and which backgrounds tend to be a good sign.</p>
     </div>
     <div class="guide">
       <div class="pick">
         <div class="block">
-          <label class="label" for="freetext">Describe your problem</label>
-          <textarea id="freetext" placeholder="e.g. We are growing from 8 to 25 people next year and I am still approving every expense and running payroll myself."></textarea>
-          <button class="btn" id="matchbtn" type="button">Find the closest problems</button>
-          <p class="note" id="matchnote">In this mockup the text box matches keywords against the list below. A full version could interpret free text properly.</p>
-        </div>
-        <div class="block">
-          <span class="label" id="problabel">Or pick one or more</span>
+          <span class="label" id="problabel">Pick one or more</span>
+          <p class="note stacked">The profile for each one you pick is below the list.</p>
           <div class="problems" id="problems" role="group" aria-labelledby="problabel"></div>
         </div>
       </div>
@@ -394,7 +406,7 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
   <section class="view" id="view-sources" hidden>
     <div class="sources">
       <h2>Sources and assumptions</h2>
-      <p>This is a mockup to test the format. The structure and interactions are meant to be final-ish. The content is a first draft for an experienced operations professional to correct.</p>
+      <p>This page is written from experience and from the sources below. If something does not match what you see in your organisation, please tell us.</p>
       <h3>What the AI safety examples draw on</h3>
       <ul>
         <li><a href="https://80000hours.org/career-reviews/scaling-organisations/" target="_blank" rel="noopener">80,000 Hours, "Scaling organisations making AI go well"</a>. Reports that COOs, chiefs of staff, operations directors and senior programme and people managers are among the hardest roles for AI safety organisations to fill, and notes that work like payroll and tax is usually delegated to staff or consultants.</li>
@@ -403,14 +415,14 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
         <li>Center for AI Safety, Operations Associate (aggregator listing). Office and facilities, IT and systems administration, people operations and team support.</li>
         <li>Apollo Research, operations expression of interest (aggregator listing). Generalist people operations: hiring, onboarding, HR systems, and using AI tools to cut manual work.</li>
       </ul>
-      <h3>Assumptions to check</h3>
+      <h3>Assumptions</h3>
       <ul>
-        <li>The five examples in the In practice tab come from the brief for this version. The spans under each, and which operational elements carry them, are a first draft.</li>
+        <li>The five examples in the In practice tab are illustrations. The spans under each, and which operational elements carry them, are our judgement.</li>
         <li>The connections in the system diagram are illustrative. They show the kind of dependency that exists, and are not a complete list.</li>
-        <li>Marketing and investor relations were added in this version. Investor relations is written to cover both investors in companies and major funders of non-profits.</li>
+        <li>Investor relations is written to cover both investors in companies and major funders of non-profits.</li>
         <li>The ownership ratings for each organisation type are judgement calls based on common practice, not survey data. They show the typical pattern and real organisations vary.</li>
-        <li>Research operations (compute, model access, research project management) is included from general knowledge of the field. The job adverts read for this draft did not describe it in detail.</li>
-        <li>The public-sector end of the map (front-line delivery, investigation and counter-fraud, policy implementation) is written generically. It has not been checked against any individual's career history.</li>
+        <li>Research operations (compute, model access, research project management) is included from general knowledge of the field, because the job adverts we read did not describe it in detail.</li>
+        <li>The public-sector end of the map (front-line delivery, investigation and counter-fraud, policy implementation) is written generically.</li>
         <li>The six organisation types are a starting set. Frontier AI labs are grouped with large companies.</li>
         <li>The hiring guide's backgrounds and interview questions are suggestions, not validated predictors.</li>
       </ul>
@@ -419,7 +431,10 @@ textarea{width:100%;min-height:84px;font:inherit;color:var(--ink);background:var
 </div>
 
 
-<footer style="max-width:1280px;margin:56px auto 0;padding:16px 0 calc(8px + env(safe-area-inset-bottom,0px));border-top:1px solid currentColor;opacity:.75;font-size:14px;display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between"><span>Part of the <b>AI Safety Atlas</b></span><a href="../products.html" style="color:inherit">See all products →</a></footer>
+<footer class="foot">
+  <p>Made by <a href="https://jamesarmitage.uk">James Armitage</a> and Dani Raymond, working alongside Claude, Anthropic's AI model. Part of <a href="../products.html">Stepping into AI Safety</a>.</p>
+  <nav aria-label="Stepping into AI Safety"><a href="../gradual-disempowerment-simulator/reasonable-path.html">The Reasonable Path</a><a href="../gd-timeline/quiet-handover.html">The Quiet Handover</a><a href="../i-give-a-f-about/">I Give a F*** About</a><a href="../common-ground/">Common Ground</a></nav>
+</footer>
 <script>
 const BANDS=[
  {id:"a",name:"Corporate foundations",desc:"The functions every organisation needs in order to exist legally, pay people and keep the lights on."},
@@ -566,7 +581,7 @@ const AREAS=[
   does:["Defines teams, roles and reporting lines","Advises when to specialise and when to stay generalist","Plans headcount against the strategy"],
   not:["Decide structure without the leaders affected","Design purely on paper"],
   sk:["Systems thinking","Workforce planning","Managing managers"],
-  ai:"80,000 Hours highlights experience scaling an organisation from around 30 to 100 people as especially useful."},
+  ai:"80,000 Hours gives growing an organisation from 30 to 100 or more people as an example of the experience a strong candidate might have."},
  {id:"cos",b:"c",n:"Chief of staff and leadership support",cov:"221111",
   s:"Extending what the founder or leadership team can get done.",
   does:["Prepares decisions and drives follow-through","Leads special projects with no natural owner","Acts as a trusted proxy for the leader"],
@@ -634,7 +649,7 @@ const ORDER=["s","r","p","f","c","g"];
 const lvl=(a,org)=>org==="all"?2:+a.cov[ORDER.indexOf(org)];
 
 const PROBLEMS=[
- {id:"admin",l:"I am doing all the admin myself and it is eating my research time",kw:["admin","myself","payroll","expense","time","everything","drowning","founder","first ops","first hire"],
+ {id:"admin",l:"I am doing all the admin myself and it is eating my research time",
   role:"First operations generalist",level:"Mid-level, hands-on, reports to the founder",
   why:"You need breadth and ownership across the corporate foundations, with specialist work bought in from accountants and lawyers.",
   sk:["Takes a messy area and owns it end to end","Builds simple systems rather than heroics","Knows when to call a specialist"],
@@ -642,7 +657,7 @@ const PROBLEMS=[
   weak:["Deep specialist in one function only","Experience only in very large organisations with strong support teams"],
   ask:"Tell me about a time you inherited something disorganised with no handover. What did you do in the first month?",
   areas:["finance","people","legal","it","workplace"]},
- {id:"scale",l:"We are about to grow fast, from around 10 people to 40 or more",kw:["grow","scale","scaling","headcount","double","bigger","growth","hiring plan","managers"],
+ {id:"scale",l:"We are about to grow fast, from around 10 people to 40 or more",
   role:"Head of Operations or COO",level:"Senior, with experience managing managers",
   why:"The job shifts from doing operations to designing the organisation: structure, management layers, planning and the people systems that hold at larger size.",
   sk:["Has built a team and delegated well","Designs structures and operating rhythms","Balances founder vision with what the organisation can absorb"],
@@ -650,7 +665,7 @@ const PROBLEMS=[
   weak:["Strong individual operator who has never managed managers","Large-company executive with no experience of building from little"],
   ask:"What broke when your last organisation doubled, and what would you put in place earlier next time?",
   areas:["orgdesign","planning","people","talent","change"]},
- {id:"execution",l:"We have a strategy but things do not get delivered",kw:["deliver","delivery","execution","execute","deadline","slip","late","strategy","priorit","follow through","nothing gets done"],
+ {id:"execution",l:"We have a strategy but things do not get delivered",
   role:"Programme delivery lead or chief of staff",level:"Mid to senior, with authority across teams",
   why:"The gap is between intent and action. You need someone who turns goals into owned plans and holds the organisation to them.",
   sk:["Breaks ambiguous goals into owned, dated work","Surfaces trade-offs and bad news early","Influences without line authority"],
@@ -658,7 +673,7 @@ const PROBLEMS=[
   weak:["Certifications without delivery stories","Strategy experience with no accountability for implementation"],
   ask:"Describe a project that was failing when you picked it up. How did you find out why, and what did you change?",
   areas:["delivery","planning","cos","data"]},
- {id:"programme",l:"We run a fellowship or course and the logistics are overwhelming us",kw:["fellowship","course","cohort","participants","fellows","mentors","programme","program","residency","applications","housing"],
+ {id:"programme",l:"We run a fellowship or course and the logistics are overwhelming us",
   role:"Programme operations lead",level:"Mid-level, with a small team as cohorts grow",
   why:"Delivery is your product. You need someone who designs a repeatable participant experience and improves it each round.",
   sk:["Service design and logistics","Cares about participants while keeping to process","Uses feedback and data to improve each cohort"],
@@ -666,7 +681,7 @@ const PROBLEMS=[
   weak:["Pure event planning with no ongoing participant relationship","Research background with interest in operations but no delivery record"],
   ask:"Walk me through a cohort you ran from applications to close. What did you change for the next one, and why?",
   areas:["programmes","events","service","immigration","process"]},
- {id:"money",l:"Money, compliance and legal structure worry me",kw:["finance","money","legal","tax","entity","charity","controls","budget","accounts","payroll","bookkeep"],
+ {id:"money",l:"Money, compliance and legal structure worry me",
   role:"Finance and operations manager",level:"Mid to senior, with outsourced accountants and lawyers",
   why:"You want oversight and control, not an in-house accountant. The hire runs the function, manages advisers and keeps the board informed.",
   sk:["Budgeting, forecasting and controls","Manages professional advisers firmly","Explains finances plainly to non-specialists"],
@@ -674,7 +689,7 @@ const PROBLEMS=[
   weak:["Technical accountant with no interest in the wider organisation","Generalist who has never owned a budget"],
   ask:"How would you find out, in your first two weeks, whether our financial controls are adequate?",
   areas:["finance","legal","risk","fundops"]},
- {id:"hiring",l:"We need to hire a lot of researchers quickly and well",kw:["recruit","hire","hiring","talent","candidates","researchers","pipeline","sourcing","interview"],
+ {id:"hiring",l:"We need to hire a lot of researchers quickly and well",
   role:"Talent or recruiting lead",level:"Mid to senior, working closely with research leads",
   why:"You need a hiring machine, with research leads still setting the bar. This is a specialism within operations.",
   sk:["Designs hiring rounds and work tests","Sources actively and keeps candidates warm","Coaches hiring managers and uses pipeline data"],
@@ -682,7 +697,7 @@ const PROBLEMS=[
   weak:["Agency recruiting only, with no process ownership","HR administration without sourcing or assessment experience"],
   ask:"Show me a hiring process you designed. Where did candidates drop out, and what did you do about it?",
   areas:["talent","people","immigration","orgdesign"]},
- {id:"research",l:"Researchers are blocked on compute, tooling, access or coordination",kw:["compute","gpu","cluster","tooling","access","blocked","research manager","infrastructure","api","model access","coordination"],
+ {id:"research",l:"Researchers are blocked on compute, tooling, access or coordination",
   role:"Research operations or research manager",level:"Mid-level, technically literate",
   why:"Researcher time is your scarcest resource. You need someone who removes friction and runs research projects without directing the science.",
   sk:["Enough technical fluency to understand what researchers need","Project management for uncertain work","Negotiates with vendors and model providers"],
@@ -690,7 +705,7 @@ const PROBLEMS=[
   weak:["Generalist with no technical curiosity","Researcher who wants this as a route back into research"],
   ask:"A team says they are blocked on compute. How do you work out whether that is the real constraint?",
   areas:["researchops","procurement","delivery","security"]},
- {id:"security",l:"We handle sensitive models or information and security is ad hoc",kw:["security","sensitive","weights","confidential","leak","breach","access control","infosec","threat"],
+ {id:"security",l:"We handle sensitive models or information and security is ad hoc",
   role:"Security operations lead",level:"Senior, with specialist engineers or contractors alongside",
   why:"You need proportionate policy, access discipline and incident readiness that staff will follow, backed by technical specialists.",
   sk:["Risk assessment and proportionate policy","Incident response","Brings sceptical staff along"],
@@ -698,7 +713,7 @@ const PROBLEMS=[
   weak:["Pure policy writers with no operational experience","Engineers with no interest in people and process"],
   ask:"What are the first three controls you would put in place here, and what would you leave until later?",
   areas:["security","it","risk","legal"]},
- {id:"grants",l:"We move money to many people or organisations across countries",kw:["grant","grants","regrant","stipend","disburse","payments","recipients","funding out","international payments"],
+ {id:"grants",l:"We move money to many people or organisations across countries",
   role:"Grants operations manager",level:"Mid-level, process and controls focused",
   why:"Volume, speed and compliance at the same time. Decisions about what to fund stay with investigators, and operations makes the money move safely.",
   sk:["Process design at volume","Controls and due diligence","International payments and record keeping"],
@@ -706,7 +721,7 @@ const PROBLEMS=[
   weak:["Grant writing experience, which is the other side of the table","Finance generalist with no process ownership"],
   ask:"How would you cut our time from decision to payment in half without weakening checks?",
   areas:["grantops","finance","legal","process"]},
- {id:"external",l:"Nobody owns our relationships with labs, governments or customers",kw:["partner","partnership","customers","clients","government","labs","sales","contracts","relationship","business development","revenue"],
+ {id:"external",l:"Nobody owns our relationships with labs, governments or customers",
   role:"Partnerships or business development lead",level:"Mid to senior, credible with external counterparts",
   why:"Relationships held personally by a founder do not scale. You need someone who builds a pipeline and carries agreements through to delivery.",
   sk:["Commercial judgement and negotiation","Builds trust with senior counterparts","Hands over cleanly to delivery teams"],
@@ -714,7 +729,7 @@ const PROBLEMS=[
   weak:["Transactional sales with short cycles","Policy expertise with no record of closing agreements"],
   ask:"Tell me about an agreement that took months to land. What nearly killed it?",
   areas:["partnerships","strategy","delivery","legal"]},
- {id:"clarity",l:"We do not know what is working or where to put our money",kw:["metrics","measure","impact","data","dashboard","what is working","prioritise","business case","invest","options","evidence"],
+ {id:"clarity",l:"We do not know what is working or where to put our money",
   role:"Strategy and performance lead",level:"Mid to senior, analytical",
   why:"You need options framed with costs and benefits, and honest measurement of results, so leadership can choose.",
   sk:["Structured problem solving","Financial and business case modelling","Reports uncomfortable results plainly"],
@@ -722,7 +737,7 @@ const PROBLEMS=[
   weak:["Analysts who have never had to act on their own analysis","Dashboard builders without a view on what matters"],
   ask:"Pick one of our programmes. How would you decide whether to double it or stop it?",
   areas:["strategy","data","planning"]},
- {id:"expand",l:"We are opening a new office or setting up in a new country",kw:["office","new country","expand","lease","entity","relocat","visa","immigration","international","san francisco","london","move"],
+ {id:"expand",l:"We are opening a new office or setting up in a new country",
   role:"Operations lead for expansion",level:"Mid to senior, comfortable with many moving parts",
   why:"A time-bound build with legal, people and property strands running in parallel, each needing outside advisers.",
   sk:["Runs parallel workstreams to a date","Manages lawyers, agents and landlords","Sets up something that works on day one"],
@@ -730,7 +745,7 @@ const PROBLEMS=[
   weak:["Office management in an established site only","Advisers who recommend but have not delivered"],
   ask:"List everything that has to be true on the day the first person walks in. What would you start this week?",
   areas:["workplace","legal","immigration","delivery","people"]},
- {id:"change",l:"The way we work has stopped working and needs to change",kw:["change","restructure","transformation","culture","reorgan","not working","dysfunction","turnaround","reset"],
+ {id:"change",l:"The way we work has stopped working and needs to change",
   role:"Transformation lead or interim COO",level:"Senior, with a clear mandate from the founder",
   why:"This is change leadership. It needs someone who has redesigned how an organisation works and kept people with them through it.",
   sk:["Diagnoses root causes, not symptoms","Leads people through uncertainty","Sequences change so the organisation keeps delivering"],
@@ -738,7 +753,7 @@ const PROBLEMS=[
   weak:["Change consultants who left before implementation","Process improvers with no people leadership"],
   ask:"Tell me about a change you led that people resisted. What did you get wrong at first?",
   areas:["change","orgdesign","process","planning"]},
- {id:"funding",l:"We need to raise money and are not sure which kind of funding suits us",kw:["fundrais","raise","raising","investor","investment","venture","vc","philanthrop","donor","funding","financing","runway","seed","series","dilution","revenue model"],
+ {id:"funding",l:"We need to raise money and are not sure which kind of funding suits us",
   role:"Head of funding and investor relations, or a finance-minded COO",level:"Senior, working alongside the founder on every raise",
   why:"The choice between grants, philanthropy, investment, debt and earned revenue shapes your independence and your safety commitments for years. You need someone who can compare the options, run the process and keep funders informed afterwards.",
   sk:["Compares funding routes on control, conditions and cost, not only on amount","Builds the financial model, data room and reporting that funders expect","Spots terms that would weaken safety commitments or board authority"],
@@ -746,7 +761,7 @@ const PROBLEMS=[
   weak:["Grant writers with no exposure to investment terms","Bankers who have only advised on deals and never had to live with the terms"],
   ask:"We have offers of a large grant with reporting conditions and an equity investment with a board seat. How would you compare them?",
   areas:["investor","fundops","finance","strategy","legal"]},
- {id:"complaints",l:"Complaints and service problems are piling up, or we have no way to handle them",kw:["complaint","complaints","customer","customers","service","unhappy","feedback","support","tickets","escalation","users","participants","refund","response time"],
+ {id:"complaints",l:"Complaints and service problems are piling up, or we have no way to handle them",
   role:"Customer service and complaints lead",level:"Mid-level, growing into a team as volume rises",
   why:"Complaints are early warning data. You need a clear route for people to raise problems, fair and timely resolution, and a habit of fixing the cause rather than each case.",
   sk:["Designs a complaints process with clear stages, timescales and escalation","Handles upset people calmly and fairly","Turns complaint data into fixes elsewhere in the organisation"],
@@ -754,7 +769,7 @@ const PROBLEMS=[
   weak:["Front-line agents with no process ownership","Marketing-led customer experience with no case handling"],
   ask:"What would you look at to tell whether a complaint is a one-off or a sign of something broken?",
   areas:["service","process","data","marketing"]},
- {id:"board",l:"Our board does not work well, or we need to set one up properly",kw:["board","governance","trustee","trustees","directors","chair","oversight","constitution","charter","accountab","non-executive"],
+ {id:"board",l:"Our board does not work well, or we need to set one up properly",
   role:"Governance lead or company secretary, often within a COO remit",level:"Senior, trusted by the founder and the chair",
   why:"Governance only works when the board has real authority, sees candid information and can intervene. That depends on how papers, decisions, conflicts and powers are set up.",
   sk:["Designs board structures, committees and delegations of authority","Prepares clear, candid board papers","Manages conflicts of interest and keeps records that would stand up to scrutiny"],
@@ -762,7 +777,7 @@ const PROBLEMS=[
   weak:["Purely legal backgrounds with no feel for how boards behave","Administrators who take minutes but have not shaped decisions"],
   ask:"How would you make sure the board hears bad news before it becomes a crisis?",
   areas:["legal","investor","data","risk","cos"]},
- {id:"culture",l:"Our team culture is strained, with friction, burnout or people leaving",kw:["culture","team","morale","burnout","conflict","friction","leaving","retention","turnover","toxic","trust","engagement","wellbeing","values","management"],
+ {id:"culture",l:"Our team culture is strained, with friction, burnout or people leaving",
   role:"Head of people and culture",level:"Senior, with standing to challenge leaders",
   why:"Culture problems usually trace back to unclear roles, weak management, unfair processes or overload. You need someone who can diagnose the cause and change the systems, not only run engagement activities.",
   sk:["Diagnoses culture problems from data and conversations","Coaches managers and handles difficult people issues","Designs fair processes for performance, pay and progression"],
@@ -770,7 +785,7 @@ const PROBLEMS=[
   weak:["HR administration only","Culture as perks and events, with no process change"],
   ask:"Three good people have left in six months. How would you find out why, and what would you do first?",
   areas:["people","orgdesign","change","knowledge"]},
- {id:"comms",l:"Our communication is not landing, inside the team or with the outside world",kw:["communicat","message","messaging","comms","internal comms","press","media","stakeholders","misunderstand","explain","reputation","public","newsletter","website"],
+ {id:"comms",l:"Our communication is not landing, inside the team or with the outside world",
   role:"Communications lead",level:"Mid to senior, depending on public profile",
   why:"Research and safety commitments only change things if the right people understand them. You need someone who makes sure staff, partners, funders and the public hear a clear and consistent account.",
   sk:["Clear writing for different audiences","Plans communications around decisions and launches","Prepares for difficult moments before they happen"],
@@ -778,7 +793,7 @@ const PROBLEMS=[
   weak:["Social media management only","Promotional marketing with no experience of complex or sensitive subjects"],
   ask:"Take one of our recent findings. Who needs to know about it, and how would you tell each of them?",
   areas:["marketing","knowledge","partnerships","risk"]},
- {id:"regulation",l:"We need to manage risk and keep up with regulation",kw:["risk","regulat","regulation","regulatory","compliance","law","eu ai act","legislation","policy changes","audit","liability","insurance","standards","reporting obligations"],
+ {id:"regulation",l:"We need to manage risk and keep up with regulation",
   role:"Risk and compliance lead",level:"Mid to senior, with outside legal support",
   why:"AI regulation is changing quickly in several jurisdictions. You need someone who tracks what applies to you, builds proportionate controls, and makes sure leaders see the main risks and make deliberate decisions about them.",
   sk:["Translates regulation into practical obligations and controls","Runs a risk register that leaders actually use","Builds working relationships with regulators and advisers"],
@@ -803,8 +818,9 @@ function renderSummary(){
     const own=AREAS.filter(a=>lvl(a,org)===2).length, sh=AREAS.filter(a=>lvl(a,org)===1).length;
     count=`Operations usually owns ${own} of ${AREAS.length} areas and shares ${sh} more`;
   }
+  $("summary").hidden=org==="all";
   $("summary").innerHTML=`<span class="label">${o.name}</span><span class="count">${count}</span><p>${o.text}</p>`;
-  $("legend").innerHTML=org==="all"?`<span>Select any area to see what operations typically does and does not do there.</span>`:
+  $("legend").innerHTML=org==="all"?"":
     [2,1,0].map(l=>`<span class="band-a"><i class="dot lv${l}" style="--band:var(--muted)"></i>${LV[l]}</span>`).join("");
 }
 function renderMap(){
@@ -816,7 +832,7 @@ function renderDetail(){
   const a=BYID[sel], band=BANDS.find(b=>b.id===a.b), d=$("detail");
   d.className="detail band-"+a.b;
   const li=x=>x.map(t=>`<li><span>${t}</span></li>`).join("");
-  d.innerHTML=`<div class="block"><span class="label">${band.name}</span><h2>${a.n}</h2><p>${a.s}</p></div>
+  d.innerHTML=`<button type="button" class="back" data-back>← Back to the map</button><div class="block"><span class="label">${band.name}</span><h2>${a.n}</h2><p>${a.s}</p></div>
   <div class="block"><h3>What operations typically does</h3><ul class="does">${a.does.map(t=>`<li>${t}</li>`).join("")}</ul></div>
   <div class="block"><h3>What it typically does not do</h3><ul class="doesnt">${a.not.map(t=>`<li>${t}</li>`).join("")}</ul></div>
   <div class="block"><h3>Skills that matter here</h3><div class="tags">${a.sk.map(t=>`<span class="tag">${t}</span>`).join("")}</div></div>
@@ -830,7 +846,7 @@ function renderProblems(){
 }
 function renderResults(){
   const ps=PROBLEMS.filter(p=>picked.has(p.id));
-  if(!ps.length){$("results").innerHTML=`<div class="verdict"><h3>Pick a problem to see the profile</h3><p class="note">Choose from the list, or describe your situation and match it.</p></div>`;return;}
+  if(!ps.length){$("results").innerHTML=`<div class="verdict"><h3>Pick a problem to see the profile</h3><p class="note">Choose one or more from the list.</p></div>`;return;}
   const bands=new Set(ps.flatMap(p=>p.areas.map(id=>BYID[id].b)));
   let verdict="";
   if(ps.length>1){
@@ -850,20 +866,11 @@ function renderResults(){
     <div class="block"><h3>Where this sits on the map</h3><div class="tags">${p.areas.map(id=>`<button type="button" class="maplink band-${BYID[id].b}" data-goto="${id}">${BYID[id].n}</button>`).join("")}</div></div>
   </article>`).join("");
 }
-function match(){
-  const t=$("freetext").value.toLowerCase().trim(), note=$("matchnote");
-  if(!t){note.textContent="Type a sentence or two about the problem first.";return;}
-  const scored=PROBLEMS.map(p=>({p,s:p.kw.filter(k=>t.includes(k)).length})).filter(x=>x.s>0).sort((a,b)=>b.s-a.s).slice(0,3);
-  if(!scored.length){note.textContent="No close match found. Pick the nearest problem from the list below.";return;}
-  picked=new Set(scored.map(x=>x.p.id));
-  note.textContent=`Matched ${scored.length} problem${scored.length>1?"s":""}. Adjust the selection below if it is not quite right.`;
-  renderProblems();renderResults();
-}
-
 function show(){
   const TABS=["map","practice","hiring","sources"], h=(location.hash||"#map").slice(1), tab=TABS.includes(h)?h:"map";
   TABS.forEach(v=>{$("view-"+v).hidden=v!==tab;});
   document.querySelectorAll("nav.tabs a").forEach(a=>{if(a.dataset.tab===tab)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
+  if(tab==="practice"){renderNet();const n=$("net");if(!n.scrollLeft)n.scrollLeft=(n.scrollWidth-n.clientWidth)/2;} // the maps are measured, so draw them once they can be seen
 }
 
 
@@ -982,37 +989,45 @@ function renderBridge(){
   $("spancards").innerHTML=c.spans.map((s,i)=>`<div class="scard${removed.has(i)?" out":""}"><span class="label">Span ${i+1}</span><h3>${s.t}</h3><p>${removed.has(i)?s.fail:s.how}</p><div class="tags">${s.areas.map(linkBtn).join("")}</div><button type="button" class="toggle" id="toggle-${i}" data-span="${i}">${removed.has(i)?"Put it back":"Take it away"}</button></div>`).join("");
 }
 
+const lower=s=>/^[A-Z]{2}/.test(s)?s:s[0].toLowerCase()+s.slice(1);
+const wrapText=(s,max)=>s.split(" ").reduce((l,w)=>{const last=l.length-1;if(last>=0&&(l[last]+" "+w).length<=max)l[last]+=" "+w;else l.push(w);return l;},[]);
 function renderLanes(c){
   const order=AREAS.map(a=>a.id), used=[...new Set(c.spans.flatMap(sp=>sp.areas))].sort((x,y)=>order.indexOf(x)-order.indexOf(y));
-  const n=c.spans.length,LW=200,W=1000,HH=64,RH=44,colW=(W-LW)/n,H=HH+used.length*RH+12;
-  const X=i=>LW+colW*(i+.5),Y=id=>HH+used.indexOf(id)*RH+RH/2;
+  const n=c.spans.length,HH=64,RH=44,H=HH+used.length*RH;
   const spansOf=id=>c.spans.map((sp,i)=>sp.areas.includes(id)?i:-1).filter(i=>i>=0);
   const links=(c.hand||LINKS.filter(l=>used.includes(l[0])&&used.includes(l[1]))).map(l=>{
     let best=null;spansOf(l[0]).forEach(i=>spansOf(l[1]).forEach(j=>{const d=Math.abs(i-j);if(!best||d<best.d)best={d,i,j};}));
     let [a,b,i,j]=[l[0],l[1],best.i,best.j]; if(j<i||(j===i&&used.indexOf(b)<used.indexOf(a))){[a,b,i,j]=[b,a,j,i];}
     return {a,b,i,j,why:l[2]};}).sort((p,q)=>p.i-q.i||p.j-q.j);
-  let g=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Process map for ${c.chip.toLowerCase()}: ${n} steps across ${used.length} functions, with ${links.length} hand-offs"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ln-arrow" d="M0,0 L10,5 L0,10 z"/></marker></defs>`;
-  used.forEach((id,k)=>{if(k%2===0)g+=`<rect class="ln-lane" x="0" y="${HH+k*RH}" width="${W}" height="${RH}"/>`;
-    g+=`<text class="ln-name" x="12" y="${Y(id)}" dy=".35em">${SHORT[id]}</text>`;
-    const sp=spansOf(id); if(sp.length>1)g+=`<line class="ln-track" x1="${X(sp[0])}" y1="${Y(id)}" x2="${X(sp[sp.length-1])}" y2="${Y(id)}"/>`;});
-  c.spans.forEach((sp,i)=>{g+=`<text class="ln-num" x="${X(i)}" y="20" text-anchor="middle">STEP ${i+1}</text><text class="ln-stage" x="${X(i)}" y="42" text-anchor="middle">${sp.t}</text>`;
-    if(i>0)g+=`<line class="ln-col" x1="${LW+colW*i}" y1="8" x2="${LW+colW*i}" y2="${H-6}"/>`;});
-  const sameCount={};
-  links.forEach((L,k)=>{const x1=X(L.i),y1=Y(L.a),x2=X(L.j),y2=Y(L.b);let d,mx,my;
-    if(L.i===L.j){const key=L.i;sameCount[key]=(sameCount[key]||0)+1;const off=26+sameCount[key]*16, sgn=sameCount[key]%2?1:-1, bx=x1+sgn*off;
-      d=`M${x1+sgn*9},${y1} C${bx},${y1} ${bx},${y2} ${x2+sgn*9},${y2}`;mx=x1+sgn*(off*.75);my=(y1+y2)/2;}
-    else{const dx=(x2-x1)*.5;d=`M${x1+9},${y1} C${x1+dx},${y1} ${x2-dx},${y2} ${x2-11},${y2}`;mx=(x1+x2)/2;my=(y1+y2)/2;}
-    L.mx=mx;L.my=my;g+=`<path class="ln-link" d="${d}" marker-end="url(#ah)"/>`;});
-  c.spans.forEach((sp,i)=>sp.areas.forEach(id=>{g+=`<circle class="ln-node band-${BYID[id].b}" style="--band:var(--${BYID[id].b})" cx="${X(i)}" cy="${Y(id)}" r="8"/>`;}));
-  links.forEach((L,k)=>{g+=`<circle class="ln-badge" cx="${L.mx}" cy="${L.my}" r="10"/><text class="ln-badget" x="${L.mx}" y="${L.my}" dy=".35em">${k+1}</text>`;});
-  g+="</svg>";
   $("lanebox").innerHTML=`<div class="block"><span class="label">${c.chip}</span><h3>${c.outcome}</h3></div>
   <div class="lanesteps"><div><b>1</b><p><strong>What needs to happen.</strong> The ${n} steps run left to right. A dot shows each function that does part of that step.</p></div><div><b>2</b><p><strong>What it relies on.</strong> Each numbered arrow is a hand-off between functions. If a hand-off fails, the step fails, even when each function does its own part well.</p></div></div>
-  <div class="lanescroll">${g}</div>
-  <ul class="handoffs">${links.map((L,k)=>`<li><i>${k+1}</i><span><b>${SHORT[L.a]} to ${SHORT[L.b].toLowerCase()}</b>${L.why}</span></li>`).join("")}</ul>`;
+  <p class="note" id="lanecue">Scroll the map sideways to see all ${n} steps.</p>
+  <div class="lanescroll" id="lanes"><div class="lanenames" aria-hidden="true">${used.map(id=>`<span>${SHORT[id]}</span>`).join("")}</div></div>
+  <ul class="handoffs">${links.map((L,k)=>`<li><i>${k+1}</i><span><b>${SHORT[L.a]} to ${lower(SHORT[L.b])}</b>${L.why}</span></li>`).join("")}</ul>`;
+  // drawn at the size it is shown, so the text keeps its size on every screen
+  const lanes=$("lanes"),room=lanes.clientWidth-lanes.firstElementChild.offsetWidth,W=Math.max(room,n*112),colW=W/n,tight=colW<180;
+  $("lanecue").hidden=W<=room;if(W>room)lanes.tabIndex=0;
+  const X=i=>colW*(i+.5),Y=id=>HH+used.indexOf(id)*RH+RH/2;
+  let g=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Process map for ${lower(c.chip)}: ${n} steps across ${used.length} functions, with ${links.length} hand-offs"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ln-arrow" d="M0,0 L10,5 L0,10 z"/></marker></defs>`;
+  used.forEach((id,k)=>{if(k%2===0)g+=`<rect class="ln-lane" x="0" y="${HH+k*RH}" width="${W}" height="${RH}"/>`;
+    const sp=spansOf(id); if(sp.length>1)g+=`<line class="ln-track" x1="${X(sp[0])}" y1="${Y(id)}" x2="${X(sp[sp.length-1])}" y2="${Y(id)}"/>`;});
+  c.spans.forEach((sp,i)=>{g+=`<text class="ln-num" x="${X(i)}" y="14" text-anchor="middle">STEP ${i+1}</text>`+wrapText(sp.t,Math.floor((colW-6)/(tight?7.1:7.8))).map((s,k)=>`<text class="ln-stage" x="${X(i)}" y="${33+k*17}" text-anchor="middle">${s}</text>`).join("");
+    if(i>0)g+=`<line class="ln-col" x1="${colW*i}" y1="4" x2="${colW*i}" y2="${H}"/>`;});
+  const sameCount={},taken=c.spans.flatMap((sp,i)=>sp.areas.map(id=>[X(i),Y(id)]));
+  links.forEach(L=>{const x1=X(L.i),y1=Y(L.a),x2=X(L.j),y2=Y(L.b);let p;
+    if(L.i===L.j){const key=L.i;sameCount[key]=(sameCount[key]||0)+1;const off=(tight?16:26)+sameCount[key]*(tight?12:16), sgn=sameCount[key]%2?1:-1, bx=x1+sgn*off;
+      p=[x1+sgn*9,y1,bx,y1,bx,y2,x2+sgn*9,y2];}
+    else{const dx=(x2-x1)*.5;p=[x1+9,y1,x1+dx,y1,x2-dx,y2,x2-11,y2];}
+    // put the number at the first point along the arrow that is clear of the dots and the other numbers
+    const at=(t,k)=>(1-t)**3*p[k]+3*(1-t)**2*t*p[k+2]+3*(1-t)*t*t*p[k+4]+t**3*p[k+6], spot=[.5,.4,.6,.3,.7,.2,.8].map(t=>[at(t,0),at(t,1)]);
+    [L.mx,L.my]=spot.find(s=>taken.every(q=>Math.hypot(s[0]-q[0],s[1]-q[1])>=21))||spot[0];taken.push([L.mx,L.my]);
+    g+=`<path class="ln-link" d="M${p[0]},${p[1]} C${p.slice(2).join(" ")}" marker-end="url(#ah)"/>`;});
+  c.spans.forEach((sp,i)=>sp.areas.forEach(id=>{g+=`<circle class="ln-node" style="--band:var(--${BYID[id].b})" cx="${X(i)}" cy="${Y(id)}" r="8"/>`;}));
+  links.forEach((L,k)=>{g+=`<circle class="ln-badge" cx="${L.mx}" cy="${L.my}" r="10"/><text class="ln-badget" x="${L.mx}" y="${L.my}" dy=".35em">${k+1}</text>`;});
+  lanes.insertAdjacentHTML("beforeend",g+"</svg>");
 }
 function renderNet(){
-  const N=AREAS.length,cx=430,cy=430,R=250,pos={};
+  const N=AREAS.length,cx=430,cy=430,R=240,pos={};
   AREAS.forEach((a,i)=>{const t=-Math.PI/2+2*Math.PI*i/N;pos[a.id]={x:cx+R*Math.cos(t),y:cy+R*Math.sin(t),t};});
   const lit=new Set();let hot=[],c=null;
   if(net.type==="case"){c=CASES.find(x=>x.id===net.id);c.spans.forEach(s=>s.areas.forEach(id=>lit.add(id)));hot=LINKS.filter(l=>lit.has(l[0])&&lit.has(l[1]));}
@@ -1031,7 +1046,6 @@ function renderNet(){
     renderLanes(c);
     $("netpanel").innerHTML=`<div class="block"><span class="label">${c.chip}</span><h3>${lit.size} of ${AREAS.length} areas involved</h3><p>Every highlighted area also connects to others on the ring. Pressure on any of them, such as a hiring freeze or an overloaded legal adviser, reaches this work too.</p></div><p class="note">Select any area on the ring to see its connections.</p>`;
   }else{
-    renderLanes(CASES.find(x=>x.id===lastCase));
     const a=BYID[net.id],band=BANDS.find(b=>b.id===a.b);
     $("netpanel").innerHTML=`<div class="block band-${a.b}"><span class="label">${band.name}</span><h2>${a.n}</h2><p>${a.s}</p></div>
     <div class="block"><h3>Connected to ${hot.length} other element${hot.length===1?"":"s"}</h3><ul>${hot.map(l=>{const o=l[0]===a.id?l[1]:l[0];return `<li><b>${BYID[o].n}</b><span>${l[2]}</span></li>`;}).join("")}</ul></div>
@@ -1041,19 +1055,27 @@ function renderNet(){
 document.addEventListener("keydown",e=>{const n=e.target.closest&&e.target.closest("[data-node]");if(n&&(e.key==="Enter"||e.key===" ")){e.preventDefault();net={type:"node",id:n.dataset.node};renderNet();}});
 
 document.addEventListener("click",e=>{
+  if(e.target.closest("[data-back]")){const b=$("tile-"+sel);b.scrollIntoView({block:"center"});b.focus({preventScroll:true});return;}
   const cs=e.target.closest("[data-case]"); if(cs){curCase=cs.dataset.case;removed=new Set();renderBridge();return;}
   const sp=e.target.closest("[data-span]"); if(sp){const i=+sp.dataset.span;removed.has(i)?removed.delete(i):removed.add(i);renderBridge();return;}
   const nc=e.target.closest("[data-netcase]"); if(nc){net={type:"case",id:nc.dataset.netcase};lastCase=net.id;renderNet();return;}
   const nd=e.target.closest("[data-node]"); if(nd){net={type:"node",id:nd.dataset.node};renderNet();return;}
   const c=e.target.closest("[data-org]"); if(c){org=c.dataset.org;store.set("ofm-org",org);renderAll();return;}
   const t=e.target.closest("[data-area]"); if(t){sel=t.dataset.area;renderMap();renderDetail();
-    if(window.matchMedia("(max-width:1080px)").matches)$("detail").scrollIntoView({behavior:"smooth",block:"start"});return;}
+    if(window.matchMedia("(max-width:1080px)").matches)$("detail").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"});return;}
   const p=e.target.closest("[data-prob]"); if(p){const id=p.dataset.prob;picked.has(id)?picked.delete(id):picked.add(id);renderProblems();renderResults();return;}
   const g=e.target.closest("[data-goto]"); if(g){sel=g.dataset.goto;renderMap();renderDetail();location.hash="#map";show();
     $("detail").scrollIntoView({block:"nearest"});return;}
 });
-$("matchbtn").addEventListener("click",match);
+// Every choice redraws its control, so hand keyboard focus back to the new copy, or to the panel the choice opened.
+["click","keydown"].forEach(t=>document.addEventListener(t,()=>{
+  const e=document.activeElement; if(!e||e===document.body||!Object.keys(e.dataset).length)return;
+  const same=e.id?"#"+e.id:`.${e.classList[0]}[data-${Object.keys(e.dataset)[0]}="${Object.values(e.dataset)[0]}"]`, go=e.dataset.goto;
+  setTimeout(()=>{if(!go&&document.activeElement!==document.body)return; const n=go?$("detail"):document.querySelector(same); if(!n)return; if(go)n.tabIndex=-1; n.focus({preventScroll:true});});
+},true));
 window.addEventListener("hashchange",show);
+let drawnAt=innerWidth;
+window.addEventListener("resize",()=>{if(innerWidth!==drawnAt&&!$("view-practice").hidden){drawnAt=innerWidth;renderLanes(CASES.find(x=>x.id===lastCase));}});
 const saved=store.get("ofm-org"); if(saved&&ORGS.some(o=>o.id===saved))org=saved;
-renderAll();renderProblems();renderResults();renderBridge();renderNet();show();
+renderAll();renderProblems();renderResults();renderBridge();show();
 </script>
