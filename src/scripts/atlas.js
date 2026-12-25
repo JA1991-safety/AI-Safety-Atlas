@@ -7,6 +7,8 @@ const data = JSON.parse(document.getElementById('atlas-data').textContent);
 const areas = new Map(data.areas.map((a) => [a.code, a]));
 const areaByMapId = {};
 for (const a of data.areas) for (const id of a.mapIds) areaByMapId[id] = a.code;
+// Worked out when the page is read, so it never goes stale.
+for (const a of data.areas) if (a.facets) a.facets.recent = (Date.now() - Date.parse(a.updated)) / 86400000 <= 30 ? 'recent' : 'older';
 
 const $ = (sel) => document.querySelector(sel);
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;

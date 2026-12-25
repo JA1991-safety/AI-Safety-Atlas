@@ -12,6 +12,7 @@ code: KR
 name: South Korea
 status: draft
 last_reviewed: 2026-12-13
+updated: 2026-12-24
 editor_approved: true
 reviewers: []
 
@@ -23,10 +24,11 @@ summary:
         won, and the government has suspended them for at least a year while businesses adjust.
       sources: [cooley-korea-2026, asiae-labelling-2026]
     - text: >-
-        A revision in force since 21 July 2026 details the labelling and high-impact AI rules. In August
-        2026 the Ministry of Science and ICT announced seven national AI ethics principles, which it
-        describes as nonbinding.
-      sources: [asiae-revision-2026, koreatimes-ethics-2026]
+        A revision in force since 21 July 2026 details the labelling and high-impact AI rules. Separate laws
+        give people rights over important decisions made entirely by automated systems and ban AI deepfakes in
+        election campaigns. In August 2026 the Ministry of Science and ICT announced seven national AI ethics
+        principles, which it describes as nonbinding.
+      sources: [asiae-revision-2026, bakermckenzie-korea-adm, koreatimes-ethics-2026]
     - text: >-
         The Korea AI Safety Institute, which opened in November 2024, assessed 34 AI models from January
         to August 2026. Its head has said it is short of both staff and computing resources.
@@ -38,9 +40,10 @@ summary:
       sources: [kpmg-korea-2025, sbs-trust-poll-ko-2026, hankyung-sbs-poll-2026]
   regulation_line:
     text: >-
-      A general AI law in force since January 2026, with fines suspended during a guidance period,
-      nonbinding national ethics principles, and a safety institute that evaluates AI models.
-    sources: [cooley-korea-2026, asiae-labelling-2026, koreatimes-ethics-2026, digitaltoday-aisi-models-2026]
+      A general AI law in force since January 2026, with fines suspended during a guidance period, privacy
+      rights over automated decisions, nonbinding national ethics principles, and a safety institute that
+      evaluates AI models.
+    sources: [cooley-korea-2026, asiae-labelling-2026, bakermckenzie-korea-adm, koreatimes-ethics-2026, digitaltoday-aisi-models-2026]
 
 facets:
   regulatory_approach: binding_horizontal
@@ -58,11 +61,11 @@ facets:
   national_polling: "yes"
   commitments:
     - key: bletchley_declaration
-      status: signed
+      status: joined
       date: 2023-11-01
       sources: [gov-bletchley-2023]
     - key: seoul_declaration
-      status: signed
+      status: joined
       date: 2024-05-21
       sources: [gov-seoul-2024]
     - key: paris_statement
@@ -72,7 +75,7 @@ facets:
     - key: new_delhi_declaration
       status: endorsed
       date: 2026-02
-      sources: [theprint-new-delhi-2026]
+      sources: [pib-new-delhi-2026]
 
 attitudes:
   meta:
@@ -140,22 +143,24 @@ regulation:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The AI Basic Act and its enforcement decree are described from law firm briefings and news
-      reports; we did not read the decree itself. Two MLex reports, on the revised enforcement decree
-      and on a business group's call for amendments, could not be read. How the Personal Information
-      Protection Act and sector rules apply to AI is covered only through the privacy regulator's
-      guidance.
+      The AI Basic Act and its enforcement decree are described from law firm briefings and news reports; we did
+      not read the decree itself. Two MLex reports, on the revised enforcement decree and on a business group's
+      call for amendments, could not be read. The rights on automated decisions and the election rule are
+      described from a law firm handbook last reviewed in January 2025. How sector rules apply to AI is not
+      covered.
   items:
     - kind: law
       title: Act on the Development of Artificial Intelligence and Establishment of Trust (AI Basic Act)
       date: 2026-01-22
       status: In force since 22 January 2026; fines suspended during a guidance period of at least one year
       text: >-
-        Requires operators of high-impact AI, in areas such as healthcare, energy, transportation, hiring
-        and biometric analysis, to provide explainability, a user protection plan, human oversight and
-        documentation. Users must be told in advance when a product uses AI, and AI-generated content
-        must be labelled. Fines of up to 30 million won apply to some breaches.
-      sources: [cooley-korea-2026, asiae-labelling-2026]
+        Requires operators of high-impact AI, in areas such as healthcare, energy, transportation, hiring and
+        biometric analysis, to provide explainability, a user protection plan, human oversight and
+        documentation. Users must be told in advance when a product uses high-impact or generative AI, and
+        AI-generated content must be labelled. Fines of up to 30 million won apply to some breaches. During the
+        guidance period they are suspended in principle, and investigations are kept for exceptional cases of
+        serious harm, such as deaths or human rights violations.
+      sources: [cooley-korea-2026, asiae-labelling-2026, sisajournal-hearing-2026]
     - kind: law
       title: Revision of the AI Basic Act
       date: 2026-07-21
@@ -175,6 +180,25 @@ regulation:
         watermark, or a notice combined with machine-readable metadata. Deepfakes must be clearly
         labelled "without exception".
       sources: [asiae-labelling-2026]
+    - kind: law
+      title: "Personal Information Protection Act: automated decisions (Article 37-2)"
+      date: 2024-03-15
+      status: In force since 15 March 2024
+      text: >-
+        People can refuse a decision made entirely by an automated system, including AI, when it significantly
+        affects their rights or obligations, unless they agreed to it, the law provides for it or a contract
+        needs it. They have a right to information about such decisions and can ask for a person to review them.
+        Similar rules in the Credit Information Act apply to credit scoring.
+      sources: [bakermckenzie-korea-adm, asiae-adm-2024]
+    - kind: law
+      title: "Public Official Election Act: AI deepfakes (Article 82-8)"
+      date: 2024-01
+      status: In force since January 2024
+      text: >-
+        Bans making or sharing AI-generated sounds, images or videos that are hard to tell from reality for
+        election campaigning, from 90 days before election day. Outside that period they must be labelled as made
+        with AI.
+      sources: [bakermckenzie-korea-adm]
     - kind: bill
       title: Bill to require disclosure of conversational AI systems
       date: 2026-09-01
@@ -193,7 +217,7 @@ regulation:
         2020, after two public drafts in 2026.
       sources: [koreatimes-ethics-2026, pebblous-ethics-2026]
     - kind: guidance
-      title: Guidelines for the Processing of Personal Information for Generative AI Development and Use
+      title: Guidelines for the Processing of Personal Information for the Development and Use of Generative AI
       date: 2025-08-06
       status: Issued by the Personal Information Protection Commission
       text: >-
@@ -212,13 +236,12 @@ regulation:
     - kind: international
       title: International agreements
       date: 2026-02
-      status: See filters
       text: >-
-        South Korea signed the 2023 Bletchley Declaration, signed the Seoul Declaration at the AI Seoul
-        Summit in May 2024, joined the Paris AI Action Summit statement in February 2025, and endorsed
-        the New Delhi Declaration in February 2026. Its safety institute is part of the International
-        Network of AI Safety Institutes.
-      sources: [gov-bletchley-2023, gov-seoul-2024, elysee-paris-2025, theprint-new-delhi-2026, aisi-collab-page]
+        South Korea joined the 2023 Bletchley Declaration and, at the AI Seoul Summit in May 2024, the Seoul
+        Declaration. It joined the Paris AI Action Summit statement in February 2025 and endorsed the New Delhi
+        Declaration in February 2026. It is a member of the international network of AI safety institutes set up
+        in November 2024 and renamed in 2025.
+      sources: [gov-bletchley-2023, gov-seoul-2024, elysee-paris-2025, pib-new-delhi-2026, aisi-collab-page, gov-network-2025]
 
 culture:
   meta:
@@ -246,18 +269,17 @@ culture:
         abuse and the spread of false information.
       sources: [koreatimes-genai-poll-2026, digitaltoday-kmcc-2026]
     - text: >-
-        The AI Basic Act has drawn comment from several sides. Businesses and startups have raised
-        compliance burdens and unclear terms, while civil society groups and the national human rights
-        commission have said it may not protect users enough.
+        The AI Basic Act has drawn comment from several sides. Businesses and startups have raised compliance
+        burdens and unclear terms, while civil society groups have said it does not protect users enough, and
+        the national human rights commission has warned that unclear rules could leave gaps.
       sources: [koreatimes-limbo-2026, stimson-korea-2026]
     - text: >-
-        The National Human Rights Commission of Korea asked for major changes to the draft enforcement
-        decree in December 2025, including protections for job seekers, patients and loan applicants,
-        and 15 civil society groups and unions urged the government to accept its opinion. In November
-        2026 civil society groups and two Democratic Party lawmakers held a forum at the National
-        Assembly calling for the Act to ban some uses of AI, such as real-time remote biometric
-        identification in public places. A science ministry official said prohibited AI is hard to
-        define and should be studied over the medium to long term.
+        The National Human Rights Commission of Korea asked for major changes to the draft enforcement decree in
+        late 2025, including protections for job seekers, patients and loan applicants, and 15 civil society
+        groups and unions urged the government to accept its opinion. In November 2026 civil society groups and
+        two Democratic Party lawmakers held a forum at the National Assembly calling for the Act to ban some
+        uses of AI, such as real-time remote biometric identification in public places. A science ministry
+        official said prohibited AI is hard to define and should be studied over the medium to long term.
       sources: [ngonews-nhrck-2025, khan-banned-ai-2026]
     - text: >-
         The AI Seoul Summit was held in South Korea in May 2024. The Korea AI Safety Institute opened as
@@ -330,11 +352,12 @@ news:
       date: 2026-11-30
       kind: development
       summary: >-
-        Sisa Journal-e reported that the science ministry plans a public hearing on improving the AI Basic
-        Act in the second half of December, and is open to extending the guidance period, during which fines
-        and fact-finding investigations are suspended, depending on how ready industry is. No decision on an
-        extension or its length had been made, and the date of the hearing was not confirmed. Tech Times
-        reported that the act's study group was due to meet the National AI Strategy Committee on 25
+        Sisa Journal-e reported that the science ministry plans a public hearing on improving the AI Basic Act
+        in the second half of December, and is open to extending the guidance period, depending on how ready
+        industry is. During it, fines and fact-finding investigations are suspended in principle, although an
+        investigation can be opened where there is serious harm, such as deaths or human rights violations. No
+        decision on an extension or its length had been made, and the date of the hearing was not confirmed.
+        Tech Times reported that the act's study group was due to meet the National AI Strategy Committee on 25
         November, and that enforcement cannot begin before 22 January 2027.
       why_it_matters: >-
         The fines in the act could stay suspended beyond January 2027, which would keep its duties without
@@ -346,12 +369,12 @@ news:
       date: 2026-11-04
       kind: development
       summary: >-
-        At a forum at the National Assembly hosted by People's Solidarity for Participatory Democracy
-        and two Democratic Party lawmakers, speakers called for bans on AI that scores people's behaviour
-        to discriminate, emotion recognition in workplaces and schools, real-time remote biometric
-        identification in public places, and fully autonomous medical AI without human review. A
-        Ministry of Science and ICT official said prohibited AI is hard to define and could chill
-        industry.
+        At a forum at the National Assembly hosted by People's Solidarity for Participatory Democracy and two
+        Democratic Party lawmakers, speakers called for bans on AI that scores people's behaviour to
+        discriminate, emotion recognition in workplaces and schools (except for medical or safety purposes),
+        real-time remote biometric identification in public places, and fully autonomous medical AI without
+        human review. A Ministry of Science and ICT official said prohibited AI is hard to define and could
+        chill industry.
       why_it_matters: >-
         The Act sets duties for high-impact AI but, unlike the EU's AI Act, has no category of banned
         uses.
@@ -403,10 +426,10 @@ news:
       date: 2026-09-23
       kind: development
       summary: >-
-        The Personal Information Protection Commission told its AI privacy policy council that it will
-        publish guidelines on how AI agents may process personal information at the end of 2026.
-        Research presented to the council named prompt injection attacks and excessive authority given
-        to AI agents as the main risks.
+        The Personal Information Protection Commission told its AI privacy policy council that it will publish
+        guidelines on how AI agents may process personal information at the end of 2026. Fifteen organisations
+        interviewed for work presented to the council named prompt injection attacks and excessive authority
+        given to AI agents as major risks.
       why_it_matters: >-
         It extends the commission's guidance on generative AI to agents that act on users' behalf.
       sources: [asiae-pipc-agentic-2026]
@@ -525,21 +548,21 @@ principles:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      Quotations from the principles are our translation of the Korean text published by the
-      government; the official English version was not read. How general anti-discrimination law
-      applies to AI is not covered in this draft.
+      Quotations from the principles are our translation of the Korean text published by the government; the
+      official English version was not read. How general anti-discrimination law applies to AI is not covered
+      here.
   framework:
     name: the seven national AI ethics principles
     nav: Seven principles
     basis: own
     about:
       text: >-
-        The government adopted the Korea AI Ethics Principles on 21 August 2026 under Article 27 of
-        the AI Basic Act, and the Ministry of Science and ICT announced them on 24 August. They set
-        three core values, human dignity, the common good of society and the sustainability of
-        humankind, and seven principles that "all AI-related actors should voluntarily practise"
-        across the AI life cycle. They build on the national AI ethics standards of December 2020.
-        The text describes them as "a non-binding self-regulatory norm that does not replace laws".
+        The government adopted the Korea AI Ethics Principles on 21 August 2026 under Article 27 of the AI Basic
+        Act, and the Ministry of Science and ICT announced them on 24 August. They set three core values, human
+        dignity, the common good of society and the sustainability of humankind, and seven principles that "all
+        AI-related actors should voluntarily practise" across the AI life cycle. They build on the national AI
+        ethics standards of 2020. The text describes them as "a non-binding self-regulatory norm that does not
+        replace laws".
       sources: [kisdi-principles-2026, koreakr-principles-2026, asiae-ethics-2020]
   intro:
     - text: >-
@@ -564,9 +587,10 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          The AI Basic Act requires human oversight of high-impact AI systems. For other AI, only the
-          principles ask for this.
-        sources: [cooley-korea-2026]
+          The AI Basic Act requires human oversight of high-impact AI systems. Privacy law lets people refuse
+          important decisions made entirely by automated systems, or ask for a person to review them, with some
+          exceptions. For other AI, only the principles ask for this.
+        sources: [cooley-korea-2026, bakermckenzie-korea-adm]
       how_it_works:
         - text: >-
             Operators of high-impact AI, in areas such as healthcare, hiring and biometric analysis, must
@@ -687,10 +711,9 @@ principles:
       short: Reliability
       asks:
         text: >-
-          AI actors should set "the minimum performance standard required" for the system's purpose
-          and context, keep it stable under the intended conditions, make sure AI "operates within
-          its intended purpose and its permitted scope of authority", and keep checking its
-          performance while it is in use.
+          AI actors should set "the minimum performance standard required" for the system's purpose and context,
+          keep it stable under the intended conditions, strive to ensure that AI "operates within its intended
+          purpose and its permitted scope of authority", and keep checking its performance while it is in use.
         sources: [kisdi-principles-2026]
       footing: guidance_only
       footing_note:
@@ -717,10 +740,11 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          The AI Basic Act requires users to be told in advance when a product uses AI, and AI-generated
-          content to be labelled. Fines and fact-finding investigations are suspended for at least a
-          year.
-        sources: [cooley-korea-2026, asiae-labelling-2026]
+          The AI Basic Act requires users to be told in advance when a product uses high-impact or generative
+          AI, and AI-generated content to be labelled. Fines and fact-finding investigations are generally
+          suspended for at least a year. Privacy law also gives people a right to information about decisions
+          made entirely by automated systems.
+        sources: [cooley-korea-2026, asiae-labelling-2026, bakermckenzie-korea-adm]
       how_it_works:
         - text: >-
             Under the ministry's transparency guidelines, content shared outside a service needs a
@@ -752,7 +776,7 @@ areas_for_improvement:
       principles: [accountability, transparency, safety]
       in_place:
         text: >-
-          The AI Basic Act sets fines for some breaches, and the government has suspended fines and
+          The AI Basic Act sets fines for some breaches, and the government has generally suspended fines and
           fact-finding investigations for at least a year while businesses adjust.
         sources: [cooley-korea-2026, asiae-labelling-2026]
       identified:
@@ -764,9 +788,10 @@ areas_for_improvement:
         sources: [iapp-korea-2025, stimson-korea-2026]
       elsewhere:
         - text: >-
-            Fines of up to €35 million for the most serious breaches, under a general AI law.
+            Fines of up to €35 million or 7% of worldwide turnover for the most serious breaches, under a
+            general AI law.
           used_in: [EU]
-          sources: [stimson-korea-2026]
+          sources: [actuia-omnibus-2026]
 
     - id: institute-capacity
       title: Staff and independence of the safety institute
@@ -785,9 +810,10 @@ areas_for_improvement:
         sources: [zdnet-aisi-staff-2026, digitaltoday-aisi-models-2026]
       elsewhere:
         - text: >-
-            Accreditation of independent firms that test AI systems.
+            An AI Tester Accreditation Programme, run by the AI Verify Foundation, which has accredited five
+            testing firms.
           used_in: [SG]
-          sources: [ag-imda-2026]
+          sources: [aivf-tap-2026]
 
     - id: frontier-testing
       title: Testing of advanced and open-weight models
@@ -807,8 +833,8 @@ areas_for_improvement:
         sources: [digitaltoday-aisi-models-2026, mlex-openai-workshop-2026]
       elsewhere:
         - text: >-
-            A state law requiring large frontier developers to publish safety frameworks and report
-            critical safety incidents.
+            A state law requiring large frontier developers to publish safety frameworks, and frontier
+            developers to report critical safety incidents.
           used_in: [US]
           sources: [fpf-sb53-2025]
         - text: >-
@@ -827,9 +853,9 @@ areas_for_improvement:
         sources: [asiae-labelling-2026, cooley-korea-2026]
       identified:
         text: >-
-          Civil society groups say the Act does not sufficiently protect users from AI risks such as
-          impersonation and fraud, and the national human rights commission warned that unclear rules
-          could leave gaps, according to the Stimson Center. The Korea Times reports that overseas apps
+          Civil society groups say the Act does not sufficiently protect users from AI risks, human rights
+          lawyers point to impersonation and fraud, and the national human rights commission warned that unclear
+          rules could leave gaps, according to the Stimson Center. The Korea Times reports that overseas apps
           beyond Korea's reach are the main source of deepfakes.
         sources: [stimson-korea-2026, koreatimes-limbo-2026]
       elsewhere: []
@@ -888,7 +914,7 @@ contacts:
         sources: [zdnet-aisi-staff-2026]
     - name: Korea Information Society Development Institute (KISDI)
       type: research_institute
-      url: https://www.kisdi.re.kr/eng/main.do
+      url: https://www.kisdi.re.kr/eng/index.do
       about:
         text: >-
           A government research institute that worked on the 2026 national AI ethics principles and
@@ -899,9 +925,9 @@ contacts:
       url: https://www.humanrights.go.kr/
       about:
         text: >-
-          An independent national human rights body. It issued human rights guidelines on AI in 2022,
-          asked for changes to the AI Basic Act's enforcement decree in 2025, and is surveying the impact
-          of AI on labour rights in 2026.
+          An independent national human rights body. It recommended human rights guidelines on AI in 2022, asked
+          for changes to the AI Basic Act's enforcement decree in 2025, and said in March 2026 that it would
+          commission a survey on how AI affects labour rights.
         sources: [apf-nhrck-ai-2022, ngonews-nhrck-2025, asiae-nhrck-surveys-2026]
     - name: Center for Trustworthy AI, Seoul National University (CTAI)
       type: university
@@ -909,8 +935,7 @@ contacts:
       about:
         text: >-
           A research centre "that bridges technology, humanities, and social sciences to enhance the
-          trustworthiness of AI systems", supported by the Ministry of Science and ICT since 2022. It
-          runs the Seoul AI Policy Conference.
+          trustworthiness of AI systems", supported by the Ministry of Science and ICT since 2022.
         sources: [ctai-about]
     - name: Institute for Future Strategy, Seoul National University
       type: university
@@ -927,9 +952,9 @@ contacts:
       based: Daejeon
       about:
         text: >-
-          A research centre in KAIST's School of Computing, founded in 1990. Its projects include a
-          study for the Telecommunications Technology Association on a framework for evaluating the
-          safety of generative AI, and work on explainable and trustworthy AI.
+          A research centre at KAIST, founded in 1990 and led by a professor in its School of Computing. Its
+          projects include a study for the Telecommunications Technology Association on a framework for
+          evaluating the safety of generative AI, and work on explainable and trustworthy AI.
         sources: [kaist-cair-sheet]
     - name: Trustworthy AI Lab, Korea University (TAIL)
       type: university
@@ -1133,7 +1158,7 @@ sources:
     language: en
     note: By Lee Myeonghwan. Machine-translated.
   - id: asiae-pipc-guidelines-2025
-    title: Guidelines for the Processing of Personal Information for Generative AI Development and Use
+    title: AI Companies Urged to Reduce Personal Data Risks... Personal Information Commission Releases Guidelines
     publisher: The Asia Business Daily
     url: https://www.asiae.co.kr/en/article/2025080616394733213
     published: 2025-08-06
@@ -1340,15 +1365,6 @@ sources:
     origin: outside
     type: government
     language: en
-  - id: theprint-new-delhi-2026
-    title: AI Summit ends with 88 nations adopting New Delhi Declaration, calls for cooperation, sovereignty
-    publisher: ThePrint
-    url: https://theprint.in/tech/ai-summit-ends-with-88-nations-adopting-new-delhi-declaration-calls-for-cooperation-sovereignty/2860446
-    published: 2026-02-21
-    accessed: 2026-11-19
-    origin: outside
-    type: journalism
-    language: en
   - id: nl-frontier-call-2026
     title: A Call for Control of Frontier AI Models
     publisher: Government of the Netherlands
@@ -1459,16 +1475,6 @@ sources:
     language: en
     note: Undated lab home page.
   # Approaches elsewhere
-  - id: ag-imda-2026
-    title: IMDA introduces new AI testing and cybersecurity initiatives
-    publisher: Allen & Gledhill
-    url: https://www.allenandgledhill.com/sg/publication/articles/34742/imda-introduces-new-ai-testing-and-cybersecurity-initiatives
-    published: 2026-10-28
-    accessed: 2026-11-19
-    origin: outside
-    type: industry
-    language: en
-    note: Law firm briefing on Singapore.
   - id: fpf-sb53-2025
     title: "California's SB 53: The First Frontier AI Law, Explained"
     publisher: Future of Privacy Forum
@@ -1520,3 +1526,61 @@ sources:
     language: ko
     machine_translated: true
     note: The government's announcement, issued by the Ministry of Science and ICT with KISDI.
+  - id: pib-new-delhi-2026
+    title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+    published: 2026-02-21
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: actuia-omnibus-2026
+    title: "AI Act: obligations in force and delays under Omnibus Regulation 2026/1744"
+    publisher: ActuIA
+    url: https://www.actuia.com/en/news/ai-act-obligations-in-force-and-delays-under-omnibus-2026-1744/
+    published: 2026-10-06
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+  - id: gov-network-2025
+    title: Efforts to share best practices on AI measurement and evaluations driven forward through the International Network for Advanced AI Measurement, Evaluation and Science
+    publisher: Department for Science, Innovation and Technology and AI Security Institute (UK)
+    url: https://www.gov.uk/government/news/efforts-to-share-best-practices-on-ai-measurement-and-evaluations-driven-forward-through-the-international-network-for-advanced-ai-measurement-evalua
+    published: 2025-12-09
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists the Republic of Korea among the network's ten members.
+  - id: bakermckenzie-korea-adm
+    title: "South Korea: Artificial Intelligence, Profiling and Automated Decision Making"
+    publisher: Baker McKenzie
+    url: https://resourcehub.bakermckenzie.com/en/resources/global-data-and-cyber-handbook/asia-pacific/south-korea/topics/artificial-intelligence-profiling-and-automated-decision-making
+    published: 2025-01-01
+    accessed: 2026-12-24
+    origin: outside
+    type: industry
+    language: en
+    note: Law firm handbook page, last reviewed on 1 January 2025.
+  - id: asiae-adm-2024
+    title: Building Privacy Protection Safeguards in AI Development... Strengthening Qualification Requirements for Responsible Personnel
+    publisher: The Asia Business Daily
+    url: https://www.asiae.co.kr/en/article/2024030615570594962
+    published: 2024-03-06
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: en
+  - id: aivf-tap-2026
+    title: AI Tester Accreditation Programme
+    publisher: AI Verify Foundation
+    url: https://aiverifyfoundation.sg/ai-assurance/tester-accreditation/
+    published: 2026-11-25
+    accessed: 2026-12-24
+    origin: outside
+    type: civil_society
+    language: en
+    note: The programme's own page. The date is when it was last changed.

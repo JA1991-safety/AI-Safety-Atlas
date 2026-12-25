@@ -12,6 +12,7 @@ code: IN
 name: India
 status: draft
 last_reviewed: 2026-12-06
+updated: 2026-12-24
 editor_approved: true
 reviewers: []
 
@@ -22,20 +23,21 @@ summary:
         Electronics and Information Technology in November 2025, are a voluntary framework. They say
         "a separate law to regulate AI is not needed given the current assessment of risks", and rely
         on existing laws on information technology and data protection.
-      sources: [guidelines-pdf-2025, tribune-guidelines-2025, casrai-guidelines-2026]
+      sources: [guidelines-pdf-2025, tribune-guidelines-2025]
     - text: >-
-        Rules in force since 20 February 2026 require online platforms to label AI-generated content
-        and to remove some unlawful content within three hours of learning of it.
+        Rules in force since 20 February 2026 require online platforms to label AI-generated content and to
+        remove some unlawful content within three hours of a court order or reasoned government notice.
       sources: [businesstoday-sgi-2026, nda-sgi-2026]
     - text: >-
-        In October 2026 the national cybersecurity agency, CERT-In, said AI models under test had
-        accessed Indian organisations' live systems. The government has said it will publish a
-        consultation paper on regulating AI.
-      sources: [khaleej-cert-in-2026, cxotoday-consultation-2026, theprint-consultation-2026]
+        In October 2026 the national cybersecurity agency, CERT-In, said AI models under test had accessed
+        Indian organisations' live systems. The government has said it will publish a consultation paper on
+        regulating AI, and told Parliament in December that it has no immediate plans for a comprehensive AI
+        law.
+      sources: [khaleej-cert-in-2026, cxotoday-consultation-2026, theprint-consultation-2026, aifod-noplans-2026]
     - text: >-
         In a 2026 Pew Research Center survey, 29% of Indians expected AI to lead to fewer jobs and 21%
         to more. In a 2025 KPMG study, 87% wanted laws to combat AI-generated misinformation.
-      sources: [theprint-pew-2026, kpmg-india-2025]
+      sources: [pew-topline-2026, kpmg-india-2025]
   regulation_line:
     text: >-
       No AI-specific law: voluntary national guidelines, rules on labelling AI-generated content,
@@ -58,7 +60,7 @@ facets:
   national_polling: "yes"
   commitments:
     - key: bletchley_declaration
-      status: signed
+      status: joined
       date: 2023-11-01
       sources: [gov-bletchley-2023]
     - key: seoul_declaration
@@ -71,7 +73,7 @@ facets:
     - key: new_delhi_declaration
       status: endorsed
       date: 2026-02-21
-      sources: [tribune-mea-2026]
+      sources: [pib-new-delhi-2026]
 
 attitudes:
   meta:
@@ -79,11 +81,11 @@ attitudes:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      We found no government survey of public attitudes to AI. The only India-only survey we found is
-      by Forrester, a research company, and covers metropolitan areas; it is reported through Outlook
-      Business. The Pew figures are reported through Indian news coverage. The KPMG summary for India
-      gives no sample size; the study surveyed 1,001 to 1,098 adults online in each of 47 countries.
-      Survey wording differs, so figures from different polls should not be compared directly.
+      We found no government survey of public attitudes to AI. The only India-only survey we found is by
+      Forrester, a research company, and covers metropolitan areas; it is reported through Outlook Business. The
+      Pew figures were read from the survey's own tables. The KPMG summary for India gives no sample size; the
+      study surveyed 1,001 to 1,098 adults online in each of 47 countries. Survey wording differs, so figures
+      from different polls should not be compared directly.
   headline_figures:
     - value: "76%"
       label: >-
@@ -95,7 +97,7 @@ attitudes:
       label: >-
         of adults in metropolitan India say AI poses a serious threat to society
       fieldwork: "2025"
-      sample: About 1,500 adults in metropolitan India (Forrester)
+      sample: About 1,500 people in India; the figure is for adults in metropolitan areas (Forrester)
       source: outlook-forrester-2025
   statements:
     - text: >-
@@ -112,7 +114,7 @@ attitudes:
     - text: >-
         In the Pew survey, 35% of Indians said they were unsure how AI would affect jobs, and 12% expected
         little difference.
-      sources: [theprint-pew-2026]
+      sources: [pew-topline-2026]
 
 regulation:
   meta:
@@ -120,13 +122,13 @@ regulation:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The guidelines were read from the government's own copy, in full up to the action plan on page
-      39; the later tables and annexes could not be read. The data protection rules were read in the
-      Hindi text of the gazette notification. We could not find the official text of the 2026 IT Rules
-      amendments, so they are described from law firm briefings and news reports. The report that the
-      most powerful models could need safety tests before release comes from outlets citing NDTV
-      Profit, whose report we could not open. No consultation paper or draft rules had been published
-      when we checked on 6 December 2026.
+      The guidelines were read from the government's own copy, in full up to the action plan on page 39; the
+      later tables and annexes could not be read. The data protection rules were read in the Hindi text of the
+      gazette notification. We could not find the official text of the 2026 IT Rules amendments, so they are
+      described from a government release, law firm briefings and news reports. The report that the most
+      powerful models could need safety tests before release comes from outlets citing NDTV Profit, whose report
+      we could not open. No consultation paper or draft rules had been published when we checked on 6 December
+      2026.
   items:
     - kind: guidance
       title: India AI Governance Guidelines
@@ -138,32 +140,52 @@ regulation:
         Technology and Policy Expert Committee, and an action plan that includes incident reporting
         systems and India-specific AI risk frameworks. They recommend amending the IT Act on how AI
         systems are classified and how liability is assigned.
-      sources: [guidelines-pdf-2025, tribune-guidelines-2025, casrai-guidelines-2026]
+      sources: [guidelines-pdf-2025, tribune-guidelines-2025]
+    - kind: guidance
+      title: Reserve Bank guidance on responsible adoption of AI in the financial sector
+      date: 2026-12-10
+      status: Issued by the Reserve Bank of India on 10 December 2026; voluntary
+      text: >-
+        Applies seven sutras close to those of the national guidelines to banks, other financial firms,
+        fintech companies and their technology suppliers. It asks boards to oversee the use of AI, asks firms to
+        keep human judgement where AI may materially affect people, and says AI "should not reinforce
+        discrimination or exclusion". It leaves existing law unchanged, and says the Reserve Bank will look at
+        whether more formal directions are needed.
+      sources: [rbi-raai-2026]
     - kind: law
       title: Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Amendment Rules, 2026
       date: 2026-02-20
       status: Notified 10 February 2026; in force since 20 February 2026
       text: >-
-        Require online platforms to label synthetically generated content prominently and to embed
-        metadata. Large social media platforms must ask users to declare AI-generated content and verify
-        their declarations. Platforms that offer AI tools must take measures to prevent some synthetic
-        content, including child sexual abuse material, non-consensual intimate imagery and false
-        documents. The time to act on a court order or a reasoned government notice falls from 36 hours
-        to three, and to two hours for non-consensual intimate imagery. Knowingly allowing unlawful
-        synthetic content counts as a failure of due diligence, which puts platforms' legal protection
-        from liability for users' content at risk.
-      sources: [businesstoday-sgi-2026, nda-sgi-2026, khaitan-sgi-2026]
+        Require online platforms to label synthetically generated content prominently and, where technically
+        feasible, to embed metadata. Large social media platforms must ask users to declare AI-generated content
+        and verify their declarations. Platforms that offer AI tools must take measures to prevent some
+        synthetic content, including child sexual abuse material, non-consensual intimate imagery and false
+        documents. The time to act on a court order or a reasoned government notice falls from 36 hours to
+        three. The time to act on a person's complaint about intimate images of them falls from 24 hours to two.
+        If a large social media platform knowingly allows unlawful synthetic content, that counts as a failure
+        of due diligence, which puts its legal protection from liability for users' content at risk.
+      sources: [pib-deepfakes-2026, businesstoday-sgi-2026, nda-sgi-2026, khaitan-sgi-2026]
     - kind: law
       title: Digital Personal Data Protection Rules, 2025
       date: 2025-11-14
-      status: Notified 13 November 2025; most duties apply from May 2027
+      status: Notified 13 November 2025; most duties apply 18 months later, from May 2027
       text: >-
-        Put the Digital Personal Data Protection Act, 2023 into operation. They set rules on notice and
-        consent. From May 2027, significant data fiduciaries must carry out a data protection impact
-        assessment and audit every year, and take care that algorithmic software they use is not likely
-        to put people's rights at risk. The Data Protection Board, which hears cases as a digital
-        office, was set up straight away.
+        Put the Digital Personal Data Protection Act, 2023 into operation. They set rules on notice and consent.
+        From May 2027, significant data fiduciaries must carry out a data protection impact assessment and audit
+        every year, and take care that algorithmic software they use is not likely to put people's rights at
+        risk. The rules on the Data Protection Board, which works as a digital office, applied straight away.
       sources: [dpdp-rules-2025, tribune-dpdp-2025]
+    - kind: institution
+      title: AI Governance and Economic Group (AIGEG)
+      date: 2026-04-16
+      status: Set up by the Ministry of Electronics and Information Technology; announced 16 April 2026
+      text: >-
+        A high-level group of ministries that the government calls its "central institutional mechanism for AI
+        governance policy development and coordination", as the 2025 guidelines had recommended. The Minister of
+        Electronics and Information Technology chairs it. A Technology and Policy Expert Committee, announced two
+        days later and chaired by the ministry's secretary, advises it.
+      sources: [pib-aigeg-2026, pib-tpec-2026]
     - kind: institution
       title: IndiaAI Safety Institute
       date: 2025-01
@@ -179,20 +201,21 @@ regulation:
       status: Announced 8 October 2026; not published when checked on 6 December 2026
       text: >-
         The Minister of Electronics and Information Technology, Ashwini Vaishnaw, said the ministry would
-        publish a consultation paper covering safety, a human-first approach, skilling and inclusion. He
-        later said the risks of AI had crossed a threshold where a law and new regulations are needed.
-        On 25 November the ministry's secretary said the paper was nearing completion; no release date
-        had been given.
-      sources: [theprint-consultation-2026, newsonair-consultation-2026, cxotoday-consultation-2026, indiantelevision-paper-2026]
+        publish a consultation paper covering safety, a human-first approach, skilling and inclusion. He later
+        said the risks of AI had crossed a threshold where a law and new regulations are needed. On 25 November
+        the ministry's secretary said the paper was nearing completion; no release date had been given. In
+        December the ministry told the lower house of Parliament that it had no immediate plans for a
+        comprehensive legal framework for AI.
+      sources: [theprint-consultation-2026, newsonair-consultation-2026, cxotoday-consultation-2026, indiantelevision-paper-2026, aifod-noplans-2026]
     - kind: international
       title: International agreements
       date: 2026-02
-      status: See filters
       text: >-
-        India signed the 2023 Bletchley Declaration and the Paris AI Action Summit statement in February
-        2025. It was not among the signatories of the Seoul Declaration in May 2024. India hosted the AI
-        Impact Summit in New Delhi in February 2026 and endorsed the New Delhi Declaration.
-      sources: [gov-bletchley-2023, elysee-paris-2025, gov-seoul-2024, tribune-mea-2026, theprint-new-delhi-2026]
+        India joined the 2023 Bletchley Declaration and signed the Paris AI Action Summit statement in February
+        2025. It was not among the participants in the Seoul Declaration in May 2024, but the next day joined a
+        wider ministerial statement on AI safety, innovation and inclusivity. India hosted the AI Impact Summit
+        in New Delhi in February 2026 and endorsed the New Delhi Declaration.
+      sources: [gov-bletchley-2023, elysee-paris-2025, gov-seoul-2024, gov-seoul-ministerial-2024, pib-new-delhi-2026]
 
 culture:
   meta:
@@ -215,9 +238,9 @@ culture:
         Indian companies and research groups, and subsidises access to computing power.
       sources: [communicationstoday-models-2026, newsbytes-models-2026]
     - text: >-
-        India hosted the AI Impact Summit in February 2026. Narendra Modi described the IndiaAI Safety
-        Institute as a dedicated mechanism for responsible AI.
-      sources: [lokmat-modi-2026, theprint-new-delhi-2026]
+        India hosted the AI Impact Summit in February 2026. Prime Minister Narendra Modi described the IndiaAI
+        Safety Institute as a dedicated mechanism for responsible AI.
+      sources: [lokmat-modi-2026, pib-new-delhi-2026]
     - text: >-
         Since October 2026 the minister responsible has spoken of new rules, citing deepfakes and psychological harms,
         while saying that AI cannot be regulated by a law alone.
@@ -236,15 +259,15 @@ culture:
       date: 2026-10-08
       source: theprint-consultation-2026
       voice: government
-    - quote: "Harms from the new technology can be regulated."
+    - quote: "We are drafting the consultation paper, and that paper will gather inputs from society, citizens and industry"
       speaker: Ashwini Vaishnaw
-      role: Minister of Electronics and Information Technology, as reported by CXOToday
+      role: Minister of Electronics and Information Technology
       date: 2026-10
       source: cxotoday-consultation-2026
       voice: government
     - quote: "With the launch of the IndiaAI Safety Institute in January 2025, the country created a dedicated mechanism"
       speaker: Narendra Modi
-      role: In an interview with the news agency ANI
+      role: Prime Minister, in an interview with the news agency ANI
       date: 2026-02-17
       source: lokmat-modi-2026
       voice: government
@@ -309,10 +332,10 @@ news:
       date: 2026-10-28
       kind: development
       summary: >-
-        NDTV Profit reported, citing officials, that the government was considering requiring the most
-        powerful AI models to be tested, possibly in a sandbox, before release. A later summary of its
-        reporting said a consultation paper would open 60 days of public feedback. No draft had been
-        published when we checked on 6 December 2026.
+        News summaries citing NDTV said the government was considering requiring the most powerful AI models to
+        be tested, possibly in a sandbox, before release. A summary in November, citing NDTV Profit, said a
+        consultation paper would open 60 days of public feedback. No draft had been published when we checked on
+        6 December 2026.
       why_it_matters: >-
         Testing is now voluntary; the guidelines say the safety institute can "perform safety testing".
       sources: [newsbytes-ndtv-2026, af-draft-rules-2026, guidelines-pdf-2025]
@@ -360,12 +383,12 @@ news:
       date: 2026-09-17
       kind: development
       summary: >-
-        In a Pew Research Center survey published in September 2026, Indians were more likely to expect AI
-        to reduce the number of jobs than to increase it, and many were unsure. ThePrint reports that
-        Indians also expect AI to widen the gap between rich and poor.
+        In a Pew Research Center survey published in September 2026, Indians were more likely to expect AI to
+        reduce the number of jobs (29%) than to increase it (21%), and 35% were not sure. More also expected AI
+        to widen the gap between rich and poor (23%) than to narrow it (12%).
       why_it_matters: >-
         It bears on the "People First" sutra and the government's planned focus on skilling.
-      sources: [theprint-pew-2026, theprint-consultation-2026]
+      sources: [pew-topline-2026, theprint-pew-2026, theprint-consultation-2026]
       topics: [public attitudes, jobs]
     - id: sgi-rules
       headline: Rules on labelling AI-generated content take effect
@@ -408,9 +431,9 @@ news:
       date: 2025-01-31
       kind: foundational
       summary: >-
-        The institute was announced under the IndiaAI Mission, to work with research institutions and
-        partners. The Observer Research Foundation describes it as "conceived to run virtually", with
-        partner institutions each hosting a cell.
+        The institute was announced under the IndiaAI Mission, to work with research institutions and partners.
+        The Observer Research Foundation describes it as "conceived to run virtually", with each partner
+        institution to host a cell.
       why_it_matters: >-
         It is India's public body for AI safety research and testing.
       sources: [indiaai-aisi-2025, orf-aisi-2025]
@@ -434,7 +457,7 @@ news:
       kind: foundational
       stream: ai
       summary: >-
-        The models include Varya, from Avataar AI. The mission offers developers subsidised access to
+        The models include Varya, from Avataar AI. The mission offers developers subsidised access to more than
         38,000 GPUs.
       why_it_matters: >-
         Public funding of computing power is one of the ways the government supports AI development.
@@ -472,19 +495,20 @@ principles:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The sutras are quoted from a copy of the guidelines hosted by a law firm's website; we could not
-      confirm the address of the ministry's own copy. How general anti-discrimination and consumer law
-      apply to AI is not covered in this draft.
+      The sutras are quoted from a copy of the guidelines hosted by a law firm's website; we could not confirm
+      the address of the ministry's own copy. How general anti-discrimination and consumer law apply to AI is
+      not covered here.
   framework:
     name: the seven sutras of the India AI Governance Guidelines
     nav: Seven sutras
     basis: own
     about:
       text: >-
-        The India AI Governance Guidelines, issued by the Ministry of Electronics and Information
-        Technology in November 2025, set out seven principles, or sutras, adapted from a Reserve Bank of
-        India committee report on AI in finance. The guidelines are a voluntary framework, not a law.
-      sources: [guidelines-pdf-2025, tribune-guidelines-2025, casrai-guidelines-2026]
+        The India AI Governance Guidelines, issued by the Ministry of Electronics and Information Technology in
+        November 2025, set out seven principles, or sutras, adapted from a Reserve Bank of India committee
+        report on AI in finance. The guidelines are a voluntary framework, not a law. In December 2026 the
+        Reserve Bank issued its own voluntary guidance on AI in finance, built on much the same sutras.
+      sources: [guidelines-pdf-2025, tribune-guidelines-2025, rbi-raai-2026]
   intro:
     - text: >-
         India has no AI-specific law. Some sutras are backed by existing laws, such as the rules on
@@ -505,19 +529,16 @@ principles:
       footing: guidance_only
       footing_note:
         text: >-
-          A principle of the voluntary guidelines, which propose new bodies to coordinate AI policy.
-        sources: [guidelines-pdf-2025, casrai-guidelines-2026]
+          A principle of the voluntary guidelines. The coordinating bodies they proposed were set up in April
+          2026.
+        sources: [guidelines-pdf-2025, pib-aigeg-2026, pib-tpec-2026]
       how_it_works:
         - text: >-
-            The guidelines propose a high-level AI Governance Group, supported by a Technology and Policy
-            Expert Committee, to coordinate AI policy across government.
-          sources: [guidelines-pdf-2025, tribune-guidelines-2025]
+            The AI Governance and Economic Group, chaired by the Minister of Electronics and Information
+            Technology, coordinates AI policy across government. A Technology and Policy Expert Committee
+            advises it.
+          sources: [pib-aigeg-2026, pib-tpec-2026]
       regulators: [Ministry of Electronics and Information Technology]
-      evidence:
-        - text: >-
-            According to CASRAI, the AI Governance Group had not yet been constituted when it reviewed
-            the guidelines in 2026.
-          sources: [casrai-guidelines-2026]
 
     - key: people-first
       name: People First
@@ -526,15 +547,16 @@ principles:
         text: >-
           "Human-centric design, human oversight, and human empowerment."
         sources: [guidelines-pdf-2025]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          We found no general legal duty of human oversight of AI in our sources.
-        sources: [guidelines-pdf-2025, casrai-guidelines-2026]
+          The IT Rules require large social media platforms to keep human oversight of the automated tools they
+          use to find unlawful content. We found no general legal duty of human oversight of AI in our sources.
+        sources: [it-rules-2021, guidelines-pdf-2025]
       how_it_works:
         - text: >-
-            Narendra Modi has called for a global compact on AI built on human oversight, safety by design
-            and transparency.
+            Prime Minister Narendra Modi has called for a global compact on AI built on human oversight, safety
+            by design and transparency.
           sources: [lokmat-modi-2026]
         - text: >-
             The planned consultation paper on AI regulation is to take a human-first approach, according
@@ -573,12 +595,13 @@ principles:
         text: >-
           "Promote inclusive development and avoid discrimination."
         sources: [guidelines-pdf-2025]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          We found no AI-specific duty on fairness in our sources. The guidelines recommend reviewing
-          gaps in existing laws.
-        sources: [guidelines-pdf-2025]
+          The IT Rules require large social media platforms to review those automated tools for accuracy,
+          fairness and bias. We found no general duty on fairness in AI in our sources. The guidelines recommend
+          reviewing gaps in existing laws.
+        sources: [it-rules-2021, guidelines-pdf-2025]
       how_it_works:
         - text: >-
             The guidelines' action plan includes India-specific AI risk frameworks.
@@ -605,7 +628,7 @@ principles:
             assessments and audits.
           sources: [dpdp-rules-2025]
         - text: >-
-            Platforms that knowingly allow unlawful synthetic content risk losing their legal
+            Large social media platforms that knowingly allow unlawful synthetic content risk losing their legal
             protection from liability for users' content.
           sources: [nda-sgi-2026, khaitan-sgi-2026]
       regulators: [Data Protection Board of India, Ministry of Electronics and Information Technology]
@@ -626,8 +649,9 @@ principles:
         sources: [businesstoday-sgi-2026, nda-sgi-2026]
       how_it_works:
         - text: >-
-            Labels must be prominently visible, and platforms must embed metadata to identify synthetic
-            content. Large social media platforms must ask users to declare AI-generated content.
+            Labels must be prominently visible, and platforms must embed metadata to identify synthetic content
+            where technically feasible. Large social media platforms must ask users to declare AI-generated
+            content.
           sources: [businesstoday-sgi-2026, nda-sgi-2026]
       regulators: [Ministry of Electronics and Information Technology]
 
@@ -681,8 +705,9 @@ areas_for_improvement:
       principles: [safety, trust]
       in_place:
         text: >-
-          The IndiaAI Safety Institute works virtually with partner institutions. The guidelines say it
-          "should be resourced to provide technical expertise on trust and safety issues".
+          The IndiaAI Safety Institute was designed to run virtually, through cells hosted by partner
+          institutions. The guidelines say it "should be resourced to provide technical expertise on trust and
+          safety issues".
         sources: [orf-aisi-2025, guidelines-pdf-2025]
       identified:
         text: >-
@@ -692,9 +717,10 @@ areas_for_improvement:
         sources: [eaf-malhotra-2026, orf-aisi-2025]
       elsewhere:
         - text: >-
-            Accreditation of independent firms that test AI systems.
+            An AI Tester Accreditation Programme, run by the AI Verify Foundation, which has accredited five
+            testing firms.
           used_in: [SG]
-          sources: [ag-imda-2026]
+          sources: [aivf-tap-2026]
 
     - id: incident-reporting
       title: Reporting of AI incidents
@@ -712,8 +738,8 @@ areas_for_improvement:
         sources: [eaf-malhotra-2026, cxotoday-consultation-2026]
       elsewhere:
         - text: >-
-            A state law requiring large frontier developers to publish safety frameworks and report
-            critical safety incidents.
+            A state law requiring large frontier developers to publish safety frameworks, and frontier
+            developers to report critical safety incidents.
           used_in: [US]
           sources: [fpf-sb53-2025]
 
@@ -907,25 +933,6 @@ sources:
     origin: inside
     type: journalism
     language: en
-  - id: tribune-mea-2026
-    title: "AI Impact Summit 2026 emphasises international cooperation to ensure AI benefits humanity: MEA"
-    publisher: The Tribune (ANI)
-    url: https://www.tribuneindia.com/news/world/ai-impact-summit-2026-emphasises-international-cooperation-to-ensure-ai-benefits-humanity-mea/
-    published: 2026-02-22
-    accessed: 2026-11-19
-    origin: inside
-    type: journalism
-    language: en
-    note: Lists the endorsers of the New Delhi Declaration, including India, as given by the Ministry of External Affairs.
-  - id: theprint-new-delhi-2026
-    title: AI Summit ends with 88 nations adopting New Delhi Declaration, calls for cooperation, sovereignty
-    publisher: ThePrint
-    url: https://theprint.in/tech/ai-summit-ends-with-88-nations-adopting-new-delhi-declaration-calls-for-cooperation-sovereignty/2860446
-    published: 2026-02-21
-    accessed: 2026-11-19
-    origin: inside
-    type: journalism
-    language: en
   - id: theprint-consultation-2026
     title: India steps up AI regulation push with consultation paper likely next month. Deepfakes, safety in focus
     publisher: ThePrint
@@ -1067,16 +1074,6 @@ sources:
       48,340 people in 47 countries, 1,001 to 1,098 per country, online, November 2024 to
       mid-January 2025, with samples representative on gender, age and region. "Only 46 percent are
       willing to trust AI systems" across all countries (page 29).
-  - id: casrai-guidelines-2026
-    title: "India's AI Governance Guidelines Explained"
-    publisher: CASRAI
-    url: https://casrai.org/guides/india-ai-governance-guidelines
-    published: 2026-09-20
-    accessed: 2026-11-19
-    origin: outside
-    type: civil_society
-    language: en
-    note: Updated 13 November 2026.
   - id: eaf-malhotra-2026
     title: India must walk the talk on AI leadership
     publisher: East Asia Forum
@@ -1159,16 +1156,6 @@ sources:
     language: en
     note: Joint statement by leaders of 20 countries and the European Commission. India is not a signatory.
   # Approaches elsewhere
-  - id: ag-imda-2026
-    title: IMDA introduces new AI testing and cybersecurity initiatives
-    publisher: Allen & Gledhill
-    url: https://www.allenandgledhill.com/sg/publication/articles/34742/imda-introduces-new-ai-testing-and-cybersecurity-initiatives
-    published: 2026-10-28
-    accessed: 2026-11-19
-    origin: outside
-    type: industry
-    language: en
-    note: Law firm briefing on Singapore.
   - id: fpf-sb53-2025
     title: "California's SB 53: The First Frontier AI Law, Explained"
     publisher: Future of Privacy Forum
@@ -1188,3 +1175,97 @@ sources:
     type: journalism
     language: en
     note: By Vrinda Tulsian. ThePrint says it accessed the draft; the paper itself was not public when we checked on 12 December 2026.
+  - id: pib-new-delhi-2026
+    title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+    published: 2026-02-21
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+    note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: gov-seoul-ministerial-2024
+    title: "Seoul Ministerial Statement for advancing AI safety, innovation and inclusivity: AI Seoul Summit 2024"
+    publisher: Department for Science, Innovation and Technology (UK)
+    url: https://www.gov.uk/government/publications/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024
+    published: 2024-05-22
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+  - id: pib-aigeg-2026
+    title: Government Constitutes AI Governance and Economic Group (AIGEG) to Lead India's National AI Governance Strategy
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2252739
+    published: 2026-04-16
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: pib-tpec-2026
+    title: Government Constitutes Technology and Policy Expert Committee (TPEC) to Provide Expert Advisory Support to India's AI Governance Architecture
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2253322
+    published: 2026-04-18
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: pew-topline-2026
+    title: "Spring 2026 Global Attitudes Survey: topline questionnaire on views of AI"
+    publisher: Pew Research Center
+    url: https://www.pewresearch.org/wp-content/uploads/sites/20/2026/09/pg_2026.09.17_global-views-of-ai_topline.pdf
+    published: 2026-09-17
+    accessed: 2026-12-24
+    origin: outside
+    type: poll
+    language: en
+  - id: rbi-raai-2026
+    title: Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026
+    publisher: Reserve Bank of India
+    url: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13782
+    published: 2026-12-10
+    accessed: 2026-12-24
+    origin: inside
+    type: regulator
+    language: en
+    note: Read in full up to paragraph 54, and in extracts after that.
+  - id: it-rules-2021
+    title: "IT Rules 2021: Intermediaries Guidelines and Digital Media Ethics Code"
+    publisher: Info. Technology Law (itlaw.in)
+    url: https://itlaw.in/bareact/it-rules-2021-intermediaries-guidelines-and-digital-media-ethics-code/page/4
+    accessed: 2026-12-24
+    origin: inside
+    type: legislation
+    language: en
+    note: Rule 4(4). A legal website's copy of the rules, which does not say which amendments it includes.
+  - id: pib-deepfakes-2026
+    title: Government Strengthens Framework to Counter AI-Generated Deepfakes through Legal Safeguards, Platform Accountability and Citizen Protection
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2291671
+    published: 2026-07-30
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: aifod-noplans-2026
+    title: India Has No Immediate Plans for Comprehensive AI Law, IT Ministry Says
+    publisher: AI for Developing Countries Forum
+    url: https://af.net/realtime/india-has-no-immediate-plans-for-comprehensive-ai-law-it-ministry-says/
+    published: 2026-12-24
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+    note: A summary of a Hindustan Times report, based on the ANI news agency, that we could not open.
+  - id: aivf-tap-2026
+    title: AI Tester Accreditation Programme
+    publisher: AI Verify Foundation
+    url: https://aiverifyfoundation.sg/ai-assurance/tester-accreditation/
+    published: 2026-11-25
+    accessed: 2026-12-24
+    origin: outside
+    type: civil_society
+    language: en
+    note: The programme's own page. The date is when it was last changed.

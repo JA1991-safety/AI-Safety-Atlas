@@ -3,7 +3,7 @@
    statement carries its source like a footnote in a gazetteer. */
 :root {
   /* colour: cool map-paper neutrals and survey teal for the interface. On the globe: a soft blue sea,
-     warm pale land for areas outside the pilot, and coral for pilot areas, so what you can open stands out */
+     warm pale land for areas outside the pilot, and stronger colours for pilot areas, so what you can open stands out */
   --paper: #f4f6f5;
   --paper-2: #e9eeed;
   --space: #eef2f2;
@@ -25,14 +25,13 @@
   --tag-inside: #1f6c74;
   --tag-outside: #5d4f96;
   --tag-international: #7d6a1d;
-  --cat-1: #d0583c;
+  --cat-1: #1d5577;
   --cat-2: #e0a12a;
-  --cat-3: #6556b0;
+  --cat-3: #9563c9;
   --cat-4: #2f8a68;
   --cat-5: #9a6a4f;
   --focus: #c7841a;
-  --map-draft: #e57f62;
-  --map-pending: #f3c2b0;
+  --map-pending: #bdb6a8;
   --map-select: #15212a;
 
   /* type */
@@ -78,14 +77,13 @@
     --tag-inside: #5fb8bd;
     --tag-outside: #a597e0;
     --tag-international: #d1b75a;
-    --cat-1: #f0866a;
+    --cat-1: #4f8fe8;
     --cat-2: #f0bd4f;
-    --cat-3: #a598ec;
+    --cat-3: #c9b8ea;
     --cat-4: #62c49a;
     --cat-5: #c99a7c;
     --focus: #e6a53c;
-    --map-draft: #d26c53;
-    --map-pending: #5e3d36;
+    --map-pending: #5a626b;
     --map-select: #ffffff;
     color-scheme: dark;
   }
@@ -112,14 +110,13 @@
   --tag-inside: #5fb8bd;
   --tag-outside: #a597e0;
   --tag-international: #d1b75a;
-  --cat-1: #f0866a;
+  --cat-1: #4f8fe8;
   --cat-2: #f0bd4f;
-  --cat-3: #a598ec;
+  --cat-3: #c9b8ea;
   --cat-4: #62c49a;
   --cat-5: #c99a7c;
   --focus: #e6a53c;
-  --map-draft: #d26c53;
-  --map-pending: #5e3d36;
+  --map-pending: #5a626b;
   --map-select: #ffffff;
   color-scheme: dark;
 }
@@ -275,8 +272,7 @@ body::before {
     padding-block: 8px;
   }
   .wordmark-sub,
-  .nav-long,
-  .ribbon-more {
+  .nav-long {
     display: none;
   }
   .nav-short {
@@ -335,7 +331,7 @@ body::before {
 }
 .tag {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   padding: 1px 6px;
   border-radius: 3px;
   background: var(--paper-2);
@@ -366,7 +362,7 @@ body::before {
 /* citations */
 .cite {
   font-family: var(--font-mono);
-  font-size: 0.7em;
+  font-size: max(0.75em, 11px);
   vertical-align: super;
   line-height: 0;
   text-decoration: none;

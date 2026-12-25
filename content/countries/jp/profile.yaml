@@ -13,6 +13,7 @@ code: JP
 name: Japan
 status: draft
 last_reviewed: 2026-12-12
+updated: 2026-12-24
 editor_approved: true
 reviewers: []
 
@@ -23,7 +24,7 @@ summary:
         set up an AI Strategic Headquarters and a national AI Basic Plan, and places duties on
         businesses "with no described penalty". In November 2026 a government working group proposed
         amending it to add reporting duties and penalties.
-      sources: [whitecase-ai-act-2026, cliffordchance-2026, jp-ai-act-2025, cao-wg-draft-2026]
+      sources: [whitecase-ai-act-2026, cliffordchance-2026, jp-ai-act-2025, cao-wg-draft-2026, dempa-wg-2026]
     - text: >-
         Detailed expectations are set in voluntary guidelines, including the AI Guidelines for Business,
         whose ten principles include safety, fairness, transparency and accountability. The Japan AI
@@ -31,13 +32,14 @@ summary:
         teaming.
       sources: [mic-meti-guidelines-2026, aisi-deck-2026]
     - text: >-
-        A 2026 revision of the AI Basic Plan responds to frontier AI models that can find and exploit
-        software vulnerabilities, with stronger cyber defences and a larger role for the safety
+        A second AI Basic Plan, decided by the Cabinet in July 2026, responds to frontier AI models that can
+        find and exploit unknown security flaws, with stronger cyber defences and a larger role for the safety
         institute in evaluating advanced models.
-      sources: [computerweekly-plan-2026, sbsstar-plan-2026]
+      sources: [kantei-cabinet-2026, computerweekly-plan-2026, sbsstar-plan-2026, cao-plan-2026]
     - text: >-
-        In a Kioicho Strategy Institute survey in June 2026, 58% said some regulation of AI is needed
-        but should not be strengthened too much, and 20% said it should be strengthened.
+        In a Kioicho Strategy Institute survey in June 2026, 58% said some regulation of AI is needed but should
+        not be strengthened too much, and 20% said it should be strengthened. It was an unweighted online
+        survey, so it may not reflect all adults.
       sources: [ksi-poll-2026]
   regulation_line:
     text: >-
@@ -62,11 +64,11 @@ facets:
   national_polling: "yes"
   commitments:
     - key: bletchley_declaration
-      status: signed
+      status: joined
       date: 2023-11-01
       sources: [gov-bletchley-2023]
     - key: seoul_declaration
-      status: signed
+      status: joined
       date: 2024-05-21
       sources: [gov-seoul-2024]
     - key: coe_convention
@@ -80,7 +82,7 @@ facets:
     - key: new_delhi_declaration
       status: endorsed
       date: 2026-02
-      sources: [theprint-new-delhi-2026]
+      sources: [pib-new-delhi-2026]
 
 attitudes:
   meta:
@@ -113,8 +115,9 @@ attitudes:
   statements:
     - text: >-
         In the KPMG and University of Melbourne global study, carried out online from November 2024 to
-        mid-January 2025, 68% of respondents in Japan said AI regulation is required and 23% that current safeguards are sufficient. 28% said
-        they were willing to trust AI, and 70% were concerned about negative outcomes from AI.
+        mid-January 2025, 68% of respondents in Japan said AI regulation is required and 23% that current
+        safeguards are sufficient. 28% said they were willing to trust AI, and 70% were concerned about negative
+        outcomes from AI.
       sources: [kpmg-trust-2025, kpmg-global-2025]
     - text: >-
         In a Yomiuri Shimbun mail survey in March and April 2024, 89% said the government should
@@ -125,9 +128,10 @@ attitudes:
         high-performance AI models of its own.
       sources: [ksi-poll-2026]
     - text: >-
-        A Sasakawa Peace Foundation analysis of international surveys found opinion of AI in Japan more
-        pessimistic than in most other countries, and linked this to economic worries and low trust in
-        authorities.
+        A Sasakawa Peace Foundation analysis of international surveys found opinion of AI in Japan much more
+        pessimistic than elsewhere in Asia and similar to several Western countries. It suggested three possible
+        reasons: a bleak economic outlook, low trust in authorities, and low use of AI alongside worries about
+        using it.
       sources: [spf-pessimism-2026]
 
 regulation:
@@ -136,10 +140,10 @@ regulation:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The AI Act and the December 2025 guidelines are described from law firm briefings. The 2026
-      revision of the AI Basic Plan is described from a provisional English translation dated 14 July
-      2026 and news reports; we could not confirm the date of Cabinet approval. How the personal
-      information law, copyright law and sector rules apply to AI is not covered in this draft.
+      The AI Act and the December 2025 guidelines are described from law firm briefings. The second AI Basic
+      Plan is described from a provisional English translation, whose second half we read only in extracts, and
+      from news reports on the June 2026 draft. Of the personal information law, only the 2026 amendment is
+      described. How copyright law and sector rules apply to AI is not covered here.
   items:
     - kind: law
       title: Act on Promotion of Research and Development and Utilization of Artificial Intelligence-Related Technologies (AI Act)
@@ -162,24 +166,35 @@ regulation:
         and that breaching a reporting duty or an order be punishable. The draft says these would not
         be direct penalties on developing or using AI.
       sources: [cao-wg-draft-2026, dempa-wg-2026]
+    - kind: law
+      title: Amendment of the Act on the Protection of Personal Information (Act No. 56 of 2026)
+      date: 2026-07-17
+      status: Promulgated on 17 July 2026; takes effect in stages, the main part by 17 July 2028
+      text: >-
+        Will let organisations share personal data without consent solely to create statistics, which includes
+        training AI, where the risk to people is low and set conditions are met. It also brings in surcharges for
+        serious breaches, and new rules on children's data and biometric data.
+      sources: [cao-plan-2026, aoshearman-appi-2026]
     - kind: strategy
       title: Artificial Intelligence Basic Plan
       date: 2025-12-23
-      status: Decided by the Cabinet; to be updated, in principle, every year
+      status: Decided by the Cabinet on 23 December 2025; revised in July 2026
       text: >-
-        Japan's first national plan under the AI Act. It sets four directions: adopting AI, building AI
-        capabilities, making AI trustworthy, and building an AI-powered society. It includes more staff
-        for the AI Safety Institute and AI education in schools.
-      sources: [babl-plan-2025, cao-plan-2026]
+        Japan's first national plan under the AI Act. Its four basic policies are to "Adopt AI", "Create AI",
+        "Enhance AI Trustworthiness" and "Collaborate with AI". It says the AI Safety Institute's staff will be
+        expanded "to approximately twice the current level", and that education about AI should start in primary
+        and secondary schools.
+      sources: [cao-plan-2025]
     - kind: strategy
-      title: Revision of the AI Basic Plan
-      date: 2026-06-19
-      status: Draft published for comment in June 2026; English text dated 14 July 2026
+      title: Second Artificial Intelligence Basic Plan
+      date: 2026-07-14
+      status: Decided by the Cabinet on 14 July 2026, after a draft was published for comment in June
       text: >-
-        Responds to high-performance AI that can be used for cyber attacks. It strengthens cyber
-        defences, expands the AI Safety Institute's role in evaluating advanced models, and prioritises
-        technology to detect AI-generated disinformation.
-      sources: [computerweekly-plan-2026, sbsstar-plan-2026, cao-plan-2026]
+        Revises the first plan after about six months, in response to AI that can be used for cyber attacks. It
+        calls for alerts to operators of critical infrastructure and checks for vulnerabilities in critical
+        government systems, a larger role for the AI Safety Institute in evaluating advanced models, and support
+        for technology that can tell AI-generated content apart.
+      sources: [cao-plan-2026, kantei-cabinet-2026, computerweekly-plan-2026, sbsstar-plan-2026]
     - kind: guidance
       title: Guidelines for Ensuring the Appropriateness of Research and Development and Utilisation of AI-Related Technology
       date: 2025-12-19
@@ -189,6 +204,15 @@ regulation:
         measures such as watermarking against misuse. They "do not introduce legally binding
         obligations or penalties".
       sources: [cliffordchance-2026]
+    - kind: guidance
+      title: Competition authority's report on generative AI, version 2.0
+      date: 2026-04-16
+      status: Published by the Japan Fair Trade Commission; a market study
+      text: >-
+        Looks at conduct in AI markets that could raise problems under the Antimonopoly Act, including limits on
+        rival AI models on phone operating systems, building generative AI into existing digital services, and a
+        company favouring its own products. The commission says it will act on specific cases.
+      sources: [jftc-genai-2026, jftc-genai-report-2026]
     - kind: guidance
       title: AI Guidelines for Business, version 1.2
       date: 2026-03-31
@@ -219,12 +243,11 @@ regulation:
     - kind: international
       title: International agreements
       date: 2026-02
-      status: See filters
       text: >-
-        Japan signed the 2023 Bletchley Declaration and the 2024 Seoul Declaration, signed the Council
-        of Europe AI convention and joined the Paris AI Action Summit statement in February 2025, and
-        endorsed the New Delhi Declaration in February 2026.
-      sources: [gov-bletchley-2023, gov-seoul-2024, gac-coe-2025, elysee-paris-2025, theprint-new-delhi-2026]
+        Japan joined the 2023 Bletchley Declaration and the 2024 Seoul Declaration, signed the Council of Europe
+        AI convention and joined the Paris AI Action Summit statement in February 2025, and endorsed the New
+        Delhi Declaration in February 2026.
+      sources: [gov-bletchley-2023, gov-seoul-2024, gac-coe-2025, elysee-paris-2025, pib-new-delhi-2026]
 
 culture:
   meta:
@@ -232,9 +255,8 @@ culture:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      No local reviewer yet. Most sources are in English, and several are translations; Japanese-
-      language debate is under-represented. No minister, member of the Diet or labour voice is quoted
-      directly.
+      No local reviewer yet. Most sources are in English, and several are translations; Japanese-language debate
+      is under-represented. No minister, member of the Diet or labour voice is quoted directly.
   summary:
     - text: >-
         Government policy puts promotion first. The AI Basic Plan says Japan aims to become "the most
@@ -280,9 +302,9 @@ culture:
       date: 2026-03-06
       source: spf-pessimism-2026
       voice: civil_society
-    - quote: "voluntary compliance offers weak protection against rare, high-impact events"
-      speaker: Shuo Wang and Hiromi M. Yokoyama
-      role: Researchers at Tsinghua University and the University of Tokyo, writing in Risk Sciences
+    - quote: "A governance model may succeed on its own terms while the underlying problem persists in a form its instruments cannot readily reach."
+      speaker: Hiromi M. Yokoyama
+      role: Kavli Institute for the Physics and Mathematics of the Universe, University of Tokyo, on a review written with Shuo Wang in Risk Sciences
       date: 2026-10-19
       source: keai-japan-2026
       voice: civil_society
@@ -319,9 +341,9 @@ news:
       date: 2026-11-09
       kind: development
       summary: >-
-        Sakana AI was one of ten AI companies to sign, alongside 18 governments. The Government of Japan
-        is not among the signatories. Signatories committed to "establishing a common framework for the
-        evaluation and risk management of frontier models".
+        Sakana AI is one of 11 AI companies on the Élysée's list of signatories, alongside 20 governments. The
+        Government of Japan is not among the signatories. Signatories committed to "establishing a common
+        framework for the evaluation and risk management of frontier models".
       why_it_matters: >-
         It is a commitment on frontier AI safety by a Japanese company that is now training its own
         large language model.
@@ -356,27 +378,28 @@ news:
       topics: [deepfakes, children, policing]
     - id: plan-revision
       headline: Government revises the AI Basic Plan in response to frontier AI cyber risks
-      date: 2026-06-19
+      date: 2026-07-14
       kind: foundational
       summary: >-
-        Six months after the first plan, the government published a draft revision with stronger
-        defences against cyber attacks that "weaponise high-performance AI", a larger role for the AI
-        Safety Institute, and support for detecting AI-generated disinformation. Japanese media reported
-        that the government would also begin discussions on penalties for developers of high-risk AI.
+        Six months after the first plan, the government published a draft revision with stronger defences
+        against cyber attacks that "weaponise high-performance AI", a larger role for the AI Safety Institute,
+        and support for detecting AI-generated disinformation. The Cabinet decided the second plan on 14 July.
+        Japanese media reported that the government would also begin discussions on penalties for developers of
+        high-risk AI.
       why_it_matters: >-
         It marks a shift towards managing risks from the most capable AI models, within a law focused on
         promotion.
-      sources: [computerweekly-plan-2026, sbsstar-plan-2026]
+      sources: [computerweekly-plan-2026, sbsstar-plan-2026, kantei-cabinet-2026]
       topics: [strategy, frontier AI, cybersecurity]
     - id: ldp-penalties
       headline: Governing party subcommittee proposes penalties under the AI Act
-      date: 2026-04-23
+      date: 2026-04-24
       kind: foundational
       summary: >-
-        Draft proposals by a Liberal Democratic Party subcommittee, chaired by former digital minister
-        Masaaki Taira, asked the government to consider penalties for AI operators that do not comply
-        when it requests reports under the AI Act. They cited growing harm from copyright infringement
-        and deepfakes made with generative AI.
+        Draft proposals by a Liberal Democratic Party subcommittee, chaired by former digital minister Masaaki
+        Taira, recommend penalties for AI operators that do not comply when the government requests reports
+        under the AI Act. They cited growing harm from copyright infringement and deepfakes made with generative
+        AI.
       why_it_matters: >-
         It would add enforcement to a law that currently relies on voluntary cooperation.
       sources: [yomiuri-ldp-2026, jp-ai-act-2025]
@@ -399,13 +422,13 @@ news:
       date: 2025-12-23
       kind: foundational
       summary: >-
-        The first plan under the AI Act sets four directions for AI policy, including making AI
-        trustworthy, and includes more staff for the AI Safety Institute. Guidelines on the appropriate
+        The first plan under the AI Act sets four basic policies, one of which is to make AI more trustworthy,
+        and says the AI Safety Institute's staff will be roughly doubled. Guidelines on the appropriate
         development and use of AI had been issued under the Act four days earlier.
       why_it_matters: >-
         It sets the government's priorities under the AI Act, which works through plans and guidance
         rather than penalties.
-      sources: [babl-plan-2025, cliffordchance-2026]
+      sources: [cao-plan-2025, cliffordchance-2026]
       topics: [strategy, AI Act]
     - id: sakana-ipo
       headline: Sakana AI reported to be weighing a 2027 share listing
@@ -455,9 +478,9 @@ principles:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The principles are quoted from the government's provisional English translation of the outline
-      of the guidelines. How the personal information law, competition law and anti-discrimination law
-      apply to AI is not covered in this draft.
+      The principles are quoted from the government's provisional English translation of the outline of the
+      guidelines. How anti-discrimination law applies to AI is not covered here, and the personal information
+      and competition laws are covered only in outline.
   framework:
     name: the ten common guiding principles of the AI Guidelines for Business
     nav: Ten principles
@@ -535,7 +558,7 @@ principles:
       footing_note:
         text: >-
           We found no rule in our sources that sets fairness duties specific to AI. How general
-          anti-discrimination law applies is not covered in this draft.
+          anti-discrimination law applies is not covered here.
         sources: [mic-meti-guidelines-2026]
       how_it_works:
         - text: >-
@@ -562,7 +585,11 @@ principles:
             The December 2025 guidelines under the AI Act ask businesses to consider the rights of those
             who hold data used in AI.
           sources: [cliffordchance-2026]
-      regulators: []
+        - text: >-
+            A 2026 amendment to the Act will let personal data be shared without consent to train AI, under set
+            conditions, by July 2028 at the latest.
+          sources: [aoshearman-appi-2026, cao-plan-2026]
+      regulators: [Personal Information Protection Commission]
       evidence:
         - text: >-
             47% of respondents to a June 2026 survey named misuse of personal information as a risk of AI.
@@ -582,10 +609,10 @@ principles:
         sources: [computerweekly-plan-2026, cliffordchance-2026]
       how_it_works:
         - text: >-
-            The 2026 revision of the AI Basic Plan strengthens defences against cyber attacks that
-            "weaponise high-performance AI", including alerts to critical infrastructure operators and
-            inspections of key government systems.
-          sources: [computerweekly-plan-2026]
+            The second AI Basic Plan, of July 2026, calls for alerts to operators of critical infrastructure and
+            checks for vulnerabilities in critical government systems, as attacks that misuse AI become more
+            likely.
+          sources: [cao-plan-2026, computerweekly-plan-2026]
       regulators: []
       evidence:
         - text: >-
@@ -644,11 +671,12 @@ principles:
       footing_note:
         text: >-
           This principle is pursued through education policy and guidance rather than rules.
-        sources: [babl-plan-2025]
+        sources: [cao-plan-2025]
       how_it_works:
         - text: >-
-            The first AI Basic Plan includes AI education in elementary and junior high schools.
-          sources: [babl-plan-2025]
+            The first AI Basic Plan says knowledge about AI should be built up from primary and secondary school
+            onwards.
+          sources: [cao-plan-2025]
         - text: >-
             The AI Safety Institute has published a guidebook for chief AI officers.
           sources: [aisi-deck-2026]
@@ -662,17 +690,17 @@ principles:
           "Each AI business actor is expected to maintain the fair competitive environment surrounding
           AI".
         sources: [mic-meti-guidelines-2026]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          We found no source on how competition law applies to AI, so this is classed on the guidelines
-          alone.
-        sources: [mic-meti-guidelines-2026]
+          The Antimonopoly Act is binding law, and the Japan Fair Trade Commission's 2026 report looks at which
+          conduct in generative AI markets could break it. The guidelines themselves are voluntary.
+        sources: [jftc-genai-2026, jftc-genai-report-2026, mic-meti-guidelines-2026]
       how_it_works:
         - text: >-
             The guidelines are revised as a "Living Document"; version 1.2 was published in March 2026.
           sources: [mic-meti-guidelines-2026]
-      regulators: []
+      regulators: [Japan Fair Trade Commission]
 
     - key: innovation
       name: Innovation
@@ -685,7 +713,8 @@ principles:
       footing: guidance_only
       footing_note:
         text: >-
-          The AI Act promotes the research and use of AI through policy rather than duties.
+          Most of the AI Act sets a framework for policies that promote AI. The duties it places on businesses
+          carry no described penalty.
         sources: [whitecase-ai-act-2026]
       how_it_works:
         - text: >-
@@ -722,11 +751,10 @@ areas_for_improvement:
         sources: [jp-ai-act-2025, whitecase-ai-act-2026]
       identified:
         text: >-
-          In April 2026 a Liberal Democratic Party subcommittee asked the government to consider
-          penalties for operators that do not comply with requests for reports. In November 2026 a
-          government working group's draft report proposed duties to take safety measures and report
-          serious harms, powers to recommend and order corrections, and penalties for breaching
-          reporting duties or orders.
+          In April 2026 a Liberal Democratic Party subcommittee's draft proposals recommended penalties for
+          operators that do not comply with requests for reports. In November 2026 a government working group's
+          draft report proposed duties to take safety measures and report serious harms, powers to recommend and
+          order corrections, and penalties for breaching reporting duties or orders.
         sources: [yomiuri-ldp-2026, cao-wg-draft-2026]
       elsewhere:
         - text: >-
@@ -744,10 +772,9 @@ areas_for_improvement:
       principles: [human-centric, safety, transparency]
       in_place:
         text: >-
-          The December 2025 guidelines ask for measures such as watermarking against misuse, and the
-          revised AI Basic Plan supports technology to detect AI-generated disinformation, led for
-          deepfakes by the National Police Agency.
-        sources: [cliffordchance-2026, computerweekly-plan-2026, sbsstar-plan-2026]
+          The December 2025 guidelines ask for measures such as watermarking against misuse, and the second AI
+          Basic Plan supports technology that can tell AI-generated content apart.
+        sources: [cliffordchance-2026, cao-plan-2026]
       identified:
         text: >-
           The National Police Agency reported that sexual deepfakes of children more than doubled in the
@@ -771,15 +798,16 @@ areas_for_improvement:
         sources: [aisi-deck-2026, mlex-nict-2026]
       identified:
         text: >-
-          Researchers Shuo Wang and Hiromi M. Yokoyama write that "voluntary compliance offers weak
-          protection against rare, high-impact events". The government's 2026 plan revision expands the
-          safety institute's role in evaluating advanced models.
-        sources: [keai-japan-2026, computerweekly-plan-2026]
+          Researchers Shuo Wang and Hiromi M. Yokoyama have cautioned that voluntary compliance offers weak
+          protection against rare, high-impact events, their journal's publisher reports. The second AI Basic
+          Plan gives the safety institute a larger role in evaluating advanced models.
+        sources: [keai-japan-2026, computerweekly-plan-2026, cao-plan-2026]
       elsewhere:
         - text: >-
-            Accreditation of independent firms that test AI systems.
+            An AI Tester Accreditation Programme, run by the AI Verify Foundation, which has accredited five
+            testing firms.
           used_in: [SG]
-          sources: [ag-imda-2026]
+          sources: [aivf-tap-2026]
         - text: >-
             Mandatory testing of frontier AI models before release, and independent evaluation.
           proposed_by: A Call for Control of Frontier AI Models (September 2026), signed by 20 countries and the European Commission
@@ -791,9 +819,21 @@ contacts:
     evidence_depth: limited
     review: editor_approved
     gaps: >-
-      A starting list. Japanese civil society groups working on AI safety, and university research
-      groups, are not yet listed because we did not find sources on them in English.
+      A starting list. Other Japanese civil society groups working on AI safety, and university research groups,
+      are not yet listed because we did not find sources on them in English.
   items:
+    - name: AI Safety Tokyo
+      type: network
+      url: https://aisafety.tokyo/
+      based: Tokyo
+      about:
+        text: >-
+          A community that helps "academics, students and professionals in Japan learn about and work in AI
+          safety". It holds a monthly seminar in English, and runs training, meetups and conferences.
+        sources: [aist-home, aist-seminars-2026]
+      links:
+        - label: Seminars
+          url: https://aisafety.tokyo/benkyoukai
     - name: Japan AI Safety Institute (J-AISI)
       type: government
       url: https://aisi.go.jp/
@@ -875,7 +915,7 @@ sources:
     origin: inside
     type: government
     language: en
-    note: Marked "As of July 14, 2026". Only part of the document could be read.
+    note: Marked "As of July 14, 2026". The second half was read in extracts only.
   - id: mic-meti-guidelines-2026
     title: "Outline of 'AI Guidelines for Business Ver1.2'"
     publisher: Ministry of Internal Affairs and Communications and Ministry of Economy, Trade and Industry
@@ -898,11 +938,11 @@ sources:
     note: Overview slides.
   # Polls and research
   - id: childfund-survey-2026
-    title: 生成AI（人工知能）と子どもの人権侵害についての国民意識調査
-    publisher: ChildFund Japan
-    url: https://www.childfund.or.jp/blog/wp-content/uploads/2026/03/Survey-results.pdf
-    published: 2026-03
-    accessed: 2026-12-06
+    title: 【調査結果】「性的ディープフェイク」、半数以上が認知。被害認知も増加。
+    publisher: ChildFund Japan (press release carried by ReseMom)
+    url: https://resemom.jp/release/prtimes/20260331/176651.html
+    published: 2026-03-31
+    accessed: 2026-12-24
     origin: inside
     type: poll
     language: ja
@@ -1013,7 +1053,7 @@ sources:
     title: Japan revises AI strategy amid frontier AI threats
     publisher: Computer Weekly
     url: https://www.computerweekly.com/news/366645374/Japan-revises-AI-strategy-amid-frontier-AI-threats
-    published: 2026-06
+    published: 2026-07-02
     accessed: 2026-11-19
     origin: outside
     type: journalism
@@ -1029,16 +1069,6 @@ sources:
     type: journalism
     language: en
     note: Machine-translated article by Gwak Sang-eun, citing Yomiuri Shimbun reports.
-  - id: babl-plan-2025
-    title: Japan Adopts First National AI Plan to Boost Development and Public Trust
-    publisher: BABL AI
-    url: https://babl.ai/japan-adopts-first-national-ai-plan-to-boost-development-and-public-trust/
-    published: 2025-12-23
-    accessed: 2026-11-19
-    origin: outside
-    type: journalism
-    language: en
-    note: Citing The Japan Times.
   - id: mlex-nict-2026
     title: "Japan's NICT, companies to develop AI safety-testing system"
     publisher: MLex
@@ -1112,8 +1142,8 @@ sources:
     title: Paris Call for AI Safety and Security
     publisher: Élysée (Presidency of the French Republic)
     url: https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security
-    published: 2026-11-10
-    accessed: 2026-11-19
+    published: 2026-11-09
+    accessed: 2026-12-24
     origin: outside
     type: government
     language: en
@@ -1154,15 +1184,6 @@ sources:
     origin: outside
     type: government
     language: en
-  - id: theprint-new-delhi-2026
-    title: AI Summit ends with 88 nations adopting New Delhi Declaration, calls for cooperation, sovereignty
-    publisher: ThePrint
-    url: https://theprint.in/tech/ai-summit-ends-with-88-nations-adopting-new-delhi-declaration-calls-for-cooperation-sovereignty/2860446
-    published: 2026-02-21
-    accessed: 2026-11-19
-    origin: outside
-    type: journalism
-    language: en
   - id: nl-frontier-call-2026
     title: A Call for Control of Frontier AI Models
     publisher: Government of the Netherlands
@@ -1192,13 +1213,89 @@ sources:
     type: industry
     language: en
     note: Law firm briefing.
-  - id: ag-imda-2026
-    title: IMDA introduces new AI testing and cybersecurity initiatives
-    publisher: Allen & Gledhill
-    url: https://www.allenandgledhill.com/sg/publication/articles/34742/imda-introduces-new-ai-testing-and-cybersecurity-initiatives
-    published: 2026-10-28
-    accessed: 2026-11-19
+  - id: pib-new-delhi-2026
+    title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+    published: 2026-02-21
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: cao-plan-2025
+    title: Artificial Intelligence Basic Plan (provisional translation)
+    publisher: Cabinet Office, Government of Japan
+    url: https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_eng_20260312.pdf
+    published: 2026-03-12
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+    note: English translation of the Cabinet decision of 23 December 2025. The date is from the file's name.
+  - id: kantei-cabinet-2026
+    title: 令和8年7月14日（火）定例閣議案件
+    publisher: Prime Minister's Office of Japan
+    url: https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026071401.html
+    published: 2026-07-14
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: ja
+    note: "Title in English: Items at the regular Cabinet meeting of Tuesday 14 July 2026. It lists the AI Basic Plan as decided."
+  - id: jftc-genai-2026
+    title: Report Regarding Generative AI Version. 2.0
+    publisher: Japan Fair Trade Commission
+    url: https://www.jftc.go.jp/en/pressreleases/yearly-2026/April/260416.html
+    published: 2026-04-16
+    accessed: 2026-12-24
+    origin: inside
+    type: regulator
+    language: en
+  - id: jftc-genai-report-2026
+    title: Report Regarding Generative AI ver. 2.0
+    publisher: Japan Fair Trade Commission
+    url: https://www.jftc.go.jp/file/260416_1.pdf
+    published: 2026-04-16
+    accessed: 2026-12-24
+    origin: inside
+    type: regulator
+    language: en
+    note: The first half was read in full and the chapter on the Antimonopoly Act in extracts.
+  - id: aoshearman-appi-2026
+    title: "Japan promulgates amendments to the Protection of Personal Information Act"
+    publisher: A&O Shearman
+    url: https://www.aoshearman.com/en/insights/ao-shearman-on-data/amendments-to-the-act-on-the-protection-of-personal-information-promulgated
+    published: 2026-09-03
+    accessed: 2026-12-24
     origin: outside
     type: industry
     language: en
-    note: Law firm briefing on Singapore.
+    note: Law firm briefing.
+  - id: aist-home
+    title: AI Safety Tokyo
+    publisher: AI Safety Tokyo
+    url: https://aisafety.tokyo/
+    accessed: 2026-12-24
+    origin: inside
+    type: civil_society
+    language: en
+  - id: aist-seminars-2026
+    title: Benkyoukai
+    publisher: AI Safety Tokyo
+    url: https://aisafety.tokyo/benkyoukai
+    accessed: 2026-12-24
+    origin: inside
+    type: civil_society
+    language: en
+    note: The group's list of seminars, the latest on 16 December 2026.
+  - id: aivf-tap-2026
+    title: AI Tester Accreditation Programme
+    publisher: AI Verify Foundation
+    url: https://aiverifyfoundation.sg/ai-assurance/tester-accreditation/
+    published: 2026-11-25
+    accessed: 2026-12-24
+    origin: outside
+    type: civil_society
+    language: en
+    note: The programme's own page. The date is when it was last changed.

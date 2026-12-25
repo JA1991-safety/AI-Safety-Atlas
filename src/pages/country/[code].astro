@@ -4,8 +4,8 @@ import Cite from '../../components/Cite.astro';
 import Principles from '../../components/Principles.astro';
 import AreasForImprovement from '../../components/AreasForImprovement.astro';
 import Contacts from '../../components/Contacts.astro';
-import { loadAll, isNew, CULTURE_MIN_INSIDE_SHARE } from '../../lib/load.mjs';
-import { LABELS, fmtDate, correctionUrl, LANGUAGE_NAMES, SITE } from '../../lib/site.mjs';
+import { loadAll, CULTURE_MIN_INSIDE_SHARE, DEVELOPMENT_WINDOW_DAYS, NEW_BADGE_DAYS } from '../../lib/load.mjs';
+import { LABELS, fmtDate, correctionUrl, inText, LANGUAGE_NAMES, SITE } from '../../lib/site.mjs';
 
 export function getStaticPaths() {
   const { areas, profiles } = loadAll();
@@ -31,7 +31,7 @@ const newsSections = p.derived.newsSections.map((s: any) => ({
   ...s,
   intro: NEWS_INTRO[s.stream],
   groups: [
-    ['Recent developments', 'Last 90 days', s.items.filter((n: any) => n.kind === 'development')],
+    ['Recent developments', `In the ${DEVELOPMENT_WINDOW_DAYS} days before ${fmtDate(p.news.meta.checked)}`, s.items.filter((n: any) => n.kind === 'development')],
     ['Foundational', 'Older stories that explain the current picture', s.items.filter((n: any) => n.kind === 'foundational')],
   ].filter((g: any) => g[2].length > 0),
 }));
@@ -86,7 +86,7 @@ const summaries: Record<string, string> = {
     newsSections.map((sec: any) => {
       const recent = sec.items.filter((n: any) => n.kind === 'development').length;
       const n = newest(sec.items);
-      return [sec.id, `${plural(sec.items.length, 'item')}, ${recent} from the last 90 days. Latest, ${fmtDate(n.date)}: ${sentence(n.headline)}`];
+      return [sec.id, `${plural(sec.items.length, 'item')}, ${recent} from the ${DEVELOPMENT_WINDOW_DAYS} days before the last check. Latest, ${fmtDate(n.date)}: ${sentence(n.headline)}`];
     })
   ),
 };
@@ -100,7 +100,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
 ---
 <Base
   title={area.name}
-  description={`AI safety in ${area.name}: public attitudes, regulation, industry culture and news, with sources.`}
+  description={`AI safety in ${inText(area.name)}: public attitudes, regulation, industry culture and news, with sources.`}
   base={base}
 >
   <main class="profile" id="top">
@@ -109,7 +109,8 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
       <h1>{area.name}</h1>
       <div class="profile-status">
         {!p.editor_approved && <span class="pill pill-draft">Draft · awaiting editor review</span>}
-        <span class="mono">Last checked {fmtDate(lastChecked)}</span>
+        {p.editor_approved && <span class="mono">Approved by the editor {fmtDate(p.last_reviewed)}</span>}
+        <span class="mono">Updated {fmtDate(p.updated ?? lastChecked)}</span>
         <span class="mono">{p.sources.length} sources</span>
       </div>
     </header>
@@ -216,7 +217,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
           </p>
           <p class="section-summary" hidden>{summaries.regulation}</p>
         </header>
-        <ol class="register" data-collapse="6">
+        <ol class="register" data-collapse>
           {
             [...p.regulation.items]
               .map((r: any, i: number) => ({ ...r, n: i + 1 }))
@@ -257,7 +258,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
         </header>
         <div class="mixbar-wrap">
           <p class="label">Whose voices this section rests on</p>
-          <div class="mixbar" role="img" aria-label={`${mix.inside} sources from inside ${area.name}, ${mix.outside} from outside, ${mix.international} international`}>
+          <div class="mixbar" role="img" aria-label={`${mix.inside} sources from inside ${inText(area.name)}, ${mix.outside} from outside, ${mix.international} international`}>
             {mix.inside > 0 && <span class="mix-inside" style={`flex:${mix.inside}`}>{mix.inside} inside</span>}
             {mix.outside > 0 && <span class="mix-outside" style={`flex:${mix.outside}`}>{mix.outside} outside</span>}
             {mix.international > 0 && <span class="mix-international" style={`flex:${mix.international}`}>{mix.international} intl</span>}
@@ -301,7 +302,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
           p.culture.outside_analysis.length > 0 && (
             <>
               <h3 class="subhead">Outside analysis</h3>
-              <p class="mix-note">How observers outside {area.name} describe it. Shown separately so readers can weigh it.</p>
+              <p class="mix-note">How observers outside {inText(area.name)} describe it. Shown separately so readers can weigh it.</p>
               <ul class="statements outside">
                 {p.culture.outside_analysis.map((s: any) => (
                   <li>
@@ -333,12 +334,12 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
                 <h3 class="subhead">
                   {title} <span class="subhead-note">{sub}</span>
                 </h3>
-                <ol class="news" data-collapse="5">
+                <ol class="news" data-collapse>
                   {items.map((n: any) => (
                     <li id={`news-${n.id}`} class="news-item">
                       <div class="news-when">
                         <span class="mono">{fmtDate(n.date)}</span>
-                        {n.kind === 'development' && isNew(n.date, p.news.meta.checked) && <span class="pill pill-new">New</span>}
+                        {n.kind === 'development' && <span class="pill pill-new" data-date={n.date} hidden>New</span>}
                       </div>
                       <div class="news-what">
                         <h4>{n.headline}</h4>
@@ -374,11 +375,11 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
         <header class="section-head">
           <h2 id="h-sources">Sources</h2>
           <p class="section-meta mono">
-            {p.derived.sourceMix.inside} from inside {area.name} · {p.derived.sourceMix.outside} from outside ·
+            {p.derived.sourceMix.inside} from inside {inText(area.name)} · {p.derived.sourceMix.outside} from outside ·
             {p.derived.sourceMix.international} international
           </p>
         </header>
-        <ol class="sources" data-collapse="10">
+        <ol class="sources" data-collapse>
           {
             p.sources.map((s: any, i: number) => (
               <li id={`src-${s.id}`}>
@@ -416,7 +417,8 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
             >Suggest a correction</a
           > or <a href={`${SITE.repo}/issues/new?template=suggest-source.yml&title=${encodeURIComponent(`Sources for ${area.name}`)}`}
             >suggest a source</a
-          >, especially one from inside {area.name}.
+          >, especially one from inside {inText(area.name)}. Both forms need a free GitHub account. If you'd rather not use one,
+          write to James through <a href={SITE.author_url}>jamesarmitage.uk</a>.
         </p>
       </section>
     </div>
@@ -444,16 +446,18 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
     }
   })();
 </script>
+<script is:inline define:vars={{ NEW_BADGE_DAYS }}>
+  // Worked out when the page is read, so the label never goes stale.
+  document.querySelectorAll('.pill-new').forEach(function (el) {
+    el.hidden = (Date.now() - Date.parse(el.dataset.date)) / 86400000 > NEW_BADGE_DAYS;
+  });
+</script>
 <script is:inline>
-  // Every profile section opens and closes from its title. Sections holding a long list start
-  // closed (data-collapse is the length a list may reach before that happens). Without scripts
-  // everything shows. A link to anything inside a closed section (a citation, the menu) opens it.
+  // Every profile section opens and closes from its title. Sections built on a list (data-collapse)
+  // start closed on every page. Without scripts everything shows. A link to anything inside a
+  // closed section (a citation, the menu) opens it.
   (function () {
-    var long = new Set();
     var toggles = [];
-    document.querySelectorAll('[data-collapse]').forEach(function (ol) {
-      if (ol.children.length >= Number(ol.getAttribute('data-collapse')) + 2) long.add(ol.closest('.section'));
-    });
     var chevron = '<svg class="fold-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
     document.querySelectorAll('.section[id]').forEach(function (sec) {
       var head = sec.querySelector(':scope > .section-head');
@@ -478,7 +482,7 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
         if (open) body.removeAttribute('hidden');
         else body.setAttribute('hidden', 'until-found'); // find-in-page can still open it where supported
       }
-      set(!long.has(sec));
+      set(!sec.querySelector('[data-collapse]'));
       btn.addEventListener('click', function () { set(btn.getAttribute('aria-expanded') !== 'true'); });
       body.addEventListener('beforematch', function () { set(true); });
       sec._open = function () { set(true); };
@@ -795,15 +799,16 @@ const lastChecked = [p.attitudes, p.regulation, p.culture, p.news, p.principles,
     border-radius: 4px;
     overflow: hidden;
     font-family: var(--font-mono);
-    font-size: 0.7rem;
+    font-size: 0.75rem;
   }
   .mixbar span {
     display: flex;
     align-items: center;
+    /* a short part grows to fit its label instead of cutting it off */
+    min-width: max-content;
     padding-inline: 6px;
     color: var(--paper);
     white-space: nowrap;
-    overflow: hidden;
   }
   .mix-inside {
     background: var(--tag-inside);
