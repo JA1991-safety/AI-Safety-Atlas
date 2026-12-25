@@ -14,25 +14,26 @@ code: BR
 name: Brazil
 status: draft
 last_reviewed: 2026-12-14
+updated: 2026-12-24
 editor_approved: true
 reviewers: []
 
 summary:
   overview:
     - text: >-
-        Brazil has no general AI law. The AI bill, PL 2338/2023, passed the Senate in December 2024 and
-        is before the Chamber of Deputies, where a vote was postponed several times in 2026. The
-        government has said it wants the bill passed in 2026; on 12 December 2026 it was still awaiting
-        the rapporteur's report in committee.
-      sources: [casrai-pl2338-2026, chambarelli-2026, brasil247-2026, camara-pl2338-ficha]
+        Brazil has no general AI law. The AI bill, PL 2338/2023, passed the Senate in December 2024 and is
+        before the Chamber of Deputies. The Chamber approved urgency for it on 16 December 2026, and five days
+        later put the vote off until early February 2027.
+      sources: [chambarelli-2026, mobiletime-urgency-2026, latintimes-delay-2026]
     - text: >-
-        Without a general law, existing laws and sector regulators cover some uses of AI. The data
-        protection authority, the ANPD, runs a pilot regulatory sandbox for AI, and the government has
-        proposed making it the designated authority of a national system for AI regulation.
-      sources: [tozzini-2026, legismap-sandbox-2026, planalto-pl6237]
+        Without a general law, existing laws and sector regulators cover some uses of AI. The data protection
+        authority, the ANPD, has run a pilot regulatory sandbox for AI, and the government has proposed making
+        it the designated authority of a national system for AI regulation.
+      sources: [tozzini-2026, anpd-sandbox-final-2026, planalto-pl6237]
     - text: >-
-        Brazil has no AI safety institute. Two think tanks have proposed one, and the national metrology
-        institute, Inmetro, works on methods for testing AI systems.
+        We found no AI safety institute in Brazil. Two think tanks have proposed one. The national metrology
+        institute, Inmetro, set up an AI centre in 2025 and takes part in government and technical discussions
+        on testing AI.
       sources: [cebri-aiso-2025, agenciagov-forum-2026]
     - text: >-
         Brazilians are divided about AI. In a 2026 Ipsos survey, 56% said AI brings more benefits than
@@ -41,9 +42,9 @@ summary:
       sources: [ipsos-br-2026, bahia-datafolha-2026]
   regulation_line:
     text: >-
-      No general AI law: a bill passed by the Senate is before the Chamber of Deputies, while data
-      protection law, sector rules and a regulatory sandbox apply in the meantime.
-    sources: [casrai-pl2338-2026, tozzini-2026, legismap-sandbox-2026]
+      No general AI law: a bill passed by the Senate is before the Chamber of Deputies. Data protection law and
+      sector rules apply in the meantime, and the data protection authority has piloted a regulatory sandbox.
+    sources: [chambarelli-2026, tozzini-2026, anpd-sandbox-final-2026]
 
 facets:
   regulatory_approach: sector_and_existing_law
@@ -60,7 +61,7 @@ facets:
   national_polling: "yes"
   commitments:
     - key: bletchley_declaration
-      status: signed
+      status: joined
       date: 2023-11-01
       sources: [gov-bletchley-2023]
     - key: seoul_declaration
@@ -73,7 +74,7 @@ facets:
     - key: new_delhi_declaration
       status: endorsed
       date: 2026-02-21
-      sources: [theprint-new-delhi-2026]
+      sources: [pib-new-delhi-2026]
 
 attitudes:
   meta:
@@ -131,60 +132,70 @@ regulation:
     - kind: bill
       title: AI bill (PL 2338/2023)
       date: 2024-12-10
-      status: Passed by the Senate on 10 December 2024; before a special committee of the Chamber of Deputies, awaiting the rapporteur's report, when checked on 12 December 2026
+      status: Passed by the Senate on 10 December 2024; urgency approved in the Chamber of Deputies on 16 December 2026, with the vote put off until early February 2027
       text: >-
-        As passed by the Senate, the bill bans AI that exploits vulnerabilities or induces harmful
-        behaviour, predicts crime from personality or past behaviour, produces child sexual abuse
-        material, scores people for access to public services, or powers autonomous weapons. Real-time
-        remote biometric identification in public places is banned except in listed cases, such as a
-        search for missing persons or with a judge's authorisation. Twelve high-risk uses, including
-        hiring, access to essential services, health diagnosis and border control, need an algorithmic
-        impact assessment before release, human oversight and bias testing. Developers of
-        general-purpose and generative AI must assess their systems before release and, where a system
-        may carry systemic risk, document tests, foreseeable and residual risks and a summary of
-        training data. Serious safety incidents must be reported. The ANPD would coordinate a national
-        system with sector regulators. Developers would have to pay rights holders for training on
-        protected works. Fines reach R$50 million or 2% of revenue in Brazil per breach. Most of the law
-        would take effect two years after publication, and the bans and rules for general-purpose AI
-        after 180 days.
-      sources: [camara-pl2338-text, camara-pl2338-ficha, casrai-pl2338-2026]
+        As passed by the Senate, the bill bans AI that exploits vulnerabilities or induces harmful behaviour,
+        predicts crime from personality or past behaviour, produces child sexual abuse material, powers
+        autonomous weapons, or is used by public authorities to score people universally in an illegitimate or
+        disproportionate way. Real-time remote biometric identification in public places is banned except in
+        listed cases, such as a search for missing persons or with a judge's authorisation. Twelve high-risk
+        uses, including hiring, access to essential services, health diagnosis and border control, need an
+        algorithmic impact assessment before release, human oversight and bias testing. Developers of
+        general-purpose and generative AI must make a preliminary assessment of their systems and, where a
+        system may carry systemic risk, document tests, foreseeable and residual risks and a summary of training
+        data before release. Serious safety incidents must be reported, within a period that sector regulators
+        would set. The ANPD would coordinate a national system with sector regulators. Developers would have to
+        pay rights holders for training on protected works, if they live in Brazil or in a country that offers
+        the same right. Fines reach R$50 million or 2% of revenue in Brazil per breach. Most of the law would
+        take effect two years after publication, and the bans, the rules for general-purpose AI and the
+        copyright rules after 180 days.
+      sources: [camara-pl2338-text, camara-pl2338-ficha, mobiletime-urgency-2026, latintimes-delay-2026]
     - kind: bill
       title: Bill on a national system for AI development, regulation and governance (PL 6237/2025)
       date: 2025-12-08
       status: Sent to Congress by the government on 8 December 2025; attached to PL 2338/2023 in the Chamber of Deputies since March 2026
       text: >-
-        Would create a national system whose top body for policy and coordination is a Brazilian
-        Council for AI, made up of the heads of up to five ministries and the ANPD, with advisory bodies
-        for civil society and for experts. The ANPD would be the system's designated authority. It could
-        set binding general rules on information about AI use, algorithmic impact assessments and the
-        reporting of serious incidents, which sector regulators would also have to follow. It would
-        regulate AI that has no sector regulator, and could accredit institutions to access data for
-        audit and research. Sector regulators would keep regulating their own markets. The bill
-        creates no fund; it lets federal bodies encourage research and training. DPL News reported the
-        government as saying the bill sets up the institutions, which only the executive may propose,
-        while the rules on risk stay in PL 2338/2023.
+        Would create a national system whose top body for policy and coordination is a Brazilian Council for AI,
+        made up of the heads of up to five ministries and the ANPD, with advisory bodies for civil society and
+        for experts. The ANPD would be the system's designated authority. It could set binding general rules on
+        information about AI use, algorithmic impact assessments and the reporting of serious incidents, which
+        sector regulators would also have to follow. It would regulate AI that has no sector regulator, and
+        could accredit institutions to access data for audit and research. Sector regulators would keep
+        regulating their own markets. The bill creates no fund; it lets federal bodies encourage research and
+        asks public authorities to guide training programmes.
       sources: [planalto-pl6237, camara-pl6237, dplnews-sia-2025]
     - kind: law
       title: Sector rules on AI
       date: 2026-08-26
       status: In force
       text: >-
-        A 2025 resolution of the telecoms regulator, Anatel, sets eight mandatory principles for AI in
-        the sector, including reliability, fairness, non-discrimination, privacy, transparency and
-        explainability. Since 26 August 2026 a resolution of the Federal Council of Medicine treats AI as
-        a support tool, keeps final authority with the physician, and bars AI from communicating
-        diagnoses directly to patients.
-      sources: [tozzini-2026]
+        A 2025 resolution of the telecoms regulator, Anatel, sets eight mandatory principles for AI in the
+        sector, including reliability, fairness, non-discrimination, privacy, transparency and explainability.
+        Since 26 August 2026 a resolution of the Federal Council of Medicine treats AI as a support tool, keeps
+        final authority with the physician, and does not let AI give patients a diagnosis without a person's
+        involvement.
+      sources: [tozzini-2026, cfm-ai-2026]
+    - kind: law
+      title: Data protection and consumer law, as they apply to AI
+      date: "2018"
+      status: In force
+      text: >-
+        The general data protection law of 2018 (LGPD) sets the legal bases for using personal data to train
+        and run AI, and gives people a right to have automated decisions reviewed (Article 20). The Consumer
+        Protection Code of 1990 covers transparency, liability for products and services, and abusive practices.
+      sources: [chambarelli-2026]
     - kind: institution
       title: ANPD regulatory sandbox for AI
       date: 2026-03-18
-      status: Pilot; its first testing cycle began in March 2026 and runs until December 2026
+      status: Pilot; began in March 2026, and a final report has been published
       text: >-
-        The ANPD and the University of São Paulo's Centre for AI and Machine Learning (Ciaam/USP) follow
-        three companies as they develop and test AI that uses personal data in finance, mobility and
-        health. The focus is on transparency, explainability and compliance with data protection law.
-        Monitoring reports were published in July and October 2026.
-      sources: [legismap-sandbox-2026, tozzini-2026]
+        The ANPD and the University of São Paulo's Centre for AI and Machine Learning (CIAAM/USP) tested three
+        companies' AI: a system that recommends routes to metro passengers, a decision-support tool for doctors,
+        and a layer that protects data in exchanges with generative AI. The focus was on algorithmic
+        transparency, explainability and personal data. The final report stresses the difference between
+        measures that are planned or declared and results that have been checked. A second sandbox is planned
+        for 2027.
+      sources: [anpd-sandbox-final-2026, convergencia-sandbox-2026]
     - kind: guidance
       title: Ethical impact self-assessment for AI in government (AIE)
       date: 2026-11-13
@@ -200,16 +211,15 @@ regulation:
       date: 2024-07-29
       status: Presented to the National Council for Science and Technology in July 2024; being delivered
       text: >-
-        Plans R$23.03 billion of spending to 2028 across 31 immediate actions and 54 longer-term actions
-        in five areas: infrastructure, skills, public services, business innovation, and regulation and
-        governance. The largest items include R$1.8 billion to make a national supercomputer one of the
-        world's five most powerful and R$1.1 billion for a large language model in Portuguese.
-        Regulation and governance receive R$103 million. This includes R$40 million for a national
-        centre "to develop research and studies on the risks, safety, transparency and reliability of
-        AI", which was to publish a study on AI risks within six months of being set up, and a guide to
-        ethical and responsible AI. Government pilots of AI are to "assess viability, risks and
-        benefits" before wider use. A 2025 ministry presentation reported R$6.6 billion spent and 30 of
-        the 54 longer-term actions started.
+        Plans R$23.03 billion of spending to 2028 across 31 immediate actions and 54 longer-term actions in five
+        areas: infrastructure, skills, public services, business innovation, and regulation and governance. Its
+        items include R$1.8 billion to make a national supercomputer one of the world's five most powerful and
+        R$1.1 billion for a large language model in Portuguese. Regulation and governance receive R$103 million.
+        This includes R$40 million for a national centre "to develop research and studies on the risks, safety,
+        transparency and reliability of AI", which was to publish a study on AI risks within six months of being
+        set up, and a guide to ethical and responsible AI. Government pilots of AI are to "assess viability,
+        risks and benefits" before wider use. A 2025 ministry presentation reported R$6.6 billion spent and 30
+        of the 54 longer-term actions started.
       sources: [pbia-2024, pbia-status-2025]
     - kind: strategy
       title: Brazilian AI Strategy (EBIA)
@@ -224,21 +234,20 @@ regulation:
       date: 2026-07-10
       status: Created by Senate resolution
       text: >-
-        A permanent group of members of both houses of Congress that follows public policy on AI and
-        contributes to drafting laws for "ethical, transparent and safe" use of AI. It has no power to
-        make decisions and no budget of its own.
+        A permanent mixed parliamentary group that follows public policy on AI and contributes to drafting laws
+        for "ethical, transparent and safe" use of AI. It has no power to make decisions and no budget of its
+        own.
       sources: [cd-front-2026]
     - kind: international
       title: International agreements
       date: 2026-11
-      status: See filters
       text: >-
-        Brazil signed the 2023 Bletchley Declaration and the Paris AI Action Summit statement in February
-        2025, and endorsed the New Delhi Declaration in February 2026. It was not among the participants
-        in the Seoul Declaration in May 2024. In July 2026 Brazil was among 29 founding members of an
-        international AI cooperation organisation launched by China, and in November 2026 it joined the
-        Antalya Pledge on AI at the COP31 climate conference.
-      sources: [gov-bletchley-2023, elysee-paris-2025, theprint-new-delhi-2026, gov-seoul-2024, gazeta-waico-2026, brasildefato-antalya-2026]
+        Brazil joined the 2023 Bletchley Declaration, signed the Paris AI Action Summit statement in February
+        2025, and endorsed the New Delhi Declaration in February 2026. It was not among the participants in the
+        Seoul Declaration in May 2024. In July 2026 Brazil was among 29 founding members of an international AI
+        cooperation organisation launched by China, and in November 2026 it joined the Antalya Pledge on AI at
+        the COP31 climate conference.
+      sources: [gov-bletchley-2023, elysee-paris-2025, pib-new-delhi-2026, gov-seoul-2024, gazeta-waico-2026, brasildefato-antalya-2026]
 
 culture:
   meta:
@@ -255,15 +264,15 @@ culture:
         company, technology or country.
       sources: [brasil247-2026, cdo-supercomputer-2026]
     - text: >-
-        Debate on the AI bill has centred on copyright: how far AI developers may train on protected
-        works, and whether creators are paid. Creators' groups ask for express permission; a software
+        Debate on the AI bill has centred on copyright: how far AI developers may train on protected works, and
+        whether creators are paid. One creators' body, IBDAutoral, asks for express permission; a software
         industry association has asked for the most restrictive articles to be removed.
       sources: [aimagine-2026, chambarelli-2026]
     - text: >-
-        Officials and regulators stress transparency and testing. The ANPD's director has called
-        algorithmic transparency central to responsible AI, and Inmetro has hosted a forum with
-        European experts on testing AI.
-      sources: [legismap-telebrasil-2026, agenciagov-forum-2026]
+        Officials and regulators stress transparency and testing. Lorena Giuberti, a director of the ANPD, has
+        said that clarity about automated decisions is fundamental, and Inmetro has hosted a forum with European
+        experts on testing AI.
+      sources: [convergencia-transparency-2025, agenciagov-forum-2026]
     - text: >-
         Jobs are a common theme. Surveys find concern about AI replacing work, and Brazil's
         representative at COP31 said it defended keeping jobs when it joined the Antalya Pledge.
@@ -289,15 +298,6 @@ culture:
       date: 2026-08
       source: cdo-supercomputer-2026
       voice: government
-    - quote: "há certa tendência de convergência no debate regulatório"
-      speaker: Lorena Coutinho
-      role: Director, National Data Protection Authority (ANPD), at the TeleBrasil Summit
-      date: 2026-05-19
-      source: legismap-telebrasil-2026
-      original_language: pt
-      translation: >-
-        There is a certain tendency towards convergence in the regulatory debate.
-      voice: public_body
     - quote: "Você precisa ter referências para comparar suas soluções de IA"
       speaker: Charles Prado
       role: Coordinator of Inmetro's AI centre (CIAI)
@@ -327,9 +327,10 @@ culture:
       voice: industry
   outside_analysis:
     - text: >-
-        CASRAI, a research administration standards body, wrote in September 2026 that "Brazil is routinely
-        listed as a jurisdiction with an AI law. It does not have one."
-      sources: [casrai-pl2338-2026]
+        PPC Land, a marketing news site, writes that for advertising technology companies that sell data as
+        anonymous, the data protection authority's sandbox "is an early signal of where the ANPD draws the
+        line".
+      sources: [ppcland-sandbox-2026]
     - text: >-
         Writing in Fortune, Mia Osmonbekov reported that industry figures see Brazil as a possible
         "release valve" for limits on building data centres in the United States, while officials are
@@ -338,7 +339,7 @@ culture:
 
 news:
   meta:
-    checked: 2026-12-12
+    checked: 2026-12-24
     evidence_depth: moderate
     review: editor_approved
   items:
@@ -352,7 +353,8 @@ news:
         centres and to changes in work from automation. Hermano Tercius of the Ministry of Communications
         represented Brazil.
       why_it_matters: >-
-        It is Brazil's most recent international commitment on AI. It does not refer to safety.
+        It is a recent international commitment by Brazil on AI. As reported, it covers sustainability and jobs
+        rather than the safety of AI systems.
       sources: [brasildefato-antalya-2026, timesbrasil-antalya-2026]
       topics: [international, sustainability, jobs]
     - id: ethics-self-assessment
@@ -364,8 +366,8 @@ news:
         ethical impact self-assessment for AI, developed with advice from the World Bank, for federal
         government bodies.
       why_it_matters: >-
-        It is one of the few AI risk tools in use across the federal government; the article does not say
-        that its use is mandatory.
+        It gives federal bodies a common way to look at the risks of their AI. The article does not say that its
+        use is mandatory.
       sources: [cd-aie-2026]
       topics: [public sector, risk assessment]
     - id: brazil-europe-forum
@@ -373,50 +375,50 @@ news:
       date: 2026-11-11
       kind: development
       summary: >-
-        The two-day forum at the Ministry of Foreign Affairs covered how to check whether AI meets quality
-        and safety requirements, including testing methods, failure detection, robustness and reference
-        standards. The ANPD and the health regulator, Anvisa, took part.
+        The two-day forum at the Itamaraty Palace in Brasília was called to discuss how to check whether AI
+        meets quality and safety requirements, including testing methods, failure detection, robustness and
+        reference standards. The programme included the ANPD and the health regulator, Anvisa.
       why_it_matters: >-
-        Brazil has no AI safety institute; Inmetro's AI centre is one of the public bodies working on how
-        AI is tested.
+        Brazil has no AI safety institute. Inmetro takes part, through the AI centre it created in 2025, in
+        government and technical discussions on testing AI.
       sources: [agenciagov-forum-2026]
       topics: [testing, standards, international]
     - id: ai-bill-chamber
-      headline: Government seeks a vote on the AI bill in the Chamber of Deputies this year
-      date: 2026-11-01
+      headline: Chamber approves urgency for the AI bill, then puts off the vote until February
+      date: 2026-12-21
       kind: development
       summary: >-
-        Brasil 247 reported that the government wants the bill passed in 2026. The rapporteur in the
-        Chamber is Aguinaldo Ribeiro. In August the rapporteur said a vote should come at the end of the
-        year; the vote had been postponed several times.
+        The Chamber of Deputies approved urgency for PL 2338/2023 on 16 December, with 298 votes in favour. On 21 December
+        its president, Hugo Motta, moved the vote on the bill to early February 2027 after business groups asked for more
+        time to review the text. The rapporteur, Aguinaldo Ribeiro, plans a revised report before then.
       why_it_matters: >-
-        Until the Chamber votes, Brazil has no general AI law; if it amends the text, the bill returns to
-        the Senate.
-      sources: [brasil247-2026, chambarelli-2026]
+        Until the Chamber votes, Brazil has no general AI law; if it amends the text, the bill returns to the Senate.
+      sources: [mobiletime-urgency-2026, latintimes-delay-2026, chambarelli-2026]
       topics: [regulation, AI bill]
     - id: sandbox-report
-      headline: ANPD publishes its second monitoring report on the AI regulatory sandbox
-      date: 2026-10-09
+      headline: ANPD reports on the testing of three companies' AI in its regulatory sandbox
+      date: 2026-10
       kind: development
       summary: >-
-        The report covers the testing of three companies' AI systems. The ANPD says the main aim of the
-        sandbox is to produce evidence for regulatory policy. The project was a finalist in the 2026
-        Global Privacy Assembly awards.
+        The data protection authority's second monitoring report covers a route recommender for metro
+        passengers, a medical chatbot and a security layer for AI agents. The route recommender scored 45
+        out of 100, below the 50 needed to continue, and was allowed to go on with conditions. A final
+        report has since been published.
       why_it_matters: >-
-        Under the government's bill, the ANPD would be the designated authority for AI regulation.
-      sources: [legismap-sandbox-2026, planalto-pl6237]
+        The second report says the testing had not yet produced conclusive grounds for a new rule. Under
+        the government's bill, the ANPD would be the designated authority for AI regulation.
+      sources: [ppcland-sandbox-2026, anpd-sandbox-cycle2-2026, anpd-sandbox-final-2026, planalto-pl6237]
       topics: [sandbox, transparency, data protection]
     - id: medical-rules
       headline: Rules on AI in medicine take effect
       date: 2026-08-26
       kind: foundational
       summary: >-
-        The Federal Council of Medicine's resolution keeps final authority over diagnosis and treatment
-        with physicians, and bars AI from communicating diagnoses, prognoses or treatment decisions
-        directly to patients.
+        The Federal Council of Medicine's resolution keeps final authority over diagnosis and treatment with
+        physicians. AI is a support tool, and may not give patients a diagnosis without a person's involvement.
       why_it_matters: >-
         It is one of the sector rules that apply to AI while there is no general law.
-      sources: [tozzini-2026]
+      sources: [cfm-ai-2026, tozzini-2026]
       topics: [health, human oversight]
     - id: waico
       headline: Brazil becomes a founding member of a China-led AI cooperation organisation
@@ -438,7 +440,7 @@ news:
         The front is to follow public policy on AI, monitor the ANPD and the national AI strategy, and
         align Brazil with guidelines from the OECD, the G20 and the UN.
       why_it_matters: >-
-        It gives members of both houses a standing forum on AI while the AI bill is pending.
+        It gives members of Congress a standing forum on AI while the AI bill is pending.
       sources: [cd-front-2026]
       topics: [parliament, governance]
     - id: sia-bill
@@ -446,9 +448,9 @@ news:
       date: 2025-12-08
       kind: foundational
       summary: >-
-        The bill would set up a national system for regulating AI under a council of ministers, with
-        the ANPD as its designated authority alongside sector regulators. It lets federal bodies
-        encourage research and training, but creates no fund.
+        The bill would set up a national system for regulating AI under a council of the heads of up to five
+        ministries and the ANPD, with the ANPD as its designated authority alongside sector regulators. It
+        creates no fund.
       why_it_matters: >-
         It complements the AI bill on who would oversee AI.
       sources: [planalto-pl6237, dplnews-sia-2025, tozzini-2026]
@@ -469,11 +471,11 @@ news:
       date: 2024-12-10
       kind: foundational
       summary: >-
-        The Senate approved PL 2338/2023 with amendments and sent it to the Chamber of Deputies, which set
-        up a special committee to examine it.
+        The Senate approved PL 2338/2023 with amendments and sent it to the Chamber of Deputies, which set up a
+        special committee to examine it.
       why_it_matters: >-
         It is the closest Brazil has come to a general AI law.
-      sources: [casrai-pl2338-2026, chambarelli-2026]
+      sources: [chambarelli-2026]
       topics: [regulation, AI bill]
     - id: chip-licences
       headline: US rule requiring licences for some AI chip shipments to Brazil takes effect
@@ -517,12 +519,12 @@ news:
     - id: redata
       headline: Tax breaks for data centres become law
       date: 2026-09-15
-      kind: development
+      kind: foundational
       stream: ai
       summary: >-
-        The REDATA law suspends federal taxes on qualifying data centre equipment. In return, companies
-        must offer at least 10% of qualifying computing services to Brazilian customers and invest 2% of
-        the value of the equipment in research in Brazil.
+        The REDATA law cuts taxes on qualifying data centre equipment. In return, companies must offer at least
+        10% of qualifying computing services to Brazilian customers and invest 2% of the value of the equipment
+        in research in Brazil.
       why_it_matters: >-
         The government says 60% of Brazilian digital data is processed abroad.
       sources: [fortune-redata-2026]
@@ -548,9 +550,9 @@ principles:
     review: editor_approved
     gaps: >-
       The OECD AI Principles are used because Brazil has no set of AI principles of its own in force; we
-      searched again on 19 November 2026.
-      Sector rules are described from a law firm briefing; we did not read the resolutions themselves.
-      How general consumer and anti-discrimination law apply to AI is not covered in this draft.
+      searched again on 19 November 2026. Sector rules are described from a law firm briefing; we did not read
+      the resolutions themselves. How anti-discrimination law applies to AI is not covered, and data protection
+      and consumer law are described only briefly.
   framework:
     name: the OECD AI Principles
     nav: OECD AI Principles
@@ -562,12 +564,12 @@ principles:
         them. The proposed Brazilian AI Plan 2024-2028, "IA para o Bem de Todos", lists ten premises, such
         as ethics and responsibility in the use of AI, but does not define them as principles. The AI bill,
         PL 2338/2023, sets out its own principles, but it is not law.
-      sources: [oecd-principles, oecd-recommendation, teletime-ebia-2021, pbia-2024, casrai-pl2338-2026]
+      sources: [camara-pl2338-text, oecd-principles, oecd-recommendation, teletime-ebia-2021, pbia-2024]
   intro:
     - text: >-
         Brazil has no general AI law. Some principles are backed by data protection law and by rules in
         particular sectors, such as telecoms and medicine; the others rest on plans, guidance and pilots.
-      sources: [tozzini-2026, legismap-sandbox-2026]
+      sources: [tozzini-2026, anpd-sandbox-final-2026]
     - text: >-
         Below, each principle is shown with what it asks, how far Brazilian law backs it, the bodies and
         tools that carry it today, and evidence on how it works in practice.
@@ -595,7 +597,7 @@ principles:
             In joining the Antalya Pledge, Brazil committed to attend to the environmental impact of data
             centres and to the effects of automation on work.
           sources: [brasildefato-antalya-2026]
-      regulators: [Ministry of Science, Technology and Innovation]
+      regulators: ["Ministry of Science, Technology and Innovation"]
 
     - key: rights
       name: Respect for the rule of law, human rights and democratic values, including fairness and privacy
@@ -611,12 +613,12 @@ principles:
           Data protection law applies to AI that uses personal data, and the telecoms regulator has made
           principles including fairness, non-discrimination and privacy mandatory in its sector. There is
           no general AI law.
-        sources: [legismap-sandbox-2026, tozzini-2026]
+        sources: [anpd-sandbox-final-2026, tozzini-2026]
       how_it_works:
         - text: >-
-            The ANPD's sandbox tests whether AI systems that use personal data comply with data protection
-            law.
-          sources: [legismap-sandbox-2026]
+            The ANPD's pilot sandbox tested the transparency, explainability and data protection of three
+            companies' AI systems.
+          sources: [anpd-sandbox-final-2026]
         - text: >-
             Anatel's 2025 resolution sets principles for AI in telecoms that operators must follow.
           sources: [tozzini-2026]
@@ -632,17 +634,19 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          Transparency and explainability are among the mandatory principles for AI in telecoms. Outside
-          that sector we found no general duty in our sources.
-        sources: [tozzini-2026]
+          The data protection law gives people a right to have automated decisions reviewed, and the Consumer
+          Protection Code covers transparency. Transparency and explainability are also among the mandatory
+          principles for AI in telecoms.
+        sources: [chambarelli-2026, tozzini-2026]
       how_it_works:
         - text: >-
-            Transparency and explainability are the focus of the ANPD's sandbox, whose testing method was
-            developed with the University of São Paulo.
-          sources: [legismap-sandbox-2026]
+            Algorithmic transparency and explainability were the focus of the ANPD's pilot sandbox, whose
+            testing method was developed by the University of São Paulo's Centre for AI and Machine Learning.
+          sources: [anpd-sandbox-final-2026]
         - text: >-
-            The ANPD's director has described algorithmic transparency as central to responsible AI.
-          sources: [legismap-telebrasil-2026]
+            Lorena Giuberti, a director of the ANPD, has said that turning clarity about automated decisions
+            into effective practice is one of the greatest regulatory challenges today.
+          sources: [convergencia-transparency-2025]
       regulators: [National Data Protection Authority (ANPD), Anatel]
 
     - key: safety
@@ -650,20 +654,21 @@ principles:
       short: Safety
       asks:
         text: >-
-          "AI systems should be robust, secure and safe throughout their entire lifecycle", and it should
-          be possible to override, repair or decommission them safely if they risk causing undue harm.
+          "AI systems should be robust, secure and safe throughout their entire lifecycle", with mechanisms, as
+          appropriate, to override, repair or decommission them safely if they risk causing undue harm.
         sources: [oecd-recommendation]
       footing: partly_binding
       footing_note:
         text: >-
           In telecoms, the mandatory principles include reliability. We found no other binding duty on the
-          safety of AI systems, and Brazil has no AI safety institute.
+          safety of AI systems, and no AI safety institute.
         sources: [tozzini-2026, cebri-aiso-2025]
       how_it_works:
         - text: >-
-            Inmetro's AI centre works on reference standards and methods for testing AI, including failure
-            detection and robustness.
-          sources: [agenciagov-forum-2026]
+            The coordinator of Inmetro's AI centre says references are fundamental for testing the safety,
+            robustness and resilience of AI. The centre lists proficiency testing among its services, and
+            checking AI used in MRI scans among its projects.
+          sources: [agenciagov-forum-2026, inmetro-ciai-slides]
         - text: >-
             Federal bodies can use an ethical impact self-assessment to identify the risks of the AI they
             develop and use.
@@ -681,16 +686,18 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          Sector rules assign responsibility in some fields: in medicine, the physician keeps final
-          authority over decisions supported by AI. The AI bill's rules on liability are not law.
-        sources: [tozzini-2026, casrai-pl2338-2026]
+          The Consumer Protection Code covers liability for products and services. Sector rules assign
+          responsibility in some fields: in medicine, the physician keeps final authority over decisions
+          supported by AI. The AI bill's rules on liability are not law.
+        sources: [chambarelli-2026, tozzini-2026]
       how_it_works:
         - text: >-
             The Federal Council of Medicine's resolution treats AI as a support tool for physicians.
           sources: [tozzini-2026]
         - text: >-
-            The securities regulator, CVM, created a financial technology division in July 2026 that will
-            set guidelines for AI-based analytical tools.
+            The securities regulator, CVM, created a financial technology division in July 2026. Its tasks
+            include guidelines for advanced analytical and computational tools, in line with AI governance
+            policies.
           sources: [tozzini-2026]
       regulators: [Federal Council of Medicine, Securities and Exchange Commission of Brazil (CVM), National Data Protection Authority (ANPD)]
 
@@ -708,7 +715,7 @@ areas_for_improvement:
         Brazil has data protection law, sector rules, a regulatory sandbox and work on AI testing. Lawyers,
         think tanks, public bodies and the government itself point to areas where these could be
         strengthened.
-      sources: [casrai-pl2338-2026, cebri-aiso-2025, agenciagov-forum-2026, dplnews-sia-2025]
+      sources: [cebri-aiso-2025, agenciagov-forum-2026, dplnews-sia-2025]
   items:
     - id: general-law
       title: A general legal framework for AI
@@ -718,13 +725,13 @@ areas_for_improvement:
         text: >-
           Data protection law and rules in some sectors apply to AI. The AI bill passed the Senate in
           December 2024 and is before the Chamber of Deputies.
-        sources: [tozzini-2026, casrai-pl2338-2026]
+        sources: [tozzini-2026, chambarelli-2026]
       identified:
         text: >-
-          CASRAI notes that nothing in the bill is in force or "creates an obligation for anyone today".
-          João Brant, Secretary of Digital Policies, has said that digital sovereignty depends on clear
-          laws.
-        sources: [casrai-pl2338-2026, brasil247-2026]
+          The federal government sees approving a regulatory framework as important for legal certainty, for
+          protecting rights and for developing the technology in Brazil, Brasil 247 reports. João Brant,
+          Secretary of Digital Policies, has said that digital sovereignty depends on clear laws.
+        sources: [brasil247-2026]
       elsewhere:
         - text: >-
             A general AI law that sorts AI systems by risk, with duties for high-risk systems and for
@@ -738,8 +745,8 @@ areas_for_improvement:
       principles: [safety]
       in_place:
         text: >-
-          Inmetro's AI centre, created in 2025, works on methods for testing AI. Brazil has no AI safety
-          institute.
+          Inmetro takes part, through the AI centre it created in 2025, in government and technical discussions
+          on testing AI. Brazil has no AI safety institute.
         sources: [agenciagov-forum-2026, cebri-aiso-2025]
       identified:
         text: >-
@@ -748,7 +755,7 @@ areas_for_improvement:
         sources: [cebri-aiso-2025]
       elsewhere:
         - text: >-
-            Public AI safety institutes, studied in the CEBRI and ITS Rio paper.
+            AI safety institutes, which the CEBRI and ITS Rio paper gives as examples.
           used_in: [GB, US, EU, JP]
           sources: [cebri-aiso-2025]
         - text: >-
@@ -762,9 +769,10 @@ areas_for_improvement:
       principles: [safety, transparency]
       in_place:
         text: >-
-          Inmetro hosted a forum with European experts on testing methods and standards in November 2026,
-          and the ANPD's sandbox uses a testing method developed with the University of São Paulo.
-        sources: [agenciagov-forum-2026, legismap-sandbox-2026]
+          Inmetro hosted a forum with European experts on testing methods and standards in November 2026, and
+          the ANPD's pilot sandbox used a testing method developed by the University of São Paulo's Centre for
+          AI and Machine Learning.
+        sources: [agenciagov-forum-2026, anpd-sandbox-final-2026]
       identified:
         text: >-
           Charles Prado, coordinator of Inmetro's AI centre, said organisations need references against
@@ -772,9 +780,10 @@ areas_for_improvement:
         sources: [agenciagov-forum-2026]
       elsewhere:
         - text: >-
-            Accreditation of independent firms that test AI systems.
+            An AI Tester Accreditation Programme, run by the AI Verify Foundation, which has accredited five
+            testing firms.
           used_in: [SG]
-          sources: [ag-imda-2026]
+          sources: [aivf-tap-2026]
 
     - id: incident-reporting
       title: Reporting of AI incidents
@@ -783,7 +792,7 @@ areas_for_improvement:
       in_place:
         text: >-
           We found no duty to report AI incidents in Brazilian law in our sources.
-        sources: [tozzini-2026, casrai-pl2338-2026]
+        sources: [tozzini-2026]
       identified:
         text: >-
           The government's bill on a national AI system would let the ANPD set binding general rules on
@@ -791,8 +800,8 @@ areas_for_improvement:
         sources: [planalto-pl6237]
       elsewhere:
         - text: >-
-            A state law requiring large frontier developers to publish safety frameworks and report
-            critical safety incidents.
+            A state law requiring large frontier developers to publish safety frameworks, and frontier
+            developers to report critical safety incidents.
           used_in: [US]
           sources: [fpf-sb53-2025]
 
@@ -813,24 +822,25 @@ contacts:
       based: Brasília
       about:
         text: >-
-          The data protection authority. It runs the regulatory sandbox for AI and would be the
+          The data protection authority. It has run a pilot regulatory sandbox for AI and would be the
           designated authority for AI regulation under the government's bill.
-        sources: [legismap-sandbox-2026, planalto-pl6237]
+        sources: [anpd-sandbox-final-2026, planalto-pl6237]
     - name: Ministry of Science, Technology and Innovation (MCTI)
       type: government
       url: https://www.gov.br/mcti/pt-br
       based: Brasília
       about:
         text: >-
-          Published the Brazilian AI Strategy and is responsible for the national AI plan.
-        sources: [teletime-ebia-2021, folha-pbia-2024]
+          Published the Brazilian AI Strategy and coordinates the group managing the national AI plan.
+        sources: [teletime-ebia-2021, pbia-status-2025]
     - name: National Institute of Metrology, Quality and Technology (Inmetro)
       type: government
       url: https://www.gov.br/inmetro/pt-br
       about:
         text: >-
-          The national metrology institute. Its AI centre works on methods and standards for testing AI.
-        sources: [agenciagov-forum-2026]
+          The national metrology institute. Its AI centre aims to advance AI "so that Brazilians can safely use
+          products and services that integrate AI".
+        sources: [inmetro-ciai-slides]
     - name: Institute for Technology and Society of Rio (ITS Rio)
       type: research_institute
       url: https://itsrio.org/en/en-home
@@ -855,10 +865,9 @@ contacts:
       based: São Paulo
       about:
         text: >-
-          A non-profit research association. Its AI with Rights project "aims to advance a
-          rights-centered agenda of AI regulation", and with the internet law centre of the Brasília
-          Institute of Public Law (IDP) it sent proposals on PL 2338/2023 to the Chamber of Deputies'
-          special committee in 2025.
+          A non-profit research association. Its AI with Rights project "aims to advance a rights-centered
+          agenda of AI regulation", and with CEDIS, a centre at the IDP, it sent proposals on PL 2338/2023 to
+          the Chamber of Deputies' special committee in 2025.
         sources: [dpb-ai-rights, dpb-contribution-2025]
     - name: Center for Artificial Intelligence (C4AI), University of São Paulo
       type: university
@@ -866,9 +875,9 @@ contacts:
       based: São Paulo
       about:
         text: >-
-          An AI research centre at the University of São Paulo, supported by IBM and the São Paulo
-          Research Foundation. It "supports studies on the social and economic impact of AI" and aims
-          to take part in discussions on AI public policy.
+          An AI research centre at the University of São Paulo, supported by IBM and the São Paulo Research
+          Foundation. It "supports studies on the social and economic impact of AI", and lists public policies
+          among its research challenges.
         sources: [c4ai-about]
     - name: National Institute of Science and Technology in Responsible AI (INCT TILD-IAR)
       type: network
@@ -876,9 +885,9 @@ contacts:
       based: Belo Horizonte
       about:
         text: >-
-          A network of more than 80 researchers from 30 institutions, coordinated by the Federal
-          University of Minas Gerais from 2025. It works on responsible AI for Portuguese, including
-          auditable algorithms and tools against disinformation and online hate speech.
+          A network of more than 80 researchers from 30 institutions, coordinated by professors at the federal
+          universities of Minas Gerais and Amazonas from 2025. It works on responsible AI for Portuguese,
+          including auditable algorithms and tools against disinformation and online hate speech.
         sources: [ufmg-inct-2025]
     - name: Ethical and Safe AI Network (RAIES)
       type: network
@@ -923,25 +932,6 @@ sources:
     type: government
     language: pt
     note: "Announcement of the Brazil-Europe Forum on Data Governance, Regulation and AI Standards, 11 and 12 November 2026."
-  - id: legismap-sandbox-2026
-    title: ANPD publica 2º Relatório Parcial de Monitoramento do Sandbox Regulatório em Inteligência Artificial
-    publisher: Legismap (republishing an ANPD news item)
-    url: https://legismap.com.br/conteudos/artigos-e-noticias/anpd-publica-2-relatorio-parcial-de-monitoramento-do-sandbox-regulatorio-em-inteligencia-artificial
-    published: 2026-10-09
-    accessed: 2026-11-19
-    origin: inside
-    type: regulator
-    language: pt
-  - id: legismap-telebrasil-2026
-    title: "ANPD | Regulação da Inteligência Artificial em pauta no Painel TeleBrasil Summit 2026"
-    publisher: Legismap (republishing an ANPD news item)
-    url: https://legismap.com.br/conteudos/artigos-e-noticias/regulacao-da-inteligencia-artificial-em-pauta-no-painel-telebrasil-summit-2026
-    published: 2026-05-20
-    accessed: 2026-11-19
-    origin: inside
-    type: regulator
-    language: pt
-    note: The article gives the director's name once as Lorena Giuberti and elsewhere as Lorena Coutinho.
   # Brazilian media and organisations
   - id: brasil247-2026
     title: Governo Lula acelera regulamentação da inteligência artificial e das big techs no Congresso
@@ -1115,11 +1105,11 @@ sources:
     title: PL 2338/2023 (ficha de tramitação)
     publisher: Câmara dos Deputados
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262
-    accessed: 2026-12-12
+    accessed: 2026-12-24
     origin: inside
     type: parliament
     language: pt
-    note: Progress record. Latest action read was dated 13 November 2026; status "Aguardando Parecer do(a) Relator(a) na Comissão Especial sobre Inteligência Artificial". Rapporteur Aguinaldo Ribeiro.
+    note: Progress record. On 24 December 2026 its status was "Aguardando Deliberação no Plenário" (awaiting a decision on the floor). Rapporteur Aguinaldo Ribeiro.
   - id: planalto-pl6237
     title: Projeto de Lei n.º 6.237, de 2025
     publisher: Presidência da República
@@ -1248,16 +1238,6 @@ sources:
     language: pt
     note: By Andre Amadei. Reports a Pew Research Center survey; fieldwork dates and sample size are not given.
   # Outside Brazil
-  - id: casrai-pl2338-2026
-    title: "Brazil's AI Bill PL 2338: Approved, Not Law"
-    publisher: CASRAI
-    url: https://casrai.org/guides/brazil-ai-bill-pl-2338-status
-    published: 2026-09-25
-    accessed: 2026-11-19
-    origin: outside
-    type: civil_society
-    language: en
-    note: By the CASRAI Editorial Board. Reports the Chamber of Deputies record, whose latest entry was dated 2 September 2026.
   - id: dplnews-sia-2025
     title: "Brasil | Gobierno propone sistema nacional de IA y fortalecer papel de la autoridad de protección de datos"
     publisher: DPL News
@@ -1347,15 +1327,6 @@ sources:
     origin: outside
     type: government
     language: en
-  - id: theprint-new-delhi-2026
-    title: AI Summit ends with 88 nations adopting New Delhi Declaration, calls for cooperation, sovereignty
-    publisher: ThePrint
-    url: https://theprint.in/tech/ai-summit-ends-with-88-nations-adopting-new-delhi-declaration-calls-for-cooperation-sovereignty/2860446
-    published: 2026-02-21
-    accessed: 2026-11-19
-    origin: outside
-    type: journalism
-    language: en
   - id: nl-frontier-call-2026
     title: A Call for Control of Frontier AI Models
     publisher: Government of the Netherlands
@@ -1376,16 +1347,6 @@ sources:
     type: government
     language: en
     note: Page last updated 19 October 2026.
-  - id: ag-imda-2026
-    title: IMDA introduces new AI testing and cybersecurity initiatives
-    publisher: Allen & Gledhill
-    url: https://www.allenandgledhill.com/sg/publication/articles/34742/imda-introduces-new-ai-testing-and-cybersecurity-initiatives
-    published: 2026-10-28
-    accessed: 2026-11-19
-    origin: outside
-    type: industry
-    language: en
-    note: Law firm briefing on Singapore.
   - id: fpf-sb53-2025
     title: "California's SB 53: The First Frontier AI Law, Explained"
     publisher: Future of Privacy Forum
@@ -1395,3 +1356,109 @@ sources:
     origin: outside
     type: civil_society
     language: en
+  - id: pib-new-delhi-2026
+    title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+    published: 2026-02-21
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: mobiletime-urgency-2026
+    title: Câmara aprova requerimento de urgência para PL do Marco Legal de IA
+    publisher: Mobile Time
+    url: https://mobiletime.com.br/noticias/16/12/2026/camara-urgencia-votar-ia
+    published: 2026-12-16
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: pt
+    note: By Isabel Butcher. Translated by us.
+  - id: latintimes-delay-2026
+    title: Brazil's Chamber of Deputies Delays AI Regulation Bill Vote Until February 2027
+    publisher: Latin Times
+    url: https://www.latintimes.com/brazil-ai-bill-vote-delayed-february-2027-603248
+    published: 2026-12-22
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+    note: By Paula Celestino.
+  - id: cfm-ai-2026
+    title: Regras sobre uso da IA na medicina entram em vigor nesta quarta-feira, 26 de agosto
+    publisher: Federal Council of Medicine
+    url: https://portal.cfm.org.br/noticias/regras-sobre-uso-da-ia-na-medicina-entram-em-vigor-no-dia-26-de-agosto
+    published: 2026-08-26
+    accessed: 2026-12-24
+    origin: inside
+    type: regulator
+    language: pt
+    note: On Resolution No. 2,454/2026. Translated by us.
+  - id: anpd-sandbox-final-2026
+    title: "Relatório Final: Projeto Piloto de Sandbox Regulatório de Inteligência Artificial e Proteção de Dados"
+    publisher: National Data Protection Authority (ANPD)
+    url: https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-relatorio-final-v1-0.pdf/@@display-file/file
+    published: 2026
+    accessed: 2026-12-24
+    origin: inside
+    type: regulator
+    language: pt
+    note: Opens a PDF. Undated; the latest events it mentions are from October 2026.
+  - id: anpd-sandbox-cycle2-2026
+    title: "2º Relatório Parcial de Monitoramento: Fase de Teste, Ciclo 2"
+    publisher: National Data Protection Authority (ANPD)
+    url: https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-2deg-relatorio-parcial-de-monitoramento-ciclo-2v0-1.pdf/@@display-file/file
+    published: 2026
+    accessed: 2026-12-24
+    origin: inside
+    type: regulator
+    language: pt
+    note: Opens a PDF. Undated; PPC Land reported on it on 10 October 2026.
+  - id: ppcland-sandbox-2026
+    title: Brazil's ANPD keeps Synapse in AI sandbox despite scoring 45 of 100
+    publisher: PPC Land
+    url: https://ppc.land/brazils-anpd-keeps-synapse-in-ai-sandbox-despite-scoring-45-of-100/
+    published: 2026-10-10
+    accessed: 2026-12-24
+    origin: outside
+    type: journalism
+    language: en
+  - id: convergencia-sandbox-2026
+    title: ANPD prepara novo sandbox regulatório e monta centro próprio de IA
+    publisher: Convergência Digital
+    url: https://convergenciadigital.com.br/governo/anpd-prepara-novo-sandbox-regulatorio-e-monta-centro-proprio-de-ia/
+    published: 2026-09-02
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: pt
+  - id: convergencia-transparency-2025
+    title: "ANPD: Foco da regulação de inteligência artificial deve ser transparência algorítmica"
+    publisher: Convergência Digital
+    url: https://convergenciadigital.com.br/governo/anpd-foco-da-regulacao-de-inteligencia-artificial-deve-ser-transparencia-algoritmica/
+    published: 2025-12-01
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: pt
+  - id: inmetro-ciai-slides
+    title: Artificial Intelligence Center INMETRO (presentation)
+    publisher: Inmetro
+    url: https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/eventos/2ArtificialInteligenceCenterCharlesPradoIAInmetro.pdf
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+    note: Undated slides.
+  - id: aivf-tap-2026
+    title: AI Tester Accreditation Programme
+    publisher: AI Verify Foundation
+    url: https://aiverifyfoundation.sg/ai-assurance/tester-accreditation/
+    published: 2026-11-25
+    accessed: 2026-12-24
+    origin: outside
+    type: civil_society
+    language: en
+    note: The programme's own page. The date is when it was last changed.

@@ -13,26 +13,29 @@ code: AE
 name: United Arab Emirates
 status: draft
 last_reviewed: 2026-11-22
+updated: 2026-12-24
 editor_approved: true
 reviewers: []
 
 summary:
   overview:
     - text: >-
-        The UAE has no general AI law. A federal decree-law issued in December 2026 governs the use of AI
-        by federal government bodies only, requiring risk assessment and human review and barring AI from
-        exercising their discretionary powers. In June 2026 the UAE announced a Federal Authority for
-        Artificial Intelligence and Data, reporting to the Cabinet; lawyers say it is not yet clear whether
-        it will have rule-making or enforcement powers.
+        The UAE has no general AI law. A federal decree-law issued in December 2026 governs the use of AI by
+        federal government bodies and others carrying out government functions. It requires risk assessment and
+        human review, and bars AI from exercising discretionary powers. In June 2026 the UAE announced a Federal
+        Authority for Artificial Intelligence and Data, reporting to the Cabinet; lawyers say it is not yet
+        clear whether it will have rule-making or enforcement powers.
       sources: [national-decree-2026, gulfnews-decree-2026, tamimi-authority-2026, morganlewis-authority-2026]
     - text: >-
         AI is guided by the UAE Charter for the Development and Use of AI (2024), which sets out twelve
-        principles including safety, human oversight and transparency, and by the national AI strategy for
-        2031. Data protection law and free-zone rules on automated decisions apply to AI using personal data.
-      sources: [charter-pdf, twobirds-tracker]
+        principles including safety, human oversight and transparency, and by the national AI strategy for 2031.
+        Data protection law applies to AI that uses personal data. One free zone, the Dubai International
+        Financial Centre (DIFC), has binding rules on it, which it updated in December 2026.
+      sources: [charter-pdf, twobirds-tracker, mayerbrown-difc-2026, mediaoffice-difc-2026]
     - text: >-
-        The government is moving public services to AI agents. The minister responsible for AI says agents
-        will not make decisions affecting people's livelihoods, and every agent's actions will be logged.
+        The government is moving public services to AI agents. The minister responsible for AI says these agents
+        will not make decisions that could affect people's livelihoods, and that every agent's actions will be
+        logged.
       sources: [kt-olama-agents-2026, dubai-mediaoffice-2026]
     - text: >-
         Use of AI is very high and so is trust in current rules. In a KPMG study, 97% of UAE residents said
@@ -40,13 +43,13 @@ summary:
       sources: [kpmg-trust-2025]
   regulation_line:
     text: >-
-      No general AI law: a law on AI use by federal government bodies, a non-binding national AI
-      charter, data protection law, and a new federal authority for AI and data whose powers are still
-      being defined.
-    sources: [national-decree-2026, tamimi-authority-2026, charter-pdf]
+      No general AI law: a law on AI use by federal government bodies, media rules on AI-made images, a
+      non-binding national AI charter, data protection law, binding rules in one financial free zone, and a new
+      federal authority for AI and data whose powers are still being defined.
+    sources: [national-decree-2026, national-media-council-2025, tamimi-authority-2026, charter-pdf, mayerbrown-difc-2026]
 
 facets:
-  regulatory_approach: voluntary_guidance
+  regulatory_approach: sector_and_existing_law
   safety_institute:
     status: "no"
     sources: [twobirds-tracker, kt-albannai-2026]
@@ -60,7 +63,7 @@ facets:
   national_polling: international_only
   commitments:
     - key: bletchley_declaration
-      status: signed
+      status: joined
       date: 2023-11-01
       sources: [gov-bletchley-2023]
     - key: seoul_declaration
@@ -69,6 +72,9 @@ facets:
     - key: paris_statement
       status: not_signed
       sources: [elysee-paris-2025]
+    - key: new_delhi_declaration
+      status: endorsed
+      sources: [pib-new-delhi-2026]
 
 attitudes:
   meta:
@@ -96,9 +102,9 @@ attitudes:
       source: thenational-bcg-2026
   statements:
     - text: >-
-        In the KPMG study, 84% said they would be more willing to trust AI systems if assured they were
-        used in a trustworthy way. 73% said they felt cautious about online content because AI might have
-        been used, and 36% were unsure they could identify AI misinformation.
+        In the KPMG study, 84% said they would be more willing to trust AI systems if assured they were used in
+        a trustworthy way. About 73% said they felt cautious about online content because AI might have been
+        used, and 36% were unsure they could identify AI misinformation.
       sources: [kpmg-trust-2025]
     - text: >-
         86% agreed that news and social media companies must make sure people can detect AI-generated
@@ -111,52 +117,54 @@ regulation:
     evidence_depth: moderate
     review: editor_approved
     gaps: >-
-      The official announcement of the Federal Authority for Artificial Intelligence and Data names no
-      decree, start date or enforcement powers, and the UAE AI portal (ai.gov.ae) did not describe the
-      authority when checked; its possible powers are described from two law firm briefings. The
-      announcement calls it the "Artificial Intelligence and Data Authority"; media and lawyers add
-      "Federal". The San Francisco Declaration was read in full from the US State Department's release.
-      Emirate-level rules other than those of the DIFC and ADGM free zones are not covered. The December
-      2026 decree-law on AI in federal entities is described from news reports and a law firm briefing; the
-      reports we read give no decree number or start date, and we could not open the official news agency
-      report or the text.
+      The official announcement of the Federal Authority for Artificial Intelligence and Data names no decree,
+      start date or enforcement powers, and the UAE AI portal (ai.gov.ae) did not describe the authority when
+      checked; its possible powers are described from two law firm briefings. The announcement calls it the
+      "Artificial Intelligence and Data Authority"; media and lawyers add "Federal". The San Francisco
+      Declaration was read in full from the US State Department's release. Emirate-level rules other than those
+      of the DIFC and ADGM free zones are not covered. DIFC's rules are described from law firm briefings and an
+      official announcement, not from their text. The December 2026 decree-law on AI in federal entities is
+      described from news reports and a law firm briefing; the reports we read give no decree number or start
+      date, and we could not open the official news agency report or the text.
   items:
     - kind: law
       title: Federal Decree-Law on the use of AI systems by federal entities
       date: 2026-12-08
       status: Issued on 8 December 2026; number and start date not given in the reports we read
       text: >-
-        Covers federal government entities, their committees and those carrying out government functions,
-        but not private companies or free zones. AI may support analysis and recommendations but may not
-        exercise discretionary powers. Entities must assess and classify risks before and during use, keep
-        human oversight proportionate to the risk, tell people when AI played a material role in a decision
-        with legal effects on them, and keep rights of objection, appeal and review. The Cabinet will issue
-        general rules and may set specific ones for sectors or entities.
+        Covers federal government entities, their committees and those carrying out government functions. It
+        does not otherwise apply to private companies, or to free zones. AI may support analysis and
+        recommendations but may not exercise discretionary powers. Entities must assess and classify risks
+        before and during use, keep human oversight proportionate to the risk, and tell people when AI played a
+        material role in a decision with legal effects on them, subject to confidentiality rules. Rights to
+        object, appeal and seek review stay where the law provides them. The Cabinet can issue general rules and
+        set specific ones for sectors or entities.
       sources: [national-decree-2026, gulfnews-decree-2026, kt-decree-2026, tamimi-decree-2026]
     - kind: institution
       title: Federal Authority for Artificial Intelligence and Data
       date: 2026-06-14
-      status: Approved on 14 June 2026; no decree, start date or enforcement powers published
+      status: Approved on 14 June 2026; the announcement names no decree, start date or enforcement powers
       text: >-
-        Described in the government's announcement as "the single national body responsible for data,
-        artificial intelligence and digital government in the UAE", reporting directly to the Cabinet and
-        chaired by Omar Sultan Al Olama, Minister of State for Artificial Intelligence. It brings together
-        the UAE AI Office, the digital government sector of the telecommunications regulator (TDRA) and the
-        UAE Data Office. Its role includes leading the national AI strategy, setting standards for data,
-        AI and digital government, checking compliance across federal bodies and supporting cybersecurity.
-        Al Tamimi notes it is unclear "whether it will have rulemaking, supervisory or enforcement powers".
+        Described in the government's announcement as "the single national body responsible for data, artificial
+        intelligence and digital government in the UAE", reporting directly to the Cabinet and chaired by Omar
+        Sultan Al Olama, Minister of State for Artificial Intelligence. It takes over functions from the Office
+        of Artificial Intelligence, Digital Economy and Remote Work Applications, the digital government sector
+        of the Telecommunications and Digital Government Regulatory Authority (TDRA) and the UAE Data Office.
+        Its role includes leading the national AI strategy, setting standards for data, AI and digital
+        government, checking compliance across federal bodies and supporting cybersecurity. Al Tamimi notes it
+        is unclear "whether it will have rulemaking, supervisory or enforcement powers".
       sources: [mediaoffice-authority-2026, morganlewis-authority-2026, tamimi-authority-2026]
     - kind: international
       title: San Francisco Declaration
       date: 2026-11-15
       status: Signed in San Francisco on 15 November 2026 by the United States and nine partners, including the UAE
       text: >-
-        A declaration of "common understanding", not a treaty. It defines the sensitive technologies and
-        critical infrastructure behind "super intelligence (SI)" supply chains (a footnote says that for
-        some participants this means AI) that participants consider essential to economic security,
-        including technologies "whose unauthorized transfer or misuse could pose significant risks" to
-        their economic and national security. It affirms that safeguarding them "is a shared endeavor",
-        and the participants resolve to set up working groups to carry this into practice.
+        A declaration of "common understanding". It defines the sensitive technologies and critical
+        infrastructure behind "super intelligence (SI)" supply chains (a footnote says that for some
+        participants this means AI) that participants consider essential to economic security, including
+        technologies "whose unauthorized transfer or misuse could pose significant risks" to their economic and
+        national security. It affirms that safeguarding them "is a shared endeavor", and the participants
+        resolve to set up working groups to carry this into practice.
       sources: [state-sf-declaration-2026, au-sf-declaration-2026, thenational-sf-2026, bgov-sf-2026]
     - kind: guidance
       title: UAE Charter for the Development and Use of Artificial Intelligence
@@ -179,12 +187,34 @@ regulation:
       sources: [twobirds-tracker, tamimi-authority-2026, morganlewis-authority-2026]
     - kind: law
       title: Free-zone data protection rules (DIFC and ADGM)
-      date: "2021"
-      status: In force in the two financial free zones
+      date: 2026-12-22
+      status: In force in the two financial free zones; DIFC updated its rules on 22 December 2026
       text: >-
-        Regulation 10 of DIFC Data Protection Law No. 5 of 2020 and Section 20 of the ADGM Data Protection
-        Regulations 2021 give rights relating to automated decision-making and profiling.
-      sources: [twobirds-tracker]
+        Both zones give rights relating to automated decisions and profiling. DIFC's Regulation 10, introduced
+        in 2023, covers AI and other autonomous systems that process personal data. They must be designed to be
+        ethical, fair, transparent, secure and accountable, people must be told when they are used, and those
+        using them must keep a register. High-risk uses are allowed only under set conditions, such as
+        appointing a responsible officer. The December 2026 update adds rules on certification, which some
+        systems must meet from 1 January 2028.
+      sources: [mayerbrown-difc-2026, mediaoffice-difc-2026, twobirds-tracker]
+    - kind: law
+      title: Media content standards and AI-made images
+      date: 2025-09-25
+      status: In force, according to a UAE Media Council statement of 25 September 2025
+      text: >-
+        The UAE Media Council says that using AI to depict national symbols or public figures without official
+        approval beforehand breaks media content standards. It treats using AI to spread misinformation, incite
+        hate speech or defame people as a media offence, which can bring fines and administrative penalties.
+      sources: [national-media-council-2025]
+    - kind: guidance
+      title: Central Bank guidance note on AI in financial services
+      date: 2026-02-23
+      status: Issued by the Central Bank of the UAE
+      text: >-
+        Covers all financial institutions the Central Bank licenses. Its core principles include governance and
+        accountability, fairness and non-discrimination, transparency and explainability, and effective human
+        oversight. The Central Bank describes them as "a reference".
+      sources: [cbuae-ai-2026]
     - kind: strategy
       title: UAE National Strategy for Artificial Intelligence 2031
       date: "2017"
@@ -196,13 +226,15 @@ regulation:
     - kind: international
       title: International agreements
       date: 2026-11-10
-      status: See filters
       text: >-
-        The UAE signed the 2023 Bletchley Declaration. It was not among the participants in the Seoul
-        Declaration in May 2024 and did not sign the Paris AI Action Summit statement in February 2025. In
-        November 2026 it joined the Children First Declaration, which includes the aim that AI should be
-        tested before it reaches children.
-      sources: [gov-bletchley-2023, gov-seoul-2024, elysee-paris-2025, thenational-children-2026]
+        The UAE joined the 2023 Bletchley Declaration. It was not among the participants in the Seoul
+        Declaration in May 2024, but the next day joined a wider ministerial statement on AI safety, innovation
+        and inclusivity. France's current list of signatories of the Paris AI Action Summit statement of
+        February 2025 does not include the UAE; a copy published by Canada's government that day does. The UAE
+        is on India's list of endorsers of the New Delhi Declaration of February 2026. In November 2026 it
+        joined the Children First Declaration, which includes the aim that AI should be tested before it reaches
+        children.
+      sources: [gov-bletchley-2023, gov-seoul-2024, gov-seoul-ministerial-2024, elysee-paris-2025, canada-paris-2025, pib-new-delhi-2026, thenational-children-2026]
 
 culture:
   meta:
@@ -214,38 +246,39 @@ culture:
       government statements or state-linked media.
   summary:
     - text: >-
-        Officials present AI as central to the economy and to government, and warn against letting
-        regulation overshadow its benefits. They say people should be trained to use AI rather than be
-        replaced by it.
+        The minister responsible for AI has said that too much focus on regulation "can sometimes overshadow the
+        practical benefits of AI", and that people should be trained to use AI rather than be replaced by it.
+        Dubai's government is introducing AI agents across its work.
       sources: [kt-olama-regulation-2026, dubai-mediaoffice-2026]
     - text: >-
-        Officials also talk about limits and checks. The minister responsible for AI has said agents will
-        not make decisions on livelihoods, and a senior adviser has called for independent safety reviews
-        of AI models rather than leaving developers to declare them safe.
+        Officials also talk about limits and checks. The same minister has said that government AI agents will
+        not make decisions that could affect livelihoods, and a senior adviser has called for independent safety
+        reviews of AI models rather than leaving developers to declare them safe.
       sources: [kt-olama-agents-2026, kt-albannai-2026]
     - text: >-
-        Large agreements with AI companies and data centre investments have prompted calls for human
-        supervision and the ability to challenge automated decisions as AI is rolled out.
-      sources: [thenational-editorial-2026, channelpost-dcw-2026]
+        After Abu Dhabi signed agreements with OpenAI, an editorial in The National called for meaningful human
+        supervision and the ability to challenge automated decisions as AI is rolled out in government.
+      sources: [thenational-editorial-2026]
     - text: >-
-        Trust in AI and in current rules is higher than the global average in the surveys reported.
+        In the surveys reported, people in the UAE were more likely than the global average to say that current
+        AI rules are sufficient, and that AI's benefits outweigh its risks.
       sources: [kpmg-trust-2025, thenational-bcg-2026]
   own_words:
     - quote: "We don't think that human life or human livelihood is something that has a dollar figure value to it."
       speaker: Omar Sultan Al Olama
-      role: Minister of State for Artificial Intelligence, Digital Economy and Remote Work Applications
+      role: Minister of State for Artificial Intelligence
       date: 2026-10-14
       source: kt-olama-agents-2026
       voice: government
     - quote: "Don't stop innovating. Take calculated risks. Don't just take risks,"
       speaker: Omar Sultan Al Olama
-      role: Minister of State for Artificial Intelligence, Digital Economy and Remote Work Applications
+      role: Minister of State for Artificial Intelligence
       date: 2026-09-21
       source: kt-olama-regulation-2026
       voice: government
     - quote: "Will it cover all corner cases? No. It's better than nothing,"
       speaker: Faisal Al Bannai
-      role: Secretary General, Advanced Technology Research Council, on independent reviews of AI safety
+      role: Secretary General, Advanced Technology Research Council, on safeguards for AI agents
       date: 2026-10-06
       source: kt-albannai-2026
       voice: government
@@ -291,14 +324,14 @@ news:
       kind: development
       summary: >-
         The decree-law lets federal government entities use AI to analyse information and prepare
-        recommendations, but not to exercise the discretionary powers entrusted to them. Entities must
-        assess and classify the risks of an AI system before and during its use, have AI decisions and
-        outputs reviewed by people in proportion to the risk, and tell people when AI played a material role
-        in a decision with legal effects on them, who keep their rights to object, appeal and seek review.
-        It does not apply to private companies or to free zones. The Cabinet will issue the detailed rules.
+        recommendations, but not to exercise the discretionary powers entrusted to them. Entities must assess
+        and classify the risks of an AI system before and during its use, have AI decisions and outputs reviewed
+        by people in proportion to the risk, and tell people when AI played a material role in a decision with
+        legal effects on them, subject to confidentiality rules. Rights to object, appeal and seek review stay
+        where the law provides them. Apart from those carrying out government functions, it does not apply to
+        private companies, or to free zones.
       why_it_matters: >-
-        It is the UAE's first federal law specifically about AI, and it puts human oversight of government
-        AI into law as public services move to AI agents.
+        It writes human oversight of government AI into federal law as public services move to AI agents.
       sources: [national-decree-2026, gulfnews-decree-2026, kt-decree-2026, tamimi-decree-2026]
       topics: [regulation, public sector, human oversight]
     - id: san-francisco-declaration
@@ -307,12 +340,12 @@ news:
       kind: development
       summary: >-
         The UAE was among nine partners that signed the San Francisco Declaration with the United States,
-        setting out which technologies and infrastructure behind advanced AI should be protected, and
-        setting up working groups on AI cooperation and security. Omran Sharaf, the UAE's assistant
-        foreign minister for advanced science and technology, attended the signing.
+        setting out which technologies and infrastructure behind "super intelligence" supply chains should be
+        protected, and agreeing to set up working groups on AI cooperation and security. Omran Sharaf, the UAE's
+        assistant foreign minister for advanced science and technology, attended the signing.
       why_it_matters: >-
-        It is the UAE's most recent international commitment on AI security, focused on protecting the
-        supply chains behind advanced AI rather than on how AI systems are tested.
+        It is an international commitment by the UAE on AI security, focused on protecting supply chains rather
+        than on how AI systems are tested.
       sources: [state-sf-declaration-2026, au-sf-declaration-2026, thenational-sf-2026]
       topics: [international, security, supply chains]
     - id: children-first
@@ -356,8 +389,9 @@ news:
       date: 2026-06-14
       kind: foundational
       summary: >-
-        The new authority, chaired by Omar Sultan Al Olama, brings together the AI Office, the UAE Data
-        Office and the digital government sector of TDRA, reporting to the Cabinet.
+        The new authority, chaired by Omar Sultan Al Olama, takes over functions from the government's AI
+        office, the UAE Data Office and the digital government sector of the telecommunications regulator, TDRA.
+        It reports to the Cabinet.
       why_it_matters: >-
         It could become the main body for AI rules in the UAE, depending on the powers it is given.
       sources: [mediaoffice-authority-2026, morganlewis-authority-2026, tamimi-authority-2026]
@@ -465,16 +499,16 @@ principles:
     basis: own
     about:
       text: >-
-        The Charter, published in July 2024 by the Minister of State for AI's office, describes itself as
-        "a guiding framework to protect the rights of the UAE community in the development or use of AI
-        solutions and technologies", aligned with the national AI strategy's aim of making the UAE a
-        leading nation in AI by 2031. All twelve of its principles are shown below, in the Charter's order.
+        The Charter, published by the government in July 2024, describes itself as "a guiding framework to
+        protect the rights of the UAE community in the development or use of AI solutions and technologies",
+        aligned with the national AI strategy's aim of making the UAE a leading nation in AI by 2031. All twelve
+        of its principles are shown below, in the Charter's order.
       sources: [charter-pdf, uae-charter-page]
   intro:
     - text: >-
-        The UAE has no general AI law. A December 2026 decree-law backs some principles for AI used by
-        federal government bodies, and data protection law and free-zone rules back some where AI uses
-        personal data; the others rest on the Charter, guidelines and government policy.
+        The UAE has no general AI law. A December 2026 decree-law backs some principles for AI used by federal
+        government bodies, and data protection law and free-zone rules back some where AI uses personal data.
+        The others rest on the Charter, guidelines and government policy.
       sources: [national-decree-2026, tamimi-authority-2026, twobirds-tracker]
     - text: >-
         Below, each principle is shown with what it asks, how far the law backs it, the bodies and tools that
@@ -512,9 +546,10 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          Since December 2026, federal government bodies must assess and classify the risks of AI systems
-          before and during use. We found no binding duty on the safety of AI systems used elsewhere.
-        sources: [national-decree-2026, tamimi-decree-2026]
+          Under a decree-law issued in December 2026, federal government bodies must assess and classify the
+          risks of AI systems before and during use. In the DIFC free zone, AI that processes personal data must
+          be designed to be secure. We found no binding duty on the safety of other AI systems.
+        sources: [national-decree-2026, tamimi-decree-2026, mayerbrown-difc-2026]
       how_it_works:
         - text: >-
             The Technology Innovation Institute is building safeguards for AI agents, and a senior adviser has
@@ -535,11 +570,13 @@ principles:
           contributing to a fair and equitable environment and improving quality of life "without exclusion
           or discrimination."
         sources: [charter-pdf]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          Fairness is set out in non-binding AI ethics guidelines. We found no AI-specific duty on bias in force.
-        sources: [twobirds-tracker]
+          In the DIFC free zone, AI that processes personal data must be designed to be fair, and a person must
+          step in where it may produce unfair or discriminatory results. Elsewhere, fairness is set out in
+          non-binding guidelines, including the Central Bank's for financial firms.
+        sources: [mayerbrown-difc-2026, twobirds-tracker, cbuae-ai-2026]
       how_it_works:
         - text: >-
             The UAE's AI ethics guidelines include fairness among their principles.
@@ -559,12 +596,12 @@ principles:
         text: >-
           The Personal Data Protection Law applies to AI that processes personal data, but its executive
           regulations have not been issued and no regulator has been clearly named for the private sector.
-        sources: [tamimi-authority-2026, morganlewis-authority-2026]
+        sources: [twobirds-tracker, tamimi-authority-2026, morganlewis-authority-2026]
       how_it_works:
         - text: >-
             The DIFC and ADGM free zones have their own data protection laws, including rights relating to
-            automated decision-making.
-          sources: [twobirds-tracker]
+            automated decision-making. DIFC's cover AI that processes personal data.
+          sources: [twobirds-tracker, mayerbrown-difc-2026]
       regulators: [DIFC and ADGM free zones]
 
     - key: transparency
@@ -578,10 +615,11 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          Since December 2026, federal government bodies must tell people when AI played a material role
-          in a decision with legal effects on them. Elsewhere, transparency is set out in non-binding
-          guidelines.
-        sources: [national-decree-2026, kt-decree-2026, twobirds-tracker]
+          Under a decree-law issued in December 2026, federal government bodies must tell people when AI played
+          a material role in a decision with legal effects on them, subject to confidentiality rules. In the
+          DIFC free zone, people must be told when a system that uses AI processes their personal data.
+          Elsewhere, transparency is set out in non-binding guidelines.
+        sources: [national-decree-2026, kt-decree-2026, mayerbrown-difc-2026, twobirds-tracker]
       how_it_works:
         - text: >-
             The government has published a guide on deepfakes alongside its AI ethics guidelines.
@@ -604,15 +642,15 @@ principles:
       footing: partly_binding
       footing_note:
         text: >-
-          Since December 2026, AI decisions and outputs in federal government bodies must be reviewed by
-          people, and AI may not exercise their discretionary powers. The DIFC and ADGM data protection
-          rules give rights relating to automated decisions in those free zones. Elsewhere, oversight rests
-          on government policy.
+          Under a decree-law issued in December 2026, AI decisions and outputs in federal government bodies must
+          be reviewed by people, and AI may not exercise their discretionary powers. The DIFC and ADGM data
+          protection rules give rights relating to automated decisions in those free zones. Elsewhere, oversight
+          rests on government policy.
         sources: [national-decree-2026, gulfnews-decree-2026, twobirds-tracker]
       how_it_works:
         - text: >-
-            The minister responsible for AI says government AI agents will not make decisions on livelihoods,
-            and every agent's actions will be logged in an "agent control tower" and audited.
+            The minister responsible for AI says government AI agents will not make decisions that could affect
+            livelihoods, and every agent's actions will be logged in an "agent control tower" and audited.
           sources: [kt-olama-agents-2026]
       regulators: [DIFC and ADGM free zones]
 
@@ -624,12 +662,14 @@ principles:
           A "responsible and proactive stance" on governance and accountability in AI, "to ensure the
           technology is used ethically and transparently."
         sources: [charter-pdf]
-      footing: guidance_only
+      footing: partly_binding
       footing_note:
         text: >-
-          The new federal authority will set standards for federal bodies; whether it will have powers over
-          companies is not yet clear.
-        sources: [tamimi-authority-2026, morganlewis-authority-2026]
+          In the DIFC free zone, those who use or run AI that processes personal data must keep a register of
+          its uses and be able to show that they comply. The new federal authority will set standards for data,
+          AI and digital government; whether it will have rule-making, supervisory or enforcement powers is not
+          yet clear.
+        sources: [mayerbrown-difc-2026, mediaoffice-authority-2026, tamimi-authority-2026]
       how_it_works:
         - text: >-
             The Federal Authority for Artificial Intelligence and Data, announced in June 2026, reports to the
@@ -733,11 +773,11 @@ principles:
       footing_note:
         text: >-
           Existing laws, including the Cybercrime Law, the Penal Code and the Civil Transactions Law, apply to
-          uses of AI, but none is specific to AI.
-        sources: [tamimi-authority-2026]
+          uses of AI, alongside the December 2026 decree-law for federal government bodies.
+        sources: [tamimi-authority-2026, national-decree-2026]
       how_it_works:
         - text: >-
-            The UAE has signed the Bletchley Declaration and the Children First Declaration.
+            The UAE has joined the Bletchley Declaration and the Children First Declaration.
           sources: [gov-bletchley-2023, thenational-children-2026]
       regulators: [Federal Authority for Artificial Intelligence and Data]
 
@@ -761,9 +801,9 @@ areas_for_improvement:
       principles: [safety, accountability]
       in_place:
         text: >-
-          A Federal Authority for Artificial Intelligence and Data was announced in June 2026. A December
-          2026 decree-law sets rules for AI used by federal government bodies; there is no general federal AI
-          law.
+          A Federal Authority for Artificial Intelligence and Data was announced in June 2026, and a December
+          2026 decree-law sets rules for AI used by federal government bodies. Al Tamimi noted in September 2026
+          that there was "no standalone federal AI law".
         sources: [morganlewis-authority-2026, tamimi-authority-2026, national-decree-2026]
       identified:
         text: >-
@@ -799,8 +839,8 @@ areas_for_improvement:
       principles: [safety]
       in_place:
         text: >-
-          The UAE has no AI safety institute. The Technology Innovation Institute is building safeguards for
-          AI agents.
+          We found no AI safety institute in the UAE. The Technology Innovation Institute is building safeguards
+          for AI agents.
         sources: [twobirds-tracker, kt-albannai-2026]
       identified:
         text: >-
@@ -809,10 +849,10 @@ areas_for_improvement:
         sources: [kt-albannai-2026]
       elsewhere:
         - text: >-
-            An AI safety and standards centre of excellence with a proposed AI research and testing lab,
-            launched in October 2026.
+            An AI safety and standards centre of excellence, launched in October 2026, with a proposed AI
+            research and testing laboratory.
           used_in: [Eswatini]
-          sources: [standard-eswatini-2026]
+          sources: [capitalfm-eswatini-2026]
 
     - id: challenge-decisions
       title: Challenging decisions made with AI
@@ -820,9 +860,10 @@ areas_for_improvement:
       principles: [oversight, accountability]
       in_place:
         text: >-
-          Government AI agents are to be logged and audited, and are not to make decisions on livelihoods.
-          Rights on automated decisions exist in the DIFC and ADGM free zones.
-        sources: [kt-olama-agents-2026, twobirds-tracker]
+          Government AI agents are to be logged and audited, and are not to make decisions that could affect
+          livelihoods. Rights on automated decisions exist in the DIFC and ADGM free zones, and in DIFC people
+          can complain about the results of an AI system that uses their data.
+        sources: [kt-olama-agents-2026, twobirds-tracker, mayerbrown-difc-2026]
       identified:
         text: >-
           The National's editorial board has called for meaningful human supervision and the ability to
@@ -836,17 +877,18 @@ contacts:
     evidence_depth: limited
     review: editor_approved
     gaps: >-
-      A starting list. We found no independent civil society organisation working on AI safety in the UAE
-      in our sources. The Technology Innovation Institute is not listed because it develops AI models.
+      A starting list. We found no independent civil society organisation working on AI safety in the UAE in our
+      sources. AI Safety UAE, a community group, is not listed because it also sells training and audits, and
+      the Technology Innovation Institute because it develops AI models.
   items:
-    - name: UAE Artificial Intelligence Office
+    - name: Office of Artificial Intelligence, Digital Economy and Remote Work Applications
       type: government
       url: https://ai.gov.ae/
       about:
         text: >-
-          Runs the UAE's AI portal and publishes the UAE Charter for the Development and Use of AI. It is
-          being brought into the new Federal Authority for Artificial Intelligence and Data, which reports
-          to the Cabinet.
+          The federal government's AI office. Its functions are moving to the new Federal Authority for
+          Artificial Intelligence and Data, which reports to the Cabinet. The UAE's AI Charter is on the
+          government's AI portal, ai.gov.ae.
         sources: [charter-pdf, mediaoffice-authority-2026]
     - name: Digital Dubai
       type: government
@@ -854,8 +896,9 @@ contacts:
       based: Dubai
       about:
         text: >-
-          The Dubai government body leading digital and AI initiatives across Dubai's government.
-        sources: [dubai-mediaoffice-2026]
+          The Dubai government's authority for IT, data, digital transformation and information security, set up
+          by law in 2021.
+        sources: [digital-dubai-law-2021]
     - name: Mohamed bin Zayed University of Artificial Intelligence (MBZUAI)
       type: university
       url: https://mbzuai.ac.ae/
@@ -870,14 +913,14 @@ sources:
   # UAE government and agencies
   - id: charter-pdf
     title: The UAE Charter for the Development & Use of Artificial Intelligence
-    publisher: UAE Artificial Intelligence Office (ai.gov.ae)
+    publisher: UAE Government AI portal (ai.gov.ae)
     url: https://ai.gov.ae/wp-content/uploads/2024/07/UAEAI-Methaq-EN2-3.pdf
     published: 2024-07
     accessed: 2026-11-22
     origin: inside
     type: government
     language: en
-    note: Read in full on 22 November 2026 from a copy supplied by the project team; the principles are on pages 3 to 5.
+    note: Read in full on 22 November 2026; the principles are on pages 3 to 5.
   - id: uae-charter-page
     title: The UAE Charter for the Development and Use of Artificial Intelligence
     publisher: The Official Platform of the UAE Government (u.ae)
@@ -928,14 +971,13 @@ sources:
     language: en
   - id: mbzuai-ifm-2025
     title: MBZUAI Launches Institute of Foundation Models and Establishes Silicon Valley AI Lab
-    publisher: Mohamed bin Zayed University of Artificial Intelligence
-    url: https://mbzuai.ac.ae/news/mbzuai-launches-institute-of-foundation-models-and-establishes-silicon-valley-ai-lab/
+    publisher: PR Newswire (MBZUAI press release)
+    url: https://www.prnewswire.com/ae/news-releases/mbzuai-launches-institute-of-foundation-models-and-establishes-silicon-valley-ai-lab-302464311.html
     published: 2025-05-23
-    accessed: 2026-11-19
+    accessed: 2026-12-24
     origin: inside
-    type: academic
+    type: industry
     language: en
-  # UAE media and organisations
   - id: tamimi-authority-2026
     title: "UAE Establishes New Federal Authority for AI and Data: A Significant Step in the Evolution of Digital Regulation"
     publisher: Al Tamimi & Company
@@ -1104,16 +1146,16 @@ sources:
     type: government
     language: en
     note: Page last updated 19 October 2026.
-  - id: standard-eswatini-2026
-    title: Africa seeks control of AI safety as Eswatini launches standards centre
-    publisher: The Standard (Kenya)
-    url: https://www.standardmedia.co.ke/sports/sci-tech/2001561221/africa-seeks-control-of-ai-safety-as-eswatini-launches-standards-centre
-    published: 2026-10-30
-    accessed: 2026-11-19
+  - id: capitalfm-eswatini-2026
+    title: Eswatini, AICE Africa to establish AI safety centre to boost African standards capacity
+    publisher: Capital FM (Kenya)
+    url: https://capitalfm.africa/eswatini-aice-africa-to-establish-ai-safety-centre-to-boost-african-standards-capacity/
+    published: 2026-10-29
+    accessed: 2026-12-24
     origin: outside
     type: journalism
     language: en
-    note: By Juliet Omelo.
+    note: By Phidel Kizito. Says the centre was launched in Mbabane on 27 October; the testing laboratory is proposed.
   - id: state-sf-declaration-2026
     title: The San Francisco Declaration on the Secure Foundations of Enduring Prosperity
     publisher: US Department of State, Office of the Spokesman
@@ -1183,3 +1225,79 @@ sources:
     type: industry
     language: en
     note: Law firm analysis based on the official media report rather than the text of the decree-law.
+  - id: pib-new-delhi-2026
+    title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+    published: 2026-02-21
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: gov-seoul-ministerial-2024
+    title: "Seoul Ministerial Statement for advancing AI safety, innovation and inclusivity: AI Seoul Summit 2024"
+    publisher: Department for Science, Innovation and Technology (UK)
+    url: https://www.gov.uk/government/publications/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024/seoul-ministerial-statement-for-advancing-ai-safety-innovation-and-inclusivity-ai-seoul-summit-2024
+    published: 2024-05-22
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+  - id: canada-paris-2025
+    title: Statement on Inclusive and Sustainable Artificial Intelligence for People and the Planet
+    publisher: Prime Minister of Canada
+    url: https://www.pm.gc.ca/en/news/statements/2025/02/11/statement-inclusive-and-sustainable-artificial-intelligence-people-and
+    published: 2025-02-11
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Archived page. Its list of 60 signatories includes the United Arab Emirates, which France's current list does not.
+  - id: digital-dubai-law-2021
+    title: Mohammed bin Rashid issues law establishing Dubai Digital Authority
+    publisher: Government of Dubai Media Office
+    url: https://mediaoffice.ae/en/news/2021/june/22-06/mohammed-bin-rashid-issues
+    published: 2021-06-22
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: mayerbrown-difc-2026
+    title: "AI Regulation in the DIFC: Personal Data Processed through Autonomous and Semi Autonomous Systems"
+    publisher: Mayer Brown
+    url: https://www.mayerbrown.com/en/insights/publications/2026/01/ai-regulation-in-the-difc-personal-data-processed-through-autonomous-and-semi-autonomous-systems
+    published: 2026-01-19
+    accessed: 2026-12-24
+    origin: outside
+    type: industry
+    language: en
+    note: Law firm briefing. It describes the rules before the update of 22 December 2026.
+  - id: mediaoffice-difc-2026
+    title: DIFC announces enactment of updated data protection regulations
+    publisher: Government of Dubai Media Office
+    url: https://mediaoffice.ae/en/news/2026/december/22-12/difc-announces-enactment-of-updated--data-protection-regulations
+    published: 2026-12-22
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: cbuae-ai-2026
+    title: CBUAE issues guidance note to protect consumers and ensure responsible use of AI in financial sector
+    publisher: Gulf Today (WAM)
+    url: https://www.gulftoday.ae/business/2026/02/23/cbuae-issues-guidance-note-to-protect-consumers-and-ensure-responsible-use-of-ai-in-financial-sector
+    published: 2026-02-23
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: en
+    note: The state news agency's report of the Central Bank's announcement; we did not read the guidance note itself.
+  - id: national-media-council-2025
+    title: UAE warns against use of AI to depict public figures for online misinformation
+    publisher: The National
+    url: https://www.thenationalnews.com/news/uae/2025/09/25/uae-warns-against-use-of-ai-to-depict-public-figures-for-online-misinformation
+    published: 2025-09-25
+    accessed: 2026-12-24
+    origin: inside
+    type: journalism
+    language: en

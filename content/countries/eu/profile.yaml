@@ -11,16 +11,16 @@ code: EU
 name: European Union
 status: draft
 last_reviewed: 2026-11-21
+updated: 2026-12-24
 editor_approved: true
 reviewers: []
 
 summary:
   overview:
     - text: >-
-        The AI Act, in force since August 2024, is a general AI law that sets duties by level of
-        risk. Its rules for general-purpose AI models have been enforced by the Commission's AI
-        Office since August 2026, while a 2026 amendment moved most duties for high-risk uses to
-        December 2027 and August 2028.
+        The AI Act, in force since August 2024, is a general AI law that sets duties by level of risk. Its rules
+        for general-purpose AI models have been enforced by the Commission's AI Office since August 2026, while
+        a 2026 amendment moved the duties for high-risk uses to December 2027 and August 2028.
       sources: [ec-ai-act-page, actuia-omnibus-2026, helpnet-enforcement-2026]
     - text: >-
         The AI Office has sent its first requests for information to providers of the most advanced
@@ -34,11 +34,11 @@ summary:
     - text: >-
         In a 2026 Eurobarometer survey, 80% of Europeans favoured careful regulation of AI, and 87%
         saw disinformation, AI-generated content and deepfakes as a threat to democratic processes.
-      sources: [htn-eurobarometer-2026, aoc-eurobarometer-2026]
+      sources: [ec-eurobarometer-572]
   regulation_line:
     text: >-
-      A general AI law, the AI Act, with duties set by level of risk. Rules for general-purpose
-      models enforced since August 2026; most high-risk duties apply from December 2027.
+      A general AI law, the AI Act, with duties set by level of risk. Rules for general-purpose models enforced
+      since August 2026; duties for high-risk uses apply from December 2027.
     sources: [ec-ai-act-page, actuia-omnibus-2026]
 
 facets:
@@ -50,18 +50,17 @@ facets:
   frontier_developers:
     status: "yes"
     note: >-
-      Mistral AI, a European developer of general-purpose AI models, signed the EU's code of
-      practice in 2025 and raised €3 billion in 2026. Other signatories include developers based
-      outside the EU.
+      Mistral AI, a European developer of general-purpose AI models, signed the EU's code of practice in 2025
+      and raised €3 billion in 2026. Other signatories include Amazon, Google, Microsoft and OpenAI.
     sources: [euronews-code-signatories-2025, euronews-mistral-2026]
   national_polling: "yes"
   commitments:
     - key: bletchley_declaration
-      status: signed
+      status: joined
       date: 2023-11-01
       sources: [gov-bletchley-2023]
     - key: seoul_declaration
-      status: signed
+      status: joined
       date: 2024-05-21
       sources: [gov-seoul-2024]
     - key: coe_convention
@@ -75,7 +74,7 @@ facets:
     - key: new_delhi_declaration
       status: endorsed
       date: 2026-02-20
-      sources: [ec-new-delhi-2026]
+      sources: [ec-new-delhi-2026, pib-new-delhi-2026]
 
 attitudes:
   meta:
@@ -83,32 +82,30 @@ attitudes:
     evidence_depth: rich
     review: editor_approved
     gaps: >-
-      The 2026 Special Eurobarometer figures are reported here through a Commission report and news
-      coverage, not the full survey release. YouGov's release does not give fieldwork dates or
-      sample sizes. Views differ between member states, and only a few national figures are
-      included.
+      YouGov's release does not give fieldwork dates or sample sizes. Views differ between member states, and
+      only a few national figures are included.
   headline_figures:
     - value: "80%"
       label: favour careful regulation of AI; 15% favour developing it without restrictions
       fieldwork: Feb to Mar 2026
-      sample: More than 26,000 people in the 27 member states (Special Eurobarometer)
-      source: htn-eurobarometer-2026
+      sample: 26,494 people in the 27 member states (Special Eurobarometer 572)
+      source: ec-eurobarometer-572
     - value: "87%"
       label: >-
         say disinformation, foreign interference, AI-generated content and deepfakes are a threat
         to democratic processes
       fieldwork: Feb to Mar 2026
-      sample: Special Eurobarometer, all 27 member states
-      source: aoc-eurobarometer-2026
+      sample: 26,494 people in the 27 member states (Special Eurobarometer 572)
+      source: ec-eurobarometer-572
   statements:
     - text: >-
-        In the same survey, 40% used generative AI tools at least weekly, and 69% of users said their
-        use had increased. Privacy (39%) and accuracy (36%) were the barriers most often named.
-      sources: [htn-eurobarometer-2026]
+        In the same survey, around four in ten used generative AI tools at least weekly, and 69% of users said
+        their use had increased. Privacy (39%) and accuracy (36%) were the barriers most often named.
+      sources: [ec-eurobarometer-572]
     - text: >-
         74% said that supporting EU companies to develop European-owned AI tools should be a
         priority.
-      sources: [htn-eurobarometer-2026]
+      sources: [ec-eurobarometer-572]
     - text: >-
         The Commission's State of the Digital Decade 2026 report says 59% of Europeans use AI tools
         in their personal lives, and more than one third use them at work.
@@ -143,10 +140,10 @@ regulation:
       date: 2024-08-01
       status: In force; applicable since 2 August 2026, with exceptions
       text: >-
-        Sets duties by four levels of risk: unacceptable, high, transparency and minimal. It
-        "prohibits nine practices", including social scoring and emotion recognition in workplaces
-        and education. The bans and AI literacy duties applied from February 2025, and the rules for
-        general-purpose AI models from August 2025.
+        Sets duties by four levels of risk: unacceptable, high, transparency and minimal. It "prohibits nine
+        practices", including social scoring and emotion recognition in workplaces and education. Eight of the
+        bans and the AI literacy duties have applied since February 2025, the rules for general-purpose AI
+        models since August 2025, and the ninth ban since December 2026.
       sources: [ec-ai-act-page]
     - kind: law
       title: Amendment to the AI Act (digital omnibus on AI)
@@ -195,7 +192,6 @@ regulation:
     - kind: international
       title: International agreements
       date: 2026-02-20
-      status: See filters
       text: >-
         The EU took part in the 2023 Bletchley Declaration and the 2024 Seoul Declaration, signed the
         Council of Europe AI convention in September 2024, joined the Paris AI Action Summit statement
@@ -212,11 +208,11 @@ culture:
       from AI researchers are under-represented, and most sources are in English.
   summary:
     - text: >-
-        Competitiveness and technological sovereignty are central to EU debate on AI. The Irish
-        Council presidency's October 2026 summit took the theme "Harnessing AI to Revolutionise
-        Europe's Competitiveness", and 82% of Europeans in a 2026 Eurobarometer survey wanted to
-        reduce dependence on digital technology from outside the EU.
-      sources: [irish-presidency-guide, aoc-eurobarometer-2026]
+        Competitiveness and technological sovereignty are central to EU debate on AI. The Irish Council
+        presidency's October 2026 summit took the theme "Harnessing AI to Revolutionise Europe's
+        Competitiveness", and in a 2026 Eurobarometer survey 82% of Europeans said the EU should reduce its
+        dependence on digital technologies from outside it.
+      sources: [irish-presidency-guide, ec-eurobarometer-572]
     - text: >-
         Industry has pushed to simplify the rules. In July 2025 the heads of 46 European companies,
         including ASML, Mistral AI, Airbus and Siemens Energy, asked for a two-year "clock stop" on
@@ -256,7 +252,7 @@ culture:
       voice: government
     - quote: "we are pressing the pause button on the AI Act and we are reducing red tape."
       speaker: Arba Kokalari
-      role: Member of the European Parliament, co-rapporteur on the AI Act amendments
+      role: Member of the European Parliament, co-rapporteur for the Internal Market and Consumer Protection committee
       date: 2026-06-16
       source: sofiaglobe-ep-vote-2026
       voice: parliament
@@ -272,21 +268,21 @@ culture:
       date: 2026-09-08
       source: euronews-mistral-2026
       voice: industry
-    - quote: "MEPs move to ban sexually explicit deepfakes addresses serious harms faced by consumers."
+    - quote: "The move to ban sexually explicit deepfakes is an important addition to the AI omnibus, addressing serious harms faced by consumers."
       speaker: Agustín Reyna
       role: Director General, BEUC, the European Consumer Organisation
       date: 2026-03-26
       source: beuc-omnibus-2026
       voice: civil_society
-    - quote: "The European Parliament should reject the AI Omnibus deal."
+    - quote: "the European Parliament should reject the AI Omnibus deal."
       speaker: EDRi, Access Now, ECNL and Amnesty International
-      role: Digital and human rights organisations, in a joint statement
+      role: Digital and human rights organisations, in a joint article
       date: 2026-06-11
       source: edri-omnibus-2026
       voice: civil_society
     - quote: "These decisions must rest with public authorities."
       speaker: Charbel-Raphaël Ségerie
-      role: Executive Director, CeSIA (French Center for AI Safety)
+      role: Executive Director, CeSIA (Centre pour la Sécurité de l'IA)
       date: 2026-11-10
       source: tnw-paris-call-2026
       voice: safety_research
@@ -329,9 +325,9 @@ news:
         limited to vetted partners. SiliconANGLE reports the model was trained on 3,800 Nvidia GPUs in
         European data centres.
       why_it_matters: >-
-        Once open weights are downloaded, the developer can no longer enforce its safeguards, so cyber
-        misuse controls matter more at this scale. Mistral signed the EU's code of practice for general-
-        purpose AI models.
+        Once open weights are downloaded, the developer can no longer enforce its safeguards, so cyber misuse
+        controls matter more at this scale. Mistral signed the EU's code of practice for general-purpose AI
+        models.
       sources: [mistral-large4-2026, siliconangle-large4-2026]
       topics: [frontier AI, open weights, cybersecurity]
     - id: nudification-ban-applies
@@ -353,14 +349,14 @@ news:
       sources: [ec-nudification-2026, lovguiden-nudification-2026]
       topics: [prohibited practices, deepfakes, enforcement]
     - id: paris-call
-      headline: Thirteen EU member states sign the Paris Call for AI Safety and Security
+      headline: Fourteen EU member states sign the Paris Call for AI Safety and Security
       date: 2026-11-09
       kind: development
       summary: >-
-        Governments including France, Germany, Ireland, the Netherlands and Spain, along with ten AI
-        companies and civil society groups, committed to "establishing a common framework for the
-        evaluation and risk management of frontier models". The EU itself is not among the listed
-        signatories, and Google and Meta did not sign.
+        Governments including France, Germany, Ireland, the Netherlands and Spain, along with 11 AI companies
+        and civil society groups, committed to "establishing a common framework for the evaluation and risk
+        management of frontier models". The EU itself is not among the listed signatories, and Google and Meta
+        did not sign.
       why_it_matters: >-
         It sets out commitments on frontier AI safety that a group of member states made together,
         alongside the EU-wide rules of the AI Act.
@@ -371,10 +367,10 @@ news:
       date: 2026-11-08
       kind: development
       summary: >-
-        Politico reported that 16 of the 27 member states had not completed the designation of the
-        national authorities that enforce the AI Act, and that six had no market surveillance
-        authority. MEP Sergey Lagodinsky asked the Commission to open formal proceedings, saying:
-        "Stop blaming the EU for missing the race if you miss your own deadlines".
+        The Commission confirmed to Politico that 16 of the 27 member states had missed the deadline to name the
+        national authorities that enforce the AI Act. Six had not chosen a market surveillance authority, and
+        ten had only made provisional choices. MEP Sergey Lagodinsky asked the Commission to open formal
+        proceedings, saying: "Stop blaming the EU for missing the race if you miss your own deadlines".
       why_it_matters: >-
         National authorities share responsibility for enforcing the AI Act, so gaps affect how evenly
         it is applied across the EU.
@@ -450,9 +446,9 @@ news:
       date: 2026-01-26
       kind: foundational
       summary: >-
-        The Commission opened a Digital Services Act investigation into X over "manipulated sexually
-        explicit images" made with its Grok chatbot. Executive Vice-President Virkkunen called
-        non-consensual sexual deepfakes of women and children "a violent, unacceptable form of
+        The Commission opened a Digital Services Act investigation into X over "manipulated sexually explicit
+        images" made with Grok, the chatbot of its parent company, xAI. Executive Vice-President Virkkunen
+        called non-consensual sexual deepfakes of women and children "a violent, unacceptable form of
         degradation".
       why_it_matters: >-
         It shows the EU using platform law, as well as the AI Act, against harms from generative AI.
@@ -526,10 +522,10 @@ principles:
     basis: own
     about:
       text: >-
-        The High-Level Expert Group on AI, set up by the European Commission in June 2018, published
-        Ethics Guidelines for Trustworthy AI in April 2019. They name seven requirements, which the
-        group says are "all of equal importance".
-      sources: [ec-hleg-guidelines, futurium-hleg]
+        The High-Level Expert Group on AI, set up by the European Commission in June 2018, published Ethics
+        Guidelines for Trustworthy AI in April 2019. They name seven requirements, and the group says that "all
+        are of equal importance".
+      sources: [ec-hleg-guidelines, hleg-guidelines-2019]
   intro:
     - text: >-
         The EU regulates AI mainly through the AI Act, a general law with duties set by level of
@@ -538,7 +534,7 @@ principles:
     - text: >-
         Below, each requirement is shown with how the guidelines describe it, how far the law backs
         it, the laws and bodies that carry it today, and figures on how it works in practice.
-      sources: [futurium-hleg]
+      sources: [hleg-guidelines-2019]
   items:
     - key: human-oversight
       name: Human agency and oversight
@@ -547,26 +543,25 @@ principles:
         text: >-
           "AI systems should support human autonomy and decision-making", and people should be able
           to oversee them.
-        sources: [futurium-hleg]
+        sources: [hleg-guidelines-2019]
       footing: partly_binding
       footing_note:
         text: >-
-          The AI Act requires "appropriate human oversight measures" for high-risk systems, but most
-          of those duties apply only from December 2027. Some practices have been banned since
-          February 2025.
+          The AI Act requires "appropriate human oversight measures" for high-risk systems, but those duties
+          apply only from December 2027, or August 2028 for AI in products. Some practices have been banned
+          since February 2025.
         sources: [ec-ai-act-page, actuia-omnibus-2026]
       how_it_works:
         - text: >-
             High-risk uses include CV-sorting software for recruitment, credit scoring and the
             scoring of exams. Providers will have to build in human oversight from 2 December 2027,
             or 2 August 2028 for AI in products such as machinery.
-          sources: [ec-ai-act-page, actuia-omnibus-2026, edri-omnibus-2026]
+          sources: [ec-ai-act-page, gibson-dunn-omnibus-2026]
       regulators: [European AI Office, National market surveillance authorities]
       evidence:
         - text: >-
-            In the 2026 survey of heads of small and mid-sized companies, 90% said people take the
-            decisions where AI or algorithmic management is used, and 2% said decisions were fully
-            automated.
+            In the 2026 survey of heads of small and mid-sized companies, 90% said that people take the
+            decisions, while 2% of decisions were fully automated.
           sources: [dgempl-flash-2026]
 
     - key: robustness-safety
@@ -576,7 +571,7 @@ principles:
         text: >-
           AI systems should be secure, resilient and accurate, and should "reliably behave as
           intended".
-        sources: [futurium-hleg]
+        sources: [hleg-guidelines-2019]
       footing: partly_binding
       footing_note:
         text: >-
@@ -609,18 +604,18 @@ principles:
         text: >-
           "AI systems must guarantee privacy and data protection throughout a system's entire
           lifecycle", and the quality and integrity of data should be ensured.
-        sources: [futurium-hleg]
+        sources: [hleg-guidelines-2019]
       footing: partly_binding
       footing_note:
         text: >-
-          The AI Act bans AI systems that generate non-consensual sexual images from December 2026.
-          The 2026 amendment also lets providers process special categories of personal data to
-          detect bias. How data protection law applies to AI is not covered in this draft.
+          The AI Act bans AI systems that generate non-consensual sexual images from December 2026. The 2026
+          amendment also widens who may process special categories of personal data to detect bias, beyond
+          providers of high-risk systems. How data protection law applies to AI is not covered here.
         sources: [actuia-omnibus-2026, gibson-dunn-omnibus-2026]
       how_it_works:
         - text: >-
-            More than 110 MEPs asked the Commission to enforce the new ban on non-consensual intimate
-            images.
+            More than 110 MEPs asked the Commission and member states to enforce the new ban on non-consensual
+            intimate images.
           sources: [cdt-europe-bulletin-2026]
       regulators: [European AI Office, National market surveillance authorities]
 
@@ -631,7 +626,7 @@ principles:
         text: >-
           Data, systems and decisions should be "documented to the best possible standard to allow
           for traceability", and people should know when they are dealing with an AI system.
-        sources: [futurium-hleg]
+        sources: [hleg-guidelines-2019]
       footing: binding
       footing_note:
         text: >-
@@ -658,7 +653,7 @@ principles:
         text: >-
           "Identifiable and discriminatory bias should be removed in the collection phase where
           possible", and AI systems should be accessible to all.
-        sources: [futurium-hleg]
+        sources: [hleg-guidelines-2019]
       footing: partly_binding
       footing_note:
         text: >-
@@ -681,14 +676,15 @@ principles:
           AI's effects on society, democracy and the environment should be considered. The
           guidelines say it "must be ensured that this occurs in the most environmentally friendly
           way possible".
-        sources: [futurium-hleg]
+        sources: [hleg-guidelines-2019]
       footing: partly_binding
       footing_note:
         text: >-
-          Some harms to society are covered: the AI Act's bans, and the Digital Services Act, which
-          the Commission is using to investigate sexual deepfakes made with an AI chatbot on X. We
-          found no binding rule in our sources on AI's environmental footprint.
-        sources: [ec-ai-act-page, pbs-grok-2026]
+          The AI Act bans uses that threaten people's safety, livelihoods and rights, and the Commission is
+          using the Digital Services Act to investigate sexual deepfakes made with the Grok chatbot on X. Under
+          the AI Act, developers of general-purpose AI models must document how much energy their models use, or
+          estimate it.
+        sources: [ec-ai-act-page, pbs-grok-2026, whitecase-energy-2025]
       how_it_works:
         - text: >-
             The European Ombudsman dismissed a complaint about the energy reporting provisions of the
@@ -703,20 +699,21 @@ principles:
         text: >-
           Mechanisms should be in place to ensure "responsibility and accountability for AI systems
           and their outcomes", including auditability and redress.
-        sources: [futurium-hleg]
+        sources: [hleg-guidelines-2019]
       footing: partly_binding
       footing_note:
         text: >-
-          The AI Act sets fines of up to €35 million or 7% of worldwide turnover for the most serious
-          breaches. There are no AI-specific civil liability rules since the Commission withdrew its
-          proposed AI Liability Directive.
+          The AI Act sets fines of up to €35 million or 7% of worldwide turnover for the most serious breaches.
+          It has no general civil liability rules, and the Commission withdrew its proposed AI Liability
+          Directive in 2025.
         sources: [actuia-omnibus-2026, euronews-aild-2025, tpp-ep-debate-2026]
       how_it_works:
         - text: >-
-            Member states must transpose the revised Product Liability Directive by December 2026.
-            The Commission consulted until 9 November 2026 on how its AI Act enforcement proceedings
-            will work.
-          sources: [cdt-europe-bulletin-2026]
+            Member states had until 9 December 2026 to transpose the revised Product Liability Directive. The
+            Commission then listed six as having done so: Croatia, Germany, Hungary, Italy, Lithuania and
+            Slovakia. It consulted until 9 November on how it will run enforcement proceedings over
+            general-purpose AI under the AI Act.
+          sources: [faegre-pld-2026, cdt-europe-bulletin-2026]
       regulators: [European AI Office, National market surveillance authorities]
 
 areas_for_improvement:
@@ -756,7 +753,7 @@ areas_for_improvement:
           used_in: [GB]
           sources: [gov-one-year-on-2026]
         - text: >-
-            A government testing centre that tests frontier models under voluntary agreements with
+            A government testing centre that evaluates frontier models before release, under agreements with
             developers.
           used_in: [US]
           sources: [nist-caisi-2026]
@@ -777,8 +774,8 @@ areas_for_improvement:
         sources: [captain-compliance-2026]
       elsewhere:
         - text: >-
-            Existing sector regulators applying shared cross-sector principles, with a government
-            commitment to legislate if needed.
+            Existing sector regulators applying shared cross-sector principles, with a government commitment to
+            legislate once it is confident that doing so is right.
           used_in: [GB]
           sources: [gov-regulation-response-2024]
 
@@ -788,8 +785,9 @@ areas_for_improvement:
       principles: [human-oversight, fairness, transparency]
       in_place:
         text: >-
-          The 2026 amendment kept the transparency duties on their original date of August 2026 and
-          added bans on AI-generated non-consensual intimate images and child sexual abuse material.
+          The 2026 amendment largely kept the transparency duties on their original date of August 2026, with
+          until December 2026 for generative AI systems already on the market to mark their output. It added
+          bans on AI-generated non-consensual intimate images and child sexual abuse material.
         sources: [gibson-dunn-omnibus-2026, actuia-omnibus-2026]
       identified:
         text: >-
@@ -814,9 +812,9 @@ areas_for_improvement:
       principles: [accountability]
       in_place:
         text: >-
-          The revised Product Liability Directive is due to be transposed by member states by
-          December 2026.
-        sources: [cdt-europe-bulletin-2026]
+          The deadline for member states to transpose the revised Product Liability Directive passed on 9
+          December 2026. The Commission then listed six as having done so.
+        sources: [faegre-pld-2026, cdt-europe-bulletin-2026]
       identified:
         text: >-
           The European Trade Union Confederation "strongly condemns" the withdrawal of the AI
@@ -825,8 +823,8 @@ areas_for_improvement:
         sources: [etuc-letter-2025, tpp-ep-debate-2026]
       elsewhere:
         - text: >-
-            A state attorney general using general consumer law to sue a frontier developer over
-            safety testing.
+            A state attorney general suing a frontier developer for unfair competition and public nuisance, over
+            what it told the public about the safety of its products.
           used_in: [US]
           sources: [kpbs-ca-openai-2026]
 
@@ -847,9 +845,9 @@ areas_for_improvement:
         sources: [ec-speech-2148, tnw-paris-call-2026]
       elsewhere:
         - text: >-
-            Fail-safe mechanisms to shut down model operations, including during training and
-            internal use.
-          proposed_by: Paris Call for AI Safety and Security (18 governments, November 2026)
+            A commitment by developers to fail-safe mechanisms to shut down model operations, including during
+            training and internal use.
+          proposed_by: Paris Call for AI Safety and Security (20 governments, November 2026)
           sources: [elysee-paris-call-2026]
         - text: >-
             A duty for covered developers to keep the ability to restrict or shut down their systems.
@@ -897,7 +895,7 @@ contacts:
           url: https://cdt.org/contact/
         - label: Subscribe
           url: https://cdt.org/subscribe/
-    - name: CeSIA (French Center for AI Safety)
+    - name: CeSIA (Centre pour la Sécurité de l'IA)
       type: civil_society
       url: https://cesia.org/en/
       about:
@@ -1002,16 +1000,16 @@ sources:
     origin: inside
     type: government
     language: en
-  - id: futurium-hleg
-    title: Requirements of Trustworthy AI
-    publisher: High-Level Expert Group on AI, European AI Alliance (European Commission)
-    url: https://ec.europa.eu/futurium/en/ai-alliance-consultation/guidelines/1.html
+  - id: hleg-guidelines-2019
+    title: Ethics Guidelines for Trustworthy AI (full text)
+    publisher: High-Level Expert Group on AI, set up by the European Commission
+    url: https://www.aepd.es/sites/default/files/2019-12/ai-ethics-guidelines.pdf
     published: 2019-04-08
-    accessed: 2026-11-19
+    accessed: 2026-12-24
     origin: inside
     type: government
     language: en
-    note: Chapter of the Ethics Guidelines for Trustworthy AI setting out the seven requirements, on the archived European AI Alliance site.
+    note: The copy kept by Spain's data protection authority (AEPD). The seven requirements start on page 14.
   - id: ec-speech-2148
     title: Speech by Executive Vice-President Virkkunen to the AI Scientific Panel (SPEECH/26/2148)
     publisher: European Commission
@@ -1088,17 +1086,8 @@ sources:
     title: Paris Call for AI Safety and Security
     publisher: Élysée (Presidency of the French Republic)
     url: https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security
-    published: 2026-11-10
-    accessed: 2026-11-19
-    origin: inside
-    type: government
-    language: en
-  - id: aoc-eurobarometer-2026
-    title: "Special Eurobarometer: Digital Decade 2026"
-    publisher: Consorci AOC (Catalonia)
-    url: https://www.aoc.cat/en/blog/2026/eurobarometre-especial-decada-digital-2026/
-    published: 2026-09-17
-    accessed: 2026-11-19
+    published: 2026-11-09
+    accessed: 2026-12-24
     origin: inside
     type: government
     language: en
@@ -1240,16 +1229,6 @@ sources:
     type: journalism
     language: en
     via: Reuters
-  - id: htn-eurobarometer-2026
-    title: European survey reveals 40 percent using generative AI tools at least weekly
-    publisher: HTN (Health Tech Newspaper)
-    url: https://htn.co.uk/2026/06/24/european-survey-reveals-40-percent-using-generative-ai-tools-at-least-weekly/
-    published: 2026-06-24
-    accessed: 2026-11-19
-    origin: outside
-    type: journalism
-    language: en
-    note: Reports Special Eurobarometer 572, Digital Decade 2026.
   - id: yougov-europe-2025
     title: "European Political Monthly: where do Europeans stand on artificial intelligence?"
     publisher: YouGov
@@ -1453,7 +1432,7 @@ sources:
   - id: cesia-about
     title: About us
     publisher: CeSIA (Centre pour la Sécurité de l'IA)
-    url: https://cesia.org/en/qui-sommes-nous
+    url: https://cesia.org/en/about/
     accessed: 2026-11-19
     origin: inside
     type: civil_society
@@ -1540,3 +1519,43 @@ sources:
     type: journalism
     language: en
     note: By Kyt Dotson.
+  - id: faegre-pld-2026
+    title: "Transposing the EU New Product Liability Directive: A Member State Progress Report (December 2026 Update)"
+    publisher: Faegre Drinker
+    url: https://www.faegredrinker.com/en/insights/publications/2026/12/transposing-the-eu-new-product-liability-directive-a-member-state-progress-report-december-2026-update
+    published: 2026-12
+    accessed: 2026-12-24
+    origin: outside
+    type: industry
+    language: en
+    note: Gives the Commission's list of six member states, and its own count of eight, which adds Latvia and the Netherlands.
+  - id: ec-eurobarometer-572
+    title: "Special Eurobarometer 572: Digital Decade, report"
+    publisher: European Commission (Eurobarometer)
+    url: https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=106581
+    published: 2026
+    accessed: 2026-12-24
+    origin: inside
+    type: poll
+    language: en
+    note: Opens a PDF. The survey was carried out in February and March 2026.
+  - id: pib-new-delhi-2026
+    title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+    published: 2026-02-21
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: whitecase-energy-2025
+    title: Energy efficiency requirements under the EU AI Act
+    publisher: White & Case
+    url: https://www.whitecase.com/insight-alert/energy-efficiency-requirements-under-eu-ai-act
+    published: 2025-04-14
+    accessed: 2026-12-24
+    origin: outside
+    type: industry
+    language: en
+    note: Law firm briefing. Models launched before 2 August 2025 have until 2 August 2027 to comply.

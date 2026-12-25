@@ -1,15 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
 import AreaCard from '../components/AreaCard.astro';
+import Credit from '../components/Credit.astro';
 import { loadAll } from '../lib/load.mjs';
-import { LABELS, fmtDate } from '../lib/site.mjs';
+import { LABELS, SITE, fmtDate } from '../lib/site.mjs';
 
 const { areas, profiles } = loadAll();
 const base = '';
-const today = new Date().toISOString().slice(0, 10);
-const daysAgo = (d: string) => Math.round((Date.parse(today) - Date.parse(d)) / 86400000);
 // The status line under each area in the list. The page script reuses it, so the two never differ.
-const listMeta = (p: any) => (p ? `${p.editor_approved ? 'Approved' : 'Draft'} · ${fmtDate(p.last_reviewed)}` : 'In preparation');
+const listMeta = (p: any) => (p ? `${p.editor_approved ? 'Updated' : 'Draft'} ${fmtDate(p.updated ?? p.last_reviewed)}` : 'In preparation');
 
 // Data for the map, filters and search, embedded in the page as JSON.
 const clientAreas = areas.map((a) => {
@@ -24,16 +23,16 @@ const clientAreas = areas.map((a) => {
     href: `country/${a.code.toLowerCase()}.html`,
     status: p ? (p.editor_approved ? 'published' : 'draft') : 'pending',
     meta: listMeta(p),
+    updated: p?.updated ?? p?.last_reviewed,
     facets: p
       ? {
           regulatory_approach: p.facets.regulatory_approach,
           safety_institute: p.facets.safety_institute.status,
           national_polling: p.facets.national_polling,
-          recent: daysAgo(p.last_reviewed) <= 30 ? 'recent' : 'older',
           ...Object.fromEntries(
             Object.keys(LABELS.commitment).map((k) => {
               const s = commitments[k];
-              return [`commit_${k}`, !s ? 'unknown' : ['signed', 'ratified', 'endorsed'].includes(s) ? 'yes' : s === 'not_signed' ? 'no' : 'unknown'];
+              return [`commit_${k}`, !s ? 'unknown' : ['signed', 'joined', 'ratified', 'endorsed'].includes(s) ? 'yes' : s === 'not_signed' ? 'no' : 'unknown'];
             })
           ),
         }
@@ -57,7 +56,7 @@ const lenses = [
     field: 'status',
     categories: [
       { value: 'published', label: 'Approved by editor', color: '--cat-1' },
-      { value: 'draft', label: 'Draft profile', color: '--map-draft' },
+      { value: 'draft', label: 'Draft profile', color: '--cat-2' },
       { value: 'pending', label: 'Pilot area, in preparation', color: '--map-pending' },
     ],
   },
@@ -69,28 +68,28 @@ const lenses = [
     categories: [
       { value: 'yes', label: 'Has an institute', color: '--cat-1' },
       { value: 'equivalent', label: 'Has an equivalent body', color: '--cat-2' },
-      { value: 'no', label: 'None found', color: '--cat-4' },
+      { value: 'no', label: 'None found', color: '--cat-3' },
     ],
   },
   ...Object.entries(LABELS.commitment).map(([key, label]) => ({
     id: `commit_${key}`,
     label,
-    question: `Who signed or endorsed the ${label.replace(/ \(\d{4}\)$/, '')}?`,
+    question: `Who joined the ${label.replace(/ \(\d{4}\)$/, '')}?`,
     field: `commit_${key}`,
     categories: [
-      { value: 'yes', label: 'Signed or endorsed', color: '--cat-1' },
-      { value: 'no', label: 'Did not sign', color: '--cat-2' },
+      { value: 'yes', label: 'Signed, joined or endorsed', color: '--cat-1' },
+      { value: 'no', label: 'Not on the official list', color: '--cat-2' },
       { value: 'unknown', label: 'Not recorded yet', color: '--cat-3' },
     ],
   })),
   {
     id: 'recent',
-    label: 'Recently checked',
-    question: 'Which profiles were checked in the last 30 days?',
+    label: 'Recently updated',
+    question: 'Which profiles were updated in the last 30 days?',
     field: 'recent',
     categories: [
-      { value: 'recent', label: 'Checked in the last 30 days', color: '--cat-1' },
-      { value: 'older', label: 'Checked longer ago', color: '--cat-2' },
+      { value: 'recent', label: 'Updated in the last 30 days', color: '--cat-1' },
+      { value: 'older', label: 'Updated longer ago', color: '--cat-2' },
     ],
   },
 ];
@@ -156,6 +155,7 @@ const approved = areas.filter((a) => profiles[a.code]?.editor_approved).length;
       <section id="intro" class="intro">
         <p class="label">Pilot · {drafted} of {pilotCount} areas profiled · {approved} approved by the editor</p>
         <h1>AI safety, country by country</h1>
+        <p class="byline">By <a href={SITE.author_url}>{SITE.editor}</a>, working alongside Claude</p>
         <p class="lede">
           What people think about AI, what governments have done, what the AI sector values, and the news that matters for AI
           safety, with a source for every statement.
@@ -191,7 +191,7 @@ const approved = areas.filter((a) => profiles[a.code]?.editor_approved).length;
           </header>
           <div class="card-body">
             <p>
-              The pilot covers 13 countries and the European Union. We plan to reach about 50 areas, adding each one only when it
+              The pilot covers {pilotCount - 1} countries and the European Union. We plan to reach about 50 areas, adding each one only when it
               has a local reviewer.
             </p>
             <p><a id="other-suggest" href="#">Suggest this area or offer to review it</a></p>
@@ -201,8 +201,7 @@ const approved = areas.filter((a) => profiles[a.code]?.editor_approved).length;
       <footer class="panel-footer">
         <p class="panel-note">Borders are shown for navigation only and imply no position on disputed territory.</p>
         <p>
-          Edited by James Armitage. Drafted with Claude, an AI model made by Anthropic, and reviewed by people.
-          <a href="about.html">How it's made</a> · <a href="https://github.com/JA1991-safety/AI-Safety-Atlas">Sources and history on GitHub</a>
+          <Credit base={base} />
         </p>
       </footer>
     </aside>
@@ -379,7 +378,7 @@ const approved = areas.filter((a) => profiles[a.code]?.editor_approved).length;
     left: 14px;
     z-index: 1;
     text-align: right;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     color: var(--ink-3);
     pointer-events: none;
   }
@@ -592,7 +591,7 @@ const approved = areas.filter((a) => profiles[a.code]?.editor_approved).length;
   }
   .figure-meta {
     color: var(--ink-3);
-    font-size: 0.72rem;
+    font-size: 0.75rem;
   }
   .stories {
     list-style: none;

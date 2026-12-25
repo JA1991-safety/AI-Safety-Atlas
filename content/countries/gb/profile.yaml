@@ -9,36 +9,37 @@ code: GB
 name: United Kingdom
 status: draft
 last_reviewed: 2026-11-21
+updated: 2026-12-24
 editor_approved: true
 reviewers: []
 
 summary:
   overview:
     - text: >-
-        The UK has no general AI law. Existing regulators apply five cross-sector principles on a
-        non-statutory basis, and the government has said it will legislate when it is confident that
-        doing so is right. Parliamentarians and researchers have identified areas for improvement,
-        including regulators' powers, access to the most capable models for testing, and incident
-        reporting.
-      sources: [gov-regulation-response-2024, lewis-silkin-2026-09, commons-sitc-2024, ada-regulating-2023, cltr-incidents-2024]
+        The UK has no general AI law. Existing regulators apply five cross-sector principles on a non-statutory
+        basis. In November 2026 the government told Parliament that it would legislate where needed, but it did
+        not commit to an AI bill. A 2026 Act makes some AI tools for creating abuse images illegal.
+        Parliamentarians and researchers have identified areas for improvement, including regulators' powers,
+        access to the most capable models for testing, and incident reporting.
+      sources: [gov-regulation-response-2024, jchr-response-2026, burges-jchr-2026, lewis-silkin-2026-09, commons-sitc-2024, ada-regulating-2023, cltr-incidents-2024]
     - text: >-
-        Its state body for advanced AI risk, the AI Security Institute, focuses on serious risks with
-        security implications, such as chemical and biological weapons, cyber-attacks and crime. It
-        received a further £120m in October 2026.
+        Its state body for advanced AI risk, the AI Security Institute, focuses on serious risks with security
+        implications, such as chemical and biological weapons, cyber-attacks and crime. In October 2026 the
+        government announced a further £120m for it.
       sources: [gov-aisi-rename-2025, gov-ai-package-2026]
     - text: >-
         A change of Prime Minister in July 2026 moved AI strategy and the AI Security Institute into
         the Cabinet Office and created the first AI minister to attend Cabinet.
-      sources: [npr-burnham-2026, ggf-rewire-2026]
+      sources: [npr-burnham-2026, ggf-rewire-2026, akin-ai-minister-2026]
     - text: >-
         Surveys show broad public support for regulation. In a national survey published in 2025, 72% of UK
         adults said laws and regulation would make them more comfortable with AI.
       sources: [ada-turing-press-2025]
   regulation_line:
     text: >-
-      No general AI law. Regulators apply non-statutory principles, with specific measures on data,
-      copyright and police biometrics.
-    sources: [gov-regulation-response-2024, leg-data-act-2025, ada-frt-2026]
+      No general AI law. Regulators apply non-statutory principles, with specific measures on data, AI-made
+      abuse images, copyright and police biometrics.
+    sources: [gov-regulation-response-2024, leg-data-act-2025, jchr-response-2026, ada-frt-2026]
 
 facets:
   regulatory_approach: sector_and_existing_law
@@ -55,9 +56,13 @@ facets:
   national_polling: "yes"
   commitments:
     - key: bletchley_declaration
-      status: signed
+      status: joined
       date: 2023-11-01
       sources: [gov-bletchley-2023]
+    - key: seoul_declaration
+      status: joined
+      date: 2024-05-21
+      sources: [gov-seoul-2024]
     - key: coe_convention
       status: signed
       date: 2024-09-05
@@ -69,7 +74,7 @@ facets:
     - key: new_delhi_declaration
       status: endorsed
       date: 2026-02-21
-      sources: [pti-new-delhi-2026]
+      sources: [pib-new-delhi-2026]
 
 attitudes:
   meta:
@@ -97,7 +102,7 @@ attitudes:
         that the government or regulators have the power to stop an AI product that poses serious
         harm, and 83% were concerned about public bodies sharing their data with private companies
         to train AI.
-      sources: [ada-turing-press-2025]
+      sources: [ada-turing-press-2025, ada-turing-method-2025]
     - text: >-
         The same survey found that half of respondents (50%) did not feel their views were
         represented in current decisions about AI.
@@ -138,22 +143,20 @@ regulation:
     evidence_depth: rich
     review: editor_approved
     gaps: >-
-      The outcome of the Artificial Superintelligence Bill's second reading, scheduled for 13
-      November 2026, is not yet confirmed from a parliamentary source. How individual regulators
-      apply the principles is summarised in the five principles section, but we have not yet read
-      each regulator's own strategy in full.
+      The Artificial Superintelligence Bill had not had its second reading when this page was last checked
+      against Parliament's website, on 24 December 2026. How individual regulators apply the principles is
+      summarised in the five principles section, but we have not yet read each regulator's own strategy in full.
   items:
     - kind: strategy
       title: Principles-based approach through existing regulators
       date: 2024-02-06
       status: In place
       text: >-
-        The government asked existing regulators to apply five principles within their own areas:
-        safety, security and robustness; transparency and explainability; fairness; accountability
-        and governance; and contestability and redress. The principles are non-statutory. The
-        government also set out a case for "further targeted binding requirements" on the small
-        number of developers of highly capable general-purpose AI, and said it would legislate when
-        confident it was right to do so.
+        The government asked existing regulators to apply five principles within their own areas: safety,
+        security and robustness; appropriate transparency and explainability; fairness; accountability and
+        governance; and contestability and redress. The principles are non-statutory. The government also set
+        out a case for "further targeted binding requirements" on the small number of developers of highly
+        capable general-purpose AI, and said it would legislate when confident it was right to do so.
       sources: [gov-regulation-response-2024]
     - kind: institution
       title: AI Security Institute
@@ -177,13 +180,25 @@ regulation:
     - kind: law
       title: Data (Use and Access) Act 2025
       date: 2025-06-19
-      status: In force
+      status: In force in stages since 2025; the rules on automated decisions since 5 February 2026
       text: >-
-        Contains provisions on copyright works and AI systems, under which the government reported to
-        Parliament on copyright and AI. It also changed the rules on solely automated decisions with
-        significant effects: organisations must give people information about them and let them
-        contest them.
-      sources: [leg-data-act-2025, gov-copyright-report-2026, ico-adm-safeguards-2026]
+        Contains provisions on copyright works and AI systems, under which the government reported to Parliament
+        on copyright and AI. It also changed the rules on solely automated decisions with significant effects:
+        organisations must give people information about them and let them contest them. Under the Act, the
+        Information Commission replaced the Information Commissioner's Office on 30 September 2026. This page
+        calls both the ICO.
+      sources: [leg-data-act-2025, gov-copyright-report-2026, leg-data-act-s80-2025, gov-data-act-stages-2026]
+    - kind: law
+      title: "Crime and Policing Act 2026: AI-made abuse images and chatbots"
+      date: 2026-04-29
+      status: Became law on 29 April 2026; the nudification offences started on 29 June 2026, and the abuse-image model offences had not started by 21 December 2026
+      text: >-
+        Makes it a crime to make or supply AI "nudification" tools, and to adapt, possess or supply AI models
+        built to create child sexual abuse material, with up to five years in prison for the latter. It lets
+        ministers allow approved organisations to test whether AI models can produce such material. It also gives
+        ministers a power to bring AI chatbots that fall outside the Online Safety Act within it, and a
+        consultation on using that power is open until 26 January 2027.
+      sources: [gov-cpa-csam-2026, ho-cpa-circular-2026, leg-cpa-s72-2026, jchr-response-2026, dcms-chatbots-2026, lewissilkin-chatbots-2026]
     - kind: guidance
       title: Copyright and AI report
       date: 2026-03-18
@@ -198,33 +213,35 @@ regulation:
       date: 2026-05
       status: Legislative programme announced
       text: >-
-        The government's programme contained no dedicated AI bill. AI appears in a proposed
-        Regulating for Growth Bill, which would let businesses test products, including AI, in
-        regulatory sandboxes.
+        The government's programme contained no dedicated AI bill. AI appears in a proposed Regulating for
+        Growth Bill, which sets out plans for a regulatory sandbox where businesses can test products in
+        real-world conditions.
       sources: [scl-kings-speech-2026]
     - kind: machinery
       title: AI moves to the centre of government
       date: 2026-07-20
       status: In place
       text: >-
-        The new Prime Minister, Andy Burnham, closed the Department for Science, Innovation and
-        Technology. AI strategy, public sector AI adoption and the AI Security Institute moved to the
-        Cabinet Office, and an AI Taskforce was set up in a new Office for the Prime Minister and the
-        Cabinet. Kanishka Narayan became AI minister, attending Cabinet.
-      sources: [ggf-rewire-2026, akin-ai-minister-2026]
+        The new Prime Minister, Andy Burnham, announced that the Department for Science, Innovation and
+        Technology would close. AI strategy, public sector AI adoption and the AI Security Institute were to
+        move to the Cabinet Office, and a new Office for the Prime Minister and the Cabinet was to host an AI
+        Taskforce. Kanishka Narayan became AI minister, in the Cabinet Office and the business department,
+        attending Cabinet. The government says the business department has led on AI policy since then.
+      sources: [ggf-rewire-2026, akin-ai-minister-2026, jchr-response-2026]
     - kind: bill
       title: Artificial Superintelligence Bill
       date: 2026-09-08
-      status: "Private Member's Bill; second reading was scheduled for 13 November 2026, outcome not yet confirmed"
+      status: "Private Member's Bill; second reading scheduled for 5 February 2027"
       text: >-
-        Introduced by Labour MP Alex Sobel, the bill would prohibit developing artificial
-        superintelligence in the UK. A government spokesperson said the government did not consider
-        the measures proposed "to be the right approach".
-      sources: [tnw-sobel-letter-2026, lewis-silkin-2026-09]
+        Introduced by Labour MP Alex Sobel, the bill would prohibit developing artificial superintelligence in
+        the UK. A government spokesperson said the government did not consider the measures proposed "to be the
+        right approach". Second reading was first set for 13 November 2026. Sobel has since presented a second
+        bill, on international coordination.
+      sources: [parl-asi-bill-2026, parl-asi-bill-2-2026, tnw-sobel-letter-2026, lewis-silkin-2026-09]
     - kind: strategy
       title: AI security and growth package
       date: 2026-10-24
-      status: Announced with the Autumn Budget
+      status: Announced ahead of the Autumn Budget
       text: >-
         Measures include a £165m National AI Biosecurity Initiative with a £100m AI Biosecurity Lab
         (supported by up to £200m of model credits from OpenAI and Anthropic), an extra £120m for the
@@ -254,18 +271,18 @@ regulation:
       date: 2025-01-31
       status: Published
       text: >-
-        Sets baseline security principles for organisations that develop and deploy AI. The UK
-        submitted it to the European standards body ETSI as the basis for a global standard.
+        Sets baseline security principles for organisations that develop and deploy AI. The government said it
+        would submit it to the European standards body ETSI as the basis for a global standard.
       sources: [gov-ai-cyber-code-2025]
     - kind: strategy
       title: ICO AI and biometrics strategy
       date: 2025-06-05
       status: In place
       text: >-
-        The data protection regulator set out its focus on transparency, bias and discrimination, and
-        rights and redress, with plans for a statutory code of practice on AI and automated
-        decision-making.
-      sources: [insideprivacy-ico-2025]
+        The data protection regulator set out its focus on transparency, bias and discrimination, and rights and
+        redress. It published final guidance on automated decisions on 9 December 2026, and plans to consult on
+        a statutory code of practice on AI and automated decision-making in spring 2027.
+      sources: [insideprivacy-ico-2025, lewis-silkin-adm-2026]
     - kind: international
       title: UK becomes coordinator of the international AI measurement network
       date: 2025-12-09
@@ -285,12 +302,11 @@ regulation:
     - kind: international
       title: International agreements
       date: 2026-02-21
-      status: See filters
       text: >-
-        The UK hosted the 2023 AI Safety Summit and its Bletchley Declaration, signed the Council of
-        Europe AI convention in September 2024, did not sign the Paris AI Action Summit statement in
-        February 2025, and endorsed the New Delhi Declaration on AI Impact in February 2026.
-      sources: [gov-bletchley-2023, gov-coe-convention-2024, lbc-paris-2025, pti-new-delhi-2026]
+        The UK hosted the 2023 AI Safety Summit and its Bletchley Declaration, joined the Seoul Declaration in
+        May 2024, signed the Council of Europe AI convention in September 2024, did not sign the Paris AI Action
+        Summit statement in February 2025, and endorsed the New Delhi Declaration on AI Impact in February 2026.
+      sources: [gov-bletchley-2023, gov-seoul-2024, gov-coe-convention-2024, lbc-paris-2025, pib-new-delhi-2026]
 
 culture:
   meta:
@@ -313,10 +329,10 @@ culture:
         renamed to centre on security risks, and since July 2026 it sits in the Cabinet Office.
       sources: [gov-aisi-rename-2025, aisi-about, ggf-rewire-2026]
     - text: >-
-        Whether to legislate is an open debate. MPs and peers from several parties have called for a
-        ban on superintelligence and an international agreement. The government has said that bill
-        is not the right approach, and the Ada Lovelace Institute has welcomed targeted law in a
-        specific area, police facial recognition.
+        Whether to legislate is an open debate. MPs and peers from several parties have called for a ban on
+        superintelligence and an international agreement. The government has said the measures in a bill to do
+        so are not the right approach, but that it is exploring whether more targeted steps may be needed. The
+        Ada Lovelace Institute has welcomed targeted law in a specific area, police facial recognition.
       sources: [politicshome-sobel-2026, tnw-sobel-letter-2026, ada-frt-2026]
     - text: >-
         Copyright is a live dispute between AI developers and creative industries. Publishers
@@ -325,9 +341,10 @@ culture:
       sources: [nma-make-it-fair, gov-copyright-report-2026]
     - text: >-
         Work and sovereignty recur. Trade unions call for legal protections for workers affected by AI
-        decisions, the government funds research on AI and jobs, and both government and the tech
-        trade body talk about sovereign capability.
-      sources: [tuc-ai-bill, gov-ai-package-2026, techuk-home]
+        decisions, and the government funds research on AI and jobs. The government says it wants the UK not to
+        depend on AI developed elsewhere, and the trade body techUK published its own framework on sovereignty
+        in technology in September 2026.
+      sources: [tuc-ai-bill, gov-ai-package-2026, techuk-sovereignty-2026]
     - text: >-
         The industry trade body techUK and the Startup Coalition criticised the closure of the
         science and technology department as "the wrong change at the wrong time".
@@ -344,8 +361,9 @@ culture:
         largest.
       sources: [ons-ai-business-2026]
     - text: >-
-        Skills are the most common barrier. In the government's 2026 adoption survey, 67% of
-        businesses using AI and 78% of those planning to said a lack of skills held them back.
+        The most significant barriers are about capability. In the government's 2026 adoption survey, limited AI
+        skills, expertise or knowledge affected 67% of businesses that had adopted AI and 78% of those planning
+        to.
       sources: [dbist-adoption-2026]
   own_words:
     - quote: "When it comes to regulation – we will be pro-growth and pro-innovation."
@@ -398,7 +416,7 @@ culture:
         and reported that it had found major safety gaps in every leading AI model it tested.
       sources: [nyt-aisi-2026]
     - text: >-
-        A US law firm's tracker described the creation of a Cabinet-level AI minister as "a sign of
+        A US law firm's tracker says the creation of a Cabinet-level AI minister "has been reported as a sign of
         the UK government's increased focus on AI".
       sources: [akin-ai-minister-2026]
 
@@ -416,12 +434,14 @@ news:
         The Department for Work and Pensions detected suspicious activity on 26 November and took its public
         online services offline, including Universal Credit and State Pension accounts; benefit and pension
         payments continued. On 30 November the Prime Minister told the Liaison Committee: "We are confirming
-        that it was an AI-enabled attack." The Work and Pensions Secretary told the Commons: "We believe
-        that this was a deliberate and malicious attack enabled by AI tools." The government has not said
-        who was responsible or how AI was used, and says it found no evidence that customer data was taken.
-        It ordered a review of all departments' cyber defences, a review of the attack by the government's
-        chief information security officer, and an expert review of the department's digital services. Most
-        online services were back by 7 December, according to a timeline kept by a security firm.
+        that it was an AI-enabled attack." The Work and Pensions Secretary told the Commons: "We believe that
+        this was a deliberate and malicious attack enabled by AI tools." The government has named no attacker
+        and published no technical evidence. The department says it found no evidence that customer data was
+        taken, but that the attacker did access "some of our system's back-end digital credentials". It ordered
+        a review of all departments' cyber defences, a review of the attack by the government's chief
+        information security officer, and an expert review of the department's digital services. Universal
+        Credit was back online on 2 December and most other services by 7 December, according to department
+        statements collected by a security firm.
       why_it_matters: >-
         Ministers have publicly attributed a disruptive attack on a major public service to AI tools,
         without yet publishing evidence of how they were used. The attack has led to reviews of cyber
@@ -433,16 +453,16 @@ news:
       date: 2026-12-08
       kind: development
       summary: >-
-        The Department for Culture, Media and Sport's consultation proposes the first use of a power added
-        to the Online Safety Act in 2026 to cover AI chatbots that currently fall outside it, such as those
-        that do not search the internet or let users share content. Services that generate text, speech,
-        images, video, audio or code would be covered, including those that take actions. Providers would
-        have to assess and reduce the risk of users generating or encountering illegal content, but "would
-        not be expected to prevent every single harmful output". The consultation closes on 26 January 2027,
-        and regulations are planned for next year.
+        The Department for Digital, Culture, Media and Sport's consultation proposes the first use of a power
+        added to the Online Safety Act in 2026 to cover AI chatbots that currently fall outside it, such as
+        those that do not search the internet or let users share content. Services that generate text, speech,
+        images, video, audio or code would be covered, including those that take actions. Providers would have
+        to assess and reduce the risk of users generating or encountering illegal content, but "would not be
+        expected to prevent every single harmful output". The consultation closes on 26 January 2027, and
+        regulations are planned for next year.
       why_it_matters: >-
-        It would put duties on chatbot providers through existing online safety law rather than an AI-
-        specific law. The foreword says: "This is a consultation on how we will close these gaps, not if."
+        It would put duties on chatbot providers through existing online safety law rather than an AI-specific
+        law. The foreword says: "This is a consultation on how we will close these gaps, not if."
       sources: [dcms-chatbots-2026, lewissilkin-chatbots-2026]
       topics: [online safety, chatbots, regulation]
     - id: aisi-best-practices
@@ -466,10 +486,11 @@ news:
       date: 2026-12-06
       kind: development
       summary: >-
-        The Next Web reported that Jonathan Reynolds told the BBC's Sunday with Laura Kuenssberg that a new
-        law to slow or regulate frontier AI could cut Britain off from the most advanced models, and that
-        the AI Security Institute often sees such models earlier than other countries. The report quotes
-        him: "The challenge would be if you were to take a regulatory, a legal step in that regard".
+        The Next Web reported that Jonathan Reynolds told the BBC's Sunday with Laura Kuenssberg that a new law
+        to slow or regulate frontier AI could cut Britain off from the most advanced models, and that, through
+        the AI Security Institute, the UK often sees such models earlier than similar countries. The report
+        quotes him: "The challenge would be if you were to take a regulatory, a legal step in that regard, and
+        as a result of that, lost access to the frontier models".
       why_it_matters: >-
         It sets the government's position against the committee's call for a bill, three weeks after the
         committee reported. We read a news report of the interview, not a transcript.
@@ -481,12 +502,12 @@ news:
       kind: development
       summary: >-
         At the Liaison Committee, Andy Burnham said "humans must always retain control over AI systems",
-        announced an AI Cabinet Committee that he will chair, and set out four guardrails that he wants
-        agreed internationally as a "Manchester Compact on AI" through the G20, which he first proposed in a
-        speech on 16 November. The government published a letter to the Prime Minister from the AI Security
-        Institute on the same day, and said the institute would publish draft international standards before
-        the G20 meeting in Miami. The institute's letter warns that AI companies are using AI to build
-        their next models, and that for current safety techniques "There is no reliable evidence they will
+        announced an AI Cabinet Committee that he will chair, and set out four guardrails that he wants agreed
+        internationally through the G20 as a "Manchester Compact on AI", a goal he had set in a speech on 16
+        November. The government published a letter to the Prime Minister from the AI Security Institute on the
+        same day, and said the institute would publish details of new international standards for discussion
+        before the next G20 meeting, in Miami. The institute's letter warns that AI companies are using AI to
+        build their next models, and that for current safety techniques "There is no reliable evidence they will
         be adequate for substantially more capable systems."
       why_it_matters: >-
         It is the clearest statement yet of the government's approach to frontier AI under the new Prime
@@ -525,10 +546,10 @@ news:
       kind: development
       stream: ai
       summary: >-
-        The sector study estimates that AI companies added £18.6bn in gross value added and raised
-        £6.3bn in investment. On the adoption survey's own measure, 32% of businesses were using AI,
-        up from 16% in 2025. Other figures from both are in Culture and industry and in the five
-        principles section.
+        The sector study estimates that AI-related gross value added rose by 58% to £18.6bn, and that companies
+        focused on AI raised £6.3bn in 2025. On the adoption survey's own measure, 32% of businesses were using
+        AI, up from 16% in 2025. Other figures from both are in Culture and industry and in the five principles
+        section.
       why_it_matters: >-
         The more widely AI is used across the economy, the more work falls to sector regulators under
         the UK's approach.
@@ -554,8 +575,8 @@ news:
       date: 2026-10-12
       kind: development
       summary: >-
-        A minister said the UK had been given access to safety-test the latest AI models, under
-        voluntary agreements with developers. Reuters reported that the White House had earlier asked
+        AI Minister Kanishka Narayan said the UK had been given access to safety-test the latest AI models,
+        under voluntary agreements with developers. Reuters reported that the White House had earlier asked
         OpenAI and Anthropic to hold back new models from British testers pending a US review.
       why_it_matters: >-
         Testing of the most capable models depends on developers' cooperation, which parliamentarians
@@ -580,10 +601,10 @@ news:
       date: 2026-07-20
       kind: foundational
       summary: >-
-        Keir Starmer resigned and Andy Burnham became Labour Prime Minister. On his first day he
-        closed the Department for Science, Innovation and Technology, moved AI strategy and the AI
-        Security Institute into the Cabinet Office and appointed Kanishka Narayan as AI minister
-        attending Cabinet.
+        Keir Starmer resigned and Andy Burnham became Labour Prime Minister. On his first day he announced the
+        closure of the Department for Science, Innovation and Technology, with AI strategy and the AI Security
+        Institute moving into the Cabinet Office, and appointed Kanishka Narayan as AI minister attending
+        Cabinet.
       why_it_matters: >-
         Who leads AI policy, and from which department, shapes the UK's priorities and its role in
         international AI safety cooperation.
@@ -594,8 +615,8 @@ news:
       date: 2026-05
       kind: foundational
       summary: >-
-        The 2026 legislative programme did not include a dedicated AI bill. AI features in a
-        Regulating for Growth Bill focused on regulatory sandboxes.
+        The 2026 legislative programme did not include a dedicated AI bill. AI features in a Regulating for
+        Growth Bill, which sets out plans for a regulatory sandbox.
       why_it_matters: >-
         Binding rules for developers of the most capable models, discussed since 2024, are not
         currently scheduled.
@@ -622,7 +643,7 @@ news:
         France, to endorse the declaration at India's AI Impact Summit.
       why_it_matters: >-
         It shows the UK's participation in the summit series it started at Bletchley Park in 2023.
-      sources: [pti-new-delhi-2026]
+      sources: [pib-new-delhi-2026]
       topics: [international cooperation, summits]
     - id: tech-prosperity-deal
       headline: UK and US sign Technology Prosperity Deal
@@ -643,11 +664,10 @@ news:
       date: 2025-02-14
       kind: foundational
       summary: >-
-        The institute narrowed its focus to serious risks with security implications and said it
-        would not focus on bias or freedom of speech.
+        The government said the new name reflected the institute's focus on serious risks with security
+        implications, and that it would not focus on bias or freedom of speech.
       why_it_matters: >-
-        It defined the scope of the UK's main public AI safety body around security risks rather than
-        bias or speech.
+        It set out the scope of the UK's public AI safety body: security risks rather than bias or speech.
       sources: [gov-aisi-rename-2025]
       topics: [institutions, national security]
     - id: paris-statement
@@ -667,8 +687,9 @@ news:
       date: 2025-01-13
       kind: foundational
       summary: >-
-        The Prime Minister launched a plan to grow the AI sector and AI use, saying
-        the government would be pro-growth on regulation and would make sure the technology is safe.
+        The Prime Minister published a plan to grow the AI sector and AI use and committed the government to all
+        its recommendations. He said the government would be pro-growth on regulation and would make sure the
+        technology is safe.
       why_it_matters: >-
         It set out the government's AI priorities, with adoption and economic growth first,
         alongside its approach to regulation.
@@ -679,12 +700,12 @@ news:
       date: 2023-11-01
       kind: foundational
       summary: >-
-        Countries attending signed the Bletchley Declaration, which warned of risks from "intentional
-        misuse or unintended issues of control" of frontier AI.
+        Countries attending agreed the Bletchley Declaration, which warned of risks from "intentional misuse or
+        unintended issues of control" of frontier AI.
       why_it_matters: >-
-        It began the international AI summit series, which continued in Paris in 2025 and New Delhi
-        in 2026.
-      sources: [gov-bletchley-2023]
+        It began the international AI summit series, which continued in Seoul in 2024, Paris in 2025 and New
+        Delhi in 2026.
+      sources: [gov-bletchley-2023, gov-seoul-2024]
       topics: [international cooperation, summits, frontier AI]
     - id: deepmind-partnership
       headline: Google DeepMind and the government sign a research partnership
@@ -755,24 +776,25 @@ principles:
         text: >-
           AI systems should work in a robust, secure and safe way throughout their life, with risks
           identified, assessed and managed.
-        sources: [gov-regulation-response-2024]
+        sources: [gov-white-paper-2023, gov-regulation-response-2024]
       footing: partly_binding
       footing_note:
         text: >-
-          Product safety, medical device and online safety law apply in their own sectors. No law sets
-          safety requirements for the most capable general-purpose models, and the AI Security
-          Institute, which tests them, is not a regulator and relies on voluntary agreements.
-        sources: [commons-sitc-2024, reuters-aisi-access-2026]
+          Product safety, medical device and online safety law apply in their own sectors, and a 2026 Act bans
+          AI tools made to create abuse images. No law sets safety requirements for the most capable
+          general-purpose models, and the AI Security Institute, which tests them, is not a regulator and relies
+          on voluntary agreements.
+        sources: [commons-guardrails-2026, jchr-response-2026, reuters-aisi-access-2026]
       how_it_works:
         - text: >-
-            The AI Security Institute tests advanced models before and after release, with access
-            granted by developers under voluntary agreements.
-          sources: [reuters-aisi-access-2026, aisi-trends-2025]
+            The AI Security Institute tests advanced models, including before release, under voluntary
+            agreements with developers.
+          sources: [reuters-aisi-access-2026]
         - text: >-
-            Ofcom applies the Online Safety Act to AI chatbots that let users share content, search
-            the web, or can generate pornographic content. Chatbots that do none of these fall outside
-            the Act, and the Secretary of State has said the government will look at how chatbots
-            should be regulated.
+            The Online Safety Act covers AI chatbots that let users share content with each other, search
+            several websites, or can generate pornographic content, though not everything they generate.
+            Chatbots that do none of these fall outside the Act, and the Secretary of State has said the
+            government will look at how chatbots should be regulated.
           sources: [ofcom-x-2026]
         - text: >-
             The MHRA regulates AI medical devices and runs the AI Airlock, a regulatory sandbox for
@@ -780,9 +802,9 @@ principles:
             on synthetic data and stronger monitoring after products reach the market.
           sources: [mhra-airlock-2025]
         - text: >-
-            The AI Cyber Security Code of Practice, published in January 2025, sets baseline security
-            principles for organisations that develop and deploy AI. The UK submitted it to the
-            European standards body ETSI as the basis for a global standard.
+            The AI Cyber Security Code of Practice, published in January 2025, sets baseline security principles
+            for organisations that develop and deploy AI. The government said it would submit it to the European
+            standards body ETSI as the basis for a global standard.
           sources: [gov-ai-cyber-code-2025]
       regulators: [Ofcom, MHRA, Health and Safety Executive, Office for Nuclear Regulation]
       evidence:
@@ -798,31 +820,31 @@ principles:
           sources: [ofcom-x-2026]
 
     - key: transparency
-      name: Transparency and explainability
+      name: Appropriate transparency and explainability
       short: Transparency
       asks:
         text: >-
           People should be told when and how AI is used, and organisations should be able to explain
           how a system reaches its outputs, in a way that suits the context and the risk.
-        sources: [gov-regulation-response-2024]
+        sources: [gov-white-paper-2023, gov-regulation-response-2024]
       footing: partly_binding
       footing_note:
         text: >-
-          Data protection law requires information about solely automated decisions with significant
-          effects, and central government must record its algorithmic tools. We found no UK law that
-          requires AI-generated content to be labelled. China, South Korea and the EU have such rules.
-        sources: [ico-adm-safeguards-2026, gds-atrs-2025, loeb-china-labelling-2025, cooley-korea-2026, sidley-omnibus-2026]
+          Data protection law requires information about solely automated decisions with significant effects,
+          and central government must publish records of certain algorithmic tools it uses. We found no UK law
+          that requires AI-generated content to be labelled. China, South Korea and the EU have such rules.
+        sources: [leg-data-act-s80-2025, gds-atrs-2025, loeb-china-labelling-2025, cooley-korea-2026, ec-ai-act-page]
       how_it_works:
         - text: >-
-            Central government departments must publish a record under the Algorithmic Transparency
-            Recording Standard for tools that significantly influence decisions with public effect or
-            that interact directly with the public. This became mandatory in 2024 and is being
-            extended to arm's-length bodies.
+            Central government departments must publish a record under the Algorithmic Transparency Recording
+            Standard for tools that significantly influence decisions with public effect or that interact
+            directly with the public. This became mandatory for central government in 2024, and in May 2025 the
+            government said it aimed to extend it across more of the public sector.
           sources: [gds-atrs-2025]
         - text: >-
-            Since the Data (Use and Access) Act 2025, organisations that make solely automated
-            decisions with significant effects must give people information about those decisions.
-          sources: [ico-adm-safeguards-2026]
+            Under rules in force since 5 February 2026, organisations that make solely automated decisions with
+            significant effects must give people information about those decisions.
+          sources: [leg-data-act-s80-2025, ico-adm-safeguards-2026]
       regulators: [ICO, FCA, CMA]
       evidence:
         - text: >-
@@ -842,13 +864,13 @@ principles:
         text: >-
           AI should not undermine people's legal rights, discriminate unfairly or create unfair market
           outcomes.
-        sources: [gov-regulation-response-2024]
+        sources: [gov-white-paper-2023, gov-regulation-response-2024]
       footing: binding
       footing_note:
         text: >-
-          Equality, data protection and consumer law apply to decisions made with AI as to any other
-          decision. Whether a regulator can enforce them depends on the sector, and many regulators
-          cannot require compliance with every principle.
+          Equality, human rights and data protection law apply to decisions made with AI as to any other
+          decision. Whether a regulator can enforce them depends on the sector, and many regulators cannot
+          require compliance with every principle.
         sources: [ada-regulating-2023, gov-regulators-approaches-2024]
       how_it_works:
         - text: >-
@@ -875,14 +897,14 @@ principles:
         text: >-
           There should be clear lines of responsibility for AI across its life cycle, with governance
           that ensures effective oversight of how it is supplied and used.
-        sources: [gov-regulation-response-2024]
+        sources: [gov-white-paper-2023, gov-regulation-response-2024]
       footing: partly_binding
       footing_note:
         text: >-
-          Data protection and sector rules, such as those for financial firms, assign responsibility
-          to the organisations that use AI. No law assigns responsibility to developers of the most
-          capable general-purpose models, for which the government said in 2024 that "further
-          targeted binding requirements" may be needed.
+          Data protection and sector rules, such as those for financial firms, apply to the organisations that
+          use AI. We found no law that assigns responsibility to developers of the most capable general-purpose
+          models, for which the government said in 2024 that "further targeted binding requirements" may be
+          needed.
         sources: [gov-regulation-response-2024, boe-fca-2024]
       how_it_works:
         - text: >-
@@ -902,8 +924,8 @@ principles:
             autonomous.
           sources: [boe-fca-2024]
         - text: >-
-            Across all sectors, 81% of businesses using AI reported some human oversight of it in 2026,
-            slightly fewer than in 2025.
+            In the government's 2026 AI adoption survey, 81% of businesses reported some human input to or
+            oversight of what AI produces, slightly fewer than in 2025.
           sources: [dbist-adoption-2026]
         - text: >-
             In a 2024 National Audit Office survey of 89 government bodies, 37% of those responding had
@@ -917,26 +939,26 @@ principles:
         text: >-
           People affected by an AI decision should be able to contest a harmful decision or outcome
           and get redress where appropriate.
-        sources: [gov-regulation-response-2024]
+        sources: [gov-white-paper-2023, gov-regulation-response-2024]
       footing: partly_binding
       footing_note:
         text: >-
-          Data protection law gives rights to challenge solely automated decisions with significant
-          effects. There is no AI-specific route to redress, such as an ombudsman, for other
-          decisions or for areas without a regulator.
-        sources: [ico-adm-safeguards-2026, ada-regulating-2023]
+          Data protection law gives rights to challenge solely automated decisions with significant effects. We
+          found no AI-specific route to redress, such as an ombudsman, for other decisions. The Ada Lovelace
+          Institute has said that redress can be costly and unrealistic for many of the people affected.
+        sources: [leg-data-act-s80-2025, ada-regulating-2023]
       how_it_works:
         - text: >-
-            For solely automated decisions with significant effects, organisations must let people
-            make representations, obtain human intervention, meaning a review that could change the
-            decision, and contest it. They must respond within one month, extendable by two months
-            for complex cases.
-          sources: [ico-adm-safeguards-2026]
+            For solely automated decisions with significant effects, organisations must let people make
+            representations, obtain human intervention and contest the decision. The regulator's guidance says
+            they must respond within one month, extendable by two months for complex cases.
+          sources: [leg-data-act-s80-2025, lewis-silkin-adm-2026, ico-adm-safeguards-2026]
         - text: >-
-            Solely automated decisions using special category data, such as health or ethnicity,
-            remain prohibited unless the person gives explicit consent, the decision is needed for a
-            contract, or it is required or authorised by law.
-          sources: [ico-adm-special-2026]
+            Solely automated decisions with significant effects may not use special category data, such as
+            health or ethnicity, without the person's explicit consent. The exception is a decision that is
+            needed for a contract, or required or authorised by law, and that also meets a substantial public
+            interest condition.
+          sources: [leg-data-act-s80-2025, lewis-silkin-adm-2026, ico-adm-special-2026]
       regulators: [ICO]
 
 areas_for_improvement:
@@ -963,30 +985,32 @@ areas_for_improvement:
       principles: [safety, transparency, fairness, accountability, contestability]
       in_place:
         text: >-
-          Each regulator applies the five principles within its own remit and powers, and regulators
-          across sectors have published how they do so.
-        sources: [gov-regulation-response-2024, gov-regulators-approaches-2024]
+          Regulators are asked to apply the five principles within their own remits and powers, and 13 of them,
+          across several sectors, have published how they do so. In November 2026 the government said it keeps
+          the rules under review and that "Nothing is off the table", but it did not commit to an AI bill.
+        sources: [gov-regulation-response-2024, gov-regulators-approaches-2024, jchr-response-2026, burges-jchr-2026]
       identified:
         text: >-
-          The principles are non-statutory. The Ada Lovelace Institute noted that many regulators
-          "will be unable to force AI users and developers to comply with all the principles". The
-          Commons Science, Innovation and Technology Committee recommended that the next government
-          "should be ready to introduce new AI-specific legislation".
-        sources: [ada-regulating-2023, commons-sitc-2024]
+          The principles are non-statutory. The Ada Lovelace Institute noted that many regulators "will be
+          unable to force AI users and developers to comply with all the principles". The Commons Science,
+          Innovation and Technology Committee recommended that the next government "should be ready to introduce
+          new AI-specific legislation". In September 2026 Parliament's Joint Committee on Human Rights called
+          for an AI bill with duties set by level of risk, and for an independent AI oversight body.
+        sources: [ada-regulating-2023, commons-sitc-2024, jchr-response-2026, burges-jchr-2026]
       elsewhere:
         - text: >-
             A general AI law with duties set by level of risk, fines and named enforcement
             authorities.
           used_in: [EU, KR]
-          sources: [sidley-omnibus-2026, cooley-korea-2026]
+          sources: [ec-ai-act-page, actuia-omnibus-2026, cooley-korea-2026]
         - text: >-
             A framework law without penalties that creates a central AI strategy body chaired by the
             head of government, alongside existing law and guidelines.
           used_in: [JP]
           sources: [fpf-japan-2025]
         - text: >-
-            A statutory duty to have regard to the principles, and a common set of powers for
-            regulators.
+            A statutory duty to have regard to the principles. The institute also asked the government to
+            explore a common set of powers for regulators.
           proposed_by: Ada Lovelace Institute
           sources: [ada-regulating-2023]
         - text: >-
@@ -1000,8 +1024,8 @@ areas_for_improvement:
       principles: [safety, accountability]
       in_place:
         text: >-
-          The AI Security Institute tests advanced models under voluntary agreements with developers.
-          In October 2026 a minister said the UK had access to test the latest models.
+          The AI Security Institute tests advanced models under voluntary agreements with developers. In October
+          2026 the AI Minister said the UK had access to test the latest models.
         sources: [reuters-aisi-access-2026]
       identified:
         text: >-
@@ -1013,9 +1037,9 @@ areas_for_improvement:
         sources: [commons-sitc-2024, reuters-aisi-access-2026, eweek-testing-2026]
       elsewhere:
         - text: >-
-            Binding duties for developers of the largest models to publish a safety framework and
-            transparency reports, with whistleblower protection and fines of up to $1 million per
-            violation.
+            Binding duties on developers of frontier models to publish transparency reports and report critical
+            safety incidents, and on the largest of them to publish a safety framework, with whistleblower
+            protection and fines of up to $1 million per violation.
           used_in: [California]
           sources: [fpf-sb53-2025]
         - text: >-
@@ -1024,10 +1048,10 @@ areas_for_improvement:
           used_in: [KR]
           sources: [cooley-korea-2026]
         - text: >-
-            Legal obligations for providers of general-purpose AI models, with a voluntary code of
-            practice as one way to show compliance.
+            Legal obligations for providers of general-purpose AI models, with a voluntary code of practice to
+            help them comply.
           used_in: [EU]
-          sources: [euronews-gpai-2025]
+          sources: [ec-ai-act-page]
         - text: >-
             Voluntary testing agreements, as in the UK. The US agreements have "no statutory basis".
           used_in: [US]
@@ -1039,14 +1063,17 @@ areas_for_improvement:
       principles: [safety, accountability]
       in_place:
         text: >-
-          Central government publishes records of the algorithmic tools it uses under the Algorithmic
-          Transparency Recording Standard, which an incident reporting system could build on.
-        sources: [gds-atrs-2025, cltr-incidents-2024]
+          Central government publishes records of certain algorithmic tools it uses under the Algorithmic
+          Transparency Recording Standard, which an incident reporting system could build on. The Cyber Security
+          and Resilience Bill would allow future rules on information about incidents caused by a loss of
+          control over AI agents in essential services.
+        sources: [gds-atrs-2025, cltr-incidents-2024, jchr-response-2026]
       identified:
         text: >-
-          The Centre for Long-Term Resilience found that UK regulation "lacks an effective incident
-          reporting framework", so government has no central picture of AI incidents. It cited over
-          10,000 safety incidents in deployed AI systems recorded by news outlets since 2014.
+          In 2024 the Centre for Long-Term Resilience found that UK regulation "lacks an effective incident
+          reporting framework", and that the department then responsible for AI had no central, up-to-date
+          picture of such incidents. It cited over 10,000 safety incidents in deployed AI systems recorded by
+          news outlets since 2014.
         sources: [cltr-incidents-2024]
       elsewhere:
         - text: >-
@@ -1055,8 +1082,8 @@ areas_for_improvement:
           used_in: [California]
           sources: [fpf-sb53-2025]
         - text: >-
-            A system for government to report incidents in its own use of AI, building on the
-            Algorithmic Transparency Recording Standard, plus a pilot incident database.
+            A system for government to report incidents in its own use of AI, which could build on the
+            Algorithmic Transparency Recording Standard, and possibly a pilot incident database.
           proposed_by: Centre for Long-Term Resilience
           sources: [cltr-incidents-2024]
         - text: >-
@@ -1071,10 +1098,10 @@ areas_for_improvement:
       principles: [fairness, accountability, contestability]
       in_place:
         text: >-
-          Regulators cover AI within their own sectors. Ofcom has set out which AI chatbots the Online
-          Safety Act covers, and in November 2026 the government announced a bill on police use of
-          facial recognition.
-        sources: [gov-regulators-approaches-2024, ofcom-x-2026, ada-frt-2026]
+          Regulators cover AI within their own sectors. Ofcom has set out which AI chatbots the Online Safety
+          Act covers, and the government is consulting on extending it to others. In November 2026 it announced
+          a bill on police use of facial recognition.
+        sources: [gov-regulators-approaches-2024, ofcom-x-2026, dcms-chatbots-2026, ada-frt-2026]
       identified:
         text: >-
           The Ada Lovelace Institute identified "significant gaps" in which uses of AI regulators
@@ -1085,15 +1112,15 @@ areas_for_improvement:
         sources: [ada-regulating-2023, ofcom-x-2026, commons-sitc-2024]
       elsewhere:
         - text: >-
-            Guidance on how the principles apply where there is no specific regulator, and an AI
-            ombudsman.
+            Guidance on how the principles apply where there is no specific regulator. The institute also asked
+            the government to explore an AI ombudsman.
           proposed_by: Ada Lovelace Institute
           sources: [ada-regulating-2023]
         - text: >-
-            Binding rules for particular services, such as filing generative AI services with a
-            central regulator before launch.
+            Binding rules for particular services. Public generative AI services with "public opinion attributes
+            or social mobilisation capacity" need a security assessment and must file their algorithms.
           used_in: [CN]
-          sources: [dpa-china-filings-2026]
+          sources: [cac-genai-2023]
 
     - id: regulator-capacity
       title: Regulators' funding and skills
@@ -1112,13 +1139,13 @@ areas_for_improvement:
         sources: [commons-sitc-2024, nao-ai-gov-2024]
       elsewhere:
         - text: >-
-            Shared testing and assurance tools that regulators and firms can all use, such as
-            Singapore's AI Verify toolkit and its assurance sandbox.
+            Shared testing and assurance tools for firms, such as Singapore's AI Verify toolkit and its
+            assurance sandbox.
           used_in: [SG]
           sources: [tfgi-singapore-2026]
         - text: >-
             One authority to coordinate sector regulators on AI, proposed for Brazil's data protection
-            authority, which already runs an AI sandbox.
+            authority, which has piloted an AI sandbox.
           proposed_by: "Brazilian bill (December 2025)"
           sources: [tozzini-brazil-2026]
         - text: >-
@@ -1144,8 +1171,8 @@ areas_for_improvement:
         sources: [aisi-trends-2025]
       elsewhere:
         - text: >-
-            Shared evaluation methods through the International Network for Advanced AI Measurement,
-            Evaluation and Science, which the UK coordinates.
+            Shared best practice on evaluating models, through the International Network for Advanced AI
+            Measurement, Evaluation and Science, which the UK coordinates.
           used_in: [Australia, CA, EU, France, JP, KE, KR, SG, US]
           sources: [gov-network-2025]
         - text: >-
@@ -1160,9 +1187,10 @@ areas_for_improvement:
       principles: [transparency]
       in_place:
         text: >-
-          Ofcom applies the Online Safety Act to some AI chatbots, and is investigating X over
-          sexualised images made with its Grok chatbot.
-        sources: [ofcom-x-2026]
+          Ofcom applies the Online Safety Act to some AI chatbots, and is investigating X over sexualised images
+          made with its Grok chatbot. The government said in November 2026 that an AI Labelling Taskforce would
+          make final recommendations in March 2027.
+        sources: [ofcom-x-2026, jchr-response-2026]
       identified:
         text: >-
           We found no UK law requiring AI-generated content to be labelled. In a survey for the ICO,
@@ -1175,15 +1203,16 @@ areas_for_improvement:
           used_in: [CN]
           sources: [loeb-china-labelling-2025]
         - text: >-
-            A duty to label content produced by generative AI, in force since January 2026.
+            A duty to label content produced by generative AI, in a law in force since January 2026 with a
+            year's grace before fines.
           used_in: [KR]
           sources: [cooley-korea-2026]
         - text: >-
-            Transparency duties for AI systems, applying from December 2026 for systems already on
-            the market, with a new ban on AI that generates child sexual abuse material or
-            non-consensual intimate images.
+            Duties to mark AI-generated content and label deepfakes, under a general AI law. Since December 2026
+            the law has also banned AI systems that generate child sexual abuse material or non-consensual
+            intimate images.
           used_in: [EU]
-          sources: [sidley-omnibus-2026]
+          sources: [ec-ai-act-page, actuia-omnibus-2026]
 
 contacts:
   meta:
@@ -1239,15 +1268,15 @@ contacts:
         sources: [cltr-about, cltr-incidents-2024]
       links:
         - label: Work with us
-          url: https://www.longtermresilience.org/work-with-us/
+          url: https://www.longtermresilience.org/careers/
     - name: Centre for the Governance of AI (GovAI)
       type: research_institute
       url: https://www.governance.ai/
       based: London and Washington, DC
       about:
         text: >-
-          A think tank that aims to help decision-makers in government and industry with the
-          governance of AI. Its UK arm is a company limited by guarantee.
+          A think tank that aims to help decision-makers in government and industry "navigate the transition to
+          a world with advanced AI". Its UK arm is a company limited by guarantee.
         sources: [govai-about]
       links:
         - label: Opportunities
@@ -1495,15 +1524,16 @@ sources:
     type: industry
     language: en
     note: Undated campaign page.
-  - id: techuk-home
-    title: techUK
+  - id: techuk-sovereignty-2026
+    title: "Report: Confident Sovereignty - techUK’s framework for sovereignty to support growth, security and resilience"
     publisher: techUK
-    url: https://www.techuk.org/
-    accessed: 2026-11-18
+    url: https://www.techuk.org/insights/reports/techuk-report-confident-sovereignty-techuk-s-framework-for-sovereignty-to-support-growth-security-and-resilience
+    published: 2026-09-08
+    accessed: 2026-12-24
     origin: inside
     type: industry
     language: en
-    note: Homepage, including the "Confident Sovereignty" framework.
+    note: Only the introduction is open to everyone; the rest needs a free account.
   - id: politicshome-sobel-2026
     title: Britain should lead a global ban on superintelligent AI
     publisher: PoliticsHome (The House)
@@ -1611,16 +1641,6 @@ sources:
     type: journalism
     language: en
     note: Other reports give different signatory counts; this figure is TNW's.
-  - id: pti-new-delhi-2026
-    title: New Delhi Declaration on AI Impact adopted; US, UK, China among nations to endorse vision for collaborative AI
-    publisher: ThePrint
-    url: https://theprint.in/economy/new-delhi-declaration-on-ai-impact-adopted-us-uk-china-among-nations-to-endorse-vision-for-collaborative-ai/2860413/
-    published: 2026-02-21
-    accessed: 2026-11-18
-    origin: outside
-    type: journalism
-    language: en
-    via: Press Trust of India
   - id: nyt-aisi-2026
     title: Inside the British lab hunting for dangers lurking in AI
     publisher: The Star (Malaysia)
@@ -1813,6 +1833,7 @@ sources:
     origin: inside
     type: regulator
     language: en
+    note: Read as a draft of March 2026. The regulator published its final guidance on 9 December 2026.
   - id: ico-adm-special-2026
     title: When can we use special category data in our ADM?
     publisher: Information Commissioner's Office
@@ -1822,6 +1843,7 @@ sources:
     origin: inside
     type: regulator
     language: en
+    note: Read as a draft of March 2026. The regulator published its final guidance on 9 December 2026.
   - id: eweek-testing-2026
     title: UK Weighs Statutory AI Pre-Deployment Testing Amid Agent Security Incidents
     publisher: eWeek
@@ -1863,7 +1885,7 @@ sources:
     type: civil_society
     language: en
   - id: tnw-caisi-2026
-    title: US government to test AI models from Google, Microsoft and xAI before release
+    title: "Five AI labs now let the US government test their models before release. The arrangement is voluntary, has no legal basis, and is the closest thing America has to AI oversight."
     publisher: The Next Web
     url: https://thenextweb.com/news/us-ai-model-evaluation-google-microsoft-xai
     published: 2026-05-05
@@ -1871,7 +1893,6 @@ sources:
     origin: outside
     type: journalism
     language: en
-    note: Title paraphrased from the page address; check against the page.
   - id: hub-canada-2026
     title: Canada's AI minister outlines his vision for balancing innovation and safety
     publisher: The Hub
@@ -1891,22 +1912,21 @@ sources:
     type: industry
     language: en
     note: Brazilian law firm briefing.
-  - id: sidley-omnibus-2026
-    title: EU Lawmakers Reach Provisional Agreement to Delay Key EU AI Act Obligations
-    publisher: Sidley Austin (Data Matters)
-    url: https://datamatters.sidley.com/2026/06/22/eu-lawmakers-reach-provisional-agreement-to-delay-key-eu-ai-act-obligations/
-    published: 2026-06-22
-    accessed: 2026-11-18
+  - id: ec-ai-act-page
+    title: AI Act
+    publisher: European Commission
+    url: https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+    accessed: 2026-12-24
     origin: outside
-    type: industry
+    type: government
     language: en
-    note: Law firm briefing.
-  - id: euronews-gpai-2025
-    title: Meta rebuffs EU's AI Code of Practice
-    publisher: Euronews
-    url: https://www.euronews.com/2025/07/18/meta-rebuffs-eus-ai-code-of-practice
-    published: 2025-07-18
-    accessed: 2026-11-18
+    note: Page last updated 19 October 2026.
+  - id: actuia-omnibus-2026
+    title: "AI Act: obligations in force and delays under Omnibus Regulation 2026/1744"
+    publisher: ActuIA
+    url: https://www.actuia.com/en/news/ai-act-obligations-in-force-and-delays-under-omnibus-2026-1744/
+    published: 2026-10-06
+    accessed: 2026-12-24
     origin: outside
     type: journalism
     language: en
@@ -1946,15 +1966,6 @@ sources:
     accessed: 2026-11-18
     origin: outside
     type: industry
-    language: en
-  - id: dpa-china-filings-2026
-    title: Cyberspace Administration of China announced registered generative AI service information for January to February 2026
-    publisher: Digital Policy Alert
-    url: https://digitalpolicyalert.org/event/38517-cyberspace-administration-of-china-announced-registered-generative-ai-service-information-for-january-to-february-2026
-    published: 2026-03-17
-    accessed: 2026-11-18
-    origin: outside
-    type: civil_society
     language: en
   - id: loeb-china-labelling-2025
     title: China's AI Labeling Measures and Mandatory National Standards Take Effect September 1
@@ -2122,7 +2133,7 @@ sources:
     note: Read in part; the recommendations for a bill and a separate statutory regulator are recommendations 8, 21 and 28.
   - id: dcms-chatbots-2026
     title: "AI Chatbots: Closing gaps and updating the Online Safety Act's Illegal Content Duties (CP 1706)"
-    publisher: Department for Culture, Media and Sport
+    publisher: Department for Digital, Culture, Media and Sport
     url: https://assets.publishing.service.gov.uk/media/6b16e8984a06f5749bebde33/E03725333_CP_1706_AI_Chatbots_Accessible.pdf
     published: 2026-12-08
     accessed: 2026-12-13
@@ -2189,3 +2200,148 @@ sources:
     type: industry
     language: en
     note: "A security firm's running timeline, last updated 12 December 2026; used only for the dates services returned."
+  - id: pib-new-delhi-2026
+    title: AI Impact Summit 2026 Concludes with Adoption of New Delhi Declaration
+    publisher: Press Information Bureau, Government of India
+    url: https://pib.gov.in/PressReleasePage.aspx?PRID=2231208
+    published: 2026-02-21
+    accessed: 2026-12-24
+    origin: outside
+    type: government
+    language: en
+    note: Lists 92 countries and international organisations that had endorsed the declaration by 5 March 2026.
+  - id: gov-seoul-2024
+    title: "Seoul Declaration for safe, innovative and inclusive AI by participants attending the Leaders' Session: AI Seoul Summit, 21 May 2024"
+    publisher: Department for Science, Innovation and Technology (UK)
+    url: https://gov.uk/government/publications/seoul-declaration-for-safe-innovative-and-inclusive-ai-ai-seoul-summit-2024/seoul-declaration-for-safe-innovative-and-inclusive-ai-by-participants-attending-the-leaders-session-ai-seoul-summit-21-may-2024
+    published: 2024-05-21
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: parl-asi-bill-2026
+    title: Artificial Superintelligence Bill
+    publisher: UK Parliament
+    url: https://bills.parliament.uk/bills/4288/news
+    accessed: 2026-12-24
+    origin: inside
+    type: parliament
+    language: en
+    note: Gives the date of the next stage. Private Members' Bill under the Ten Minute Rule.
+  - id: parl-asi-bill-2-2026
+    title: Artificial Superintelligence (International Coordination) Bill
+    publisher: UK Parliament
+    url: https://bills.parliament.uk/bills/4347
+    accessed: 2026-12-24
+    origin: inside
+    type: parliament
+    language: en
+  - id: gov-white-paper-2023
+    title: "A pro-innovation approach to AI regulation (white paper)"
+    publisher: Department for Science, Innovation and Technology
+    url: https://www.gov.uk/government/publications/ai-regulation-a-pro-innovation-approach/white-paper
+    published: 2023-03-29
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: ada-turing-method-2025
+    title: "How do people feel about AI? Methodology"
+    publisher: Ada Lovelace Institute and The Alan Turing Institute
+    url: https://attitudestoai.uk/about-the-survey/methodology
+    published: 2025
+    accessed: 2026-12-24
+    origin: inside
+    type: poll
+    language: en
+    note: The survey drew on the National Centre for Social Research's opinion panel, whose members are recruited at random.
+  - id: cac-genai-2023
+    title: 生成式人工智能服务管理暂行办法
+    publisher: Cyberspace Administration of China
+    url: https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm
+    published: 2023-07-13
+    accessed: 2026-12-12
+    origin: outside
+    type: legislation
+    language: zh
+    note: >-
+      Title in English: Interim Measures for the Management of Generative AI Services (Order No. 15),
+      issued by the CAC with six other departments. Full text, 24 articles.
+  - id: leg-data-act-s80-2025
+    title: "Data (Use and Access) Act 2025, section 80: Automated decision-making"
+    publisher: legislation.gov.uk (The National Archives)
+    url: https://www.legislation.gov.uk/ukpga/2025/18/section/80
+    published: 2025-06-19
+    accessed: 2026-12-24
+    origin: inside
+    type: legislation
+    language: en
+    note: Puts new Articles 22A to 22D into the UK GDPR. In force for all purposes from 5 February 2026.
+  - id: gov-data-act-stages-2026
+    title: "Data Use and Access Act 2025: plans for commencement"
+    publisher: Department for Business, Innovation, Science and Trade
+    url: https://www.gov.uk/guidance/data-use-and-access-act-2025-plans-for-commencement
+    published: 2025-07-25
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+    note: Last updated 18 December 2026. Lists when each part of the Act took effect.
+  - id: lewis-silkin-adm-2026
+    title: "Automated decision making under the UK GDPR: ICO's final guidance"
+    publisher: Lewis Silkin
+    url: https://www.lewissilkin.com/insights/2026/12/17/automated-decision-making-under-the-uk-gdpr-icos-final-guidance-102of3y
+    published: 2026-12-17
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+    note: Law firm briefing.
+  - id: gov-cpa-csam-2026
+    title: "Crime and Policing Act 2026: child sexual abuse material factsheet"
+    publisher: Home Office
+    url: https://www.gov.uk/government/publications/crime-and-policing-act-2026-factsheets/crime-and-policing-act-2026-child-sexual-abuse-material-factsheet
+    published: 2026-09-30
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: jchr-response-2026
+    title: "Human Rights and the Regulation of AI: Government Response"
+    publisher: Joint Committee on Human Rights
+    url: https://committees.parliament.uk/publications/55901/documents/315318/default/
+    published: 2026-11-20
+    accessed: 2026-12-24
+    origin: inside
+    type: parliament
+    language: en
+    note: The government's reply to the committee's report of 14 September 2026. The last quarter was read in summary only.
+  - id: burges-jchr-2026
+    title: UK AI-specific legislation? Government responds to Human Rights committee report
+    publisher: Burges Salmon
+    url: https://www.burges-salmon.com/articles/102oane/uk-ai-specific-legislation-government-responds-to-human-rights-committee-report
+    published: 2026-11-23
+    accessed: 2026-12-24
+    origin: inside
+    type: industry
+    language: en
+    note: Law firm briefing.
+  - id: ho-cpa-circular-2026
+    title: "Circular 004/2026: Crime and Policing Act 2026"
+    publisher: Home Office
+    url: https://www.gov.uk/government/publications/circular-0042026-crime-and-policing-act-2026/circular-0042026-crime-and-policing-act-2026-accessible
+    published: 2026-06-29
+    accessed: 2026-12-24
+    origin: inside
+    type: government
+    language: en
+  - id: leg-cpa-s72-2026
+    title: "Crime and Policing Act 2026, section 72: Child sexual abuse image-generators: England and Wales"
+    publisher: legislation.gov.uk (The National Archives)
+    url: https://www.legislation.gov.uk/ukpga/2026/20/section/72
+    published: 2026-04-29
+    accessed: 2026-12-24
+    origin: inside
+    type: legislation
+    language: en
+    note: The copy read, dated 21 December 2026, marks the section as prospective, meaning not yet in force.
