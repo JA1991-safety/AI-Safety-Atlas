@@ -2,7 +2,7 @@
 
 A free, public reference on AI safety around the world. Pick a country on the globe to see what people there think about AI, what their government has done, what the people building AI there care about, and the news that matters for AI safety. Every statement links to its source, and every source is labelled by origin (inside or outside the country), type and language.
 
-Editor: James Armitage. Status: **pilot preview**. Content is a draft until the editor approves it.
+Editor: James Armitage. Status: **pilot, not finished yet**. The editor has approved every page, but each one still needs a local reviewer, and some need a second reviewer on sensitive topics.
 
 - [Editorial charter](editorial/charter.md): the neutrality aim, the source policy, and what we will and won't publish
 - [Guardrails](editorial/guardrails.md): the rules the build enforces and the standing instructions for every drafting run

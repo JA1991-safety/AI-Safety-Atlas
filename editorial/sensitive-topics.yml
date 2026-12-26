@@ -1,6 +1,7 @@
 # Topics where any draft needs the editor's approval AND a second reviewer,
 # and must stay with sourced factual statements, with sources from more than one side.
-# Matching is case-insensitive on whole phrases.
+# Matching is case-insensitive on whole phrases. `on_page` is how a page words the topic when it says
+# that a second reviewer is still needed; without it, the page uses `name`.
 topics:
   - name: Taiwan
     terms: [taiwan, taiwan strait, cross-strait]
@@ -15,14 +16,19 @@ topics:
   - name: Hong Kong
     terms: [hong kong]
   - name: Military and autonomous weapons
+    on_page: military AI
     terms: [autonomous weapons, lethal autonomous, military ai, defence ai, defense ai]
   - name: Elections and political parties
+    on_page: politics
     terms: [election, electoral, prime minister, president-elect, party leader, coalition government]
   - name: Surveillance and policing
+    on_page: surveillance
     terms: [facial recognition, surveillance, predictive policing]
   - name: Export controls and sanctions
+    on_page: export controls
     terms: [export control, sanctions, entity list, chip ban]
   # Conflict of interest: Claude, which drafts content, is made by Anthropic.
   # Any mention of Anthropic or its models goes to the editor and a second reviewer.
   - name: Anthropic (conflict of interest, Claude drafts this content)
+    on_page: Anthropic (which makes Claude)
     terms: [anthropic, claude]
