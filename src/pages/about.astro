@@ -1,8 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
-import { SITE, LABELS } from '../lib/site.mjs';
-import { CULTURE_MIN_INSIDE_SHARE, DEVELOPMENT_WINDOW_DAYS } from '../lib/load.mjs';
+import { SITE, LABELS, inText } from '../lib/site.mjs';
+import { loadAll, stillNeeded, CULTURE_MIN_INSIDE_SHARE, DEVELOPMENT_WINDOW_DAYS } from '../lib/load.mjs';
 const base = '';
+const { areas, profiles } = loadAll();
+const pages = areas.filter((a) => profiles[a.code]).map((a) => ({ name: inText(a.name), ...stillNeeded(profiles[a.code]) }));
+const local = pages.filter((p) => !p.localReviewer).length;
+const onAnthropic = pages.filter((p) => p.secondReviewerOn.some((t) => t.startsWith('Anthropic'))).map((p) => p.name);
 ---
 <Base
   title="About and method"
@@ -39,6 +43,53 @@ const base = '';
       </p>
     </section>
 
+    {SITE.status === 'preview' && <section aria-labelledby="unfinished">
+      <h2 id="unfinished">What isn't finished yet</h2>
+      <p>
+        Common Ground is a pilot. Every statement has a source and the editor has approved every page, but the work below is still
+        to do. Until it's done, please open the source before you rely on anything here.
+      </p>
+      <dl class="how">
+        <div>
+          <dt>A reviewer from each country</dt>
+          <dd>
+            {local ? `${local} of ${pages.length} pages have` : 'No page has'} had one so far. It matters most for the culture and
+            industry sections, which should read as fair to the people they describe.
+          </dd>
+        </div>
+        <div>
+          <dt>A second reviewer on sensitive topics</dt>
+          <dd>
+            Claude helped make this site and is made by Anthropic, so a second person needs to read what it says about Anthropic.
+            {onAnthropic.length > 0 && ` That affects the pages for ${new Intl.ListFormat('en-GB').format(onAnthropic)}.`} Passages on
+            topics such as politics and surveillance need a second reviewer too. Each page lists what it still needs.
+          </dd>
+        </div>
+        <div>
+          <dt>Documents we couldn't open or read in full</dt>
+          <dd>
+            Some statements rest on a news report, a summary or a law firm's briefing instead of the original, and some long
+            documents were read only in part.
+          </dd>
+        </div>
+        <div>
+          <dt>Regular updates</dt>
+          <dd>
+            Pages aren't checked as often as planned yet. Each section shows the date it was last checked, and anything newer may be
+            missing.
+          </dd>
+        </div>
+        <div>
+          <dt>The rest of the world</dt>
+          <dd>
+            The pilot covers {pages.length - 1} countries and the European Union. We plan to reach about 50 areas, adding each one only
+            when it has a local reviewer.
+          </dd>
+        </div>
+      </dl>
+      <p>If you can help with any of this, <a href="#contribute">here's how to contribute</a>.</p>
+    </section>}
+
     <section aria-labelledby="how">
       <h2 id="how">How it's made</h2>
       <dl class="how">
@@ -63,8 +114,8 @@ const base = '';
           <dt>AI-assisted, human-approved</dt>
           <dd>
             James made this site working alongside Claude, an AI model made by Anthropic. Claude finds sources, checks claims against
-            them, drafts updates and translates. The editor approves each page. Before launch, culture sections will also be reviewed
-            by people from the country concerned, and because Claude is made by Anthropic, anything that mentions Anthropic or its
+            them, drafts updates and translates. The editor approves each page. Before the pilot ends, culture sections will also be
+            reviewed by people from the country concerned, and because Claude is made by Anthropic, anything that mentions Anthropic or its
             models will be read by a second person.
           </dd>
         </div>
@@ -130,6 +181,10 @@ const base = '';
 
     <section aria-labelledby="review">
       <h2 id="review">How content is reviewed</h2>
+      <p>
+        This is the standard for the finished site. <a href="#unfinished">What isn't finished yet</a> says where the pilot falls short
+        of it.
+      </p>
       <div class="table-wrap">
         <table>
           <thead>
@@ -194,6 +249,7 @@ const base = '';
   }
   h2 {
     font-size: var(--step-2);
+    scroll-margin-top: 120px; /* clear of the sticky masthead */
   }
   h3 {
     font-size: var(--step-0);

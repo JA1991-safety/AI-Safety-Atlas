@@ -12,6 +12,8 @@ interface Props {
 }
 const { title, description, base, current, app = false } = Astro.props;
 const fullTitle = title === SITE.name ? `${SITE.name}: ${SITE.byline}` : `${title} · ${SITE.name}`;
+// Shared links show the description on its own, so it says this too.
+const about = SITE.status === 'preview' ? `${description} Pilot version, not finished yet.` : description;
 const image = new URL('../previews/card-common-ground.jpg', SITE.url).href;
 ---
 <!doctype html>
@@ -21,13 +23,13 @@ const image = new URL('../previews/card-common-ground.jpg', SITE.url).href;
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="claude:viewport-fit-sides" content="cover" />
     <title>{fullTitle}</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={about} />
     {SITE.status === 'preview' && <meta name="robots" content="noindex" />}
     <meta name="author" content={SITE.editor} />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Stepping into AI Safety by James Armitage" />
     <meta property="og:title" content={fullTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={about} />
     <meta property="og:image" content={image} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -55,7 +57,9 @@ const image = new URL('../previews/card-common-ground.jpg', SITE.url).href;
       {
         SITE.status === 'preview' && (
           <p class="preview-ribbon">
-            <strong>Preview.</strong> <span class="nav-long">The editor has approved these pages. Reviews by people in each country are still to come.</span><span class="nav-short">Local reviews are still to come.</span>
+            <strong><span class="nav-long">Pilot version, not</span><span class="nav-short">Not</span> finished yet.</strong>
+            <span class="nav-long">Every page still needs a local reviewer, and some need a second reviewer on sensitive topics.</span>
+            <a href={`${base}about.html#unfinished`}>What's still to do</a>
           </p>
         )
       }

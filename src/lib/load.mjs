@@ -284,6 +284,16 @@ export function loadProfile(code) {
   };
 }
 
+/** What a page still needs before it's finished, so the pages can say so. Clears itself once the profile records the reviews. */
+export function stillNeeded(p) {
+  const hits = checkProfile(p).sensitive;
+  const secondDone = p.reviewers.some((r) => r.role === 'second reviewer');
+  return {
+    localReviewer: p.culture.meta.review !== 'locally_reviewed',
+    secondReviewerOn: secondDone ? [] : loadWordLists().sensitive.filter((t) => hits.includes(t.name)).map((t) => t.on_page ?? t.name),
+  };
+}
+
 export function loadAll() {
   const areas = loadAreas();
   const profiles = {};

@@ -6,7 +6,7 @@ export const SITE = {
   author_url: 'https://jamesarmitage.uk',
   url: 'https://ja1991-safety.github.io/AI-Safety-Atlas/common-ground/',
   repo: 'https://github.com/JA1991-safety/AI-Safety-Atlas',
-  // 'preview' shows a banner on every page saying content is a draft awaiting review.
+  // 'preview' says on every page that the site isn't finished, and asks search engines not to list it.
   status: 'preview',
 };
 

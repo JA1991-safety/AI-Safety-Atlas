@@ -1,6 +1,7 @@
 ---
 // The summary card shown beside the globe when an area is selected.
 import Cite from './Cite.astro';
+import { stillNeeded } from '../lib/load.mjs';
 import { LABELS, fmtDate, correctionUrl, inText, SITE } from '../lib/site.mjs';
 
 interface Props {
@@ -30,6 +31,7 @@ const suggestUrl = `${SITE.repo}/issues/new?template=suggest-source.yml&title=${
     <p class="card-status">
       {p && !p.editor_approved && <span class="pill pill-draft">Draft</span>}
       {p && p.editor_approved && <span class="pill">Approved by the editor</span>}
+      {p && stillNeeded(p).localReviewer && <span class="pill pill-draft">No local reviewer yet</span>}
       {!p && <span class="pill pill-pending">In preparation</span>}
       {p && <span class="mono card-checked">Updated {fmtDate(p.updated ?? p.last_reviewed)}</span>}
     </p>
