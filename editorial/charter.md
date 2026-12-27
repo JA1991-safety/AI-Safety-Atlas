@@ -44,7 +44,7 @@ Each country gets the same structure and the same level of detail where evidence
 
 ## Review and accountability
 
-- Nothing is published without the editor's approval. Culture sections also need a reviewer from the country. Sensitive topics need a second reviewer.
+- Nothing is published without the editor's approval. Before launch, culture sections also need a reviewer from the country, and sensitive topics a second reviewer. Pilot pages say when a local review is still to come.
 - Every page has a "suggest a correction" link. Corrections are logged publicly.
 - Anyone described on the site has a right of reply.
 - Contributors declare their interests, and the project declares its own: drafts are prepared with Claude, made by Anthropic, so anything mentioning Anthropic or its models gets a second reviewer.

@@ -45,7 +45,7 @@ const improvementsFor = (key: string) => (p.areas_for_improvement?.items ?? []).
     <div><dt><span class="footing footing-guidance_only">{LABELS.footing.guidance_only}</span></dt><dd>Only guidance, codes or voluntary commitments ask for it.</dd></div>
   </dl>
 
-  <ol class="principles" data-collapse="2">
+  <ol class="principles" data-collapse>
     {
       sec.items.map((it: any, n: number) => {
         const related = improvementsFor(it.key);
